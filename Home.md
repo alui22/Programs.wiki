@@ -1,1 +1,17683 @@
-Welcome to the Programs wiki!
+	X	lat	long	pass_tot	V4
+1	1	40.746	-73.978	7200	"512 3rd Ave, New York, NY 10016, USA"
+2	2	40.712	-74.008	2748	"2-10 Park Row, New York, NY 10038, USA"
+3	3	40.764	-73.982	5726	"205 W 54th St, New York, NY 10019, USA"
+4	4	40.792	-73.972	1156	"668B Amsterdam Ave, New York, NY 10025, USA"
+5	5	40.768	-73.983	6635	"Time Warner Center, New York, NY 10019, USA"
+6	6	40.656	-73.96	47	"714 Flatbush Ave, Brooklyn, NY 11226, USA"
+7	7	40.743	-73.98	6362	"429 3rd Ave, New York, NY 10016, USA"
+8	8	40.799	-73.941	303	"156 E 117th St, New York, NY 10035, USA"
+9	9	40.757	-73.998	3559	"491 10th Ave, New York, NY 10018, USA"
+10	10	40.747	-73.987	3077	"11 W 31st St, New York, NY 10001, USA"
+11	11	40.735	-73.98	3715	"352-398 E 20th St, New York, NY 10003, USA"
+12	12	40.749	-73.937	269	"1107 Northern Blvd, Long Island City, NY 11101, USA"
+13	13	40.753	-73.985	3450	"1040 Ave of the Americas, New York, NY 10018, USA"
+14	14	40.709	-74.01	1145	"69 Liberty St, New York, NY 10005, USA"
+15	15	40.749	-73.979	3945	"108 E 38th St, New York, NY 10016, USA"
+16	16	40.789	-73.967	1151	"320 Central Park West, New York, NY 10025, USA"
+17	17	40.75	-73.974	8675	"212 E 42nd St, New York, NY 10017, USA"
+18	18	40.737	-73.989	11561	"Everett Building, 200 Park Ave S, New York, NY 10003, USA"
+19	19	40.765	-73.984	3831	"916 8th Ave, New York, NY 10019, USA"
+20	20	40.74	-74.008	865	"831 Washington St, New York, NY 10014, USA"
+21	21	40.766	-73.98	2556	"910 7th Ave, New York, NY 10019, USA"
+22	22	40.749	-73.973	6909	"755 2nd Ave, New York, NY 10016, USA"
+23	23	40.809	-73.944	76	"81 W 127th St, New York, NY 10027, USA"
+24	24	40.78	-73.982	1872	"2109 Broadway, New York, NY 10023, USA"
+25	25	40.774	-73.989	2535	"75 West End Ave, New York, NY 10023, USA"
+26	26	40.717	-73.99	144	"332A Grand St, New York, NY 10002, USA"
+27	27	40.706	-74.008	3463	"60 Wall St, New York, NY 10005, USA"
+28	28	40.752	-73.979	4299	"45 E 41st St, New York, NY 10017, USA"
+29	29	40.758	-74.001	4659	"Javits Center Roadway, New York, NY 10018, USA"
+30	30	40.718	-74.006	1132	"250 Church St, New York, NY 10013, USA"
+31	31	40.719	-73.956	148	"137 Bedford Ave, Brooklyn, NY 11211, USA"
+32	32	40.733	-74.002	496	"129-199 Washington Pl, New York, NY 10014, USA"
+33	33	40.727	-73.985	907	"97 E 7th St, New York, NY 10009, USA"
+34	34	40.766	-73.964	1000	"162 E 66th St, New York, NY 10065, USA"
+35	35	40.755	-73.986	1389	"1460 Broadway, New York, NY 10036, USA"
+36	36	40.76	-73.962	1499	"Ed Koch Queensboro Bridge, New York, NY, USA"
+37	37	40.745	-73.991	5701	"55 W 26th St, New York, NY 10010, USA"
+38	38	40.74	-73.984	1598	"144 E 24th St, New York, NY 10010, USA"
+39	39	40.749	-73.983	1147	"200 Madison Ave, New York, NY 10016, USA"
+40	40	40.754	-73.992	3450	"266 W 37th St, New York, NY 10018, USA"
+41	41	40.784	-73.955	1034	"1150 Park Ave, New York, NY 10128, USA"
+42	42	40.641	-73.789	2623	"Terminal 2, Jamaica, NY 11430, USA"
+43	43	40.649	-73.785	1134	"JFK Expressway, Jamaica, NY 11430, USA"
+44	44	40.75	-73.98	4627	"35 E 38th St, New York, NY 10016, USA"
+45	45	40.767	-73.981	930	"231 W 58th St, New York, NY 10019, USA"
+46	46	40.645	-73.783	2124	"JFK Access Rd, Jamaica, NY 11430, USA"
+47	47	40.745	-73.985	8170	"110-112 Madison Ave, New York, NY 10016, USA"
+48	48	40.744	-73.994	655	"132 W 24th St, New York, NY 10011, USA"
+49	49	40.781	-73.959	2425	"25-47 E 86th St, New York, NY 10028, USA"
+50	50	40.642	-73.788	4713	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+51	51	40.78	-73.944	838	"FDR Drive, New York, NY 10128, USA"
+52	52	40.81	-73.943	44	"56 W 129th St, New York, NY 10027, USA"
+53	53	40.742	-73.98	892	"206 E 29th St, New York, NY 10016, USA"
+54	54	40.776	-73.961	812	"79 E 79th St, New York, NY 10075, USA"
+55	55	40.717	-73.989	312	"56 Essex St, New York, NY 10002, USA"
+56	56	40.728	-73.985	4198	"141-143 1st Avenue, New York, NY 10003, USA"
+57	57	40.753	-73.994	1218	"311 W 34th St, New York, NY 10001, USA"
+58	58	40.748	-73.981	2882	"20 Park Ave, New York, NY 10016, USA"
+59	59	40.707	-74.004	2558	"One Seaport Plaza, New York, NY 10038, USA"
+60	60	40.763	-73.963	3015	"1191 2nd Ave, New York, NY 10065, USA"
+61	61	40.774	-73.949	2457	"1559 York Ave, New York, NY 10028, USA"
+62	62	40.742	-73.982	645	"143 E 27th St, New York, NY 10016, USA"
+63	63	40.748	-74.004	2445	"225-227 10th Ave, New York, NY 10011, USA"
+64	64	40.705	-74.007	4953	"100 Wall St, New York, NY 10005, USA"
+65	65	40.756	-73.963	765	"415 E 54th St, New York, NY 10022, USA"
+66	66	40.71	-74.007	389	"119 Fulton St, New York, NY 10038, USA"
+67	67	40.816	-73.959	421	"600 W 125th St, New York, NY 10027, USA"
+68	68	40.785	-73.977	1784	"454-456 Amsterdam Ave, New York, NY 10024, USA"
+69	69	40.736	-73.997	942	"71 W 12th St, New York, NY 10011, USA"
+70	70	40.764	-73.985	5332	"885 8th Ave, New York, NY 10019, USA"
+71	71	40.74	-74.003	1626	"307-309 W 14th St, New York, NY 10014, USA"
+72	72	40.787	-73.942	529	"1973-1979 1st Avenue, New York, NY 10029, USA"
+73	73	40.789	-73.966	427	"321-322 Central Park West, New York, NY 10025, USA"
+74	74	40.786	-73.94	63	"433 E 100th St, New York, NY 10029, USA"
+75	75	40.741	-73.951	155	"50th Ave & Borden Ave & 21st St, Long Island City, NY 11101, USA"
+76	76	40.778	-73.954	2018	"206-208 E 85th St, New York, NY 10028, USA"
+77	77	40.775	-73.98	1321	"70 W 69th St, New York, NY 10023, USA"
+78	78	40.825	-73.948	95	"1710 Amsterdam Ave, New York, NY 10031, USA"
+79	79	40.784	-73.956	766	"49 E 91st St, New York, NY 10128, USA"
+80	80	40.781	-73.958	726	"50 E 87th St, New York, NY 10128, USA"
+81	81	40.696	-73.992	612	"30 Clinton St, Brooklyn Heights, NY 11201, USA"
+82	82	40.729	-73.986	418	"321 E 9th St, New York, NY 10003, USA"
+83	83	40.756	-73.995	856	"NY-495, New York, NY 10018, USA"
+84	84	40.781	-73.98	3019	"334 Amsterdam Ave, New York, NY 10023, USA"
+85	85	40.726	-74.009	327	"315 Spring St, New York, NY 10013, USA"
+86	86	40.692	-73.994	470	"154 Clinton St, Brooklyn, NY 11201, USA"
+87	87	40.753	-73.989	2029	"201 7th Ave, New York, NY 10018, USA"
+88	88	40.718	-73.995	1262	"115-119 Bowery, New York, NY 10002, USA"
+89	89	40.779	-73.955	891	"154 E 86th St, New York, NY 10028, USA"
+90	90	40.788	-73.954	1295	"24 E 97th St, New York, NY 10029, USA"
+91	91	40.769	-73.989	1626	"500 W 57th St, New York, NY 10019, USA"
+92	92	40.776	-73.976	2244	"115 Central Park West, New York, NY 10023, USA"
+93	93	40.766	-73.963	2199	"201 E 66th St, New York, NY 10065, USA"
+94	94	40.646	-73.776	3904	"Terminal 5, Jamaica, NY 11430, USA"
+95	95	40.764	-73.973	6868	"Savoy-Plaza Hotel, New York, NY 10022, USA"
+96	96	40.753	-73.992	1141	"260 W 36th St, New York, NY 10018, USA"
+97	97	40.793	-73.952	242	"1229 5th Ave, New York, NY 10029, USA"
+98	98	40.694	-73.996	92	"7 Grace Ct Alley, Brooklyn, NY 11201, USA"
+99	99	40.721	-73.843	172	"108-27 Queens Blvd, Forest Hills, NY 11375, USA"
+100	100	40.789	-73.949	988	"1584 Lexington Ave, New York, NY 10029, USA"
+101	101	40.791	-73.969	1259	"101-123 W 93rd St, New York, NY 10025, USA"
+102	102	40.8	-73.959	765	"485 Central Park West, New York, NY 10025, USA"
+103	103	40.712	-74.016	735	"Frank O'Hara, New York, NY 10080, USA"
+104	104	40.697	-73.941	5	"50-80 Sumner Ave, Brooklyn, NY 11206, USA"
+105	105	40.778	-73.98	456	"135 W 72nd St, New York, NY 10023, USA"
+106	106	40.754	-73.984	2400	"41 W 40th St, New York, NY 10018, USA"
+107	107	40.786	-73.948	197	"1773 3rd Ave, New York, NY 10029, USA"
+108	108	40.773	-73.979	738	"2 W 67th St, New York, NY 10023, USA"
+109	109	40.785	-73.973	1255	"66 W 84th St, New York, NY 10024, USA"
+110	110	40.799	-73.925	153	"Robert F. Kennedy Bridge, New York, NY 10035, USA"
+111	111	40.714	-74.011	728	"104 Park Pl, New York, NY 10007, USA"
+112	112	40.714	-74.016	648	"Three World Financial Center, 230 Vesey St, New York, NY 10281, USA"
+113	113	40.744	-73.972	222	"400-498 E 35th St, New York, NY 10016, USA"
+114	114	40.749	-73.998	70	"340 W 28th St, New York, NY 10001, USA"
+115	115	40.683	-73.996	28	"304 Sackett St, Brooklyn, NY 11231, USA"
+116	116	40.75	-73.983	4955	"401 5th Ave, New York, NY 10016, USA"
+117	117	40.743	-73.982	1750	"131 Lexington Ave, New York, NY 10016, USA"
+118	118	40.774	-73.946	986	"100 East End Ave, New York, NY 10028, USA"
+119	119	40.792	-73.966	592	"32 W 96th St, New York, NY 10025, USA"
+120	120	40.729	-73.998	489	"555-561 LaGuardia Pl, New York, NY 10012, USA"
+121	121	40.744	-73.923	1104	"43-41 41st St, Sunnyside, NY 11104, USA"
+122	122	40.713	-74.004	842	"1 Centre St, New York, NY 10007, USA"
+123	123	40.772	-73.872	223	"LaGuardia Access Rd, East Elmhurst, NY 11371, USA"
+124	124	40.693	-73.97	34	"152 Vanderbilt Ave, Brooklyn, NY 11205, USA"
+125	125	40.755	-73.942	84	"40-6 12th St, Long Island City, NY 11101, USA"
+126	126	40.773	-73.876	738	"LaGuardia Rd, East Elmhurst, NY 11371, USA"
+127	127	40.764	-73.962	2859	"1225-1239 2nd Ave, New York, NY 10021, USA"
+128	128	40.775	-73.962	306	"60 E 78th St, New York, NY 10075, USA"
+129	129	40.721	-73.999	135	"423 Broome St, New York, NY 10013, USA"
+130	130	40.743	-73.991	1182	"28 W 24th St, New York, NY 10010, USA"
+131	131	40.762	-73.917	121	"3088 Steinway St, Astoria, NY 11103, USA"
+132	132	40.79	-73.943	505	"251-299 E 105th St, New York, NY 10029, USA"
+133	133	40.748	-73.997	522	"355 8th Ave, New York, NY 10001, USA"
+134	134	40.761	-73.992	337	"415 W 45th St, New York, NY 10036, USA"
+135	135	40.775	-73.912	328	"22-49-22-55 31st St, Astoria, NY 11105, USA"
+136	136	40.75	-73.944	41	"2215 43rd Ave, Long Island City, NY 11101, USA"
+137	137	40.698	-73.994	185	"55 Clark St, Brooklyn, NY 11201, USA"
+138	138	40.643	-73.791	246	"Terminal 1, 1 J F K Airport, Jamaica, NY 11430, USA"
+139	139	40.721	-73.954	22	"11-93 Bedford Ave, Brooklyn, NY 11211, USA"
+140	140	40.775	-73.985	351	"200-232 W 66th St, New York, NY 10023, USA"
+141	141	40.633	-73.953	3	"2840-2886 Bedford Ave, Brooklyn, NY 11210, USA"
+142	142	40.781	-73.986	54	"5-10 Riverside Dr, New York, NY 10023, USA"
+143	143	40.718	-73.993	83	"96 Forsyth St, New York, NY 10002, USA"
+144	144	40.743	-73.911	73	"43-22-43-26 54th St, Woodside, NY 11377, USA"
+145	145	40.81	-73.965	59	"456 Riverside Dr, New York, NY 10027, USA"
+146	146	40.739	-73.982	841	"214 E 24th St, New York, NY 10010, USA"
+147	147	40.777	-73.977	1454	"15 W 72nd St, New York, NY 10023, USA"
+148	148	40.739	-73.994	529	"37 W 17th St, New York, NY 10011, USA"
+149	149	40.771	-73.917	635	"2434-2450 31st St, Astoria, NY 11102, USA"
+150	150	40.804	-73.939	68	"106 E 124th St, New York, NY 10035, USA"
+151	151	40.722	-73.944	9	"161 Engert Ave, Brooklyn, NY 11222, USA"
+152	152	40.738	-74.01	321	"491 West St, New York, NY 10014, USA"
+153	153	40.798	-73.968	276	"200 W 102nd St, New York, NY 10025, USA"
+154	154	40.763	-74.001	111	"557 12th Ave, New York, NY 10036, USA"
+155	155	40.709	-74.006	532	"33 Gold St, New York, NY 10038, USA"
+156	156	40.763	-73.956	1070	"1230 York Ave, New York, NY 10065, USA"
+157	157	40.77	-73.878	35	"92-08 Ditmars Blvd, Flushing, NY 11369, USA"
+158	158	40.76	-73.937	150	"14-1-14-99 36th Ave, Astoria, NY 11106, USA"
+159	159	40.774	-73.913	201	"23-09 31st St, Long Island City, NY 11105, USA"
+160	160	40.786	-73.93	30	"Robert F. Kennedy Bridge, New York, NY 10035, USA"
+161	161	40.73	-73.989	1646	"201-211 E 9th St, New York, NY 10003, USA"
+162	162	40.823	-73.944	8	"222 Edgecombe Ave, New York, NY 10030, USA"
+163	163	40.75	-73.998	148	"300-332 W 29th St, New York, NY 10001, USA"
+164	164	40.771	-73.879	99	"Runway Drive, East Elmhurst, NY 11371, USA"
+165	165	40.769	-73.882	82	"Grand Central Pkwy, East Elmhurst, NY 11371, USA"
+166	166	40.775	-73.96	402	"120 E 79th St, New York, NY 10075, USA"
+167	167	40.731	-74	858	"Provincetown Playhouse, New York, NY 10012, USA"
+168	168	40.814	-73.937	196	"6 W 137th St, New York, NY 10037, USA"
+169	169	40.771	-73.959	784	"207 E 74th St, New York, NY 10021, USA"
+170	170	40.701	-73.829	2	"86-31 121st St, Jamaica, NY 11418, USA"
+171	171	40.755	-74	110	"529-539 W 34th St, New York, NY 10001, USA"
+172	172	40.642	-73.786	1150	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+173	173	40.762	-73.831	20	"3653 Main St, Flushing, NY 11354, USA"
+174	174	40.783	-73.977	463	"147 W 79th St, New York, NY 10024, USA"
+175	175	40.734	-73.982	182	"330 E 18th St, New York, NY 10003, USA"
+176	176	40.764	-73.961	513	"310 E 65th St, New York, NY 10065, USA"
+177	177	40.769	-73.874	1	"22-54 97th St, Flushing, NY 11369, USA"
+178	178	40.795	-73.974	857	"729 West End Ave, New York, NY 10025, USA"
+179	179	40.667	-73.783	2	"Belt Pkwy, Queens, NY, USA"
+180	180	40.749	-73.936	19	"29-26 Queens Blvd, Long Island City, NY 11101, USA"
+181	181	40.729	-73.992	493	"425 Lafayette St, New York, NY 10003, USA"
+182	182	40.785	-73.982	101	"70 Riverside Dr, New York, NY 10024, USA"
+183	183	40.767	-73.961	372	"230 E 69th St, New York, NY 10065, USA"
+184	184	40.681	-73.976	27	"460 Bergen St, Brooklyn, NY 11217, USA"
+185	185	40.733	-73.984	471	"301-315 E 15th St, New York, NY 10003, USA"
+186	186	40.765	-73.994	87	"537 W 49th St, New York, NY 10019, USA"
+187	187	40.853	-73.934	34	"4340 Broadway, New York, NY 10033, USA"
+188	188	40.78	-73.951	459	"242 E 89th St, New York, NY 10128, USA"
+189	189	40.68	-73.843	11	"106-14 96th St, Jamaica, NY 11417, USA"
+190	190	40.714	-74.007	481	"261 Broadway, New York, NY 10007, USA"
+191	191	40.685	-73.949	10	"249A Madison St, Brooklyn, NY 11216, USA"
+192	192	40.715	-73.942	77	"807 Bushwick Ave, Brooklyn, NY 11221, USA"
+193	193	40.729	-73.999	165	"220 Thompson St, New York, NY 10012, USA"
+194	194	40.728	-73.989	356	"40 E 7th St, New York, NY 10003, USA"
+195	195	40.704	-73.816	23	"138-6 Hillside Avenue, Jamaica, NY 11435, USA"
+196	196	40.807	-73.96	84	"1145 Amsterdam Ave, New York, NY 10027, USA"
+197	197	40.645	-73.793	290	"107-11 Van Wyck Expy, Jamaica, NY 11435, USA"
+198	198	40.685	-73.989	5	"178 Hoyt St, Brooklyn, NY 11217, USA"
+199	199	40.651	-73.757	7	"246-7 Rockaway Blvd, Queens, NY 11421, USA"
+200	200	40.777	-73.99	245	"Joe DiMaggio Hwy, New York, NY 10069, USA"
+201	201	40.719	-74.006	115	"217 W Broadway, New York, NY 10013, USA"
+202	202	40.756	-73.878	53	"33-12 90th St, Jackson Heights, NY 11372, USA"
+203	203	40.765	-73.928	19	"23-44 31st Rd, Long Island City, NY 11106, USA"
+204	204	40.712	-73.959	325	"215 Roebling St, Brooklyn, NY 11211, USA"
+205	205	40.742	-73.906	43	"59-11 Queens Blvd, Flushing, NY 11377, USA"
+206	206	40.661	-73.961	48	"534 Flatbush Ave, Brooklyn, NY 11225, USA"
+207	207	40.736	-73.91	17	"1900 Laurel Hill Blvd, Woodside, NY 11377, USA"
+208	208	40.733	-73.925	12	"Brooklyn Queens Expy, Maspeth, NY 11378, USA"
+209	209	40.726	-73.904	55	"Queens Midtown Expy, Maspeth, NY 11378, USA"
+210	210	40.815	-73.941	50	"104 W 136th St, New York, NY 10030, USA"
+211	211	40.769	-73.87	3	"100-17 23rd Ave, East Elmhurst, NY 11369, USA"
+212	212	40.779	-73.949	279	"326 E 89th St, New York, NY 10128, USA"
+213	213	40.65	-73.788	7	"Perimeter Rd, Jamaica, NY 11430, USA"
+214	214	40.801	-73.951	46	"101-113 W 114th St, New York, NY 10026, USA"
+215	215	40.739	-74.005	298	"638 Hudson St, New York, NY 10014, USA"
+216	216	40.745	-73.938	117	"2900-2950 Skillman Ave, Long Island City, NY 11101, USA"
+217	217	40.734	-73.872	44	"9020 Queens Blvd, Queens, NY 11373, USA"
+218	218	40.699	-73.996	17	"117 Columbia Heights, Brooklyn, NY 11201, USA"
+219	219	40.754	-73.906	25	"32-14-32-16 55th St, Woodside, NY 11377, USA"
+220	220	40.8	-73.93	109	"FDR Drive & Robert F. Kennedy Bridge & Harlem River Dr, New York, NY 10035, USA"
+221	221	40.698	-73.925	7	"214 Central Ave, Brooklyn, NY 11221, USA"
+222	222	40.66	-73.963	10	"150-248 Ocean Ave, Brooklyn, NY 11225, USA"
+223	223	40.769	-73.9	23	"21-69 49th St, Long Island City, NY 11105, USA"
+224	224	40.726	-73.985	111	"425 E 6th St, New York, NY 10009, USA"
+225	225	40.753	-73.933	93	"38-34 31st St, Long Island City, NY 11101, USA"
+226	226	40.668	-73.801	77	"Van Wyck Expy & I-678, Queens, NY 11436, USA"
+227	227	40.775	-73.978	126	"18 W 70th St, New York, NY 10023, USA"
+228	228	40.772	-73.916	81	"24-16-24-18 31st St, Astoria, NY 11102, USA"
+229	229	40.795	-73.976	56	"222 Riverside Dr, New York, NY 10025, USA"
+230	230	40.679	-73.983	23	"618 Degraw St, Brooklyn, NY 11217, USA"
+231	231	40.676	-73.978	16	"190 6th Ave, Brooklyn, NY 11217, USA"
+232	232	40.752	-73.934	171	"31-1-31-99 40th Ave, Long Island City, NY 11101, USA"
+233	233	40.648	-73.779	9	"Central Terminal Area, Jamaica, NY 11430, USA"
+234	234	40.799	-73.94	68	"181 E 117th St, New York, NY 10035, USA"
+235	235	40.757	-73.954	49	"69 Ed Koch Queensboro Bridge Path, New York, NY 10044, USA"
+236	236	40.702	-73.989	169	"98 Front St, Brooklyn, NY 11201, USA"
+237	237	40.713	-73.97	32	"70 Williamsburg Bridge, Brooklyn, NY 11249, USA"
+238	238	40.746	-73.889	54	"40-37 76th St, Flushing, NY 11373, USA"
+239	239	40.829	-73.95	13	"710 Riverside Dr, New York, NY 10031, USA"
+240	240	40.707	-73.998	52	"Brooklyn Bridge, Brooklyn Bridge Promenade, New York, NY 10038, USA"
+241	241	40.725	-73.85	68	"103-05 Queens Blvd, Forest Hills, NY 11375, USA"
+242	242	40.772	-73.989	177	"243 W 60th St, New York, NY 10023, USA"
+243	243	40.759	0	19	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+244	244	40.769	-73.868	143	"102-05 Ditmars Blvd, Flushing, NY 11369, USA"
+245	245	40.767	-73.991	153	"811 10th Ave, New York, NY 10019, USA"
+246	246	40.737	-73.851	25	"109-58 62nd Ave, Forest Hills, NY 11375, USA"
+247	247	40.716	-73.989	71	"28 Essex St, New York, NY 10002, USA"
+248	248	40.828	-73.948	14	"551 W 148th St, New York, NY 10031, USA"
+249	249	40.746	-73.9	54	"39-12 64th St, Woodside, NY 11377, USA"
+250	250	40.765	-73.913	63	"28-2 41st St, Astoria, NY 11103, USA"
+251	251	40.769	-73.921	15	"26-68 30th St, Long Island City, NY 11102, USA"
+252	252	40.696	-73.934	12	"994 Broadway, Brooklyn, NY 11221, USA"
+253	253	40.671	-73.801	75	"130-11 Van Wyck Expy, Jamaica, NY 11436, USA"
+254	254	40.737	-73.966	2	"219 West St, Brooklyn, NY 11222, USA"
+255	255	40.774	-73.95	148	"421 E 82nd St, New York, NY 10028, USA"
+256	256	40.787	-73.939	75	"5 FDR Drive, New York, NY 10029, USA"
+257	257	40.847	-73.913	2	"1697 Jerome Ave, Bronx, NY 10453, USA"
+258	258	40.758	-73.958	69	"Ed Koch Queensboro Bridge Outer Roadway, New York, NY 10044, USA"
+259	259	40.754	-73.936	116	"27-08 39th Ave, Long Island City, NY 11101, USA"
+260	260	40.715	-73.998	8	"22 Pell St, New York, NY 10013, USA"
+261	261	40.718	-73.99	93	"253 Broome St, New York, NY 10002, USA"
+262	262	40.696	-73.977	33	"66-84 Park Ave, Brooklyn, NY 11205, USA"
+263	263	40.702	-74.004	6	"11 Bond St, New York, NY 10005, USA"
+264	264	40.737	-73.936	14	"52-01 31st Pl, Long Island City, NY 11101, USA"
+265	265	40.746	-73.953	47	"46-29-46-31 Vernon Blvd, Long Island City, NY 11101, USA"
+266	266	40.795	-73.943	30	"180 E 111th St, New York, NY 10029, USA"
+267	267	40.621	-73.973	1	"1405 McDonald Ave, Brooklyn, NY 11230, USA"
+268	268	40.681	-73.965	53	"900 Atlantic Ave, Brooklyn, NY 11238, USA"
+269	269	40.667	-73.766	1	"Belt Pkwy, Jamaica, NY 11434, USA"
+270	270	40.71	-73.985	46	"299 South St, New York, NY 10002, USA"
+271	271	40.73	-74.041	7	"185 12th St, Jersey City, NJ 07310, USA"
+272	272	40.745	-73.956	79	"4-95 49th Ave, Long Island City, NY 11101, USA"
+273	273	40.793	-73.97	35	"160 W 95th St, New York, NY 10025, USA"
+274	274	40.751	-73.948	1	"43-22 12th St, Long Island City, NY 11101, USA"
+275	275	40.741	-73.958	9	"2-39 54th Ave, Long Island City, NY 11101, USA"
+276	276	40.683	-73.971	18	"476 Carlton Ave, Brooklyn, NY 11238, USA"
+277	277	40.719	-73.983	65	"118 Ridge St, New York, NY 10002, USA"
+278	278	40.712	-74.012	80	"400 Church St, New York, NY 10013, USA"
+279	279	40.7	-73.831	6	"118-16-118-18 Jamaica Ave, Richmond Hill, NY 11418, USA"
+280	280	40.656	-73.794	52	"Compass Rd, Jamaica, NY 11430, USA"
+281	281	40.728	-73.953	58	"802 Manhattan Ave, Brooklyn, NY 11222, USA"
+282	282	40.711	-73.965	71	"85 S 6th St, Brooklyn, NY 11249, USA"
+283	283	40.69	-73.989	47	"120 Schermerhorn St, Brooklyn, NY 11201, USA"
+284	284	40.665	-73.788	12	"NY-878 (West) & JFK Expressway & Nassau Expy, Jamaica, NY, USA"
+285	285	40.713	-73.99	24	"23 Rutgers St, New York, NY 10002, USA"
+286	286	40.803	-73.961	37	"2-28 Morningside Dr, New York, NY 10025, USA"
+287	287	40.747	-73.95	17	"45-35 11th St, Long Island City, NY 11101, USA"
+288	288	40.753	-73.923	32	"40-15 Northern Blvd, Long Island City, NY 11101, USA"
+289	289	40.729	-74.009	49	"320-330 W Houston St, New York, NY 10014, USA"
+290	290	40.796	-73.967	70	"150 W 100th St, New York, NY 10025, USA"
+291	291	40.739	-73.947	2	"23-30 Borden Ave, Long Island City, NY 11101, USA"
+292	292	40.679	-73.969	14	"207 St Marks Ave, Brooklyn, NY 11238, USA"
+293	293	40.681	-73.938	4	"139 Decatur St, Brooklyn, NY 11216, USA"
+294	294	40.689	-73.96	21	"351 Classon Ave, Brooklyn, NY 11238, USA"
+295	295	40.669	-73.996	12	"191 2nd Ave, Brooklyn, NY 11215, USA"
+296	296	40.725	-73.897	31	"66-74-66-98 Grand Ave, Maspeth, NY 11378, USA"
+297	297	40.765	-73.952	50	"John Finley Walk, New York, NY 10065, USA"
+298	298	40.649	-73.789	65	"154-68 Brookville Blvd, Jamaica, NY 11422, USA"
+299	299	40.649	-73.78	3	"Central Terminal Area, Jamaica, NY 11430, USA"
+300	300	40.814	-73.942	10	"175 W 134th St, New York, NY 10030, USA"
+301	301	40.804	-73.94	44	"1780-1794 Park Ave, New York, NY 10035, USA"
+302	302	40.775	-73.914	35	"23-2-23-10 29th St, Astoria, NY 11105, USA"
+303	303	40.745	-73.958	70	"4-1 48th Ave, Long Island City, NY 11109, USA"
+304	304	40.743	-73.966	8	"Queens Midtown Tunnel, New York, NY, USA"
+305	305	40.757	-73.9	28	"I-278, Woodside, NY 11377, USA"
+306	306	40.824	-73.943	36	"267 Edgecombe Ave, New York, NY 10031, USA"
+307	307	40.77	-73.92	41	"26-15 29th St, Long Island City, NY 11102, USA"
+308	308	40.736	-73.937	19	"34-1 Starr Ave, Long Island City, NY 11101, USA"
+309	309	40.792	-73.949	7	"1404 Park Ave, New York, NY 10029, USA"
+310	310	40.743	-74.009	18	"57 Hudson River Greenway, New York, NY 10011, USA"
+311	311	40.795	-73.936	102	"2228 1st Avenue, New York, NY 10029, USA"
+312	312	40.808	-73.966	52	"662-698 W 115th St, New York, NY 10025, USA"
+313	313	40.756	-73.913	53	"47-12 Broadway, Long Island City, NY 11103, USA"
+314	314	40.677	-73.803	64	"117-22 Van Wyck Expy, Jamaica, NY 11420, USA"
+315	315	40.735	-74.004	70	"69 Charles St, New York, NY 10014, USA"
+316	316	40.682	-73.971	5	"514 Carlton Ave, Brooklyn, NY 11238, USA"
+317	317	40.734	-73.85	10	"63-37 108th St, Forest Hills, NY 11375, USA"
+318	318	40.695	-73.995	47	"113 Montague St, Brooklyn, NY 11201, USA"
+319	319	40.796	-73.925	6	"Harlem River Pathway, New York, NY 10035, USA"
+320	320	40.732	-73.979	16	"5 Stuyvesant Oval, New York, NY 10009, USA"
+321	321	40.753	-73.871	14	"35-16 97th St, Flushing, NY 11368, USA"
+322	322	40.706	-73.95	29	"192 Union Ave, Brooklyn, NY 11211, USA"
+323	323	40.778	-73.913	65	"26-19 Ditmars Blvd, Long Island City, NY 11105, USA"
+324	324	40.732	-73.817	2	"152-07 Jewel Ave, Flushing, NY 11367, USA"
+325	325	40.752	-73.905	5	"34-10 57th St, Flushing, NY 11377, USA"
+326	326	40.747	-73.955	8	"46-01 5th St, Long Island City, NY 11101, USA"
+327	327	40.714	-73.944	48	"326 Graham Ave, Brooklyn, NY 11211, USA"
+328	328	40.799	-73.946	9	"1740 Madison Ave, New York, NY 10029, USA"
+329	329	40.796	-73.968	61	"160 W 100th St, New York, NY 10025, USA"
+330	330	40.67	-73.952	4	"489 Eastern Pkwy, Brooklyn, NY 11216, USA"
+331	331	40.832	-73.942	2	"1941 Amsterdam Ave, New York, NY 10032, USA"
+332	332	40.766	-73.928	19	"23-24 31st Ave, Long Island City, NY 11106, USA"
+333	333	40.714	-73.982	14	"292-324 Henry St, New York, NY 10002, USA"
+334	334	40.741	-73.944	18	"25-1-25-99 50th Ave, Long Island City, NY 11101, USA"
+335	335	40.617	-73.975	8	"1477-1481 McDonald Ave, Brooklyn, NY 11230, USA"
+336	336	40.756	-74.001	39	"550 W 35th St, New York, NY 10001, USA"
+337	337	40.774	-73.922	133	"Robert F. Kennedy Bridge, Astoria, NY 11102, USA"
+338	338	40.77	-73.897	3	"7208 21st Ave, East Elmhurst, NY 11370, USA"
+339	339	40.736	-73.93	8	"Queens Midtown Expy, Long Island City, NY 11101, USA"
+340	340	40.762	-73.919	26	"31-2-31-18 37th St, Astoria, NY 11103, USA"
+341	341	40.727	-73.852	30	"67-15-67-99 102nd St, Forest Hills, NY 11375, USA"
+342	342	40.723	-74.016	2	"233 West St, New York, NY 10013, USA"
+343	343	40.672	-73.984	22	"346-350 5th Ave, Brooklyn, NY 11215, USA"
+344	344	40.853	-73.928	7	"2580 Amsterdam Ave, New York, NY 10040, USA"
+345	345	40.703	-74.007	108	"E River Bikeway, New York, NY 10005, USA"
+346	346	40.724	-73.848	31	"10425 Queens Blvd, Forest Hills, NY 11375, USA"
+347	347	40.758	-73.959	52	"59 Bond St, New York, NY 10012, USA"
+348	348	40.769	-73.86	7	"Delta Departures Rd, East Elmhurst, NY 11371, USA"
+349	349	40.676	-73.904	3	"2441 Atlantic Ave, Brooklyn, NY 11233, USA"
+350	350	40.743	-74.006	65	"437 W 16th St, New York, NY 10011, USA"
+351	351	40.685	-73.995	27	"268 Court St, Brooklyn, NY 11231, USA"
+352	352	40.73	-73.842	2	"112-2-112-98 67th Rd, Forest Hills, NY 11375, USA"
+353	353	40.687	-73.959	7	"75 Lexington Ave, Brooklyn, NY 11238, USA"
+354	354	40.811	-73.935	7	"Park Ave & Harlem River Dr, New York, NY 10037, USA"
+355	355	40.668	-73.842	16	"Cross Bay Blvd, Howard Beach, NY 11414, USA"
+356	356	40.814	-73.944	33	"171 W 133rd St, New York, NY 10030, USA"
+357	357	40.775	-73.865	2	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+358	358	40.725	-73.976	19	"444 E 10th St, New York, NY 10009, USA"
+359	359	40.743	-73.903	9	"40-52 62nd St, Flushing, NY 11377, USA"
+360	360	40.804	-73.919	5	"570 E 134th St, Bronx, NY 10454, USA"
+361	361	40.685	-73.831	7	"111-03 Liberty Ave, Jamaica, NY 11419, USA"
+362	362	40.778	-73.922	5	"23-50-23-68 19th St, Astoria, NY 11105, USA"
+363	363	40.773	-74.014	1	"170 Port Imperial Blvd, Weehawken, NJ 07086, USA"
+364	364	40.654	-73.79	26	"S Cargo Rd, Jamaica, NY 11430, USA"
+365	365	40.688	-73.951	11	"303 Nostrand Ave, Brooklyn, NY 11216, USA"
+366	366	40.695	-73.932	12	"468 Hart St, Brooklyn, NY 11221, USA"
+367	367	40.758	-73.924	20	"34-12 36th St, Astoria, NY 11106, USA"
+368	368	40.665	-73.98	7	"1012 8th Ave, Brooklyn, NY 11215, USA"
+369	369	40.757	-73.956	36	"55 Ed Koch Queensboro Bridge, New York, NY 10044, USA"
+370	370	40.739	-73.966	2	"55-98 2nd St, Long Island City, NY 11101, USA"
+371	371	40.737	-73.927	6	"50-42 39th Pl, Long Island City, NY 11104, USA"
+372	372	40.772	-73.907	24	"22-25-22-55 Steinway St, Astoria, NY 11105, USA"
+373	373	40.741	-73.916	6	"45-47 49th St, Flushing, NY 11377, USA"
+374	374	40.72	-73.961	36	"65 N 7th St, Brooklyn, NY 11249, USA"
+375	375	40.714	-73.94	6	"245 Devoe St, Brooklyn, NY 11211, USA"
+376	376	40.71	-73.956	15	"Brooklyn Queens Expy, Brooklyn, NY 11211, USA"
+377	377	40.744	-74.008	37	"520 W 17th St, New York, NY 10011, USA"
+378	378	40.778	-73.907	4	"20-57 32nd St, Long Island City, NY 11105, USA"
+379	379	40.829	-73.937	7	"304-326 W 155th St, New York, NY 10039, USA"
+380	380	40.667	-73.962	13	"Palm House, Brooklyn, NY 11238, USA"
+381	381	40.861	-73.919	1	"3775 9th Ave, New York, NY 10034, USA"
+382	382	40.678	-73.981	11	"690 Degraw St, Brooklyn, NY 11217, USA"
+383	383	40.715	-73.991	77	"5 Ludlow St, New York, NY 10002, USA"
+384	384	40.656	-73.948	1	"770 Parkside Ave, Brooklyn, NY 11226, USA"
+385	385	40.738	-73.934	12	"32-72 Gale Ave, Long Island City, NY 11101, USA"
+386	386	40.768	-73.995	27	"601-699 W 52nd St, New York, NY 10019, USA"
+387	387	40.687	-73.992	9	"42 Bergen St, Brooklyn, NY 11201, USA"
+388	388	40.75	-73.881	3	"85-24 37th Ave, Jackson Heights, NY 11372, USA"
+389	389	40.791	-73.98	15	"150-155 Riverside Dr, New York, NY 10024, USA"
+390	390	40.764	-73.951	1	"John Finley Walk, New York, NY 10065, USA"
+391	391	40.752	-73.927	40	"36-62-36-98 Northern Blvd, Long Island City, NY 11101, USA"
+392	392	40.618	-74.03	10	"410 92nd St, Brooklyn, NY 11209, USA"
+393	393	40.763	-73.955	34	"117492 York Ave, New York, NY 10021, USA"
+394	394	40.824	-73.94	11	"287 W 147th St, New York, NY 10039, USA"
+395	395	40.769	-73.916	8	"25-19 34th St, Astoria, NY 11103, USA"
+396	396	40.723	-73.94	62	"685 Meeker Ave, Brooklyn, NY 11222, USA"
+397	397	40.639	-73.968	5	"390 Stratford Rd, Brooklyn, NY 11218, USA"
+398	398	40.675	-73.984	26	"255 1st St, Brooklyn, NY 11215, USA"
+399	399	40.853	-73.929	8	"540 W 188th St, New York, NY 10040, USA"
+400	400	40.667	-73.81	21	"131-1-131-99 NY-27, South Ozone Park, NY 11420, USA"
+401	401	40.761	-73.927	37	"32-35 30th St, Long Island City, NY 11106, USA"
+402	402	40.756	-74.004	24	"619-699 W 33rd St, New York, NY 10001, USA"
+403	403	40.693	-73.956	20	"363 Willoughby Ave, Brooklyn, NY 11205, USA"
+404	404	40.857	-73.619	1	"21 Cedar Swamp Rd, Glen Cove, NY 11542, USA"
+405	405	40.667	-73.801	19	"N Conduit Ave & I-678, Queens, NY 11436, USA"
+406	406	40.678	-73.979	40	"14749 5th Ave, Brooklyn, NY 11217, USA"
+407	407	40.729	-73.88	25	"Long Island Expy, Elmhurst, NY 11373, USA"
+408	408	40.808	-73.943	4	"38 W 127th St, New York, NY 10027, USA"
+409	409	40.839	-73.919	1	"1337 Jerome Ave, Bronx, NY 10452, USA"
+410	410	40.827	-73.952	21	"678 Riverside Dr, New York, NY 10031, USA"
+411	411	40.839	-73.914	12	"1403 Grand Concourse, Bronx, NY 10452, USA"
+412	412	40.731	-74.011	9	"Hudson River Greenway, New York, NY 10014, USA"
+413	413	40.702	-73.918	5	"289 Himrod St, Brooklyn, NY 11237, USA"
+414	414	40.712	-73.953	20	"138 Hope St, Brooklyn, NY 11211, USA"
+415	415	40.797	-73.945	36	"1564 Park Ave, New York, NY 10029, USA"
+416	416	40.81	-74.028	1	"NJ Tpke, North Bergen, NJ 07047, USA"
+417	417	40.792	-73.956	5	"East Dr, New York, NY 10029, USA"
+418	418	40.816	-73.919	1	"369 E 148th St, Bronx, NY 10455, USA"
+419	419	40.714	-73.832	18	"119-49 Union Turnpike, Flushing, NY 11375, USA"
+420	420	40.763	-73.891	7	"24-49 77th St, Flushing, NY 11370, USA"
+421	421	40.579	-73.96	3	"3160 Coney Island Ave, Brooklyn, NY 11235, USA"
+422	422	40.697	-73.813	15	"94-1-94-99 Van Wyck Expy, Jamaica, NY 11435, USA"
+423	423	40.71	-73.817	9	"140-18-140-50 Burden Crescent, Briarwood, NY 11435, USA"
+424	424	40.759	-73.835	1	"131-1-131-99 39th Ave, Flushing, NY 11354, USA"
+425	425	40.75	-73.948	2	"12-07 44th Ave, Long Island City, NY 11101, USA"
+426	426	40.753	-73.864	1	"37-09 103rd St, Flushing, NY 11368, USA"
+427	427	40.656	-73.796	1	"Cargo Plaza, Jamaica, NY 11430, USA"
+428	428	40.773	-73.89	1	"80-8 19th Ave, East Elmhurst, NY 11370, USA"
+429	429	40.65	-73.781	8	"Perimeter Rd, Jamaica, NY 11430, USA"
+430	430	40.846	-73.837	1	"Hutchinson River Pkwy, Bronx, NY 10461, USA"
+431	431	40.814	-73.953	13	"33 Convent Ave, New York, NY 10027, USA"
+432	432	40.819	-73.928	8	"141 E 149th St, Bronx, NY 10451, USA"
+433	433	40.674	-73.998	5	"521-527 Smith St, Brooklyn, NY 11231, USA"
+434	434	40.667	-73.99	1	"209A 14th St, Brooklyn, NY 11215, USA"
+435	435	40.717	-73.965	26	"58 Metropolitan Ave, Brooklyn, NY 11249, USA"
+436	436	40.642	-73.974	7	"300 Ocean Pkwy, Brooklyn, NY 11218, USA"
+437	437	40.681	-73.792	3	"116-57 Sutphin Blvd, Jamaica, NY 11434, USA"
+438	438	40.713	-73.977	15	"E River Bikeway, New York, NY 10002, USA"
+439	439	40.816	-73.949	2	"456 St Nicholas Ave, New York, NY 10027, USA"
+440	440	40.703	-73.946	9	"622 Broadway, Brooklyn, NY 11206, USA"
+441	441	40.821	-73.95	22	"Townsend Harris Hall, New York, NY 10031, USA"
+442	442	40.741	-73.921	50	"47-1-47-99 Locust St, Woodside, NY 11377, USA"
+443	443	40.738	-73.93	29	"48-75 36th St, Long Island City, NY 11101, USA"
+444	444	40.717	-73.981	5	"262 Delancey St, New York, NY 10002, USA"
+445	445	40.755	-73.907	6	"32-11-32-13 54th St, Woodside, NY 11377, USA"
+446	446	40.672	-73.961	19	"843 Classon Ave, Brooklyn, NY 11238, USA"
+447	447	40.674	-73.862	4	"639-659 Drew St, Brooklyn, NY 11208, USA"
+448	448	40.784	-73.849	2	"118-0-118-98 15th Ave, College Point, NY 11356, USA"
+449	449	40.749	-73.885	3	"37-15 81st St, Flushing, NY 11372, USA"
+450	450	40.739	-73.926	4	"39-40-39-98 Greenpoint Ave, Sunnyside, NY 11104, USA"
+451	451	40.759	-73.832	2	"39-16-39-98 Prince St, Flushing, NY 11354, USA"
+452	452	40.693	-73.852	5	"3064 Woodhaven Blvd, Woodhaven, NY 11421, USA"
+453	453	40.881	-73.985	1	"Rte 4 E, Englewood, NJ 07631, USA"
+454	454	40.687	-73.971	3	"354 Adelphi St, Brooklyn, NY 11238, USA"
+455	455	40.741	-73.956	6	"414 Borden Ave, Long Island City, NY 11101, USA"
+456	456	40.668	-73.952	2	"1160 President St, Brooklyn, NY 11225, USA"
+457	457	40.675	-73.963	14	"727 Washington Ave, Brooklyn, NY 11238, USA"
+458	458	40.725	-73.941	10	"63 Sutton St, Brooklyn, NY 11222, USA"
+459	459	40.684	-73.938	2	"443 Hancock St, Brooklyn, NY 11233, USA"
+460	460	40.642	-73.778	4	"Perimeter Rd, Jamaica, NY 11430, USA"
+461	461	40.674	-73.954	5	"1440 Bedford Ave, Brooklyn, NY 11216, USA"
+462	462	40.763	-73.84	1	"I-678, Corona, NY 11368, USA"
+463	463	40.722	-73.948	6	"64 Eckford St, Brooklyn, NY 11222, USA"
+464	464	40.753	-74.008	1	"Hudson River Greenway, New York, NY 10011, USA"
+465	465	40.773	-73.898	6	"28-08 47th St, Long Island City, NY 11103, USA"
+466	466	40.741	-73.906	7	"59-10 Queens Blvd, Flushing, NY 11377, USA"
+467	467	40.634	-74.021	2	"6812 5th Ave, Brooklyn, NY 11220, USA"
+468	468	0.068	0	1	NA
+469	469	40.756	-73.843	3	"127-0-127-98 Willets Point Blvd, Corona, NY 11368, USA"
+470	470	40.817	-73.945	8	"255 W 136th St, New York, NY 10030, USA"
+471	471	40.762	0	21	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+472	472	40.741	-73.903	19	"6110 Queens Blvd, Woodside, NY 11377, USA"
+473	473	40.698	-73.743	1	"115-131-115-143 Springfield Blvd, Cambria Heights, NY 11411, USA"
+474	474	40.755	-73.906	1	"32-14-32-16 55th St, Woodside, NY 11377, USA"
+475	475	40.74	-73.894	9	"70-01 Queens Blvd, Flushing, NY 11377, USA"
+476	476	40.743	-73.891	14	"73-12-73-14 Woodside Ave, Woodside, NY 11377, USA"
+477	477	40.67	-73.863	2	"790 Eldert Lane, Brooklyn, NY 11208, USA"
+478	478	40.699	-73.985	1	"Manhattan Bridge Upper Roadway & I-278 & Manhattan Bridge, Brooklyn, NY 11201, USA"
+479	479	40.685	-73.941	9	"512 Putnam Ave, Brooklyn, NY 11221, USA"
+480	480	40.837	-73.926	1	"1175 Nelson Ave, Bronx, NY 10452, USA"
+481	481	40.735	-73.897	1	"68-03 Maurice Ave, Flushing, NY 11377, USA"
+482	482	40.751	-73.966	31	"FDR Drive, New York, NY 10017, USA"
+483	483	40.748	-73.918	1	"39-48 46th St, Long Island City, NY 11104, USA"
+484	484	40.794	-73.93	1	"Bobby Wagner Walk, New York, NY 10029, USA"
+485	485	40.692	-73.949	1	"652 Marcy Ave, Brooklyn, NY 11206, USA"
+486	486	40.821	-73.93	5	"591-643 River Ave, Bronx, NY 10451, USA"
+487	487	40.676	-73.987	4	"321-329 3rd Ave, Brooklyn, NY 11215, USA"
+488	488	40.937	-73.902	1	"1-11 Alexander St, Yonkers, NY 10701, USA"
+489	489	40.751	-73.894	10	"34-57-34-99 72nd St, Jackson Heights, NY 11372, USA"
+490	490	40.757	-73.938	7	"21-15 38th Ave, Long Island City, NY 11101, USA"
+491	491	40.662	-73.988	5	"Prospect Expy, Brooklyn, NY 11215, USA"
+492	492	40.683	-73.96	1	"57 Putnam Ave, Brooklyn, NY 11238, USA"
+493	493	40.764	-73.946	12	"576-578 E Rd, New York, NY 10044, USA"
+494	494	40.779	-73.936	1	"1-09 26th Ave, Long Island City, NY 11102, USA"
+495	495	40.742	-74.048	1	"78 Franklin St, Jersey City, NJ 07307, USA"
+496	496	40.871	-73.99	1	"41 Willow Tree Rd, Leonia, NJ 07605, USA"
+497	497	0	-0.013	6	NA
+498	498	40.78	-73.91	5	"20-61 27th St, Long Island City, NY 11105, USA"
+499	499	40.659	-73.96	16	"11 Rutland Rd, Brooklyn, NY 11225, USA"
+500	500	40.736	-73.932	2	"34-2 Greenpt Ave, Long Island City, NY 11101, USA"
+501	501	40.87	-73.915	2	"4036-4054 10th Ave, New York, NY 10034, USA"
+502	502	40.721	-73.948	23	"17-43 Eckford St, Brooklyn, NY 11222, USA"
+503	503	40.754	-73.852	9	"Shea Rd & Northern Blvd & Grand Central Pkwy, Corona, NY 11368, USA"
+504	504	40.762	-73.949	7	"570 Main St, New York, NY 10044, USA"
+505	505	40.679	-73.998	21	"87 3rd Pl, Brooklyn, NY 11231, USA"
+506	506	40.76	-73.855	5	"Flushing Bay Promenade & Northern Blvd & Grand Central Pkwy, Corona, NY 11368, USA"
+507	507	41.378	-74.495	2	"63 Welling Rd, Slate Hill, NY 10973, USA"
+508	508	40.642	-74.018	2	"366 58th St, Brooklyn, NY 11220, USA"
+509	509	40.843	-73.912	2	"1575 Grand Concourse, Bronx, NY 10452, USA"
+510	510	40.745	-73.941	1	"26-1-26-99 Skillman Ave, Long Island City, NY 11101, USA"
+511	511	40.752	-73.908	6	"33-56 54th St, Flushing, NY 11377, USA"
+512	512	40.83	-73.971	1	"1077 River Rd, Edgewater, NJ 07020, USA"
+513	513	40.779	-73.999	2	"Landings Ln, West New York, NJ 07093, USA"
+514	514	40.751	-73.826	1	"43-74-43-98 Main St, Flushing, NY 11355, USA"
+515	515	40.673	-73.961	10	"804 Classon Ave, Brooklyn, NY 11238, USA"
+516	516	40.649	-73.963	4	"90 E 18th St, Brooklyn, NY 11226, USA"
+517	517	40.654	-73.954	2	"167 Lenox Rd, Brooklyn, NY 11226, USA"
+518	518	40.704	-73.994	14	"Brooklyn Bridge, Brooklyn, NY 11201, USA"
+519	519	40.821	-73.891	6	"1046 E 163rd St, Bronx, NY 10459, USA"
+520	520	40.617	-73.982	1	"2081 62nd St, Brooklyn, NY 11204, USA"
+521	521	40.74	0	4	"Unnamed Road, 44586 Peñarroya de Tastavíns, Teruel, Spain"
+522	522	40.78	-7.5	1	"R. Ancinho, 3570, Portugal"
+523	523	40.879	-73.886	1	"16-18 W Mosholu Pkwy S, Bronx, NY 10468, USA"
+524	524	40.809	-73.918	2	"302 Brook Ave, Bronx, NY 10454, USA"
+525	525	40.688	-73.738	2	"120-22 226th St, Jamaica, NY 11411, USA"
+526	526	40.756	-73.887	6	"32-51 80th St, Flushing, NY 11370, USA"
+527	527	40.632	-73.944	1	"3321 Avenue H, Brooklyn, NY 11210, USA"
+528	528	40.753	-73.878	4	"34-49 89th St, Flushing, NY 11372, USA"
+529	529	40.678	-73.977	4	"58 Sterling Pl, Brooklyn, NY 11217, USA"
+530	530	40.773	-74.003	4	"711 12th Ave, New York, NY 10019, USA"
+531	531	40.764	-73.877	5	"92-12 25th Ave, Flushing, NY 11369, USA"
+532	532	40.765	-73.911	7	"25-82 43rd St, Long Island City, NY 11103, USA"
+533	533	40.737	-73.856	2	"102-0-102-98 Otis Ave, Corona, NY 11368, USA"
+534	534	41.131	-73.501	1	"297 Weed St, New Canaan, CT 06840, USA"
+535	535	40.725	-73.973	12	"1225 FDR Drive, New York, NY 10009, USA"
+536	536	40.817	-73.94	5	"110 W 139th St, New York, NY 10030, USA"
+537	537	40.664	-73.988	1	"230 16th St, Brooklyn, NY 11215, USA"
+538	538	41.047	-73.546	1	"108 Greenwich Ave, Stamford, CT 06902, USA"
+539	539	40.781	-74.047	1	"875 NJ-3, Secaucus, NJ 07094, USA"
+540	540	40.626	-73.971	3	"902-928 Ocean Pkwy, Brooklyn, NY 11230, USA"
+541	541	40.817	-73.68	1	"344-346 Port Washington Blvd, Port Washington, NY 11050, USA"
+542	542	40.743	-73.96	7	"4-09 Center Blvd, Long Island City, NY 11101, USA"
+543	543	40.614	-73.803	1	"1-25 E 6th Rd, Far Rockaway, NY 11693, USA"
+544	544	40.834	-73.851	10	"2244 Westchester Ave, Bronx, NY 10462, USA"
+545	545	40.663	-73.951	4	"1034 Nostrand Ave, Brooklyn, NY 11225, USA"
+546	546	40.743	-73.878	5	"43-38 Judge St, Flushing, NY 11373, USA"
+547	547	40.642	-74.02	3	"3 Av/60 St, Brooklyn, NY 11220, USA"
+548	548	40.859	-73.848	1	"2208 Young Ave, Bronx, NY 10469, USA"
+549	549	40.7	-73.961	11	"719 Kent Ave, Brooklyn, NY 11249, USA"
+550	550	40.834	-73.845	1	"1230 Zerega Ave, Bronx, NY 10462, USA"
+551	551	40.643	-74.113	1	"1306-1312 Richmond Terrace, Staten Island, NY 10310, USA"
+552	552	40.718	-73.965	2	"105-123 River St, Brooklyn, NY 11249, USA"
+553	553	40.777	-73.928	1	"25-40 Shore Blvd, Astoria, NY 11102, USA"
+554	554	40.793	-73.917	3	"43 Sunken Meadow Loop, New York, NY 11105, USA"
+555	555	40.892	-73.891	1	"John Kieran Nature Trail, Bronx, NY 10471, USA"
+556	556	40.746	-73.919	3	"41-22 45th St, Long Island City, NY 11104, USA"
+557	557	40.677	-73.968	3	"258 Prospect Pl, Brooklyn, NY 11238, USA"
+558	558	40.662	-73.8	1	"Cargo Service Rd, Jamaica, NY 11430, USA"
+559	559	40.649	-74.006	1	"4201-4299 5th Ave, Brooklyn, NY 11232, USA"
+560	560	40.589	-73.833	1	"111 Beach Channel Dr, Rockaway Park, NY 11694, USA"
+561	561	40.663	-73.988	8	"607 6th Ave, Brooklyn, NY 11215, USA"
+562	562	40.614	-73.997	1	"1756 Bay Ridge Pkwy, Brooklyn, NY 11204, USA"
+563	563	40.779	-73.916	1	"22-20 24th St, Long Island City, NY 11105, USA"
+564	564	40.668	-73.931	10	"291 Utica Ave, Brooklyn, NY 11213, USA"
+565	565	40.703	-74.016	3	"Battery Park Underpass, New York, NY 10004, USA"
+566	566	40.658	-74.003	1	"136 31st St, Brooklyn, NY 11232, USA"
+567	567	40.71	-73.82	15	"13761 Queens Blvd, Briarwood, NY 11435, USA"
+568	568	40.679	-73.699	3	"Southern State Pkwy, Valley Stream, NY 11580, USA"
+569	569	40.715	-74.018	4	"World Financial Center, 199 Vessey Street, New York, NY 10281, USA"
+570	570	40.711	-73.979	7	"E River Bikeway, New York, NY 10002, USA"
+571	571	40.679	-73.762	5	"178-38-178-98 131st Ave, Jamaica, NY 11434, USA"
+572	572	40.745	-73.961	2	"Queens Midtown Tunnel, New York, NY, USA"
+573	573	40.773	-73.904	2	"21-43 41st St, Long Island City, NY 11105, USA"
+574	574	40.707	-74.024	1	"Battery Park City Esplanade, New York, NY 10280, USA"
+575	575	40.683	-73.962	27	"448 Grand Ave, Brooklyn, NY 11238, USA"
+576	576	40.706	-74.019	1	"Battery Park City Esplanade, New York, NY 10280, USA"
+577	577	40.613	-73.927	6	"1971 Hendrickson St, Brooklyn, NY 11234, USA"
+578	578	40.691	-74.046	1	"Gift shop pathway, Brooklyn, NJ 11231, USA"
+579	579	40.782	-73.846	5	"18-44 College Point Blvd, Flushing, NY 11356, USA"
+580	580	37.32	-74.545	4	NA
+581	581	40.75	-73.885	11	"81-11 37th Ave, Flushing, NY 11372, USA"
+582	582	40.742	-73.938	4	"47-20-47-46 30th St, Long Island City, NY 11101, USA"
+583	583	40.69	-73.797	2	"109-74 Sutphin Blvd, Jamaica, NY 11435, USA"
+584	584	40.725	-73.645	1	"303 Stewart Ave, Garden City, NY 11530, USA"
+585	585	40.691	-73.908	2	"223 Covert St, Brooklyn, NY 11207, USA"
+586	586	40.749	-73.871	2	"95-19-95-21 Roosevelt Ave, Jackson Heights, NY 11372, USA"
+587	587	40.711	-73.769	5	"92-27 190th St, Jamaica, NY 11423, USA"
+588	588	40.736	-73.723	2	"Cross Island Pkwy, Bellerose, NY 11426, USA"
+589	589	40.666	-73.792	2	"S Conduit Ave & I-678, Queens, NY 11436, USA"
+590	590	40.748	-73.826	1	"56-1-56-45 Main St, Flushing, NY 11355, USA"
+591	591	40.833	-73.939	11	"537 Edgecombe Ave, New York, NY 10032, USA"
+592	592	40.804	-73.922	1	"120 Bruckner Blvd, Bronx, NY 10454, USA"
+593	593	40.685	-73.921	1	"828 Halsey St, Brooklyn, NY 11233, USA"
+594	594	40.766	-73.801	1	"33-61 164th St, Flushing, NY 11358, USA"
+595	595	40.697	-73.915	2	"557 Knickerbocker Ave, Brooklyn, NY 11221, USA"
+596	596	40.8	-73.949	5	"90 Malcolm X Blvd, New York, NY 10026, USA"
+597	597	40.721	-73.863	1	"64-53 Ellwell Crescent, Flushing, NY 11374, USA"
+598	598	40.874	-73.911	1	"5198 Broadway, Bronx, NY 10463, USA"
+599	599	40.776	-73.874	5	"LaGuardia Airport, Flushing, NY 11371, USA"
+600	600	40.759	-73.929	13	"34-42 30th St, Long Island City, NY 11106, USA"
+601	601	40.636	-74.019	1	"519 66th St, Brooklyn, NY 11220, USA"
+602	602	40.764	-73.885	3	"24-20 84th St, Flushing, NY 11370, USA"
+603	603	40.768	-73.899	6	"22-1 70th St, East Elmhurst, NY 11370, USA"
+604	604	40.699	-74.007	1	"16 E River Bikeway, New York, NY 10038, USA"
+605	605	40.781	-73.918	3	"22-1 19th St, Astoria, NY 11105, USA"
+606	606	40.681	-73.943	1	"76 MacDonough St, Brooklyn, NY 11216, USA"
+607	607	40.689	-73.855	1	"90-0-90-98 88th St, Woodhaven, NY 11421, USA"
+608	608	40.673	-73.811	1	"117-73 127th St, Jamaica, NY 11420, USA"
+609	609	40.742	-73.894	1	"69-41 43rd Ave, Flushing, NY 11377, USA"
+610	610	40.682	-73.936	12	"257 MacDonough St, Brooklyn, NY 11233, USA"
+611	611	40.743	-73.855	1	"52-06 108th St, Flushing, NY 11368, USA"
+612	612	40.757	-73.922	5	"34-04 38th St, Long Island City, NY 11101, USA"
+613	613	40.723	-73.802	3	"78-5 166th St, Fresh Meadows, NY 11366, USA"
+614	614	40.658	-73.79	2	"N Boundary Rd, Jamaica, NY 11430, USA"
+615	615	40.636	-73.952	1	"2605 Farragut Rd, Brooklyn, NY 11210, USA"
+616	616	40.708	-73.911	1	"462-464 Woodward Ave, Ridgewood, NY 11385, USA"
+617	617	40.686	-73.933	5	"711-721 Putnam Ave, Brooklyn, NY 11221, USA"
+618	618	40.841	-73.911	4	"1520 Sheridan Ave, Bronx, NY 10457, USA"
+619	619	40.716	-73.804	1	"50-98 Grand Central Pkwy, Jamaica, NY 11432, USA"
+620	620	40.685	-73.952	5	"182 Monroe St, Brooklyn, NY 11216, USA"
+621	621	40.746	-73.954	2	"5-35 47th Ave, Long Island City, NY 11101, USA"
+622	622	40.785	-73.89	2	"Rikers Island Bridge, Astoria, NY 11105, USA"
+623	623	40.665	-73.795	11	"Nassau Expy, South Ozone Park, NY 11436, USA"
+624	624	40.854	-73.872	3	"Boston Rd, Bronx, NY 10462, USA"
+625	625	40.657	-73.78	1	"75 N Hangar Rd, Jamaica, NY 11430, USA"
+626	626	40.722	-73.842	1	"108-50 71st Ave, Flushing, NY 11375, USA"
+627	627	40.708	-73.953	10	"376 S 4th St, Brooklyn, NY 11211, USA"
+628	628	40.774	-73.904	6	"21-17 Steinway St, Long Island City, NY 11105, USA"
+629	629	40.735	-74.016	1	"Hudson River Greenway, New York, NY 10014, USA"
+630	630	40.695	-73.961	3	"177 Classon Ave, Brooklyn, NY 11205, USA"
+631	631	40.852	-73.844	2	"1925 Eastchester Rd, Bronx, NY 10461, USA"
+632	632	40.712	-73.818	5	"8460 Main St, Briarwood, NY 11435, USA"
+633	633	40.64	-73.933	2	"875 E 46th St, Brooklyn, NY 11203, USA"
+634	634	40.65	-73.776	3	"Perimeter Rd, Jamaica, NY 11430, USA"
+635	635	40.794	-73.958	1	"N Woods Walking Path, New York, NY 10026, USA"
+636	636	40.661	-73.79	6	"262 N Boundary Rd, Jamaica, NY 11430, USA"
+637	637	40.734	-73.968	1	"E River Esplanade, New York, NY 10016, USA"
+638	638	40.694	-73.951	7	"467 Willoughby Ave, Brooklyn, NY 11206, USA"
+639	639	40.748	-73.854	9	"46-2 111th St, Corona, NY 11368, USA"
+640	640	40.77	-73.836	1	"Ulmer St & I-678, Flushing, NY 11354, USA"
+641	641	40.634	-73.949	5	"1508 Flatbush Ave, Brooklyn, NY 11210, USA"
+642	642	40.729	-73.946	1	"784-804 Humboldt St, Brooklyn, NY 11222, USA"
+643	643	40.764	-74.022	2	"10-18 Baldwin Ave, Weehawken, NJ 07086, USA"
+644	644	40.752	-73.921	1	"37 42 Pl, Long Island City, NY 11101, USA"
+645	645	40.856	-73.937	2	"365 Cabrini Blvd, New York, NY 10040, USA"
+646	646	40.737	-73.711	3	"257-03 Hillside Avenue, Glen Oaks, NY 11004, USA"
+647	647	40.864	-73.844	3	"2542 Fenton Ave, Bronx, NY 10469, USA"
+648	648	40.655	-73.973	1	"170 West Dr, Brooklyn, NY 11218, USA"
+649	649	40.665	-73.809	1	"149-0-149-98 131st St, Jamaica, NY 11430, USA"
+650	650	40.82	-73.929	4	"585 Gerard Ave, Bronx, NY 10451, USA"
+651	651	40.792	-73.985	1	"79 Hudson River Greenway, New York, NY 10024, USA"
+652	652	40.678	-73.959	4	"638 Classon Ave, Brooklyn, NY 11238, USA"
+653	653	40.651	-73.91	1	"747 E 96th St, Brooklyn, NY 11236, USA"
+654	654	40.758	-73.867	13	"32-50 102nd St, Flushing, NY 11369, USA"
+655	655	40.774	-73.995	2	"58 Bond St, New York, NY 10012, USA"
+656	656	40.738	-73.874	2	"88-56 53rd Ave, Flushing, NY 11373, USA"
+657	657	40.723	-73.895	1	"68-1 Caldwell Ave, Maspeth, NY 11378, USA"
+658	658	40.667	-73.767	2	"Belt Pkwy, Jamaica, NY 11434, USA"
+659	659	40.867	-73.919	5	"549 Isham St, New York, NY 10034, USA"
+660	660	40.725	-74.065	1	"678 Montgomery St, Jersey City, NJ 07306, USA"
+661	661	40.999	-74.226	2	"10 Lower Trail, Franklin Lakes, NJ 07417, USA"
+662	662	40.803	-73.98	1	"361 W 121st St, New York, NY 10027, USA"
+663	663	40.719	-73.83	1	"Willow Lake Preserve Trail, Forest Hills, NY 11375, USA"
+664	664	40.664	-73.81	2	"Nassau Expy, Jamaica, NY 11430, USA"
+665	665	40.616	-73.942	1	"1527 E 33rd St, Brooklyn, NY 11234, USA"
+666	666	40.725	-73.846	4	"107-1-107-99 69th Ave, Forest Hills, NY 11375, USA"
+667	667	40.665	-73.995	5	"136-140 18th St, Brooklyn, NY 11215, USA"
+668	668	40.751	-73.825	2	"137-2-137-48 Elder Ave, Flushing, NY 11355, USA"
+669	669	40.788	-73.839	1	"129-01 11th Ave, Flushing, NY 11356, USA"
+670	670	40.7	-73.913	5	"367 Linden St, Brooklyn, NY 11237, USA"
+671	671	40.811	-73.889	1	"540 Casanova St, Bronx, NY 10474, USA"
+672	672	40.794	-73.953	1	"402 5th Ave, New York, NY 10029, USA"
+673	673	40.724	-73.855	2	"67-11-67-13 Austin St, Forest Hills, NY 11375, USA"
+674	674	40.848	-73.912	2	"1760 Jerome Ave, Bronx, NY 10453, USA"
+675	675	40.65	-73.779	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+676	676	40.687	-73.824	6	"101-33 Lefferts Blvd, Jamaica, NY 11419, USA"
+677	677	49.65	-73.973	1	"Unnamed Road, Lac-Ashuapmushuan, QC G0W, Canada"
+678	678	40.699	-73.83	1	"87-25 Lefferts Blvd, Richmond Hill, NY 11418, USA"
+679	679	40.731	-73.849	1	"65-14 108th St, Forest Hills, NY 11375, USA"
+680	680	44.083	-66.667	1	"Digby County, NS, Canada"
+681	681	40.827	-73.938	1	"259 W 152nd St, New York, NY 10039, USA"
+682	682	40.808	-73.928	1	"304 E 134th St, Bronx, NY 10454, USA"
+683	683	40.835	-73.861	1	"1370 Metropolitan Ave, Bronx, NY 10462, USA"
+684	684	40.757	-73.948	1	"Queensbridge Park Greenway, Long Island City, NY 11101, USA"
+685	685	40.762	-73.882	5	"25-50 87th St, Flushing, NY 11369, USA"
+686	686	40.7	-73.962	14	"713 Kent Ave, Brooklyn, NY 11249, USA"
+687	687	40.634	-73.912	1	"972 E 80th St, Brooklyn, NY 11236, USA"
+688	688	40.65	-73.966	1	"9 Marlborough Rd, Brooklyn, NY 11226, USA"
+689	689	40.81	-73.968	2	"Hudson River Greenway, New York, NY, USA"
+690	690	40.643	-73.962	1	"340 E 18th St, Brooklyn, NY 11226, USA"
+691	691	40.684	-74.06	1	"2 Chapel Ave, Jersey City, NJ 07305, USA"
+692	692	40.767	-73.87	1	"23-59 100th St, Flushing, NY 11369, USA"
+693	693	40.781	-73.911	1	"20-54 26th St, Long Island City, NY 11105, USA"
+694	694	40.65	-73.981	1	"138-206 McDonald Ave, Brooklyn, NY 11218, USA"
+695	695	40.819	-73.886	1	"1326 Seneca Ave, Bronx, NY 10474, USA"
+696	696	40.884	-73.899	1	"Major Deegan Expy, Bronx, NY 10463, USA"
+697	697	40.765	-73.822	2	"144-23-144-59 NY-25A, Flushing, NY 11354, USA"
+698	698	40.698	-73.961	6	"36 Taaffe Pl, Brooklyn, NY 11205, USA"
+699	699	40.832	-73.857	2	"1984-1998 Cross Bronx Expy, Bronx, NY 10472, USA"
+700	700	40.695	-73.933	2	"429 Hart St, Brooklyn, NY 11221, USA"
+701	701	40.675	-73.967	2	"186 Underhill Ave, Brooklyn, NY 11238, USA"
+702	702	40.711	-73.969	2	"2 Kent Ave, Brooklyn, NY 11249, USA"
+703	703	40.699	-74.011	1	"10 South St, New York, NY 10004, USA"
+704	704	40.813	-73.944	10	"149 W 132nd St, New York, NY 10027, USA"
+705	705	40.702	-74.016	5	"Hugh L. Carey Tunnel, New York, NY 10004, USA"
+706	706	40.763	-73.874	2	"95-05 Astoria Blvd, Flushing, NY 11369, USA"
+707	707	40.704	-73.919	11	"104 Wyckoff Ave, Brooklyn, NY 11237, USA"
+708	708	40.648	-73.808	1	"Joseph Hock Memorial Dr, Jamaica, NY 11430, USA"
+709	709	40.679	-73.925	2	"1870 Fulton St, Brooklyn, NY 11233, USA"
+710	710	40.708	-73.898	1	"66-32 Fresh Pond Rd, Flushing, NY 11385, USA"
+711	711	40.687	-74.008	1	"Hugh L. Carey Tunnel, New York, NY, USA"
+712	712	40.72	-73.809	8	"158-1-158-5 Union Turnpike, Flushing, NY 11367, USA"
+713	713	40.704	-73.958	2	"121-131 Lee Ave, Brooklyn, NY 11211, USA"
+714	714	40.63	-74	2	"1217 60th St, Brooklyn, NY 11219, USA"
+715	715	40.778	-73.9	1	"19-2-19-28 Steinway St, Astoria, NY 11105, USA"
+716	716	40.674	-73.977	5	"792 President St, Brooklyn, NY 11215, USA"
+717	717	40.811	-73.93	4	"1-249 Canal Pl, Bronx, NY 10451, USA"
+718	718	40.643	-74.016	3	"5601 4th Ave, Brooklyn, NY 11220, USA"
+719	719	40.704	-73.928	4	"158 Knickerbocker Ave, Brooklyn, NY 11237, USA"
+720	720	40.68	-73.956	1	"214 Lefferts Pl, Brooklyn, NY 11238, USA"
+721	721	40.734	-74.017	5	"393 West St, New York, NY 10014, USA"
+722	722	40.695	-73.934	2	"405 Hart St, Brooklyn, NY 11221, USA"
+723	723	40.837	-73.938	6	"461 W 164th St, New York, NY 10032, USA"
+724	724	40.665	-73.987	2	"310 14th St, Brooklyn, NY 11215, USA"
+725	725	40.834	-73.956	5	"Hudson River Greenway, New York, NY 10031, USA"
+726	726	40.876	-73.886	1	"3175 Grand Concourse, Bronx, NY 10468, USA"
+727	727	40.666	-73.883	1	"738 New Lots Ave, Brooklyn, NY 11207, USA"
+728	728	40.753	-73.927	2	"36-57-36-59 36th St, Astoria, NY 11106, USA"
+729	729	40.736	-73.92	3	"50-47-50-49 46th St, Woodside, NY 11377, USA"
+730	730	40.656	-73.923	1	"405 Remsen Ave, Brooklyn, NY 11212, USA"
+731	731	40.634	-74.033	1	"7304 Colonial Rd, Brooklyn, NY 11209, USA"
+732	732	40.645	0	1	"Unnamed Road, 12319 Castell de Cabres, Castelló, Spain"
+733	733	40.786	-73.884	1	"Rikers Island Bridge, Astoria, NY 11105, USA"
+734	734	40.675	-73.749	5	"136-32-136-34 222nd St, Laurelton, NY 11413, USA"
+735	735	40.873	-73.913	1	"W 220th St, New York, NY 10034, USA"
+736	736	40.843	-73.923	1	"1441 Edward L Grant Hwy, Bronx, NY 10452, USA"
+737	737	40.596	-73.838	2	"82 W 18th Rd, Far Rockaway, NY 11693, USA"
+738	738	40.787	0	1	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+739	739	40.648	-73.949	3	"1561 Nostrand Ave, Brooklyn, NY 11226, USA"
+740	740	40.652	-73.926	1	"240 E 55th St, Brooklyn, NY 11203, USA"
+741	741	40.787	-73.809	2	"15305-15347 Cross Island Pkwy, Whitestone, NY 11357, USA"
+742	742	40.607	-73.898	1	"7000 Shore Pkwy, Brooklyn, NY 11234, USA"
+743	743	40.749	-73.817	1	"47-19 Kissena Blvd, Flushing, NY 11355, USA"
+744	744	40.669	-73.959	2	"999 President St, Brooklyn, NY 11225, USA"
+745	745	40.591	0	6	"Unnamed Road, 12316 Vallibona, Castelló, Spain"
+746	746	40.811	-73.805	2	"100-102 Pennyfield Ave, Bronx, NY 10465, USA"
+747	747	40.688	-73.718	4	"1995 Linden Blvd, Elmont, NY 11003, USA"
+748	748	40.832	-73.845	1	"2362-2398 Powell Ave, Bronx, NY 10462, USA"
+749	749	40.702	-74.028	1	"200 Morris St, Jersey City, NJ 07305, USA"
+750	750	40.775	-73.971	2	"Bow Bridge, New York, NY 10024, USA"
+751	751	40.773	-73.943	1	"FDR Drive, New York, NY 10028, USA"
+752	752	43.455	-79.893	2	"8th Side Rd, Burlington, ON L7M 0P7, Canada"
+753	753	0	-2.062	1	NA
+754	754	49.103	-70.417	2	"Unnamed Road, Mont-Valin, QC G0V, Canada"
+755	755	40.623	-73.998	4	"6526 New Utrecht Ave, Brooklyn, NY 11219, USA"
+756	756	40.692	-73.897	2	"56 Clover Pl, Glendale, NY 11385, USA"
+757	757	40.693	-73.432	2	"40 Joyce Ave, Massapequa, NY 11758, USA"
+758	758	40.78	-73.906	1	"17 31st St, Astoria, NY 11105, USA"
+759	759	40.866	-73.974	1	"2284 NJ-4, Fort Lee, NJ 07024, USA"
+760	760	40.629	-73.739	1	"2500 NY-878, Lawrence, NY 11559, USA"
+761	761	40.722	-73.854	1	"71-10 Yellowstone Blvd, Flushing, NY 11375, USA"
+762	762	40.725	-74.012	4	"Hudson River Greenway, New York, NY 10013, USA"
+763	763	40.85	-74.015	1	"Challenger Rd & I-95, Ridgefield Park, NJ 07660, USA"
+764	764	40.841	-73.919	1	"1400 Cromwell Ave, Bronx, NY 10452, USA"
+765	765	40.747	-73.763	1	"Long Island Expy, Oakland Gardens, NY 11364, USA"
+766	766	40.764	-73.841	2	"Flushing Bay Promenade, Corona, NY 11368, USA"
+767	767	45.063	-83.714	2	"1050 S Manning Hill Rd, Lachine, MI 49753, USA"
+768	768	40.818	-73.857	1	"1920 Randall Ave, Bronx, NY 10473, USA"
+769	769	40.686	-73.923	2	"119 Ralph Ave, Brooklyn, NY 11221, USA"
+770	770	40.807	-73.906	1	"340 Bruckner Blvd, Bronx, NY 10454, USA"
+771	771	33.954	-73.01	1	NA
+772	772	40.684	-73.928	2	"648 Halsey St, Brooklyn, NY 11233, USA"
+773	773	40.714	-73.983	1	"290 Henry St, New York, NY 10002, USA"
+774	774	40.667	-73.985	2	"470 6th Ave, Brooklyn, NY 11215, USA"
+775	775	40.802	-73.973	2	"NY-9A, New York, NY 10025, USA"
+776	776	40.846	-73.957	1	"2702 Henry Hudson Dr, Fort Lee, NJ 07024, USA"
+777	777	40.716	-73.811	1	"147-75 Grand Central Pkwy, Jamaica, NY 11435, USA"
+778	778	40.724	-73.956	1	"37 N 15th St, Brooklyn, NY 11222, USA"
+779	779	40.861	-73.902	2	"2386 Jerome Ave, Bronx, NY 10468, USA"
+780	780	40.632	-73.991	5	"1415 52nd St, Brooklyn, NY 11219, USA"
+781	781	40.712	-73.9	1	"6273 Fresh Pond Rd, Ridgewood, NY 11385, USA"
+782	782	40.816	-73.921	1	"324 E 148th St, Bronx, NY 10451, USA"
+783	783	40.629	-74.03	3	"247 79th St, Brooklyn, NY 11209, USA"
+784	784	40.696	-74.013	2	"Hugh L. Carey Tunnel, New York, NY, USA"
+785	785	40.75	-73.934	1	"29-76 Northern Blvd, Long Island City, NY 11101, USA"
+786	786	40.701	-73.919	2	"259 Himrod St, Brooklyn, NY 11237, USA"
+787	787	40.663	-73.811	1	"Nassau Expy, Jamaica, NY 11430, USA"
+788	788	40.697	-73.977	2	"45 N Elliot Pl, Brooklyn, NY 11205, USA"
+789	789	40.707	-73.817	1	"138-71-138-99 NY-25, Briarwood, NY 11435, USA"
+790	790	40.719	-73.805	1	"82-12 164th St, Jamaica, NY 11432, USA"
+791	791	40.685	-74.029	2	"955 Craig Rd N, Brooklyn, NY 11231, USA"
+792	792	40.723	-73.959	1	"35 Kent Ave, Brooklyn, NY 11249, USA"
+793	793	40.757	-73.85	4	"Shea Rd, Corona, NY 11368, USA"
+794	794	40.638	-73.786	2	"Perimeter Rd, Jamaica, NY 11430, USA"
+795	795	40.637	-73.999	5	"5105 Fort Hamilton Pkwy, Brooklyn, NY 11219, USA"
+796	796	40.625	-74.027	1	"8215 4th Ave, Brooklyn, NY 11209, USA"
+797	797	40.67	-73.73	5	"135-24 246th St, Jamaica, NY 11422, USA"
+798	798	40.701	-74.114	1	"Newark Bay Bridge, Newark, NJ 07114, USA"
+799	799	40.71	-73.899	5	"64-13 Fresh Pond Rd, Flushing, NY 11385, USA"
+800	800	40.852	-73.882	5	"2327 Southern Blvd, Bronx, NY 10460, USA"
+801	801	40.861	-74.038	1	"517-535 Hudson St, Hackensack, NJ 07601, USA"
+802	802	40.762	-73.842	1	"127-42 Northern Blvd, Flushing, NY 11368, USA"
+803	803	40.744	-73.903	1	"40-21 61st St, Flushing, NY 11377, USA"
+804	804	40.774	-74.034	2	"3100 John F. Kennedy Blvd, Union City, NJ 07087, USA"
+805	805	40.691	-73.828	1	"117-07 97th Ave, Jamaica, NY 11419, USA"
+806	806	41.049	-73.946	1	"450 NY-303, Orangeburg, NY 10962, USA"
+807	807	40.817	-73.92	3	"341 E 149th St, Bronx, NY 10451, USA"
+808	808	40.768	-73.981	1803	"Central Park Driveway, New York, NY 10019, USA"
+809	809	40.741	-74.008	6785	"High Line, New York, NY 10014, USA"
+810	810	40.763	-73.977	3180	"51 W 55th St, New York, NY 10019, USA"
+811	811	40.718	-73.747	2	"93-26 212th Pl, Queens Village, NY 11428, USA"
+812	812	40.75	-73.987	8574	"1328 Broadway, New York, NY 10001, USA"
+813	813	40.759	-73.987	14899	"239 W 45th St, New York, NY 10036, USA"
+814	814	40.767	-73.984	3023	"320 W 57th St, New York, NY 10019, USA"
+815	815	40.784	-73.979	1119	"214 W 80th St, New York, NY 10024, USA"
+816	816	40.759	-73.986	36680	"New York Marriott Marquis, New York, NY 10036, USA"
+817	817	40.762	-73.984	5060	"200-222 W 51st St, New York, NY 10019, USA"
+818	818	40.755	-73.974	15106	"277 Park Avenue, New York, NY 10017, USA"
+819	819	40.688	-73.995	657	"210 Congress St, Brooklyn, NY 11201, USA"
+820	820	40.756	-73.972	17133	"145 E 49th St, New York, NY 10017, USA"
+821	821	40.765	-73.954	249	"525 E 68th St, New York, NY 10065, USA"
+822	822	40.76	-73.987	8869	"256 W 47th St, New York, NY 10036, USA"
+823	823	40.703	-74.012	2692	"104 Broad St, New York, NY 10004, USA"
+824	824	40.789	-73.976	2759	"249 W 87th St, New York, NY 10024, USA"
+825	825	40.706	-74.006	4154	"136-146 Maiden Ln, New York, NY 10038, USA"
+826	826	40.757	-73.976	3887	"425 Madison Ave, New York, NY 10017, USA"
+827	827	40.753	-73.986	6865	"100 W 39th St, New York, NY 10018, USA"
+828	828	40.806	-73.961	423	"419 W 115th St, New York, NY 10025, USA"
+829	829	40.78	-73.947	4035	"400-404 E 91st St, New York, NY 10128, USA"
+830	830	40.732	-74.004	1336	"70 7th Ave S, New York, NY 10014, USA"
+831	831	40.769	-73.985	9518	"917 9th Ave, New York, NY 10019, USA"
+832	832	40.763	-73.99	871	"408 W 49th St, New York, NY 10019, USA"
+833	833	40.763	-73.983	12041	"1674 Broadway, New York, NY 10019, USA"
+834	834	40.73	-73.978	2467	"545 E 14th St, New York, NY 10009, USA"
+835	835	40.794	-73.942	18	"211 E 110th St, New York, NY 10029, USA"
+836	836	40.744	-73.973	4114	"600-606 1st Avenue, New York, NY 10016, USA"
+837	837	40.782	-73.972	1592	"2-20 W 81st St, New York, NY 10024, USA"
+838	838	40.753	-73.995	687	"333 W 34th St, New York, NY 10001, USA"
+839	839	40.714	-74.017	47	"1 North End Ave, New York, NY 10282, USA"
+840	840	40.744	-73.954	318	"5-70-5-98 48th Ave, Long Island City, NY 11101, USA"
+841	841	40.789	-73.953	1516	"1428 Madison Ave, New York, NY 10029, USA"
+842	842	40.768	-73.982	5209	"4 Columbus Cir, New York, NY 10019, USA"
+843	843	40.763	-73.978	11867	"77 W 55th St, New York, NY 10019, USA"
+844	844	40.766	-73.978	6799	"150 Central Park S, New York, NY 10019, USA"
+845	845	40.773	-73.874	413	"Terminal B, Queens, NY 11371, USA"
+846	846	40.731	-73.992	2032	"756-770 Broadway, New York, NY 10003, USA"
+847	847	40.737	-73.995	261	"31 W 14th St, New York, NY 10011, USA"
+848	848	40.73	-73.992	1059	"St. Ann's Church, New York, NY 10003, USA"
+849	849	40.813	-73.941	19	"480 Malcolm X Blvd, New York, NY 10037, USA"
+850	850	40.752	-73.982	4245	"452-456 5th Ave, New York, NY 10018, USA"
+851	851	40.771	-73.964	1415	"750 Park Ave, New York, NY 10021, USA"
+852	852	40.775	-73.991	809	"60 Riverside Blvd, New York, NY 10069, USA"
+853	853	40.785	-73.949	3439	"200-202 E 96th St, New York, NY 10128, USA"
+854	854	40.775	-73.957	2511	"188E E 80th St, New York, NY 10075, USA"
+855	855	40.758	-73.974	7192	"38-98 E 51st St, New York, NY 10022, USA"
+856	856	40.754	-73.932	81	"37-38-37-40 31st St, Long Island City, NY 11101, USA"
+857	857	40.768	-73.984	5881	"305 W 58th St, New York, NY 10019, USA"
+858	858	40.745	-73.975	1489	"630 2nd Ave, New York, NY 10016, USA"
+859	859	40.757	-73.991	1117	"327 W 41st St, New York, NY 10036, USA"
+860	860	40.761	-73.984	5760	"1626 Broadway, New York, NY 10019, USA"
+861	861	40.719	-74.001	538	"267 Canal St, New York, NY 10013, USA"
+862	862	40.772	-73.92	224	"28-8-28-64 Hoyt Ave S, Astoria, NY 11102, USA"
+863	863	40.728	-74.001	1070	"169 Sullivan St, New York, NY 10012, USA"
+864	864	40.781	-73.955	994	"111A E 88th St, New York, NY 10128, USA"
+865	865	40.757	-73.992	2215	"300-398 W 41st St, New York, NY 10018, USA"
+866	866	40.737	-73.997	4372	"510 Ave of the Americas, New York, NY 10011, USA"
+867	867	40.733	-74.008	811	"St. Veronica's Church, New York, NY 10014, USA"
+868	868	40.857	-73.933	11	"4441 Broadway, New York, NY 10040, USA"
+869	869	40.719	-73.961	72	"184 Wythe Ave, Brooklyn, NY 11249, USA"
+870	870	40.736	-73.98	320	"337 E 21st St, New York, NY 10010, USA"
+871	871	40.754	-73.982	1580	"33-55 W 42nd St, New York, NY 10036, USA"
+872	872	40.737	-73.988	1920	"225 Park Ave S, New York, NY 10003, USA"
+873	873	40.775	-73.952	239	"337 E 82nd St, New York, NY 10028, USA"
+874	874	40.774	-73.969	8	"East Dr, New York, NY 10024, USA"
+875	875	40.743	-73.989	1051	"1-3 W 25th St, New York, NY 10010, USA"
+876	876	40.686	-73.981	53	"492 State St, Brooklyn, NY 11217, USA"
+877	877	40.737	-73.974	384	"10 Waterside Plaza, New York, NY 10010, USA"
+878	878	40.738	-73.991	736	"14 E 18th St, New York, NY 10003, USA"
+879	879	40.765	-73.979	4392	"One57, New York, NY 10019, USA"
+880	880	40.744	-73.924	1092	"40-1-40-99 NY-25, Sunnyside, NY 11104, USA"
+881	881	40.766	-73.919	209	"33-17 30th Ave, Long Island City, NY 11103, USA"
+882	882	40.774	-73.985	676	"100-116 Amsterdam Ave, New York, NY 10023, USA"
+883	883	40.743	-74.004	1245	"115 9th Ave, New York, NY 10011, USA"
+884	884	40.811	-73.961	356	"537 W 121st St, New York, NY 10027, USA"
+885	885	40.795	-73.971	1019	"2568 Broadway, New York, NY 10025, USA"
+886	886	40.791	-73.977	620	"304 W 89th St, New York, NY 10024, USA"
+887	887	40.759	-73.99	4149	"328 W 44th St, New York, NY 10036, USA"
+888	888	40.711	-73.957	46	"251 S 3rd St, Brooklyn, NY 11211, USA"
+889	889	40.789	-73.955	1516	"1162-1165 5th Ave, New York, NY 10029, USA"
+890	890	40.805	-73.955	1586	"2169 Frederick Douglass Blvd, New York, NY 10026, USA"
+891	891	40.746	-73.974	1643	"E 36th St & 2nd Ave & I-495, New York, NY 10016, USA"
+892	892	40.755	-73.937	670	"38-40 Crescent St, Long Island City, NY 11101, USA"
+893	893	40.765	-73.925	49	"29-8 31st Ave, Astoria, NY 11106, USA"
+894	894	40.645	-73.792	470	"107-11 Van Wyck Expy, Jamaica, NY 11435, USA"
+895	895	40.697	-73.995	112	"145-155 Hicks St, Brooklyn, NY 11201, USA"
+896	896	40.743	-73.926	32	"45-25 39th St, Long Island City, NY 11104, USA"
+897	897	40.702	-73.987	287	"104 Jay St, Brooklyn, NY 11201, USA"
+898	898	40.714	-73.952	441	"510-512 Metropolitan Ave, Brooklyn, NY 11211, USA"
+899	899	40.802	-73.951	42	"121 W 115th St, New York, NY 10026, USA"
+900	900	40.735	-73.997	153	"51 W 11th St, New York, NY 10011, USA"
+901	901	40.811	-73.958	1426	"1259-1279 Amsterdam Ave, New York, NY 10027, USA"
+902	902	40.746	-74.002	1189	"401 W 22nd St, New York, NY 10011, USA"
+903	903	40.777	-73.978	1602	"42 W 72nd St, New York, NY 10023, USA"
+904	904	40.736	-73.99	840	"69 E 17th St, New York, NY 10003, USA"
+905	905	40.769	-73.984	3203	"36 W 60th St, New York, NY 10023, USA"
+906	906	40.738	-73.99	998	"880 Broadway, New York, NY 10003, USA"
+907	907	40.806	-73.966	1806	"600 W 113th St, New York, NY 10025, USA"
+908	908	40.757	-73.997	1635	"453-499 W 38th St, New York, NY 10018, USA"
+909	909	40.75	-73.997	250	"330 W 30th St, New York, NY 10001, USA"
+910	910	40.679	-73.982	251	"164-182 4th Ave, Brooklyn, NY 11217, USA"
+911	911	40.772	-73.878	99	"Runway Drive, East Elmhurst, NY 11371, USA"
+912	912	40.738	-73.856	3	"58-0-58-98 Xenia St, Corona, NY 11368, USA"
+913	913	40.694	-73.97	8	"135 Vanderbilt Ave, Brooklyn, NY 11205, USA"
+914	914	40.741	-74.001	1853	"269 W 16th St, New York, NY 10011, USA"
+915	915	40.755	-73.979	2216	"545 5th Ave, New York, NY 10017, USA"
+916	916	40.777	-73.964	512	"2-62 79th St Transverse, New York, NY 10021, USA"
+917	917	40.74	-73.993	361	"33 W 19th St, New York, NY 10011, USA"
+918	918	40.73	-73.911	51	"44 54th Ave, Woodside, NY 11377, USA"
+919	919	40.684	-73.992	147	"225 Smith St, Brooklyn, NY 11231, USA"
+920	920	40.776	-73.963	571	"15 E 78th St, New York, NY 10075, USA"
+921	921	40.788	-73.953	1012	"53 E 97th St, New York, NY 10029, USA"
+922	922	40.76	-73.997	526	"534 W 42nd St, New York, NY 10036, USA"
+923	923	40.713	-74.008	560	"250 Broadway, New York, NY 10007, USA"
+924	924	40.77	-73.975	75	"1802 65th St Transverse, New York, NY 10065, USA"
+925	925	40.639	-73.786	1251	"Perimeter Rd, Jamaica, NY 11430, USA"
+926	926	40.732	-73.974	438	"FDR Drive, New York, NY 10009, USA"
+927	927	40.711	-74.011	1312	"400 Church St, New York, NY 10013, USA"
+928	928	40.741	-73.975	780	"400 E 30th St, New York, NY 10016, USA"
+929	929	40.699	-73.807	39	"150-41 94th Ave, Jamaica, NY 11433, USA"
+930	930	40.736	-73.996	258	"34 W 13th St, New York, NY 10011, USA"
+931	931	40.717	-73.984	45	"5 Williamsburg Bridge, New York, NY 10002, USA"
+932	932	40.754	-73.948	69	"Ed Koch Queensboro Bridge, New York, NY, USA"
+933	933	40.768	-73.918	125	"25-69 33rd St, Long Island City, NY 11102, USA"
+934	934	40.75	-73.999	330	"317 9th Ave, New York, NY 10001, USA"
+935	935	40.736	-73.994	1887	"80 Fifth Avenue, 80 5th Ave, New York, NY 10011, USA"
+936	936	40.74	-73.977	296	"344 E 28th St, New York, NY 10016, USA"
+937	937	40.701	-73.989	357	"Brooklyn Bridge (Start here), Cadman Plaza W, Brooklyn, NY 11201, USA"
+938	938	40.773	-73.96	949	"145 E 76th St, New York, NY 10021, USA"
+939	939	40.722	-73.981	312	"255 E 3rd St, New York, NY 10009, USA"
+940	940	40.768	-73.934	9	"31-29 12th St, Long Island City, NY 11106, USA"
+941	941	40.694	-73.984	930	"Wunsch Building, Brooklyn, NY 11201, USA"
+942	942	40.805	-73.937	227	"2084 Lexington Ave, New York, NY 10035, USA"
+943	943	40.645	-73.796	111	"107-11 Van Wyck Expy, Jamaica, NY 11435, USA"
+944	944	40.648	-73.787	324	"Central Terminal Area, Jamaica, NY 11430, USA"
+945	945	40.695	-73.998	8	"16A Remsen St, Brooklyn, NY 11201, USA"
+946	946	40.735	-73.924	146	"Queens Midtown Expy, Woodside, NY 11377, USA"
+947	947	40.723	-73.993	690	"249-255 Bowery, New York, NY 10002, USA"
+948	948	40.788	-73.95	187	"110 E 99th St, New York, NY 10029, USA"
+949	949	40.764	-73.97	578	"45 E 60th St, New York, NY 10022, USA"
+950	950	40.719	-73.986	304	"118 Suffolk St, New York, NY 10002, USA"
+951	951	40.725	-73.993	420	"300 Elizabeth St, New York, NY 10012, USA"
+952	952	40.781	-73.972	266	"43-61 79th St Transverse, New York, NY 10024, USA"
+953	953	40.702	-73.818	6	"134-20 Jamaica Ave, Richmond Hill, NY 11418, USA"
+954	954	40.719	-73.993	177	"Broome St, New York, NY 10002, USA"
+955	955	40.758	-73.946	9	"40-50 Vernon Blvd, Long Island City, NY 11101, USA"
+956	956	40.803	-73.951	47	"135 W 116th St, New York, NY 10026, USA"
+957	957	40.715	-73.992	580	"55 Canal St, New York, NY 10002, USA"
+958	958	40.716	-74.014	460	"200 Hudson River Greenway, New York, NY 10282, USA"
+959	959	40.797	-73.934	59	"404 E 118th St, New York, NY 10035, USA"
+960	960	40.786	-73.981	88	"318 W 81st St, New York, NY 10024, USA"
+961	961	40.769	-73.867	223	"Grand Central Pkwy, East Elmhurst, NY 11369, USA"
+962	962	40.809	-73.949	279	"208 W 125th St, New York, NY 10027, USA"
+963	963	40.744	-73.977	1034	"246 E 33rd St, New York, NY 10016, USA"
+964	964	40.677	-73.983	253	"225 4th Ave, Brooklyn, NY 11215, USA"
+965	965	40.725	-73.989	214	"64 E 3rd St, New York, NY 10003, USA"
+966	966	40.782	-73.95	510	"230-298 E 92nd St, New York, NY 10128, USA"
+967	967	40.769	-73.967	687	"30 E 68th St, New York, NY 10065, USA"
+968	968	40.761	-73.959	375	"403-499 E 62nd St, New York, NY 10065, USA"
+969	969	40.734	-74.001	218	"27 Christopher St, New York, NY 10014, USA"
+970	970	40.717	-74.012	312	"193-209 Chambers St, New York, NY 10007, USA"
+971	971	40.725	-73.978	770	"136 Avenue C, New York, NY 10009, USA"
+972	972	40.724	-73.997	1110	"69 Prince St, New York, NY 10012, USA"
+973	973	40.706	-74.005	849	"161 Front St, New York, NY 10038, USA"
+974	974	40.769	-73.993	170	"787 11th Ave, New York, NY 10019, USA"
+975	975	40.772	-73.877	460	"LaGuardia Access Rd & 94th St & Grand Central Pkwy, East Elmhurst, NY 11371, USA"
+976	976	40.719	-73.955	46	"179 N 10th St, Brooklyn, NY 11211, USA"
+977	977	40.716	-73.96	150	"250 Bedford Ave, Brooklyn, NY 11249, USA"
+978	978	40.76	-73.938	2	"36-02 14th St, Long Island City, NY 11106, USA"
+979	979	40.776	-73.981	126	"125 W 69th St, New York, NY 10023, USA"
+980	980	40.767	-73.863	131	"Delta Arrivals Rd, East Elmhurst, NY 11371, USA"
+981	981	40.723	-73.992	155	"10 Stanton St, New York, NY 10002, USA"
+982	982	40.695	-73.991	67	"300 Cadman Plaza W, Brooklyn, NY 11201, USA"
+983	983	40.752	-73.941	31	"41-44 24th St, Long Island City, NY 11101, USA"
+984	984	40.766	-73.894	52	"75 Astoria Blvd S, Astoria, NY 11103, USA"
+985	985	40.736	-73.908	13	"51-20 58th Pl, Woodside, NY 11377, USA"
+986	986	40.771	-73.876	450	"94th St, East Elmhurst, NY 11371, USA"
+987	987	40.779	-73.979	95	"128 W 74th St, New York, NY 10023, USA"
+988	988	40.752	-73.933	99	"39-27 Northern Blvd, Long Island City, NY 11101, USA"
+989	989	40.745	-73.921	85	"43-06 43rd Ave, Long Island City, NY 11104, USA"
+990	990	40.729	-73.993	509	"730 Broadway, New York, NY 10003, USA"
+991	991	40.802	-73.964	318	"172 W 109th St, New York, NY 10025, USA"
+992	992	40.686	-73.979	178	"98 Flatbush Ave, Brooklyn, NY 11217, USA"
+993	993	40.742	-73.954	435	"5-52 51st Ave, Long Island City, NY 11101, USA"
+994	994	40.844	-73.942	29	"709 W 170th St, New York, NY 10032, USA"
+995	995	40.749	-73.986	793	"16-20 W 34th St, New York, NY 10001, USA"
+996	996	40.672	-73.962	39	"201 Eastern Pkwy, Brooklyn, NY 11238, USA"
+997	997	40.802	-73.933	219	"E 124th St & 2nd Ave & Robert F. Kennedy Bridge, New York, NY 10035, USA"
+998	998	40.769	-73.917	182	"25-25 33rd St, Long Island City, NY 11102, USA"
+999	999	40.71	-74.003	54	"100 Gold St, New York, NY 10038, USA"
+1000	1000	40.748	-73.948	78	"11-48 44th Dr, Long Island City, NY 11101, USA"
+1001	1001	40.677	-73.972	194	"355 Flatbush Ave, Brooklyn, NY 11238, USA"
+1002	1002	40.687	-73.986	91	"378 Atlantic Ave, Brooklyn, NY 11217, USA"
+1003	1003	40.738	-73.882	27	"81-05 Queens Blvd, Flushing, NY 11373, USA"
+1004	1004	40.754	-73.887	3	"33-64-33-98 80th St, Jackson Heights, NY 11372, USA"
+1005	1005	40.66	-73.806	94	"Van Wyck Expy, Jamaica, NY 11430, USA"
+1006	1006	40.778	-73.947	143	"413 E 88th St, New York, NY 10128, USA"
+1007	1007	40.748	-73.897	73	"37-12 69th St, Flushing, NY 11377, USA"
+1008	1008	40.755	-73.936	292	"38-23 Crescent St, Long Island City, NY 11101, USA"
+1009	1009	40.795	-73.965	215	"74 W 100th St, New York, NY 10025, USA"
+1010	1010	40.766	-73.992	135	"510 W 51st St, New York, NY 10019, USA"
+1011	1011	40.737	-73.877	139	"86-45 Broadway, Flushing, NY 11373, USA"
+1012	1012	40.711	-74.012	366	"400 Church St, New York, NY 10013, USA"
+1013	1013	40.665	-73.827	1	"Belt Pkwy, South Ozone Park, NY 11420, USA"
+1014	1014	40.82	-73.956	173	"602 W 135th St, New York, NY 10031, USA"
+1015	1015	40.738	-73.837	2	"Meadow Lake Rd W, Flushing, NY 11367, USA"
+1016	1016	40.701	-73.991	184	"Old Fulton St, Brooklyn, NY 11201, USA"
+1017	1017	40.73	-73.988	177	"35 Stuyvesant St, New York, NY 10003, USA"
+1018	1018	40.794	-73.945	156	"1755 Lexington Ave, New York, NY 10029, USA"
+1019	1019	40.792	-73.952	83	"2 103rd St, New York, NY 10029, USA"
+1020	1020	40.757	-74.004	52	"655 W 34th St, New York, NY 10001, USA"
+1021	1021	40.802	-73.959	109	"272 Manhattan Ave, New York, NY 10026, USA"
+1022	1022	40.775	-73.913	127	"29 23rd Ter, Long Island City, NY 11105, USA"
+1023	1023	40.779	-73.989	553	"Joe DiMaggio Hwy, New York, NY 10069, USA"
+1024	1024	40.802	-73.962	346	"412 W 110th St, New York, NY 10025, USA"
+1025	1025	40.847	-73.94	40	"353 Fort Washington Ave, New York, NY 10033, USA"
+1026	1026	40.713	-74.015	233	"Three World Financial Center, 230 Vesey St, New York, NY 10281, USA"
+1027	1027	40.775	-73.916	26	"23-39 27th St, Long Island City, NY 11105, USA"
+1028	1028	40.646	-73.801	94	"241 S Service Rd, Jamaica, NY 11430, USA"
+1029	1029	40.398	-74.373	1	"22 Riverdale Ave, Old Bridge, NJ 08857, USA"
+1030	1030	40.65	-73.785	94	"JFK Expressway, Jamaica, NY 11430, USA"
+1031	1031	40.815	-73.96	207	"192 Claremont Ave, New York, NY 10027, USA"
+1032	1032	40.76	-73.951	8	"405-413 Main St, New York, NY 10044, USA"
+1033	1033	40.745	-73.888	24	"77-08 Broadway, Flushing, NY 11373, USA"
+1034	1034	40.681	-73.98	167	"636-638 Warren St, Brooklyn, NY 11217, USA"
+1035	1035	40.813	-73.95	7	"312 W 129th St, New York, NY 10027, USA"
+1036	1036	40.773	-73.988	15	"249-245 W 61st Dr, New York, NY 10023, USA"
+1037	1037	40.702	-73.766	1	"110-52 Farmers Blvd, Jamaica, NY 11412, USA"
+1038	1038	40.799	-73.955	120	"East Dr, New York, NY 10026, USA"
+1039	1039	40.753	-73.946	63	"11-02 Queens Plaza S, Long Island City, NY 11101, USA"
+1040	1040	40.795	-73.969	209	"181 W 97th St, New York, NY 10025, USA"
+1041	1041	40.798	-73.953	187	"2 Malcolm X Blvd, New York, NY 10026, USA"
+1042	1042	40.748	-73.956	62	"4545 Center Blvd, Long Island City, NY 11101, USA"
+1043	1043	40.753	-73.921	17	"42-2-42-24 Northern Blvd, Long Island City, NY 11101, USA"
+1044	1044	40.735	-74.003	88	"47 Charles St, New York, NY 10014, USA"
+1045	1045	40.796	-73.922	107	"New York State Reference Rte 900G & Robert F. Kennedy Bridge & I-278, New York, NY 10035, USA"
+1046	1046	40.83	-73.947	11	"555 W 151st St, New York, NY 10031, USA"
+1047	1047	40.673	-73.969	46	"1 Eastern Pkwy, Brooklyn, NY 11238, USA"
+1048	1048	40.736	-73.877	22	"87-6 54th Ave, Queens, NY 11373, USA"
+1049	1049	40.712	-73.979	1	"397 FDR Drive, New York, NY 10002, USA"
+1050	1050	40.698	-73.996	48	"8 Clark St, Brooklyn, NY 11201, USA"
+1051	1051	40.748	-74.008	91	"35 Hudson River Greenway, New York, NY 10011, USA"
+1052	1052	40.819	-73.938	16	"117 W 142nd St, New York, NY 10030, USA"
+1053	1053	40.739	-73.797	1	"60-3 172nd St, Fresh Meadows, NY 11365, USA"
+1054	1054	40.757	-73.931	70	"29-14 36th Ave, Astoria, NY 11106, USA"
+1055	1055	40.807	-73.928	26	"26-36 Bruckner Blvd, Bronx, NY 10454, USA"
+1056	1056	40.752	-73.93	60	"34 Northern Blvd, Long Island City, NY 11101, USA"
+1057	1057	40.73	-73.951	38	"216 Greenpoint Ave, Brooklyn, NY 11222, USA"
+1058	1058	40.768	-73.904	28	"Grand Central Pkwy, Astoria, NY 11105, USA"
+1059	1059	40.723	-73.847	152	"106-15 Queens Blvd, Forest Hills, NY 11375, USA"
+1060	1060	40.743	-73.897	13	"67-15-67-17 Woodside Ave, Woodside, NY 11377, USA"
+1061	1061	40.802	-73.958	72	"306 W 112th St, New York, NY 10026, USA"
+1062	1062	40.707	-74.019	5	"Battery Park City Esplanade, New York, NY 10280, USA"
+1063	1063	40.717	-73.986	26	"126-138 Clinton St, New York, NY 10002, USA"
+1064	1064	40.699	-74.185	1	"Newark International Airport St & Haynes Ave, Newark, NJ 07114, USA"
+1065	1065	40.745	-73.964	10	"Queens Midtown Tunnel, New York, NY, USA"
+1066	1066	40.694	-73.987	115	"323-335 Jay St, Brooklyn, NY 11201, USA"
+1067	1067	40.767	-73.898	64	"Grand Central Pkwy, East Elmhurst, NY 11370, USA"
+1068	1068	40.681	-73.946	3	"7 MacDonough St, Brooklyn, NY 11216, USA"
+1069	1069	40.749	-73.872	1	"94-19A Roosevelt Ave, Jackson Heights, NY 11372, USA"
+1070	1070	40.658	-74.004	1	"I-278, Brooklyn, NY 11232, USA"
+1071	1071	40.727	-74.01	13	"498-532 Washington St, New York, NY 10014, USA"
+1072	1072	40.591	-73.992	1	"2551 Cropsey Ave, Brooklyn, NY 11214, USA"
+1073	1073	40.751	-73.902	17	"34-41-34-43 60th St, Woodside, NY 11377, USA"
+1074	1074	40.675	-73.931	1	"1574 Bergen St, Brooklyn, NY 11213, USA"
+1075	1075	40.771	-73.864	235	"E End Rd, East Elmhurst, NY 11371, USA"
+1076	1076	40.718	-73.945	18	"433 Graham Ave, Brooklyn, NY 11211, USA"
+1077	1077	40.715	-73.959	279	"247 Metropolitan Ave, Brooklyn, NY 11211, USA"
+1078	1078	40.686	-73.967	18	"401 Clinton Ave, Brooklyn, NY 11238, USA"
+1079	1079	40.774	-73.979	137	"30 W 68th St, New York, NY 10023, USA"
+1080	1080	40.763	-73.933	40	"21-15 34th Ave, Astoria, NY 11106, USA"
+1081	1081	40.75	-73.879	8	"Sussex House, 87-10 37th Ave, Jackson Heights, NY 11372, USA"
+1082	1082	40.709	-73.799	8	"87 164th St, Jamaica, NY 11432, USA"
+1083	1083	40.756	-73.877	13	"33-4-33-24 91st St, Jackson Heights, NY 11372, USA"
+1084	1084	40.75	-74.005	91	"545 W 25th St, New York, NY 10001, USA"
+1085	1085	40.808	-73.958	51	"88 Morningside Dr, New York, NY 10027, USA"
+1086	1086	40.656	-73.947	2	"721-747 New York Ave, Brooklyn, NY 11226, USA"
+1087	1087	40.85	-73.937	31	"703 W 180th St, New York, NY 10033, USA"
+1088	1088	40.79	-73.972	25	"133 W 90th St, New York, NY 10024, USA"
+1089	1089	40.793	-73.976	32	"310 W 92nd St, New York, NY 10025, USA"
+1090	1090	40.769	-73.98	106	"West Dr, New York, NY 10023, USA"
+1091	1091	40.826	-73.95	60	"540 W 145th St, New York, NY 10031, USA"
+1092	1092	40.732	-73.925	11	"54-14 43rd St, Flushing, NY 11378, USA"
+1093	1093	40.642	0	4	"Unnamed Road, 12319 Castell de Cabres, Castelló, Spain"
+1094	1094	40.68	-73.878	11	"3167 Atlantic Ave, Brooklyn, NY 11208, USA"
+1095	1095	40.866	-73.927	68	"4761 Broadway, New York, NY 10034, USA"
+1096	1096	40.853	-73.938	5	"521 Fort Washington Ave, New York, NY 10033, USA"
+1097	1097	40.842	-73.94	89	"613 W 169th St, New York, NY 10032, USA"
+1098	1098	40.686	-73.983	101	"460 Atlantic Ave, Brooklyn, NY 11217, USA"
+1099	1099	40.753	-74.001	26	"351 10th Ave, New York, NY 10001, USA"
+1100	1100	40.66	-73.961	62	"2122 Beekman Pl, Brooklyn, NY 11225, USA"
+1101	1101	40.809	-73.935	6	"E 132nd St & Park Ave & Harlem River Dr, New York, NY 10037, USA"
+1102	1102	40.654	-73.809	6	"Swissport, Queens, NY 11430, USA"
+1103	1103	40.769	-73.909	38	"Robert F. Kennedy Bridge, Astoria, NY 11105, USA"
+1104	1104	40.763	-73.92	70	"30-95 35th St, Long Island City, NY 11103, USA"
+1105	1105	40.725	-73.936	22	"814 Meeker Ave, Brooklyn, NY 11222, USA"
+1106	1106	40.578	-73.969	1	"3000 Ocean Pkwy, Brooklyn, NY 11235, USA"
+1107	1107	40.728	-73.871	18	"61-31 Woodhaven Blvd, Rego Park, NY 11374, USA"
+1108	1108	40.699	-73.919	5	"450 Knickerbocker Ave, Brooklyn, NY 11237, USA"
+1109	1109	40.716	-73.827	63	"Van Wyck Expy & I-678 & Grand Central Pkwy, Queens, NY, USA"
+1110	1110	40.797	-73.929	104	"Bobby Wagner Walk, New York, NY 10035, USA"
+1111	1111	40.725	-74.009	49	"488 Greenwich St, New York, NY 10013, USA"
+1112	1112	40.697	-73.988	8	"235-241 Brooklyn Bridge Blvd, Brooklyn, NY 11201, USA"
+1113	1113	40.734	-73.958	1	"240 Franklin St, Brooklyn, NY 11222, USA"
+1114	1114	40.804	-73.964	82	"507 W 111th St, New York, NY 10025, USA"
+1115	1115	40.756	-73.934	12	"37-14 28th St, Long Island City, NY 11101, USA"
+1116	1116	40.712	-73.946	24	"247 Manhattan Ave, Brooklyn, NY 11211, USA"
+1117	1117	40.809	-73.966	57	"435 Riverside Dr, New York, NY 10025, USA"
+1118	1118	40.68	-73.804	56	"115-44 Van Wyck Expy, Jamaica, NY 11420, USA"
+1119	1119	40.675	-73.955	8	"651 Prospect Pl, Brooklyn, NY 11216, USA"
+1120	1120	40.698	-73.997	6	"Brooklyn Heights Promenade, Brooklyn, NY 11201, USA"
+1121	1121	40.731	-73.916	73	"53 Queens Midtown Expy, Woodside, NY 11377, USA"
+1122	1122	40.765	-73.89	6	"23-60-23-62 79th St, East Elmhurst, NY 11370, USA"
+1123	1123	40.813	-73.935	10	"2171 Madison Ave, New York, NY 10037, USA"
+1124	1124	40.689	-73.952	1	"314-316 Clifton Pl, Brooklyn, NY 11216, USA"
+1125	1125	40.673	-73.963	16	"836 Washington Ave, Brooklyn, NY 11238, USA"
+1126	1126	40.669	-73.978	7	"Fiske Pl S, Brooklyn, NY 11215, USA"
+1127	1127	40.719	-73.943	8	"201-203 Richardson St, Brooklyn, NY 11222, USA"
+1128	1128	40.723	-73.951	21	"880 Lorimer St, Brooklyn, NY 11222, USA"
+1129	1129	40.695	-73.988	18	"49-81 Tech Pl, Brooklyn, NY 11201, USA"
+1130	1130	40.728	-73.929	8	"Kosciusko Bridge, Long Island City, NY 11101, USA"
+1131	1131	40.668	-73.991	32	"204 13th St, Brooklyn, NY 11215, USA"
+1132	1132	40.681	-73.992	17	"403 Union St, Brooklyn, NY 11231, USA"
+1133	1133	40.723	-73.827	7	"73-2 Park Dr E, Flushing, NY 11367, USA"
+1134	1134	40.735	-73.86	12	"98-44-98-50 Horace Harding Expy, Rego Park, NY 11374, USA"
+1135	1135	40.729	-73.86	15	"97-2-97-14 New York 25 Service, Rego Park, NY 11374, USA"
+1136	1136	40.806	-73.948	20	"134 W 122nd St, New York, NY 10027, USA"
+1137	1137	40.758	-73.929	112	"35-12 31st St, Long Island City, NY 11106, USA"
+1138	1138	40.712	-73.965	20	"338 Berry St, Brooklyn, NY 11249, USA"
+1139	1139	40.696	-73.971	14	"Brooklyn Queens Expy, Brooklyn, NY 11205, USA"
+1140	1140	40.802	-73.931	10	"2436-2462 Willis Ave Bridge, New York, NY 10035, USA"
+1141	1141	40.776	-73.945	112	"537 E 87th St, New York, NY 10128, USA"
+1142	1142	40.736	-73.929	74	"Queens Midtown Expy, Long Island City, NY 11101, USA"
+1143	1143	40.82	-73.928	2	"591 Walton Ave, Bronx, NY 10451, USA"
+1144	1144	40.666	-73.906	2	"528 Mother Gaston Blvd, Brooklyn, NY 11212, USA"
+1145	1145	40.771	-73.996	2	"56 Bond St, New York, NY 10012, USA"
+1146	1146	40.791	-73.925	30	"15-47 Central Rd, New York, NY 10035, USA"
+1147	1147	40.782	-73.964	2	"50 85th St Transverse, New York, NY 10128, USA"
+1148	1148	40.716	-73.955	77	"257 N 6th St, Brooklyn, NY 11211, USA"
+1149	1149	40.722	-73.938	1	"75 Beadel St, Brooklyn, NY 11222, USA"
+1150	1150	40.765	-73.892	21	"23-42 77th St, East Elmhurst, NY 11370, USA"
+1151	1151	40.689	-73.966	12	"325-327 Washington Ave, Brooklyn, NY 11205, USA"
+1152	1152	40.702	-73.937	32	"453 Bushwick Ave, Brooklyn, NY 11206, USA"
+1153	1153	40.759	-73.83	65	"40-22 Main St, Flushing, NY 11354, USA"
+1154	1154	40.761	-73.953	9	"4116 Vernon Blvd, New York, NY 10044, USA"
+1155	1155	40.697	-74.017	1	"Hugh L. Carey Tunnel, New York, NY, USA"
+1156	1156	40.685	-74.02	1	"680 Craig Rd S, Brooklyn, NY 11231, USA"
+1157	1157	40.691	-73.987	20	"400 Fulton St, Brooklyn, NY 11201, USA"
+1158	1158	40.754	-73.847	65	"589 Roosevelt Ave, Corona, NY 11368, USA"
+1159	1159	40.836	-73.945	4	"23 Fort Washington Ave, New York, NY 10032, USA"
+1160	1160	40.631	-74.154	1	"210 Van Name Ave, Staten Island, NY 10303, USA"
+1161	1161	40.709	-73.951	13	"409 Hewes St, Brooklyn, NY 11211, USA"
+1162	1162	40.818	-73.941	16	"150 W 140th St, New York, NY 10030, USA"
+1163	1163	40.69	-73.916	1	"99 Cornelia St, Brooklyn, NY 11221, USA"
+1164	1164	40.602	-73.951	3	"2025 Avenue T, Brooklyn, NY 11229, USA"
+1165	1165	40.761	-73.891	7	"77-01 30th Ave, Flushing, NY 11370, USA"
+1166	1166	40.725	-74.01	43	"510 Canal St, New York, NY 10013, USA"
+1167	1167	40.668	-73.8	3	"134-23 Van Wyck Expy, Jamaica, NY 11436, USA"
+1168	1168	40.794	-73.983	1	"Hudson River Greenway, New York, NY 10024, USA"
+1169	1169	40.697	-73.963	7	"Brooklyn Queens Expy, Brooklyn, NY 11205, USA"
+1170	1170	40.673	-73.843	9	"135-21-135-45 Cross Bay Blvd, Ozone Park, NY 11417, USA"
+1171	1171	40.686	-73.956	18	"124 Quincy St, Brooklyn, NY 11216, USA"
+1172	1172	40.666	-73.747	2	"Sunrise Hwy, Laurelton, NY 11413, USA"
+1173	1173	40.691	-73.832	4	"113-2 95th Ave, South Richmond Hill, NY 11419, USA"
+1174	1174	40.864	-73.919	4	"3861 10th Ave, New York, NY 10034, USA"
+1175	1175	40.687	-73.966	13	"398 Washington Ave, Brooklyn, NY 11238, USA"
+1176	1176	40.721	-74.007	92	"Varick St & Holland Tunnel, New York, NY 10013, USA"
+1177	1177	40.745	-73.951	32	"47-2 11th St, Long Island City, NY 11101, USA"
+1178	1178	40.776	-73.923	24	"24-29 21st St, Long Island City, NY 11102, USA"
+1179	1179	40.694	-73.971	8	"123 Clermont Ave, Brooklyn, NY 11205, USA"
+1180	1180	40.783	-73.984	49	"333 W 76th St, New York, NY 10023, USA"
+1181	1181	40.735	-73.919	38	"47-6-47-98 Laurel Hill Blvd, Woodside, NY 11377, USA"
+1182	1182	40.754	-73.962	12	"FDR Drive, New York, NY 10022, USA"
+1183	1183	40.81	-73.936	19	"1960 Park Ave, New York, NY 10037, USA"
+1184	1184	40.802	-73.936	7	"200-230 E 123rd St, New York, NY 10035, USA"
+1185	1185	40.695	-73.812	54	"100-1-100-99 Van Wyck Expy, Jamaica, NY 11435, USA"
+1186	1186	40.751	-73.963	8	"1 FDR Drive, New York, NY 10044, USA"
+1187	1187	40.882	-73.84	1	"3534 Edson Ave, Bronx, NY 10466, USA"
+1188	1188	40.74	-73.871	3	"92-10 51st Ave, Flushing, NY 11373, USA"
+1189	1189	40.669	-73.957	2	"1027 President St, Brooklyn, NY 11225, USA"
+1190	1190	40.775	-73.975	15	"Terrace Dr, New York, NY 10023, USA"
+1191	1191	40.727	-73.87	5	"62-05 Woodhaven Blvd, Rego Park, NY 11374, USA"
+1192	1192	40.723	-73.836	33	"69-70 Grand Central Pkwy, Flushing, NY 11375, USA"
+1193	1193	40.679	-73.991	3	"337 Carroll St, Brooklyn, NY 11231, USA"
+1194	1194	40.841	-73.936	5	"424-498 W 170th St, New York, NY 10032, USA"
+1195	1195	40.683	-73.949	5	"214 Jefferson Ave, Brooklyn, NY 11216, USA"
+1196	1196	40.734	-73.919	5	"51-42 48th St, Flushing, NY 11377, USA"
+1197	1197	40.684	-73.982	23	"88 3rd Ave, Brooklyn, NY 11217, USA"
+1198	1198	40.735	-73.916	21	"48-16 Laurel Hill Blvd, Woodside, NY 11377, USA"
+1199	1199	40.716	-73.999	29	"70 Mulberry St, New York, NY 10013, USA"
+1200	1200	40.769	-73.915	18	"25-15 35th St, Long Island City, NY 11103, USA"
+1201	1201	40.674	-73.962	3	"494 Sterling Pl, Brooklyn, NY 11238, USA"
+1202	1202	40.756	-73.94	57	"39-09 21st St, Long Island City, NY 11101, USA"
+1203	1203	40.747	-73.833	4	"57-11-57-13 Lawrence St, Flushing, NY 11355, USA"
+1204	1204	40.653	-73.79	1	"S Cargo Rd, Jamaica, NY 11430, USA"
+1205	1205	40.769	-73.978	30	"Central Park Driveway, New York, NY 10019, USA"
+1206	1206	40.694	-73.962	2	"559 Myrtle Ave, Brooklyn, NY 11205, USA"
+1207	1207	40.853	-73.864	1	"2061 Barnes Ave, Bronx, NY 10462, USA"
+1208	1208	40.691	-73.959	12	"970 Kent Ave, Brooklyn, NY 11205, USA"
+1209	1209	40.633	-73.955	1	"2218 Glenwood Rd, Brooklyn, NY 11210, USA"
+1210	1210	40.711	-73.995	4	"2 Monroe St, New York, NY 10002, USA"
+1211	1211	40.675	-73.999	20	"180 W 9th St, Brooklyn, NY 11231, USA"
+1212	1212	40.74	-73.922	14	"47-53 43rd St, Woodside, NY 11377, USA"
+1213	1213	40.707	-73.941	1	"219 Johnson Ave, Brooklyn, NY 11206, USA"
+1214	1214	40.693	-73.907	4	"311 Eldert St, Brooklyn, NY 11237, USA"
+1215	1215	40.696	-73.976	16	"56 Park Ave, Brooklyn, NY 11205, USA"
+1216	1216	40.679	-73.958	3	"1067 Pacific St, Brooklyn, NY 11238, USA"
+1217	1217	40.661	-73.93	5	"106 Remsen Ave, Brooklyn, NY 11212, USA"
+1218	1218	40.724	-73.936	15	"542-548 Porter Ave, Brooklyn, NY 11222, USA"
+1219	1219	40.787	-73.93	7	"Hell Gate Cir & I-278, New York, NY 10035, USA"
+1220	1220	40.746	-74.003	65	"430 W 22nd St, New York, NY 10011, USA"
+1221	1221	40.815	-73.956	1	"521 W 126th St, New York, NY 10027, USA"
+1222	1222	40.664	-73.994	30	"627 4th Ave, Brooklyn, NY 11232, USA"
+1223	1223	40.82	-73.958	5	"Riverside Park Community, 625 W 133rd St, New York, NY 10027, USA"
+1224	1224	40.721	-73.952	2	"334-390 Driggs Ave, Brooklyn, NY 11222, USA"
+1225	1225	40.692	-73.988	9	"425 Fulton St, Brooklyn, NY 11201, USA"
+1226	1226	40.793	-73.955	3	"East Dr, New York, NY 10029, USA"
+1227	1227	40.668	-73.781	10	"154-19-154-31 Rockaway Blvd, Jamaica, NY 11434, USA"
+1228	1228	40.821	-73.945	17	"128 Edgecombe Ave, New York, NY 10030, USA"
+1229	1229	40.779	-73.919	17	"22-76 21st St, Long Island City, NY 11105, USA"
+1230	1230	40.662	-73.795	13	"Cargo Plaza, Jamaica, NY 11436, USA"
+1231	1231	40.68	-73.877	4	"3196 Atlantic Ave, Brooklyn, NY 11208, USA"
+1232	1232	40.692	-73.98	5	"190 Willoughby St, Brooklyn, NY 11201, USA"
+1233	1233	40.68	-73.861	1	"76-09 101st Ave, Jamaica, NY 11416, USA"
+1234	1234	40.675	-73.979	1	"718 1/2 President St, Brooklyn, NY 11215, USA"
+1235	1235	40.686	-73.953	1	"353 Gates Ave, Brooklyn, NY 11216, USA"
+1236	1236	40.74	-73.892	6	"70-55 Queens Blvd, Flushing, NY 11377, USA"
+1237	1237	40.824	-73.937	11	"2589 7th Ave, New York, NY 10039, USA"
+1238	1238	40.709	-73.818	32	"138-42 84th Dr, Briarwood, NY 11435, USA"
+1239	1239	40.796	-73.975	36	"378-398 W 96th St, New York, NY 10025, USA"
+1240	1240	40.665	-73.829	4	"Nassau Expy, Jamaica, NY 11430, USA"
+1241	1241	40.688	-73.976	13	"62 S Elliott Pl, Brooklyn, NY 11217, USA"
+1242	1242	40.735	-73.845	31	"63-58 Grand Central Pkwy, Flushing, NY 11375, USA"
+1243	1243	40.752	-73.963	5	"1 FDR Drive, New York, NY 10044, USA"
+1244	1244	40.736	-73.964	3	"219 West St, Brooklyn, NY 11222, USA"
+1245	1245	40.748	-73.967	8	"Queens Midtown Tunnel, New York, NY, USA"
+1246	1246	40.694	-73.968	2	"133 Waverly Ave, Brooklyn, NY 11205, USA"
+1247	1247	40.76	-73.913	11	"30-86 45th St, Astoria, NY 11103, USA"
+1248	1248	40.753	-73.851	8	"119 Roosevelt Ave, Corona, NY 11368, USA"
+1249	1249	40.729	-73.879	21	"Long Island Expy, Elmhurst, NY 11373, USA"
+1250	1250	40.832	-73.912	1	"1201 Teller Ave, Bronx, NY 10456, USA"
+1251	1251	40.77	-73.856	1	"Delta Arrivals Rd, East Elmhurst, NY 11371, USA"
+1252	1252	40.695	-73.973	2	"89 Carlton Ave, Brooklyn, NY 11205, USA"
+1253	1253	40.76	-73.857	11	"Grand Central Pkwy, East Elmhurst, NY 11369, USA"
+1254	1254	40.666	-73.94	1	"551 Crown St, Brooklyn, NY 11213, USA"
+1255	1255	40.772	-73.994	15	"Joe DiMaggio Hwy, New York, NY 10019, USA"
+1256	1256	40.747	-73.916	12	"40-19-40-39 48th St, Sunnyside, NY 11104, USA"
+1257	1257	40.705	-73.933	4	"40 Bogart St, Brooklyn, NY 11206, USA"
+1258	1258	40.742	-73.919	12	"45-52-45-54 46th St, Woodside, NY 11377, USA"
+1259	1259	40.868	-73.922	26	"77 Cooper St, New York, NY 10034, USA"
+1260	1260	40.684	-73.987	1	"186 Bond St, Brooklyn, NY 11217, USA"
+1261	1261	40.811	-73.944	52	"110 W 130th St, New York, NY 10027, USA"
+1262	1262	40.766	0	9	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+1263	1263	40.738	-73.896	4	"48-10 69th St, Woodside, NY 11377, USA"
+1264	1264	40.634	-73.952	5	"677 E 26th St, Brooklyn, NY 11210, USA"
+1265	1265	40.642	-73.972	5	"405 E 7th St, Brooklyn, NY 11218, USA"
+1266	1266	40.775	-73.996	1	"58 Bond St, New York, NY 10012, USA"
+1267	1267	40.807	-73.97	5	"Hudson River Greenway, New York, NY, USA"
+1268	1268	40.694	-73.964	11	"109 Grand Ave, Brooklyn, NY 11205, USA"
+1269	1269	40.825	-73.95	10	"550 W 144th St, New York, NY 10031, USA"
+1270	1270	40.83	-73.942	18	"871 St Nicholas Ave, New York, NY 10032, USA"
+1271	1271	40.77	-73.971	14	"East Dr, New York, NY 10065, USA"
+1272	1272	40.671	-73.991	9	"463 3rd Ave, Brooklyn, NY 11215, USA"
+1273	1273	40.738	-73.861	7	"98-26-98-48 57th Ave, Corona, NY 11368, USA"
+1274	1274	40.803	-74.02	1	"7312 Tonnele Ave, North Bergen, NJ 07047, USA"
+1275	1275	40.791	-73.956	1	"East Dr, New York, NY 10029, USA"
+1276	1276	40.671	-73.952	1	"739 Lincoln Pl, Brooklyn, NY 11216, USA"
+1277	1277	40.829	-73.929	5	"161 Macombs Dam Bridge, Bronx, NY 10451, USA"
+1278	1278	40.637	-73.957	1	"2120 Foster Ave, Brooklyn, NY 11210, USA"
+1279	1279	40.765	-73.832	3	"33-54-33-98 Farrington St, Flushing, NY 11354, USA"
+1280	1280	40.639	-73.783	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+1281	1281	40.768	-73.874	5	"23-1 96th St, East Elmhurst, NY 11369, USA"
+1282	1282	40.714	-74.018	10	"Battery Park City Esplanade, New York, NY 10282, USA"
+1283	1283	40.711	-73.973	1	"70 Williamsburg Bridge, Brooklyn, NY 11249, USA"
+1284	1284	40.679	-73.949	18	"1269 Atlantic Ave, Brooklyn, NY 11216, USA"
+1285	1285	40.724	-73.939	11	"568 Morgan Ave, Brooklyn, NY 11222, USA"
+1286	1286	40.758	-73.849	7	"Boat Basin Pl, Corona, NY 11368, USA"
+1287	1287	40.71	-73.829	2	"80-36 Lefferts Blvd, Jamaica, NY 11415, USA"
+1288	1288	40.614	-73.971	1	"1498 E 4th St, Brooklyn, NY 11230, USA"
+1289	1289	40.765	-73.95	3	"John Finley Walk, New York, NY 10021, USA"
+1290	1290	40.691	-73.915	2	"139 Cornelia St, Brooklyn, NY 11221, USA"
+1291	1291	40.694	-73.931	3	"1107 Dekalb Ave, Brooklyn, NY 11221, USA"
+1292	1292	40.808	-73.955	16	"493 Manhattan Ave, New York, NY 10027, USA"
+1293	1293	40.696	-73.974	11	"Brooklyn Queens Expy, Brooklyn, NY 11205, USA"
+1294	1294	40.7	-73.899	7	"72-11 Forest Ave, Flushing, NY 11385, USA"
+1295	1295	40.703	-73.855	12	"82-33 Woodhaven Blvd, Flushing, NY 11385, USA"
+1296	1296	40.613	-73.889	5	"7000 Avenue Y, Brooklyn, NY 11234, USA"
+1297	1297	40.928	-73.644	1	"52 Westland Dr, Glen Cove, NY 11542, USA"
+1298	1298	40.699	-73.969	1	"Paulding St, Brooklyn, NY 11205, USA"
+1299	1299	40.796	-73.96	2	"Great Hill, New York, NY 10025, USA"
+1300	1300	40.755	-73.933	26	"37-25 29th St, Long Island City, NY 11101, USA"
+1301	1301	40.667	-73.782	4	"Belt Pkwy, Jamaica, NY 11434, USA"
+1302	1302	40.767	-73.883	2	"3300 87th St, East Elmhurst, NY 11369, USA"
+1303	1303	40.699	-73.962	12	"Brooklyn Queens Expy, Brooklyn, NY 11249, USA"
+1304	1304	40.755	-73.881	1	"33-33 86th St, Flushing, NY 11372, USA"
+1305	1305	41.035	-73.854	1	"242 Harriman Rd, Irvington, NY 10533, USA"
+1306	1306	40.736	-73.913	30	"49-1-49-13 Laurel Hill Blvd, Woodside, NY 11377, USA"
+1307	1307	40.704	-73.986	18	"25 Jay St, Brooklyn, NY 11201, USA"
+1308	1308	40.642	-73.978	1	"379 E 2nd St, Brooklyn, NY 11218, USA"
+1309	1309	40.655	-74.008	1	"246-298 37th St, Brooklyn, NY 11232, USA"
+1310	1310	40.701	-73.826	2	"124-11 Jamaica Ave, Jamaica, NY 11418, USA"
+1311	1311	40.68	-73.945	5	"1396 Fulton St, Brooklyn, NY 11216, USA"
+1312	1312	40.74	-73.94	2	"29-10 Hunters Point Ave, Long Island City, NY 11101, USA"
+1313	1313	40.737	-73.765	1	"79-97 Hollis Hills Terrace, Oakland Gardens, NY 11364, USA"
+1314	1314	40.718	-73.826	18	"Van Wyck Expy, Queens, NY, USA"
+1315	1315	40.838	-73.945	6	"The Crestcourt, 656 W 162nd St, New York, NY 10032, USA"
+1316	1316	40.638	-73.77	5	"Perimeter Rd, Jamaica, NY 11430, USA"
+1317	1317	40.688	-73.836	1	"100-0-100-98 108th St, South Richmond Hill, NY 11419, USA"
+1318	1318	40.785	-73.942	19	"410 E 100th St, New York, NY 10029, USA"
+1319	1319	40.766	-73.906	3	"24-80 47th St, Long Island City, NY 11103, USA"
+1320	1320	40.737	-73.849	2	"62-20 Colonial Ave, Forest Hills, NY 11375, USA"
+1321	1321	40.668	-73.987	16	"473 5th Ave, Brooklyn, NY 11215, USA"
+1322	1322	40.647	-73.792	37	"107-11 Van Wyck Expy, Jamaica, NY 11435, USA"
+1323	1323	40.854	-73.936	5	"739 W 186th St, New York, NY 10033, USA"
+1324	1324	40.669	-73.993	19	"146-162 13th St, Brooklyn, NY 11215, USA"
+1325	1325	40.764	0	5	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+1326	1326	40.664	-73.822	3	"123 Nassau Expy, South Ozone Park, NY 11420, USA"
+1327	1327	40.661	-73.72	6	"2004 Green Acres Rd S, Valley Stream, NY 11581, USA"
+1328	1328	40.805	-74	5	"8701 J F Kennedy Blvd E, North Bergen, NJ 07047, USA"
+1329	1329	40.821	-73.921	2	"700-704 Morris Ave, Bronx, NY 10451, USA"
+1330	1330	40.764	-73.884	6	"2437 85th St, East Elmhurst, NY 11370, USA"
+1331	1331	40.725	-73.847	1	"68-51-68-61 Yellowstone Blvd, Forest Hills, NY 11375, USA"
+1332	1332	40.666	-73.95	2	"310 Crown St, Brooklyn, NY 11225, USA"
+1333	1333	40.685	-73.972	6	"730 Fulton St, Brooklyn, NY 11238, USA"
+1334	1334	40.632	-73.985	1	"1577 48th St, Brooklyn, NY 11219, USA"
+1335	1335	40.651	-73.779	5	"Perimeter Rd, Jamaica, NY 11430, USA"
+1336	1336	40.751	-73.905	2	"34-48 57th St, Flushing, NY 11377, USA"
+1337	1337	40.655	-73.903	1	"Linden Blvd, Brooklyn, NY 11212, USA"
+1338	1338	40.755	-73.921	5	"34-49-34-51 41st St, Long Island City, NY 11101, USA"
+1339	1339	40.728	-73.166	3	"Heckscher State Pkwy, Great River, NY 11739, USA"
+1340	1340	40.667	-73.786	3	"JFK Expressway & Belt Pkwy, Jamaica, NY 11434, USA"
+1341	1341	40.775	-73.927	1	"25-33 14th Pl, Long Island City, NY 11102, USA"
+1342	1342	40.739	-74.064	1	"88 Liberty Ave, Jersey City, NJ 07306, USA"
+1343	1343	40.64	-74.024	3	"Shore Pkwy, Brooklyn, NY 11220, USA"
+1344	1344	40.828	-73.925	1	"881 Gerard Ave, Bronx, NY 10452, USA"
+1345	1345	40.852	-73.937	1	"700-730 W 183rd St, New York, NY 10033, USA"
+1346	1346	40.736	-73.918	2	"50-41 48th St, Flushing, NY 11377, USA"
+1347	1347	40.826	-73.936	2	"2632 Adam Clayton Powell Jr Blvd, New York, NY 10039, USA"
+1348	1348	40.819	-73.96	1	"2298 12th Ave, New York, NY 10027, USA"
+1349	1349	40.691	-73.921	4	"1040 Bushwick Ave, Brooklyn, NY 11221, USA"
+1350	1350	40.712	-73.948	2	"77-79 Powers St, Brooklyn, NY 11211, USA"
+1351	1351	40.726	-73.941	12	"269 Nassau Ave, Brooklyn, NY 11222, USA"
+1352	1352	40.707	-73.855	1	"89-87 Union Turnpike, Ridgewood, NY 11385, USA"
+1353	1353	40.743	0	1	"Unnamed Road, 44586 Peñarroya de Tastavíns, Teruel, Spain"
+1354	1354	40.761	-73.942	7	"3567-3699 9th St, Astoria, NY 11106, USA"
+1355	1355	40.666	-73.994	3	"NY-27 & I-278 & Prospect Expy, Brooklyn, NY 11215, USA"
+1356	1356	40.668	-73.962	11	"998 Washington Ave, Brooklyn, NY 11225, USA"
+1357	1357	40.684	-73.99	9	"382 Baltic St, Brooklyn, NY 11201, USA"
+1358	1358	40.776	-73.912	23	"22-27 29th St, Long Island City, NY 11105, USA"
+1359	1359	40.676	-73.871	5	"407 Pine St, Brooklyn, NY 11208, USA"
+1360	1360	40.763	-73.89	2	"24-54 79th St, Flushing, NY 11370, USA"
+1361	1361	40.866	-73.93	4	"1803 Riverside Dr, New York, NY 10034, USA"
+1362	1362	40.741	-73.961	4	"Center Blvd, Long Island City, NY 11101, USA"
+1363	1363	40.751	-73.933	20	"30-30 Northern Blvd, Long Island City, NY 11101, USA"
+1364	1364	40.737	-73.827	3	"64-53 138th St, Flushing, NY 11367, USA"
+1365	1365	40.766	-73.909	3	"25-18-25-20 44th St, Astoria, NY 11103, USA"
+1366	1366	40.671	-73.928	3	"225 Rochester Ave, Brooklyn, NY 11213, USA"
+1367	1367	40.744	-74.009	5	"57 Hudson River Greenway, New York, NY 10011, USA"
+1368	1368	40.656	-73.956	5	"525 Parkside Ave, Brooklyn, NY 11226, USA"
+1369	1369	40.671	-73.851	7	"84 S Conduit Ave, Howard Beach, NY 11414, USA"
+1370	1370	40.674	-73.983	12	"296 1st St, Brooklyn, NY 11215, USA"
+1371	1371	40.772	-73.902	3	"21-34 45th St, Long Island City, NY 11105, USA"
+1372	1372	40.745	-73.899	11	"39-34 65th Pl, Flushing, NY 11377, USA"
+1373	1373	40.735	-73.927	1	"Queens Midtown Expy, Long Island City, NY 11101, USA"
+1374	1374	40.725	-73.845	1	"108-2 69th Ave, Forest Hills, NY 11375, USA"
+1375	1375	40.641	-73.965	2	"1401-1415 Cortelyou Rd, Brooklyn, NY 11226, USA"
+1376	1376	40.893	-74.075	5	"80 Essex St, Lodi, NJ 07644, USA"
+1377	1377	40.739	-73.957	3	"1155 Manhattan Ave, Brooklyn, NY 11222, USA"
+1378	1378	40.686	-73.963	12	"33 Cambridge Pl, Brooklyn, NY 11238, USA"
+1379	1379	40.596	-74	6	"1602 Shore Pkwy, Brooklyn, NY 11214, USA"
+1380	1380	40.694	-73.836	4	"91-14 111th St, Jamaica, NY 11418, USA"
+1381	1381	40.69	-73.923	1	"1336 Broadway, Brooklyn, NY 11221, USA"
+1382	1382	40.754	-73.883	8	"84-1-84-99 34th Ave, Jackson Heights, NY 11372, USA"
+1383	1383	39.891	-68.206	1	NA
+1384	1384	40.869	-73.888	1	"2847 Bainbridge Ave, Bronx, NY 10458, USA"
+1385	1385	40.634	-73.942	3	"1604 Brooklyn Ave, Brooklyn, NY 11210, USA"
+1386	1386	40.735	-73.955	17	"1056 Manhattan Ave, Brooklyn, NY 11222, USA"
+1387	1387	40.83	-73.95	4	"Riverside Dr, New York, NY 10031, USA"
+1388	1388	40.776	-73.92	8	"23-05 24th Ave, Long Island City, NY 11102, USA"
+1389	1389	40.713	-74.002	1	"122 Park Row, New York, NY 10007, USA"
+1390	1390	40.831	-74.002	1	"734-774 E Edgewater Ave, Ridgefield, NJ 07657, USA"
+1391	1391	40.74	-73.901	2	"44-30 65th St, Flushing, NY 11377, USA"
+1392	1392	40.667	-73.78	16	"JFK Expressway, Jamaica, NY 11434, USA"
+1393	1393	40.777	-73.941	1	"90 John Finley Walk, New York, NY 10028, USA"
+1394	1394	40.726	-73.972	15	"E River Bikeway, New York, NY 10009, USA"
+1395	1395	40.681	-73.952	2	"1239 Fulton St, Brooklyn, NY 11216, USA"
+1396	1396	73.965	0	1	NA
+1397	1397	-3114.295	0	1	NA
+1398	1398	40.616	-73.846	6	"Unnamed Road, Far Rockaway, NY 11693, USA"
+1399	1399	40.761	-73.807	1	"158-17 Sanford Ave, Flushing, NY 11358, USA"
+1400	1400	40.763	-74.433	1	"45-71 Loantaka Way, Madison, NJ 07940, USA"
+1401	1401	40.75	-73.92	2	"3860 43rd St, Long Island City, NY 11101, USA"
+1402	1402	40.766	-73.933	21	"14-19-14-21 Broadway, Astoria, NY 11106, USA"
+1403	1403	40.867	-73.932	2	"Hudson River Greenway, New York, NY 10040, USA"
+1404	1404	40.762	-73.845	3	"Flushing Bay Promenade & Northern Blvd & Grand Central Pkwy, Corona, NY 11368, USA"
+1405	1405	40.831	-73.92	12	"1040 Grand Concourse, Bronx, NY 10456, USA"
+1406	1406	40.701	-73.908	3	"16-84 Woodbine St, Flushing, NY 11385, USA"
+1407	1407	40.75	-73.867	1	"38-14 99th St, Flushing, NY 11368, USA"
+1408	1408	40.845	-73.933	2	"2346 Amsterdam Ave, New York, NY 10033, USA"
+1409	1409	40.654	-73.959	1	"15 Lenox Rd, Brooklyn, NY 11226, USA"
+1410	1410	40.762	-73.84	1	"Northern Boulevard, Corona, NY 11368, USA"
+1411	1411	40.8	-73.942	5	"111 E 117th St, New York, NY 10035, USA"
+1412	1412	40.682	-73.926	2	"252 Patchen Ave, Brooklyn, NY 11233, USA"
+1413	1413	40.751	-73.947	4	"12-16 43rd Ave, Long Island City, NY 11101, USA"
+1414	1414	40.765	-73.933	5	"14-36 33rd Ave, Long Island City, NY 11106, USA"
+1415	1415	40.711	-73.79	1	"87-82 172nd St, Jamaica, NY 11432, USA"
+1416	1416	40.722	-73.777	5	"85-14-85-32 188th St, Hollis, NY 11423, USA"
+1417	1417	40.765	-73.948	8	"8 River Rd, New York, NY 10044, USA"
+1418	1418	40.703	-73.799	1	"15845 Archer Ave, Jamaica, NY 11433, USA"
+1419	1419	40.707	-73.965	1	"93 Morton St, Brooklyn, NY 11249, USA"
+1420	1420	40.701	-73.936	1	"501 Bushwick Ave, Brooklyn, NY 11206, USA"
+1421	1421	40.735	-73.965	2	"219 West St, Brooklyn, NY 11222, USA"
+1422	1422	40.914	-74.094	1	"12 Oxford Ave, Saddle Brook, NJ 07663, USA"
+1423	1423	40.669	-73.861	4	"830-1298 Drew St, Brooklyn, NY 11208, USA"
+1424	1424	40.793	-73.922	1	"21 Central Rd, New York, NY 10035, USA"
+1425	1425	40.694	-73.932	1	"470 Pulaski St, Brooklyn, NY 11221, USA"
+1426	1426	40.753	-73.852	12	"Shea Rd & Grand Central Pkwy & Meridian Rd, Corona, NY 11368, USA"
+1427	1427	40.776	-73.972	1	"Bow Bridge, New York, NY 10024, USA"
+1428	1428	40.748	-73.955	2	"N Basin Rd, Long Island City, NY 11101, USA"
+1429	1429	40.673	-73.958	4	"626 Sterling Pl, Brooklyn, NY 11238, USA"
+1430	1430	40.663	-73.983	1	"361 15th St, Brooklyn, NY 11215, USA"
+1431	1431	40.844	-73.936	3	"172 Audubon Ave, New York, NY 10033, USA"
+1432	1432	40.688	-73.967	8	"222-232 Lafayette Ave, Brooklyn, NY 11238, USA"
+1433	1433	40.705	-73.809	4	"147-7 88th Ave, Jamaica, NY 11435, USA"
+1434	1434	40.792	-73.943	3	"1941 3rd Ave, New York, NY 10029, USA"
+1435	1435	40.674	-73.867	1	"622 Lincoln Ave, Brooklyn, NY 11208, USA"
+1436	1436	40.724	-73.966	2	"108 Kent Ave, Brooklyn, NY 11249, USA"
+1437	1437	40.695	-73.943	2	"259 Throop Ave, Brooklyn, NY 11206, USA"
+1438	1438	40.681	-73.945	2	"29 MacDonough St, Brooklyn, NY 11216, USA"
+1439	1439	40.672	-73.98	2	"448 2nd St, Brooklyn, NY 11215, USA"
+1440	1440	40.69	-73.846	1	"91-35 97th St, Jamaica, NY 11421, USA"
+1441	1441	40.779	-73.875	6	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+1442	1442	40.678	-73.956	2	"1029 Dean St, Brooklyn, NY 11238, USA"
+1443	1443	40.686	-73.726	1	"Laurelton Pkwy & Belt Pkwy & Southern State Pkwy, Cambria Heights, NY, USA"
+1444	1444	40.85	-73.943	3	"Trans-Manhattan Expy, New York, NJ 10033, USA"
+1445	1445	40.803	-73.914	1	"711 E 135th St, Bronx, NY 10454, USA"
+1446	1446	40.778	-73.994	1	"9a Hudson River Greenway, New York, NY 10069, USA"
+1447	1447	40.82	-73.922	3	"641-665 Morris Ave, Bronx, NY 10451, USA"
+1448	1448	40.633	-73.948	4	"1556 Flatbush Ave, Brooklyn, NY 11210, USA"
+1449	1449	40.752	-73.915	1	"36-59-36-87 48th St, Long Island City, NY 11101, USA"
+1450	1450	40.6	-73.904	3	"6000 Shore Pkwy, Brooklyn, NY 11234, USA"
+1451	1451	40.825	-73.938	12	"226 W 150th St, New York, NY 10039, USA"
+1452	1452	40.682	-73.948	1	"142-144 Halsey St, Brooklyn, NY 11216, USA"
+1453	1453	40.677	-73.947	2	"85 New York Ave, Brooklyn, NY 11216, USA"
+1454	1454	40.702	-73.919	3	"187 Irving Ave, Brooklyn, NY 11237, USA"
+1455	1455	40.688	-73.964	10	"5 Clifton Pl, Brooklyn, NY 11238, USA"
+1456	1456	40.704	-73.947	2	"579-609 Broadway, Brooklyn, NY 11206, USA"
+1457	1457	40.8	-73.948	14	"20 W 115th St, New York, NY 10026, USA"
+1458	1458	40.68	-74.013	16	"Clinton Wharf, Brooklyn, NY 11231, USA"
+1459	1459	40.832	-73.858	1	"1954 Cross Bronx Expy, Bronx, NY 10472, USA"
+1460	1460	40.698	0	2	"Unnamed Road, 12317 Herbés, Castellón, Spain"
+1461	1461	40.716	-73.944	3	"171-173 Skillman Ave, Brooklyn, NY 11211, USA"
+1462	1462	40.692	-73.995	8	"38 Sidney Pl, Brooklyn, NY 11201, USA"
+1463	1463	40.679	-73.967	1	"670 Bergen St, Brooklyn, NY 11238, USA"
+1464	1464	40.631	-73.977	7	"949 McDonald Ave, Brooklyn, NY 11218, USA"
+1465	1465	40.747	-73.961	2	"4-09 47th Rd, Long Island City, NY 11101, USA"
+1466	1466	40.837	-73.847	1	"1410-1412 Zerega Ave, Bronx, NY 10462, USA"
+1467	1467	40.617	-74.099	1	"23 Van Cortlandt Ave, Staten Island, NY 10301, USA"
+1468	1468	40.668	-73.956	2	"1589-1597 Bedford Ave, Brooklyn, NY 11225, USA"
+1469	1469	40.706	-73.928	1	"126 Grattan St, Brooklyn, NY 11237, USA"
+1470	1470	40.727	-73.909	2	"59-02 Borden Ave, Flushing, NY 11378, USA"
+1471	1471	40.742	-74.011	1	"57 Hudson River Greenway, New York, NY 10011, USA"
+1472	1472	40.765	-73.864	5	"106-18 Ditmars Blvd, Flushing, NY 11369, USA"
+1473	1473	40.659	-73.924	2	"1035 Clarkson Ave, Brooklyn, NY 11212, USA"
+1474	1474	40.765	-73.833	1	"134-03 35th Ave, Flushing, NY 11354, USA"
+1475	1475	40.729	-73.852	1	"66-7-66-27 102nd St, Rego Park, NY 11374, USA"
+1476	1476	40.69	-73.942	1	"385 Throop Ave, Brooklyn, NY 11221, USA"
+1477	1477	40.798	-73.93	1	"70 Paladino Ave, New York, NY 10035, USA"
+1478	1478	40.742	-73.971	3	"53 FDR Drive, New York, NY 10016, USA"
+1479	1479	40.709	-73.991	1	"Manhattan Bridge, Brooklyn, NY 11201, USA"
+1480	1480	40.664	-73.993	2	"197 18th St, Brooklyn, NY 11215, USA"
+1481	1481	40.663	-73.815	1	"123 Nassau Expy, South Ozone Park, NY 11420, USA"
+1482	1482	40.665	-73.73	2	"138-1-138-21 248th St, Rosedale, NY 11422, USA"
+1483	1483	40.975	-73.764	1	"Hutchinson River Pkwy, Scarsdale, NY 10583, USA"
+1484	1484	40.732	0	1	"CV-110, 12317 Herbés, Castellón, Spain"
+1485	1485	40.722	-0.133	1	"Unnamed Road, 12311 Sorita Maestrat, Castelló, Spain"
+1486	1486	40.599	-73.956	1	"1507 Avenue U, Brooklyn, NY 11229, USA"
+1487	1487	40.726	-73.976	7	"718 E 11th St, New York, NY 10009, USA"
+1488	1488	40.762	-73.691	1	"5 Dakota Dr, New Hyde Park, NY 11042, USA"
+1489	1489	40.635	-74.024	1	"371 Bay Ridge Ave, Brooklyn, NY 11220, USA"
+1490	1490	40.712	-73.981	1	"55 Jackson St, New York, NY 10002, USA"
+1491	1491	40.739	-73.956	1	"1205 Manhattan Ave, Brooklyn, NY 11222, USA"
+1492	1492	40.639	-73.959	1	"952-962 Ocean Ave, Brooklyn, NY 11226, USA"
+1493	1493	40.769	-73.884	2	"Runway Drive, East Elmhurst, NY 11371, USA"
+1494	1494	40.793	-73.919	1	"25 Central Rd, New York, NY 10035, USA"
+1495	1495	40.773	-73.996	2	"58 Bond St, New York, NY 10012, USA"
+1496	1496	40.681	-73.774	1	"17001 Baisley Blvd, Jamaica, NY 11434, USA"
+1497	1497	40.833	-73.922	5	"1083 Gerard Ave, Bronx, NY 10452, USA"
+1498	1498	40.774	-74.06	1	"NJ Tpke, Secaucus, NJ 07094, USA"
+1499	1499	40.654	-73.963	3	"95 Woodruff Ave, Brooklyn, NY 11226, USA"
+1500	1500	40.744	-74.014	1	"57 Hudson River Greenway, New York, NY 10011, USA"
+1501	1501	40.673	-73.998	5	"539 Smith St, Brooklyn, NY 11231, USA"
+1502	1502	40.741	-73.908	1	"46-1 58th St, Woodside, NY 11377, USA"
+1503	1503	40.575	-73.985	1	"1904 Surf Ave, Brooklyn, NY 11224, USA"
+1504	1504	40.693	-73.854	1	"9024-9028 Jamaica Ave, Woodhaven, NY 11421, USA"
+1505	1505	40.683	-73.911	2	"1732 Broadway, Brooklyn, NY 11207, USA"
+1506	1506	40.725	-73.853	1	"67-40 Booth St, Flushing, NY 11375, USA"
+1507	1507	40.638	-74.018	5	"6224 5th Ave, Brooklyn, NY 11220, USA"
+1508	1508	40.753	-73.823	5	"138-49 Elder Ave, Flushing, NY 11355, USA"
+1509	1509	40.665	-73.843	3	"Cross Bay Blvd & Belt Pkwy, Howard Beach, NY 11414, USA"
+1510	1510	40.757	-73.869	8	"99-12 Northern Blvd, Flushing, NY 11368, USA"
+1511	1511	40.812	-73.763	1	"Collins Pl, Kings Point, NY 11024, USA"
+1512	1512	40.686	-73.937	3	"526 Madison St, Brooklyn, NY 11221, USA"
+1513	1513	40.875	-73.906	1	"2864 Exterior St, Bronx, NY 10463, USA"
+1514	1514	40.679	-73.918	1	"9 Hull St, Brooklyn, NY 11233, USA"
+1515	1515	40.841	-73.864	3	"1880 E Tremont Ave, Bronx, NY 10462, USA"
+1516	1516	40.68	-73.994	1	"267 Carroll St, Brooklyn, NY 11231, USA"
+1517	1517	40.913	-74.094	1	"649 Saddle River Rd, Saddle Brook, NJ 07663, USA"
+1518	1518	40.631	-73.978	5	"687 Dahill Rd, Brooklyn, NY 11218, USA"
+1519	1519	40.755	-73.842	2	"40-15 126th St, Flushing, NY 11368, USA"
+1520	1520	40.649	-73.964	1	"1646-1694 Church Ave, Brooklyn, NY 11226, USA"
+1521	1521	40.714	-73.936	1	"319 Devoe St, Brooklyn, NY 11211, USA"
+1522	1522	45.892	-70.993	1	"190 QC-108, Courcelles, QC G0M 1C0, Canada"
+1523	1523	40.683	-73.99	2	"235 Hoyt St, Brooklyn, NY 11217, USA"
+1524	1524	40.694	-74.048	1	"Gift shop pathway, Brooklyn, NJ 11231, USA"
+1525	1525	40.83	-73.689	1	"1-9 Evergreen Ave, Port Washington, NY 11050, USA"
+1526	1526	40.705	-73.799	6	"90-5 161st St, Jamaica, NY 11432, USA"
+1527	1527	40.728	-73.94	1	"301-315 Norman Ave, Brooklyn, NY 11222, USA"
+1528	1528	40.777	-74.005	1	"30 Avenue At Port Imperial, West New York, NJ 07093, USA"
+1529	1529	40.675	-73.864	3	"714 Conduit Blvd, Brooklyn, NY 11208, USA"
+1530	1530	40.639	-73.911	1	"714 E 85th St, Brooklyn, NY 11236, USA"
+1531	1531	40.635	-74.009	2	"826 60th St, Brooklyn, NY 11220, USA"
+1532	1532	40.851	-73.899	1	"2043 Webster Ave, Bronx, NY 10457, USA"
+1533	1533	40.828	-73.883	5	"1184-1198 Bronx River Ave, Bronx, NY 10472, USA"
+1534	1534	40.722	-73.94	12	"55 Lombardy St, Brooklyn, NY 11222, USA"
+1535	1535	40.674	-73.946	2	"926 Prospect Pl, Brooklyn, NY 11213, USA"
+1536	1536	40.661	-73.791	9	"150th Ave, Jamaica, NY 11430, USA"
+1537	1537	40.663	-73.994	2	"193 20th St, Brooklyn, NY 11232, USA"
+1538	1538	40.7	-73.911	5	"1611 Palmetto St, Ridgewood, NY 11385, USA"
+1539	1539	40.774	-73.863	6	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+1540	1540	40.806	-73.973	1	"Hudson River Greenway, New York, NY, USA"
+1541	1541	40.744	-74.025	1	"Hayden Hall, Hoboken, NJ 07030, USA"
+1542	1542	40.544	-74.119	1	"203 Buffalo St, Staten Island, NY 10306, USA"
+1543	1543	40.75	-73.888	1	"35-45 78th St, Flushing, NY 11372, USA"
+1544	1544	40.739	-74.065	1	"75 Liberty Ave, Jersey City, NJ 07306, USA"
+1545	1545	40.772	-73.911	1	"23-23 36th St, Long Island City, NY 11105, USA"
+1546	1546	40.747	-73.959	4	"4-09 47th Rd, Long Island City, NY 11101, USA"
+1547	1547	40.668	-73.708	1	"1-29 N Central Ave, Valley Stream, NY 11580, USA"
+1548	1548	40.804	-73.996	1	"2 Woodcliff Ave, North Bergen, NJ 07047, USA"
+1549	1549	40.74	-73.882	2	"48-0-48-22 Poyer St, Elmhurst, NY 11373, USA"
+1550	1550	40.843	-73.945	1	"NY-9A, New York, NY 10032, USA"
+1551	1551	40.71	-73.968	2	"37 S 8th St, Brooklyn, NY 11249, USA"
+1552	1552	40.721	-73.937	5	"78 Division Pl, Brooklyn, NY 11222, USA"
+1553	1553	40.704	-73.869	2	"78-41 79th Ln, Flushing, NY 11385, USA"
+1554	1554	40.698	-73.847	1	"85-02 102nd St, Jamaica, NY 11418, USA"
+1555	1555	40.831	-73.978	4	"Mayfair Ln, Fort Lee, NJ 07024, USA"
+1556	1556	40.651	-73.93	1	"903 Utica Ave, Brooklyn, NY 11203, USA"
+1557	1557	40.85	-73.898	1	"4305-4323 Park Ave, Bronx, NY 10457, USA"
+1558	1558	40.701	-73.998	1	"Brooklyn Bridge Park Greenway, Brooklyn, NY 11201, USA"
+1559	1559	40.752	-73.888	4	"34-40 79th St, Flushing, NY 11372, USA"
+1560	1560	40.714	-74.081	1	"349 Bergen Ave, Jersey City, NJ 07304, USA"
+1561	1561	40.758	-73.915	4	"31-69 44th St, Long Island City, NY 11103, USA"
+1562	1562	40.66	-73.993	1	"266 22nd St, Brooklyn, NY 11215, USA"
+1563	1563	40.694	-73.8	1	"153-0-153-98 Shore Ave, Jamaica, NY 11435, USA"
+1564	1564	40.706	-73.927	6	"145 Thames St, Brooklyn, NY 11237, USA"
+1565	1565	40.727	-73.886	1	"57-65 75th St, Flushing, NY 11379, USA"
+1566	1566	40.731	-76.883	1	"360 M And H Farms Ln, Port Trevorton, PA 17864, USA"
+1567	1567	40.784	-73.846	1	"1508 College Point Blvd, College Point, NY 11356, USA"
+1568	1568	40.673	-73.943	1	"1046 Park Pl, Brooklyn, NY 11213, USA"
+1569	1569	40.881	-73.917	2	"646 W 227th St, Bronx, NY 10463, USA"
+1570	1570	40.83	-73.958	1	"Hudson River Greenway, New York, NY 10031, USA"
+1571	1571	40.635	-73.965	2	"583 Argyle Rd, Brooklyn, NY 11230, USA"
+1572	1572	40.763	-73.838	1	"Flushing Bay Promenade & Grand Central Pkwy & I-678, Corona, NY 11368, USA"
+1573	1573	40.777	-73.873	1	"LaGuardia Airport (LGA), Queens, NY 11371, USA"
+1574	1574	40.794	-73.677	1	"34 Mill Spring Rd, Manhasset, NY 11030, USA"
+1575	1575	40.693	-74.185	3	"990-1000 Newark International Airport St, Newark, NJ 07114, USA"
+1576	1576	40.787	-73.9	1	"30-15 11 Ave, Queens, NY 11105, USA"
+1577	1577	23.916	-79.012	3	NA
+1578	1578	40.801	-73.949	2	"65 W 115th St, New York, NY 10026, USA"
+1579	1579	40.663	-73.934	1	"455 Schenectady Ave, Brooklyn, NY 11203, USA"
+1580	1580	40.583	-73.966	4	"2850 Ocean Ave, Brooklyn, NY 11235, USA"
+1581	1581	40.832	-73.957	5	"Hudson River Greenway, New York, NY 10031, USA"
+1582	1582	0	-0.377	2	NA
+1583	1583	40.722	-73.863	1	"64-15 Dieterle Crescent, Flushing, NY 11374, USA"
+1584	1584	40.68	-73.936	2	"1625 Fulton St, Brooklyn, NY 11233, USA"
+1585	1585	40.691	-73.762	1	"189-0-189-14 117th Rd, St. Albans, NY 11412, USA"
+1586	1586	41.45	-73.981	2	"363-373 Breakneck Rd, Beacon, NY 12508, USA"
+1587	1587	40.611	-73.984	1	"1425 W 10th St, Brooklyn, NY 11204, USA"
+1588	1588	40.709	-73.804	1	"8700-8706 Parsons Blvd, Jamaica, NY 11432, USA"
+1589	1589	40.835	-73.899	3	"636 Crotona Park S, Bronx, NY 10456, USA"
+1590	1590	40.713	-73.875	2	"78-12 Metropolitan Ave, Flushing, NY 11379, USA"
+1591	1591	40.79	-73.921	1	"131 5th Dr, New York, NY 10035, USA"
+1592	1592	40.675	-73.946	1	"789 St Marks Ave, Brooklyn, NY 11213, USA"
+1593	1593	40.673	-73.932	2	"1344 Prospect Pl, Brooklyn, NY 11213, USA"
+1594	1594	40.661	-73.822	1	"Pan Am Ave, Jamaica, NY 11430, USA"
+1595	1595	40.669	-73.937	1	"948 Eastern Pkwy, Brooklyn, NY 11213, USA"
+1596	1596	40.719	-73.864	1	"85-2 65th Dr, Rego Park, NY 11374, USA"
+1597	1597	40.73	-73.745	2	"8773-8785 Springfield Blvd, Queens Village, NY 11427, USA"
+1598	1598	40.851	-73.963	1	"Central Av Plaza St River Blvd, Fort Lee, NJ 07024, USA"
+1599	1599	40.885	-73.898	2	"Major Deegan Expy, Bronx, NY, USA"
+1600	1600	40.732	-73.961	1	"27 India St, Brooklyn, NY 11222, USA"
+1601	1601	40.711	-73.8	4	"164-04 86th Rd, Jamaica, NY 11432, USA"
+1602	1602	40.773	-73.901	1	"43-15 21st Ave, Long Island City, NY 11105, USA"
+1603	1603	40.811	-73.936	1	"2101 Madison Ave, New York, NY 10037, USA"
+1604	1604	40.764	-74.012	1	"Lincoln Tunnel, Weehawken, NJ 07086, USA"
+1605	1605	40.593	-73.789	1	"58-99 Arverne Blvd, Arverne, NY 11692, USA"
+1606	1606	40.797	-73.93	1	"1967 E 120th Street Pedestrian Bridge, New York, NY 10035, USA"
+1607	1607	40.668	-73.965	1	"419-439 Flatbush Ave, Brooklyn, NY 11238, USA"
+1608	1608	40.684	-73.933	1	"497 Halsey St, Brooklyn, NY 11233, USA"
+1609	1609	40.77	-73.904	2	"22-61 45th St, Astoria, NY 11105, USA"
+1610	1610	40.697	-73.798	2	"106-21 156th St, Jamaica, NY 11433, USA"
+1611	1611	40.67	-73.782	3	"136-0-136-98 154th St, Jamaica, NY 11434, USA"
+1612	1612	40.818	-73.86	2	"616 Leland Ave, Bronx, NY 10473, USA"
+1613	1613	40.74	-74.011	5	"427 Gansevoort St, New York, NY 10014, USA"
+1614	1614	40.636	-73.787	4	"Perimeter Rd, Jamaica, NY 11430, USA"
+1615	1615	40.622	-74.027	1	"459 86th St, Brooklyn, NY 11209, USA"
+1616	1616	40.63	-73.972	1	"748 Ocean Pkwy, Brooklyn, NY 11230, USA"
+1617	1617	40.762	-73.903	1	"26-1-26-99 Borough Pl, Woodside, NY 11377, USA"
+1618	1618	40.668	-73.822	3	"149-26 Lefferts Blvd, Jamaica, NY 11420, USA"
+1619	1619	40.814	-73.97	1	"16 Hudson River Greenway, New York, NY 10027, USA"
+1620	1620	40.683	-73.83	1	"104-67 111th St, Jamaica, NY 11419, USA"
+1621	1621	40.712	-73.937	1	"302 Maujer St, Brooklyn, NY 11206, USA"
+1622	1622	40.738	-74.024	1	"200-220 Sinatra Dr, Hoboken, NJ 07030, USA"
+1623	1623	40.674	-73.995	1	"69 9th St, Brooklyn, NY 11215, USA"
+1624	1624	40.778	-73.937	1	"1-09 26th Ave, Long Island City, NY 11102, USA"
+1625	1625	40.696	-74.185	1	"Newark International Airport St & Haynes Ave, Newark, NJ 07114, USA"
+1626	1626	40.692	-73.934	4	"957 Lafayette Ave, Brooklyn, NY 11221, USA"
+1627	1627	40.718	-73.982	2	"70 Pitt St, New York, NY 10002, USA"
+1628	1628	40.73	-73.96	1	"17 Greenpoint Ave, Brooklyn, NY 11222, USA"
+1629	1629	40.734	-74.071	1	"901-913 Pavonia Ave, Jersey City, NJ 07306, USA"
+1630	1630	40.773	-73.85	2	"28-14 119th St, Flushing, NY 11354, USA"
+1631	1631	40.656	-73.914	1	"525 Rockaway Pkwy, Brooklyn, NY 11212, USA"
+1632	1632	40.825	-73.915	1	"886 Courtlandt Ave, Bronx, NY 10451, USA"
+1633	1633	40.718	-73.792	1	"83-1 Homelawn Street, Jamaica, NY 11432, USA"
+1634	1634	40.743	-74.033	1	"501 Willow Ave, Hoboken, NJ 07030, USA"
+1635	1635	40.646	-73.797	2	"72 N Service Rd, Jamaica, NY 11430, USA"
+1636	1636	40.618	-73.969	3	"1257 Ocean Pkwy, Brooklyn, NY 11230, USA"
+1637	1637	40.875	-73.87	1	"3358 Bronx Blvd, Bronx, NY 10467, USA"
+1638	1638	40.861	-73.867	1	"2407 Boston Rd, Bronx, NY 10467, USA"
+1639	1639	40.825	-73.869	1	"1715-1725 Bruckner Blvd, Bronx, NY 10472, USA"
+1640	1640	40.772	-73.897	1	"20-34 49th St, Long Island City, NY 11105, USA"
+1641	1641	40.838	-73.94	2	"1087 St Nicholas Ave, New York, NY 10032, USA"
+1642	1642	40.702	-74.025	3	"Battery Park City Esplanade, New York, NY 10280, USA"
+1643	1643	40.749	-73.866	1	"40-19 99th St, Flushing, NY 11368, USA"
+1644	1644	40.739	-73.88	1	"85-2-85-34 St James Ave, Elmhurst, NY 11373, USA"
+1645	1645	40.713	-73.905	1	"60-09 Metropolitan Ave, Flushing, NY 11385, USA"
+1646	1646	40.909	-73.819	1	"474 E 3rd St, Mt Vernon, NY 10553, USA"
+1647	1647	40.75	-73.826	1	"54-054--54-9854- Main St, Flushing, NY 11355, USA"
+1648	1648	40.674	-73.997	1	"37 9th St, Brooklyn, NY 07030, USA"
+1649	1649	40.748	0	1	"Unnamed Road, 44586 Peñarroya de Tastavíns, Teruel, Spain"
+1650	1650	40.739	-73.874	1	"51-14 90th St, Flushing, NY 11373, USA"
+1651	1651	40.787	-74.022	1	"593 55th St, West New York, NJ 07093, USA"
+1652	1652	40.723	-73.839	1	"112-0-112-98 71st Ave, Forest Hills, NY 11375, USA"
+1653	1653	40.676	-73.894	5	"2716 Atlantic Ave, Brooklyn, NY 11207, USA"
+1654	1654	40.749	-73.903	1	"37-24-37-28 60th St, Woodside, NY 11377, USA"
+1655	1655	40.776	-73.872	1	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+1656	1656	40.626	-73.957	1	"1480 Ocean Ave, Brooklyn, NY 11230, USA"
+1657	1657	40.597	-73.96	1	"2158 E 12th St, Brooklyn, NY 11229, USA"
+1658	1658	40.761	-74.007	1	"Lincoln Tunnel, New York, NY 10018, USA"
+1659	1659	40.783	-73.968	2	"Bridle Path, New York, NY 10024, USA"
+1660	1660	40.759	-89.317	5	"1125 County Rd 1200 N, Metamora, IL 61548, USA"
+1661	1661	40.82	-73.966	1	"16 Hudson River Greenway, New York, NY 10027, USA"
+1662	1662	40.703	-74.002	1	"13 Bond St, New York, NY 10005, USA"
+1663	1663	40.742	-73.825	1	"Long Island Expy, Flushing, NY 11367, USA"
+1664	1664	40.7	-74.019	1	"Hugh L. Carey Tunnel, New York, NY 10004, USA"
+1665	1665	40.743	-74.023	5	"Frank Sinatra Dr, Hoboken, NJ 07030, USA"
+1666	1666	40.764	-74.017	1	"Lincoln Tunnel, Weehawken, NJ 07086, USA"
+1667	1667	40.744	-74.01	1	"57 Hudson River Greenway, New York, NY 10011, USA"
+1668	1668	40.749	-73.774	1	"53-28 Clearview Expy, Flushing, NY 11364, USA"
+1669	1669	40.687	-73.918	1	"10 Saratoga Ave, Brooklyn, NY 11233, USA"
+1670	1670	36.127	-74.775	1	NA
+1671	1671	40.779	-74.064	1	"5501 Sinvalco Rd, Secaucus, NJ 07094, USA"
+1672	1672	40.681	-73.968	2	"818 Pacific St, Brooklyn, NY 11238, USA"
+1673	1673	40.741	-73.929	2	"47-42 37th St, Long Island City, NY 11101, USA"
+1674	1674	40.644	-73.799	1	"241 S Service Rd, Jamaica, NY 11430, USA"
+1675	1675	40.638	-73.796	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+1676	1676	40.701	-73.813	3	"90-15 138th Pl, Jamaica, NY 11435, USA"
+1677	1677	40.628	-73.987	1	"1638 53rd St, Brooklyn, NY 11204, USA"
+1678	1678	40.707	-73.897	2	"66-67 Fresh Pond Rd, Flushing, NY 11385, USA"
+1679	1679	40.829	-73.924	1	"928 Gerard Ave, Bronx, NY 10452, USA"
+1680	1680	40.695	-73.951	1	"786 Myrtle Ave, Brooklyn, NY 11206, USA"
+1681	1681	40.753	-73.929	1	"714-18 34th St, Long Island City, NY 11101, USA"
+1682	1682	40.816	-73.891	1	"1228 Lafayette Ave, Bronx, NY 10474, USA"
+1683	1683	40.644	-73.791	3081	"107-11 Van Wyck Expy, Jamaica, NY 11435, USA"
+1684	1684	40.762	-73.975	6490	"7 W 55th St, New York, NY 10019, USA"
+1685	1685	40.779	-73.945	2849	"1737 York Ave, New York, NY 10128, USA"
+1686	1686	40.779	-73.954	4194	"1530 3rd Ave, New York, NY 10028, USA"
+1687	1687	40.747	-73.982	2438	"4 Park Ave, New York, NY 10016, USA"
+1688	1688	40.758	-73.964	1404	"333 E 56th St, New York, NY 10022, USA"
+1689	1689	40.73	-73.993	2314	"735 Broadway, New York, NY 10003, USA"
+1690	1690	40.763	-73.981	9520	"162 West 54th Street, New York, NY 10019, USA"
+1691	1691	40.741	-73.988	1221	"22 Madison Ave, New York, NY 10010, USA"
+1692	1692	40.788	-73.948	234	"199 E 100th St, New York, NY 10029, USA"
+1693	1693	40.774	-73.875	8092	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+1694	1694	40.771	-73.982	3332	"1886 Broadway, New York, NY 10023, USA"
+1695	1695	40.755	-73.969	3420	"250 E 50th St, New York, NY 10022, USA"
+1696	1696	40.761	-73.979	10330	"51 W 52nd St, New York, NY 10019, USA"
+1697	1697	40.739	-73.984	820	"150 E 23rd St, New York, NY 10010, USA"
+1698	1698	40.756	-73.971	9713	"155 E 50th St, New York, NY 10022, USA"
+1699	1699	40.747	-73.983	1223	"171 Madison Ave, New York, NY 10016, USA"
+1700	1700	40.758	-73.975	13961	"455 Madison Ave, New York, NY 10022, USA"
+1701	1701	40.774	-73.982	3375	"1972 Broadway, New York, NY 10023, USA"
+1702	1702	40.76	-73.984	8502	"721 7th Ave, New York, NY 10019, USA"
+1703	1703	40.779	-73.952	335	"235 E 87th St, New York, NY 10128, USA"
+1704	1704	40.791	-73.953	782	"1 E 101st St, New York, NY 10029, USA"
+1705	1705	40.768	-73.966	1095	"651 Park Ave, New York, NY 10065, USA"
+1706	1706	40.745	-73.983	3170	"460 Park Ave S, New York, NY 10016, USA"
+1707	1707	40.772	-73.953	4356	"1503 1st Avenue, New York, NY 10075, USA"
+1708	1708	40.756	-73.965	2922	"967 1st Avenue, New York, NY 10022, USA"
+1709	1709	40.776	-73.956	4755	"1441-1445 3rd Ave, New York, NY 10028, USA"
+1710	1710	40.776	-73.953	1965	"1610 2nd Ave, New York, NY 10028, USA"
+1711	1711	40.755	-73.98	5607	"530 5th Ave, New York, NY 10036, USA"
+1712	1712	40.754	-73.988	2168	"131-199 W 39th St, New York, NY 10018, USA"
+1713	1713	40.737	-73.932	203	"Queens Midtown Expy, Long Island City, NY 11101, USA"
+1714	1714	40.666	-73.995	4	"133 17th St, Brooklyn, NY 11215, USA"
+1715	1715	40.779	-73.985	2309	"240 West End Ave, New York, NY 10023, USA"
+1716	1716	40.647	-73.789	6395	"Central Terminal Area, Jamaica, NY 11430, USA"
+1717	1717	40.753	-73.978	8303	"16 Vanderbilt Ave, New York, NY 10017, USA"
+1718	1718	40.78	-73.984	2154	"269 W 72nd St, New York, NY 10023, USA"
+1719	1719	40.742	-73.99	1700	"Fifth Avenue Hotel, 200 5th Ave, New York, NY 10010, USA"
+1720	1720	40.717	-73.995	1647	"93 Bowery, New York, NY 10002, USA"
+1721	1721	40.8	-73.947	415	"1-27 W 115th St, New York, NY 10026, USA"
+1722	1722	40.716	-74.007	2425	"117-125 Duane St, New York, NY 10007, USA"
+1723	1723	40.721	-73.997	1434	"400 Cleveland Pl, New York, NY 10012, USA"
+1724	1724	40.751	-73.986	3822	"59 W 36th St, New York, NY 10018, USA"
+1725	1725	40.71	-74.009	526	"11-15 John St, New York, NY 10038, USA"
+1726	1726	40.781	-73.948	543	"320 E 92nd St, New York, NY 10128, USA"
+1727	1727	40.737	-74.008	497	"40-50 Bethune St, New York, NY 10014, USA"
+1728	1728	40.756	-73.88	13	"87-10 Northern Blvd, Flushing, NY 11372, USA"
+1729	1729	40.708	-74.01	404	"Equitable Life Building, 120 Broadway, New York, NY 10271, USA"
+1730	1730	40.704	-74.008	1604	"32 Old Slip, New York, NY 10005, USA"
+1731	1731	40.758	-73.99	4107	"310 W 43rd St, New York, NY 10036, USA"
+1732	1732	40.709	-74.003	543	"299 Pearl St, New York, NY 10038, USA"
+1733	1733	40.762	-73.994	1758	"645 10th Ave, New York, NY 10036, USA"
+1734	1734	40.732	-73.999	1835	"29 Macdougal St, New York, NY 10011, USA"
+1735	1735	40.721	-73.981	1156	"261-315 E 2nd St, New York, NY 10009, USA"
+1736	1736	40.706	-73.952	9	"324 Penn St, Brooklyn, NY 11211, USA"
+1737	1737	40.755	-73.975	6579	"245 Park Avenue, 245 Park Ave, New York, NY 10167, USA"
+1738	1738	40.721	-73.994	1622	"2 Spring St, New York, NY 10012, USA"
+1739	1739	40.793	-73.968	1514	"104 W 96th St, New York, NY 10025, USA"
+1740	1740	40.761	-73.926	98	"32-7-32-33 31st St, Astoria, NY 11106, USA"
+1741	1741	40.771	-73.953	1108	"403 E 77th St, New York, NY 10075, USA"
+1742	1742	40.645	-73.789	514	"107-11 Van Wyck Expy, Jamaica, NY 11435, USA"
+1743	1743	40.673	-73.974	9	"874 President St, Brooklyn, NY 11215, USA"
+1744	1744	40.777	-73.952	1893	"300 E 85th St, New York, NY 10028, USA"
+1745	1745	40.734	-73.999	2557	"418 Ave of the Americas, New York, NY 10011, USA"
+1746	1746	40.761	-73.967	2381	"971-973 3rd Ave, New York, NY 10022, USA"
+1747	1747	40.8	-73.956	264	"207 W 110th St, New York, NY 10026, USA"
+1748	1748	40.691	-73.997	133	"103 Atlantic Ave, Brooklyn, NY 11201, USA"
+1749	1749	40.762	-73.989	1057	"359 W 48th St, New York, NY 10036, USA"
+1750	1750	40.733	-73.996	2244	"24 5th Ave, New York, NY 10011, USA"
+1751	1751	40.773	-73.982	3383	"101-117 Columbus Ave, New York, NY 10023, USA"
+1752	1752	40.805	-73.966	4172	"2864 Broadway, New York, NY 10025, USA"
+1753	1753	40.738	-73.986	2362	"607 Gramercy Park N, New York, NY 10003, USA"
+1754	1754	40.752	-73.948	109	"4215-4229 11th St, Long Island City, NY 11101, USA"
+1755	1755	40.695	-73.992	1386	"Crescent Athletic Club House, Brooklyn, NY 11201, USA"
+1756	1756	40.767	-73.954	3805	"475-499 E 72nd St, New York, NY 10021, USA"
+1757	1757	40.718	-74.005	597	"91 Franklin St, New York, NY 10013, USA"
+1758	1758	40.787	-73.972	2198	"550 Columbus Ave, New York, NY 10024, USA"
+1759	1759	40.744	-73.928	168	"45-15 37th St, Long Island City, NY 11101, USA"
+1760	1760	40.74	-73.999	2478	"201-207 W 16th St, New York, NY 10011, USA"
+1761	1761	40.748	-73.996	544	"David Dubinsky Student Center, 227 W 27th St, New York, NY 10001, USA"
+1762	1762	40.792	-73.968	1717	"705 Columbus Ave, New York, NY 10025, USA"
+1763	1763	40.737	-74	438	"161 W 12th St, New York, NY 10011, USA"
+1764	1764	40.742	-73.986	743	"55 E 25th St, New York, NY 10010, USA"
+1765	1765	40.766	-73.96	1400	"300 E 68th St, New York, NY 10065, USA"
+1766	1766	40.778	-73.962	41	"7 1/2 E 81st St, New York, NY 10028, USA"
+1767	1767	40.646	-74.016	4	"5201-5299 3rd Ave, Brooklyn, NY 11220, USA"
+1768	1768	40.648	-73.803	94	"Van Wyck Expy, Jamaica, NY 11430, USA"
+1769	1769	40.696	-73.987	282	"88-98 Tillary St, Brooklyn, NY 11201, USA"
+1770	1770	40.748	-73.992	2295	"150 W 30th St, New York, NY 10001, USA"
+1771	1771	40.738	-74.009	446	"128 Jane St, New York, NY 10014, USA"
+1772	1772	40.78	-73.962	632	"Metropolitan Museum of Art, New York, NY 10028, USA"
+1773	1773	40.781	-73.953	2069	"171 E 89th St, New York, NY 10128, USA"
+1774	1774	40.731	-73.953	7	"192 Kent St, Brooklyn, NY 11222, USA"
+1775	1775	40.802	-73.963	59	"125 W 109th St, New York, NY 10025, USA"
+1776	1776	40.714	-73.99	284	"165 E Broadway, New York, NY 10002, USA"
+1777	1777	40.736	-74.001	1235	"1 Perry St, New York, NY 10014, USA"
+1778	1778	40.744	-73.922	454	"43-45 42nd St, Long Island City, NY 11104, USA"
+1779	1779	40.732	-73.998	139	"21 Washington Square N, New York, NY 10011, USA"
+1780	1780	40.758	-73.968	727	"201-231 E 54th St, New York, NY 10022, USA"
+1781	1781	40.775	-73.961	1345	"101 E 78th St, New York, NY 10075, USA"
+1782	1782	40.791	-73.972	482	"166 W 92nd St, New York, NY 10025, USA"
+1783	1783	40.766	-73.975	1534	"40 Central Park S, New York, NY 10019, USA"
+1784	1784	40.741	-73.946	132	"Queens Midtown Expy, Long Island City, NY 11101, USA"
+1785	1785	40.797	-73.971	548	"245 W 99th St, New York, NY 10025, USA"
+1786	1786	40.776	-73.989	218	"120 W 65th St, New York, NY 10069, USA"
+1787	1787	40.746	-73.917	40	"41-11A 47th St, Sunnyside, NY 11104, USA"
+1788	1788	40.671	-73.99	8	"211A 9th St, Brooklyn, NY 11215, USA"
+1789	1789	40.761	-73.957	280	"E 63rd Street Pedestrian Bridge, New York, NY 10065, USA"
+1790	1790	40.806	-73.945	59	"31 Mt Morris Park W, New York, NY 10027, USA"
+1791	1791	40.77	-73.919	246	"30-02 Astoria Blvd, Astoria, NY 11102, USA"
+1792	1792	40.723	-74.006	584	"11 Grand St, New York, NY 10013, USA"
+1793	1793	40.738	-74.049	1	"36 Prospect St, Jersey City, NJ 07307, USA"
+1794	1794	40.716	-73.832	29	"77-14-77-34 113th St, Forest Hills, NY 11375, USA"
+1795	1795	40.753	-73.898	24	"Brooklyn Queens Expy, Woodside, NY 11377, USA"
+1796	1796	40.801	-73.932	67	"394-398 E 124th St, New York, NY 10035, USA"
+1797	1797	40.755	-73.894	39	"32-52 73rd St, Flushing, NY 11370, USA"
+1798	1798	40.739	-73.901	24	"64-1-64-99 Laurel Hill Blvd, Woodside, NY 11377, USA"
+1799	1799	40.736	-73.912	17	"Brooklyn Queens Expy, Woodside, NY 11377, USA"
+1800	1800	40.748	-73.986	1912	"14 W 33rd St, New York, NY 10001, USA"
+1801	1801	40.733	-73.998	208	"33-35 W 8th St, New York, NY 10011, USA"
+1802	1802	40.802	-73.934	630	"E 124th St & 2nd Ave & Robert F. Kennedy Bridge, New York, NY 10035, USA"
+1803	1803	40.745	-73.948	210	"21-17 Jackson Ave, Long Island City, NY 11101, USA"
+1804	1804	40.792	-73.964	1137	"97th St Transverse, New York, NY 10025, USA"
+1805	1805	40.745	-73.996	411	"202 W 24th St, New York, NY 10011, USA"
+1806	1806	40.752	-73.968	1041	"342-386 E 47th St, New York, NY 10017, USA"
+1807	1807	40.754	-73.989	1566	"200 W 39th St, New York, NY 10018, USA"
+1808	1808	40.683	-74.006	3	"Hugh L. Carey Tunnel, New York, NY, USA"
+1809	1809	40.753	-73.988	1147	"144 W 38th St, New York, NY 10018, USA"
+1810	1810	40.744	-73.912	42	"52-10 Roosevelt Ave, Flushing, NY 11377, USA"
+1811	1811	40.793	-73.946	159	"138 E 107th St, New York, NY 10029, USA"
+1812	1812	40.753	-73.922	16	"41-15 Northern Blvd, Long Island City, NY 11101, USA"
+1813	1813	40.773	-73.98	206	"47 W 66th St, New York, NY 10023, USA"
+1814	1814	40.768	-73.925	224	"25-13 30th Rd, Astoria, NY 11102, USA"
+1815	1815	40.737	-74.002	162	"14 Bank St, New York, NY 10014, USA"
+1816	1816	40.719	-74.013	42	"Hudson River Greenway, New York, NY 10282, USA"
+1817	1817	40.657	-73.795	375	"Cargo Plaza, Jamaica, NY 11430, USA"
+1818	1818	40.725	-74.005	656	"61-99 Dominick St, New York, NY 10013, USA"
+1819	1819	40.768	-73.912	171	"25-02 Steinway St, Astoria, NY 11103, USA"
+1820	1820	40.81	-73.958	369	"Lenfest Hall, New York, NY 10027, USA"
+1821	1821	40.823	-73.943	114	"300 W 145th St, New York, NY 10039, USA"
+1822	1822	40.686	-73.968	6	"409 Vanderbilt Ave, Brooklyn, NY 11238, USA"
+1823	1823	40.742	-73.974	614	"550 1st Avenue, New York, NY 10016, USA"
+1824	1824	40.777	-73.943	423	"501-599 East End Ave, New York, NY 10128, USA"
+1825	1825	40.763	-73.928	382	"25-14 Broadway, Long Island City, NY 11106, USA"
+1826	1826	40.792	-73.946	399	"154 E 106th St, New York, NY 10029, USA"
+1827	1827	40.699	-73.957	6	"439-461 Flushing Ave, Brooklyn, NY 11205, USA"
+1828	1828	40.643	-73.785	313	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+1829	1829	40.747	-73.89	216	"75-12-75-14 Roosevelt Ave, Jackson Heights, NY 11372, USA"
+1830	1830	40.736	-74.007	660	"758 Greenwich St, New York, NY 10014, USA"
+1831	1831	40.726	-74.003	102	"110 Sullivan St, New York, NY 10012, USA"
+1832	1832	40.779	-73.963	349	"Metropolitan Museum of Art, New York, NY 10028, USA"
+1833	1833	40.747	-73.92	35	"43-17 Skillman Ave, Long Island City, NY 11104, USA"
+1834	1834	40.801	-73.95	69	"70 W 115th St, New York, NY 10026, USA"
+1835	1835	40.749	-73.87	84	"95-44 Roosevelt Ave, Queens, NY 11373, USA"
+1836	1836	40.789	-73.943	198	"302 E 104th St, New York, NY 10029, USA"
+1837	1837	40.745	-73.939	34	"28-1-28-99 Skillman Ave, Long Island City, NY 11101, USA"
+1838	1838	40.701	-73.99	730	"Brooklyn Bridge (Start here), Cadman Plaza W, Brooklyn, NY 11201, USA"
+1839	1839	40.675	-73.972	36	"22 8th Ave, Brooklyn, NY 11217, USA"
+1840	1840	40.798	-73.941	93	"168 E 116th St, New York, NY 10029, USA"
+1841	1841	40.788	-73.98	18	"330 Edgar Allan Poe St, New York, NY 10024, USA"
+1842	1842	40.749	-73.944	8	"51 23rd St, Long Island City, NY 11101, USA"
+1843	1843	40.762	-73.932	12	"2155 34th Ave, Astoria, NY 11106, USA"
+1844	1844	40.758	-73.898	4	"691-6921 31st Ave, Woodside, NY 11377, USA"
+1845	1845	40.744	-73.837	10	"145 College Point Blvd, Flushing, NY 11355, USA"
+1846	1846	40.749	-73.897	65	"Broadway, Woodside, NY 11377, USA"
+1847	1847	40.771	-73.918	586	"Robert F. Kennedy Bridge, Astoria, NY 11102, USA"
+1848	1848	40.766	-73.971	559	"1 E 62nd St, New York, NY 10065, USA"
+1849	1849	40.749	-73.835	1	"College Point Blvd & I-678, Flushing, NY 11355, USA"
+1850	1850	40.702	-73.816	87	"88-20 Van Wyck Expy, Jamaica, NY 11418, USA"
+1851	1851	40.778	-73.943	92	"FDR Drive, New York, NY 10128, USA"
+1852	1852	40.64	-73.967	3	"367-405 Westminster Rd, Brooklyn, NY 11218, USA"
+1853	1853	40.685	-73.992	247	"323 Baltic St, Brooklyn, NY 11201, USA"
+1854	1854	40.697	-73.989	75	"250 Adams St, Brooklyn, NY 11201, USA"
+1855	1855	40.718	-73.989	155	"236 Broome St, New York, NY 10002, USA"
+1856	1856	40.824	-73.945	145	"398 W 145th St, New York, NY 10031, USA"
+1857	1857	40.759	-73.918	78	"31-80 41st St, Astoria, NY 11103, USA"
+1858	1858	40.787	-73.955	748	"19 E 95th St, New York, NY 10128, USA"
+1859	1859	40.693	-73.987	138	"351 Jay St, Brooklyn, NY 11201, USA"
+1860	1860	40.743	-73.614	1	"640 Old Country Rd, Garden City, NY 11530, USA"
+1861	1861	40.664	-73.997	7	"128 20th St, Brooklyn, NY 11232, USA"
+1862	1862	40.646	-73.786	282	"JFK Access Rd & Van Wyck Expy & JFK Expressway, Jamaica, NY 11430, USA"
+1863	1863	40.695	-73.813	30	"135-0-135-98 97th Ave, South Richmond Hill, NY 11419, USA"
+1864	1864	40.765	-73.931	88	"21-13-21-15 Broadway, Astoria, NY 11106, USA"
+1865	1865	40.731	-73.997	160	"12-18 Washington Square N, New York, NY 10012, USA"
+1866	1866	40.72	-74.006	129	"250 W Broadway, New York, NY 10013, USA"
+1867	1867	40.78	-73.948	757	"335 E 90th St, New York, NY 10128, USA"
+1868	1868	40.815	-73.936	190	"2289 5th Ave, New York, NY 10037, USA"
+1869	1869	40.693	-74.02	1	"Craig Rd N, Brooklyn, NY 11231, USA"
+1870	1870	40.801	-73.956	91	"236 W 112th St, New York, NY 10026, USA"
+1871	1871	40.691	-73.97	12	"219 Clermont Ave, Brooklyn, NY 11205, USA"
+1872	1872	40.793	-73.948	29	"1436 Park Ave, New York, NY 10029, USA"
+1873	1873	40.769	-73.886	205	"Marine Terminal Rd, East Elmhurst, NY 11371, USA"
+1874	1874	40.796	-73.976	4	"New York State Reference Rte 907V, New York, NY 10025, USA"
+1875	1875	40.744	-73.918	37	"43-28 47th St, Sunnyside, NY 11104, USA"
+1876	1876	40.765	-73.957	215	"417 E 68th St, New York, NY 10065, USA"
+1877	1877	40.743	-73.841	1	"Meridian Rd, Corona, NY 11368, USA"
+1878	1878	40.826	-73.953	29	"660 Riverside Dr, New York, NY 10031, USA"
+1879	1879	40.742	-73.911	56	"54-03 Queens Blvd, Flushing, NY 11377, USA"
+1880	1880	40.772	-73.948	187	"30 East End Ave, New York, NY 10028, USA"
+1881	1881	40.735	-73.982	184	"318 E 19th St, New York, NY 10003, USA"
+1882	1882	40.788	-73.944	502	"301 E 102nd St, New York, NY 10029, USA"
+1883	1883	40.678	-73.802	3	"139-0-139-98 Foch Blvd, Jamaica, NY 11436, USA"
+1884	1884	40.715	-73.833	28	"117-16 Queens Blvd, Flushing, NY 11375, USA"
+1885	1885	40.774	-73.984	615	"165 W 65th St, New York, NY 10023, USA"
+1886	1886	40.746	-73.997	271	"266 W 25th St, New York, NY 10001, USA"
+1887	1887	40.797	-73.95	164	"1295 Duke Ellington Circle, New York, NY 10029, USA"
+1888	1888	40.756	-73.885	33	"82-11 Northern Blvd, Flushing, NY 11372, USA"
+1889	1889	40.727	-73.998	126	"Silver Towers, New York, NY 10012, USA"
+1890	1890	40.735	-74.042	1	"677 Grove St, Jersey City, NJ 07310, USA"
+1891	1891	40.723	-73.98	290	"644-698 E 5th St, New York, NY 10009, USA"
+1892	1892	40.681	-73.984	68	"295-309 Butler St, Brooklyn, NY 11217, USA"
+1893	1893	40.712	-73.968	10	"372 Kent Ave, Brooklyn, NY 11249, USA"
+1894	1894	40.714	-73.958	451	"148-156 Roebling St, Brooklyn, NY 11211, USA"
+1895	1895	40.768	-73.865	103	"10702 Grand Central Pkwy, East Elmhurst, NY 11369, USA"
+1896	1896	40.724	-73.938	19	"761 Meeker Ave, Brooklyn, NY 11222, USA"
+1897	1897	40.737	-73.879	26	"84-08 Queens Blvd, Flushing, NY 11373, USA"
+1898	1898	40.767	-73.924	18	"25-50 30th Rd, Long Island City, NY 11102, USA"
+1899	1899	40.813	-73.962	53	"115-145 Claremont Ave, New York, NY 10027, USA"
+1900	1900	40.679	-73.955	30	"1146 Atlantic Ave, Brooklyn, NY 11216, USA"
+1901	1901	40.784	-73.93	19	"Robert F. Kennedy Bridge, New York, NY 10035, USA"
+1902	1902	40.738	-73.848	20	"110-34 Colonial Ave, Flushing, NY 11375, USA"
+1903	1903	40.727	-73.987	272	"329 E 6th St, New York, NY 10003, USA"
+1904	1904	40.67	-73.951	31	"Eastern Parkway Pedestrian Mall, Brooklyn, NY 11216, USA"
+1905	1905	40.799	-73.929	128	"Bobby Wagner Walk, New York, NY 10035, USA"
+1906	1906	40.68	-73.978	83	"89 5th Ave, Brooklyn, NY 11217, USA"
+1907	1907	40.807	-73.95	94	"2034 Adam Clayton Powell Jr Blvd, New York, NY 10027, USA"
+1908	1908	40.747	-74.028	3	"821-829 Washington St, Hoboken, NJ 07030, USA"
+1909	1909	40.722	-73.982	106	"234 E 3rd St, New York, NY 10009, USA"
+1910	1910	40.806	-73.956	53	"408 Manhattan Ave, New York, NY 10026, USA"
+1911	1911	40.701	-73.944	3	"1-25 Thornton St, Brooklyn, NY 11206, USA"
+1912	1912	40.722	-73.836	38	"75-10 Grand Central Pkwy, Flushing, NY 11375, USA"
+1913	1913	40.668	-73.99	22	"495 4th Ave, Brooklyn, NY 11215, USA"
+1914	1914	40.699	-73.993	9	"69 Orange St, Brooklyn, NY 11201, USA"
+1915	1915	40.658	-73.808	5	"138 Federal Cir, Jamaica, NY 11430, USA"
+1916	1916	40.682	-73.837	5	"103-68-103-98 104th St, Ozone Park, NY 11417, USA"
+1917	1917	40.73	-73.974	131	"276 Loisaida Ave, New York, NY 10009, USA"
+1918	1918	40.718	-74.009	304	"67 Hudson St, New York, NY 10013, USA"
+1919	1919	40.715	-73.945	95	"154 Conselyea St, Brooklyn, NY 11211, USA"
+1920	1920	40.734	-74.004	440	"206 W 10th St, New York, NY 10014, USA"
+1921	1921	40.673	-73.988	4	"259 6th St, Brooklyn, NY 11215, USA"
+1922	1922	40.766	-73.951	100	"John Finley Walk, New York, NY 10021, USA"
+1923	1923	40.692	-73.999	35	"Atlantic Ave & I-278, Brooklyn, NY 11201, USA"
+1924	1924	40.785	-73.959	10	"William Thomas Stead, 5th Ave, New York, NY 10128, USA"
+1925	1925	40.745	-73.917	24	"47-07 43rd Ave, Long Island City, NY 11104, USA"
+1926	1926	40.774	-73.877	9	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+1927	1927	40.663	-73.962	44	"469 Flatbush Ave, Brooklyn, NY 11225, USA"
+1928	1928	40.812	-73.937	24	"24 E 135th St, New York, NY 10037, USA"
+1929	1929	40.714	-74.005	85	"49 Chambers St, New York, NY 10007, USA"
+1930	1930	40.802	-73.966	86	"218 W 108th St, New York, NY 10025, USA"
+1931	1931	40.753	-74.003	78	"501-599 W 30th St, New York, NY 10001, USA"
+1932	1932	40.705	-74.004	44	"E River Bikeway, New York, NY 10038, USA"
+1933	1933	40.666	-73.993	37	"173 Prospect Ave, Brooklyn, NY 11215, USA"
+1934	1934	40.734	-73.975	152	"601 Avenue C, New York, NY 10010, USA"
+1935	1935	40.675	-73.869	2	"574 Hemlock St, Brooklyn, NY 11208, USA"
+1936	1936	40.715	-73.999	16	"33 Mott St, New York, NY 10013, USA"
+1937	1937	40.767	-73.862	71	"Delta Arrivals Rd, East Elmhurst, NY 11371, USA"
+1938	1938	40.713	-73.949	21	"538 Lorimer St, Brooklyn, NY 11211, USA"
+1939	1939	40.721	-73.956	104	"3339 Berry St, Brooklyn, NY 11211, USA"
+1940	1940	40.646	-73.798	2	"72 N Service Rd, Jamaica, NY 11430, USA"
+1941	1941	40.799	-73.953	92	"110 W 111th St, New York, NY 10026, USA"
+1942	1942	40.736	-73.974	7	"E River Bikeway, New York, NY 10010, USA"
+1943	1943	40.725	-73.851	10	"102-30 Queens Blvd, Forest Hills, NY 11375, USA"
+1944	1944	40.769	-73.889	46	"80-1-80-99 Ditmars Blvd, East Elmhurst, NY 11370, USA"
+1945	1945	40.725	-73.894	38	"Queens Midtown Expy, Maspeth, NY 11378, USA"
+1946	1946	40.728	-73.856	17	"98-31-98-67 New York 25 Service, Rego Park, NY 11374, USA"
+1947	1947	40.682	-73.793	1	"116-30 Sutphin Blvd, Jamaica, NY 11434, USA"
+1948	1948	40.72	-73.841	42	"109-20 Queens Blvd, Flushing, NY 11375, USA"
+1949	1949	40.764	-73.929	104	"23-35 Broadway, Astoria, NY 11106, USA"
+1950	1950	40.802	-73.967	101	"243 W 107th St, New York, NY 10025, USA"
+1951	1951	40.729	-74.006	107	"16 Clarkson St, New York, NY 10014, USA"
+1952	1952	40.66	-73.807	25	"Federal Cir & I-678, Jamaica, NY 11430, USA"
+1953	1953	40.811	-73.94	37	"24 W 132nd St, New York, NY 10037, USA"
+1954	1954	40.767	-73.993	98	"549 W 52nd St, New York, NY 10019, USA"
+1955	1955	40.713	-73.999	83	"225 Park Row, New York, NY 10038, USA"
+1956	1956	40.683	-73.959	12	"66-68 Putnam Ave, Brooklyn, NY 11238, USA"
+1957	1957	40.828	-73.946	13	"1800 Amsterdam Ave, New York, NY 10031, USA"
+1958	1958	40.778	-73.92	24	"23-32-23-34 21st St, Astoria, NY 11105, USA"
+1959	1959	40.707	-73.953	39	"429 Broadway, Brooklyn, NY 11211, USA"
+1960	1960	40.724	-73.976	24	"123 Avenue D, New York, NY 10009, USA"
+1961	1961	40.664	-73.802	17	"Van Wyck Expy, Jamaica, NY 11430, USA"
+1962	1962	40.693	-73.978	9	"130 St Edwards St, Brooklyn, NY 11201, USA"
+1963	1963	40.803	-73.943	85	"1854-1874 Madison Ave, New York, NY 10035, USA"
+1964	1964	40.762	-73.995	112	"515-599 W 45th St, New York, NY 10036, USA"
+1965	1965	40.716	-73.98	32	"St. Rose of Lima's Old Church, New York, NY 10002, USA"
+1966	1966	40.811	-73.95	43	"282 W 127th St, New York, NY 10027, USA"
+1967	1967	40.721	-73.961	14	"90 Kent Ave, Brooklyn, NY 11249, USA"
+1968	1968	40.826	-73.975	1	"83 Edgewater Pl, Edgewater, NJ 07020, USA"
+1969	1969	40.706	-73.811	5	"144-26 87th Rd, Jamaica, NY 11435, USA"
+1970	1970	40.718	-73.985	169	"174 Delancey St, New York, NY 10002, USA"
+1971	1971	40.704	-0.022	5	"CV-110, 12317 Herbés, Castellón, Spain"
+1972	1972	40.726	-73.889	5	"71-36 58th Ave, Flushing, NY 11378, USA"
+1973	1973	40.743	-73.957	26	"50-02 51st Ave, Long Island City, NY 11101, USA"
+1974	1974	40.76	-73.759	4	"222-18-222-98 46th Ave, Bayside, NY 11361, USA"
+1975	1975	40.81	-73.94	116	"2122 5th Ave, New York, NY 10037, USA"
+1976	1976	40.711	-73.922	1	"283 Randolph St, Brooklyn, NY 11237, USA"
+1977	1977	40.731	-74.01	78	"100 Morton St, New York, NY 10014, USA"
+1978	1978	40.693	-73.817	1	"97-27 130th St, Jamaica, NY 11419, USA"
+1979	1979	40.646	-73.775	27	"Terminal 5, Jamaica, NY 11430, USA"
+1980	1980	40.684	-73.995	40	"295 Court St, Brooklyn, NY 11231, USA"
+1981	1981	40.758	-73.917	91	"42-10-42-12 Broadway, Astoria, NY 11103, USA"
+1982	1982	40.79	-73.939	16	"2070 1st Avenue, New York, NY 10029, USA"
+1983	1983	40.641	-73.784	20	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+1984	1984	40.671	-73.998	7	"I-278, Brooklyn, NY 11232, USA"
+1985	1985	40.68	-74.001	7	"619 Henry St, Brooklyn, NY 11231, USA"
+1986	1986	40.719	-73.945	44	"2 Herbert St, Brooklyn, NY 11222, USA"
+1987	1987	40.717	-73.942	6	"152 Woodpoint Rd, Brooklyn, NY 11211, USA"
+1988	1988	40.8	-73.928	108	"Robert F. Kennedy Bridge, New York, NY 10035, USA"
+1989	1989	40.766	-73.916	12	"28-14 37th St, Long Island City, NY 11103, USA"
+1990	1990	40.737	-73.935	71	"51 34th St, Long Island City, NY 11101, USA"
+1991	1991	40.695	-73.997	15	"37 Remsen St, Brooklyn, NY 11201, USA"
+1992	1992	40.657	-73.962	13	"239 Ocean Ave, Brooklyn, NY 11225, USA"
+1993	1993	40.773	-73.875	132	"LaGuardia Rd, East Elmhurst, NY 11371, USA"
+1994	1994	40.779	-67.4	1	NA
+1995	1995	40.77	-73.879	60	"92-04 Ditmars Blvd, Flushing, NY 11369, USA"
+1996	1996	40.804	-73.916	3	"169 Cypress Ave, Bronx, NY 10454, USA"
+1997	1997	40.75	-73.937	41	"29-9 Queens Plaza N, Long Island City, NY 11101, USA"
+1998	1998	40.711	-74.002	14	"29 Avenue of the Finest, New York, NY 10038, USA"
+1999	1999	40.635	-74.006	1	"908 58th St, Brooklyn, NY 11219, USA"
+2000	2000	40.727	-73.944	2	"225 N Henry St, Brooklyn, NY 11222, USA"
+2001	2001	40.728	-73.981	170	"518 E 11th St, New York, NY 10009, USA"
+2002	2002	40.725	-73.953	18	"62 Norman Ave, Brooklyn, NY 11222, USA"
+2003	2003	40.678	-73.969	13	"616 Vanderbilt Ave, Brooklyn, NY 11238, USA"
+2004	2004	40.788	-73.973	50	"151 W 87th St, New York, NY 10024, USA"
+2005	2005	40.784	-73.96	7	"Shuman Running Track, New York, NY 10128, USA"
+2006	2006	40.578	-73.996	1	"2903-2999 Neptune Ave, Brooklyn, NY 11224, USA"
+2007	2007	40.762	-73.956	26	"FDR Drive, New York, NY 10065, USA"
+2008	2008	40.788	-73.981	61	"110-116 Riverside Dr, New York, NY 10024, USA"
+2009	2009	40.732	-73.871	32	"Long Island Expy, Elmhurst, NY 11373, USA"
+2010	2010	40.726	-73.891	56	"Queens Midtown Expy & Woodhaven Blvd & Horace Harding Expy, Queens, NY 11378, USA"
+2011	2011	40.641	-73.792	7	"Perimeter Rd, Jamaica, NY 11430, USA"
+2012	2012	40.713	-73.876	1	"75-46-75-48 Metropolitan Ave, Middle Village, NY 11379, USA"
+2013	2013	40.722	-73.955	4	"1-31 Berry St, Brooklyn, NY 11249, USA"
+2014	2014	40.747	-74.007	19	"540 W 21st St, New York, NY 10011, USA"
+2015	2015	40.669	-73.94	17	"860 Eastern Pkwy, Brooklyn, NY 11213, USA"
+2016	2016	40.754	-73.907	39	"32-48 54th St, Flushing, NY 11377, USA"
+2017	2017	40.778	-73.915	1	"22-27 Crescent St, Long Island City, NY 11105, USA"
+2018	2018	40.675	-73.859	1	"107-61 77th St, Jamaica, NY 11417, USA"
+2019	2019	40.752	-73.903	11	"58-11 34th Ave, Flushing, NY 11377, USA"
+2020	2020	40.819	-73.945	66	"2605 Frederick Douglass Blvd, New York, NY 10030, USA"
+2021	2021	40.717	-73.985	27	"179-189 Delancey St, New York, NY 10002, USA"
+2022	2022	40.771	-73.862	42	"Delta Departures Rd, East Elmhurst, NY 11371, USA"
+2023	2023	40.764	-73.93	45	"23-16 Broadway, Long Island City, NY 11106, USA"
+2024	2024	40.684	-73.807	14	"111-02 Van Wyck Expy, Jamaica, NY 11420, USA"
+2025	2025	40.754	-73.905	8	"32-53 56th St, Flushing, NY 11377, USA"
+2026	2026	40.742	-74.1	1	"125 Pennsylvania Ave, Kearny, NJ 07032, USA"
+2027	2027	40.713	-74.003	42	"1 Saint Andrews Plaza, New York, NY 10007, USA"
+2028	2028	40.669	-73.863	10	"852-902 Eldert Lane, Brooklyn, NY 11208, USA"
+2029	2029	40.805	-73.956	93	"313 W 116th St, New York, NY 10026, USA"
+2030	2030	40.769	-73.883	34	"Runway Drive, East Elmhurst, NY 11371, USA"
+2031	2031	40.674	-73.982	20	"269 5th Ave, Brooklyn, NY 11215, USA"
+2032	2032	40.735	-73.906	1	"59-05 52nd Ave, Woodside, NY 11377, USA"
+2033	2033	40.713	-73.827	38	"126-02 82nd Ave, Queens, NY 11415, USA"
+2034	2034	40.82	-73.937	19	"103 W 144th St, New York, NY 10030, USA"
+2035	2035	40.673	-73.989	22	"212 6th St, Brooklyn, NY 11215, USA"
+2036	2036	40.835	-73.868	5	"1400-1420 St Lawrence Ave, Bronx, NY 10472, USA"
+2037	2037	40.731	-73.957	9	"100 Java St, Brooklyn, NY 11222, USA"
+2038	2038	40.707	-73.804	9	"87-65 153rd St, Jamaica, NY 11432, USA"
+2039	2039	40.686	-73.824	18	"104-17-104-19 Lefferts Blvd, South Richmond Hill, NY 11419, USA"
+2040	2040	40.622	-73.937	7	"3836 Kings Hwy, Brooklyn, NY 11234, USA"
+2041	2041	40.783	-73.75	1	"11-11 Douglas Rd, Flushing, NY 11363, USA"
+2042	2042	40.717	-73.955	47	"224 N 8th St, Brooklyn, NY 11211, USA"
+2043	2043	40.856	-73.936	3	"640 Fort Washington Ave, New York, NY 10040, USA"
+2044	2044	40.798	-73.947	28	"1694 Madison Ave, New York, NY 10029, USA"
+2045	2045	40.743	-73.949	48	"47-29-47-67 21st St, Long Island City, NY 11101, USA"
+2046	2046	40.826	-73.943	16	"762 St Nicholas Ave, New York, NY 10031, USA"
+2047	2047	40.705	-73.921	4	"387A Suydam St, Brooklyn, NY 11237, USA"
+2048	2048	40.682	-73.981	10	"48 St Marks Pl, Brooklyn, NY 11217, USA"
+2049	2049	40.751	-73.856	14	"108-73 41st Ave, Flushing, NY 11368, USA"
+2050	2050	40.758	-73.916	61	"31-81 43rd St, Long Island City, NY 11103, USA"
+2051	2051	40.744	-73.902	7	"62-10 Woodside Ave, Woodside, NY 11377, USA"
+2052	2052	40.67	-73.946	5	"667 Eastern Pkwy, Brooklyn, NY 11213, USA"
+2053	2053	40.76	-73.846	8	"Shea Rd & Northern Blvd & Astoria Blvd, Queens, NY 11368, USA"
+2054	2054	40.791	-73.926	49	"Robert F. Kennedy Bridge, New York, NY 10035, USA"
+2055	2055	40.811	-73.928	12	"2527 Third Ave, Bronx, NY 10451, USA"
+2056	2056	40.667	-73.981	26	"443 9th St, Brooklyn, NY 11215, USA"
+2057	2057	40.721	-73.947	16	"519 Graham Ave, Brooklyn, NY 11222, USA"
+2058	2058	40.777	-73.91	34	"21-52 31st St, Queens, NY 11105, USA"
+2059	2059	40.693	-73.812	10	"102-04 Van Wyck Expy, Jamaica, NY 11419, USA"
+2060	2060	40.774	-73.919	5	"24-15-24-17 26th St, Astoria, NY 11102, USA"
+2061	2061	40.68	-73.929	5	"55 Marion St, Brooklyn, NY 11233, USA"
+2062	2062	40.777	-73.911	38	"21-47 29th St, Long Island City, NY 11105, USA"
+2063	2063	40.742	-73.931	2	"47-2 34th St, Long Island City, NY 11101, USA"
+2064	2064	40.721	-73.963	6	"34 N 7th St, Brooklyn, NY 11249, USA"
+2065	2065	40.861	-73.929	1	"74 Ellwood St, New York, NY 10040, USA"
+2066	2066	40.786	-73.975	26	"145-199 W 84th St, New York, NY 10024, USA"
+2067	2067	40.797	-73.939	28	"235 E 115th St, New York, NY 10029, USA"
+2068	2068	40.681	-73.959	1	"117 Lefferts Pl, Brooklyn, NY 11238, USA"
+2069	2069	40.71	-73.965	14	"106 Broadway, Brooklyn, NY 11211, USA"
+2070	2070	40.855	-73.933	5	"4410 Broadway, New York, NY 10040, USA"
+2071	2071	40.822	-73.912	14	"3125 Third Ave, Bronx, NY 10451, USA"
+2072	2072	40.577	-73.959	1	"60 Oceana Dr W, Brooklyn, NY 11235, USA"
+2073	2073	40.761	-73.921	26	"31-62 36th St, Long Island City, NY 11106, USA"
+2074	2074	40.747	-73.848	3	"Meridian Rd, Corona, NY 11368, USA"
+2075	2075	40.747	-74.012	2	"111B 11th Ave, New York, NY 10011, USA"
+2076	2076	40.822	-73.925	4	"676-700 Grand Concourse, Bronx, NY 10451, USA"
+2077	2077	40.635	-74.014	4	"6324 7th Ave, Brooklyn, NY 11220, USA"
+2078	2078	40.723	-73.953	6	"31 Nassau Ave, Brooklyn, NY 11222, USA"
+2079	2079	40.688	-73.973	4	"264 Cumberland St, Brooklyn, NY 11205, USA"
+2080	2080	40.839	-73.913	12	"1410 Grand Concourse, Bronx, NY 10456, USA"
+2081	2081	40.693	-73.98	13	"218 Myrtle Ave, Brooklyn, NY 11201, USA"
+2082	2082	40.673	-73.965	10	"338 Lincoln Pl, Brooklyn, NY 11238, USA"
+2083	2083	40.76	-73.917	12	"31-35 41st St, Long Island City, NY 11103, USA"
+2084	2084	40.671	-73.948	6	"272 New York Ave, Brooklyn, NY 11216, USA"
+2085	2085	40.659	-73.78	2	"99-121 N Hangar Rd, Jamaica, NY 11430, USA"
+2086	2086	40.69	-73.939	3	"735 Greene Ave, Brooklyn, NY 11221, USA"
+2087	2087	40.808	-73.931	14	"101 Lincoln Ave, Bronx, NY 10454, USA"
+2088	2088	40.811	-73.922	1	"388 E 141st St, Bronx, NY 10454, USA"
+2089	2089	40.745	-73.732	1	"Cross Island Pkwy & Grand Central Pkwy, Little Neck, NY 11362, USA"
+2090	2090	40.712	-74.027	1	"20 Hudson St, Jersey City, NJ 07302, USA"
+2091	2091	40.792	-73.937	12	"425 A New St, New York, NY 10029, USA"
+2092	2092	40.763	-73.918	15	"30-66 37th St, Long Island City, NY 11103, USA"
+2093	2093	40.775	-73.883	10	"Bowery Bay Blvd, East Elmhurst, NY 11369, USA"
+2094	2094	40.747	-73.922	9	"4050-4158 Skillman Ave, Sunnyside, NY 11104, USA"
+2095	2095	40.804	-73.962	5	"Cathedral Church of Saint John: The Great Divine in the City and Diocese of New York, 1047 Amsterdam Ave, New York, NY 10025, USA"
+2096	2096	40.715	-73.83	10	"112-1-112-67 78th Crescent, Forest Hills, NY 11375, USA"
+2097	2097	40.733	-73.857	10	"99-2 63rd Ave, Rego Park, NY 11374, USA"
+2098	2098	40.657	-73.754	5	"147-44 229th St, Jamaica, NY 11413, USA"
+2099	2099	40.728	-73.943	11	"249 Monitor St, Brooklyn, NY 11222, USA"
+2100	2100	40.705	-73.941	15	"110 Humboldt St, Brooklyn, NY 11206, USA"
+2101	2101	40.716	-73.963	6	"97 N 1st St, Brooklyn, NY 11249, USA"
+2102	2102	40.812	-73.935	15	"1979 Park Ave, New York, NY 10037, USA"
+2103	2103	40.759	-73.891	1	"30-50 77th St, Flushing, NY 11370, USA"
+2104	2104	40.721	-73.838	4	"112-0-112-42 72nd Rd, Forest Hills, NY 11375, USA"
+2105	2105	40.733	0	3	"CV-110, 44586 Peñarroya de Tastavíns, Teruel, Spain"
+2106	2106	40.647	-73.8	8	"72 N Service Rd, Jamaica, NY 11430, USA"
+2107	2107	40.693	-73.929	13	"614 Kosciuszko St, Brooklyn, NY 11221, USA"
+2108	2108	40.774	-73.987	13	"236 W 64th St, New York, NY 10023, USA"
+2109	2109	40.758	-73.919	33	"32-26 41st St, Long Island City, NY 11104, USA"
+2110	2110	40.765	0	7	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+2111	2111	40.706	-73.99	2	"60-65 Manhattan Bridge Lower Roadway, Brooklyn, NY 11201, USA"
+2112	2112	40.753	-73.999	17	"450 W 33rd St, New York, NY 10001, USA"
+2113	2113	40.814	-73.934	6	"Madison Ave Bridge, New York, NY 10037, USA"
+2114	2114	40.647	-73.959	4	"305 E 21st St, Brooklyn, NY 11226, USA"
+2115	2115	40.678	-73.872	7	"1005-1009 Liberty Ave, Brooklyn, NY 11208, USA"
+2116	2116	40.798	-73.921	6	"23-27 Bronx Shore Rd, New York, NY 10035, USA"
+2117	2117	40.741	-73.854	5	"107-0-107-98 Otis Ave, Corona, NY 11368, USA"
+2118	2118	40.728	-73.897	2	"54-12 68th St, Flushing, NY 11378, USA"
+2119	2119	40.613	-73.926	2	"4216 Avenue S, Brooklyn, NY 11234, USA"
+2120	2120	40.79	-73.941	20	"334E E 106th St, New York, NY 10029, USA"
+2121	2121	40.775	-73.938	1	"27-50 1st St, Long Island City, NY 11102, USA"
+2122	2122	40.715	-73.941	13	"13 Orient Ave, Brooklyn, NY 11211, USA"
+2123	2123	40.738	-73.962	1	"55-98 2nd St, Long Island City, NY 11101, USA"
+2124	2124	40.826	-73.904	1	"735 E 165th St, Bronx, NY 10456, USA"
+2125	2125	40.783	-73.967	3	NA
+2126	2126	40.757	-73.935	44	NA
+2127	2127	40.72	-73.953	15	NA
+2128	2128	40.678	-73.962	7	NA
+2129	2129	40.692	-73.938	1	NA
+2130	2130	40.818	-73.947	20	NA
+2131	2131	40.674	-73.956	11	NA
+2132	2132	40.681	-73.982	2	NA
+2133	2133	40.739	-73.885	6	NA
+2134	2134	40.816	-73.935	3	NA
+2135	2135	40.68	-73.879	2	NA
+2136	2136	40.745	-74.014	1	NA
+2137	2137	40.732	-73.947	1	NA
+2138	2138	40.782	-73.909	2	NA
+2139	2139	40.633	-73.979	1	NA
+2140	2140	40.745	-73.915	24	NA
+2141	2141	40.737	-73.968	4	NA
+2142	2142	40.714	-73.808	3	NA
+2143	2143	40.786	-73.929	3	"Hell Gate Cir, New York, NY 10035, USA"
+2144	2144	40.74	-73.874	1	"90-04 50th Ave, Flushing, NY 11373, USA"
+2145	2145	40.692	-73.923	2	"Menahan St, Brooklyn, NY 11221, USA"
+2146	2146	40.676	-73.897	13	"84 Pennsylvania Ave, Brooklyn, NY 11207, USA"
+2147	2147	40.755	-73.828	5	"42-9-42-21 Main St, Flushing, NY 11355, USA"
+2148	2148	40.776	-73.918	18	"23-48 Crescent St, Long Island City, NY 11105, USA"
+2149	2149	40.737	-73.864	4	"55-43 97th St, Flushing, NY 11368, USA"
+2150	2150	40.676	-73.818	6	"120-3-120-5 Rockaway Blvd, South Ozone Park, NY 11420, USA"
+2151	2151	40.7	-74.02	1	"Hugh L. Carey Tunnel, New York, NY 10004, USA"
+2152	2152	40.631	-73.973	2	"175-193 Lawrence Ave, Brooklyn, NY 11230, USA"
+2153	2153	40.857	-73.936	6	"900 W 190th St, New York, NY 10040, USA"
+2154	2154	40.701	-73.855	8	"83-52-83-98 Woodhaven Blvd, Woodhaven, NY 11421, USA"
+2155	2155	40.63	-73.966	7	"1135 Coney Island Ave, Brooklyn, NY 11230, USA"
+2156	2156	40.748	-73.879	18	"86-28 Roosevelt Ave, Queens, NY 11373, USA"
+2157	2157	40.623	-73.937	1	"1917 Flatbush Ave, Brooklyn, NY 11210, USA"
+2158	2158	40.655	-73.906	4	"Linden Blvd, Brooklyn, NY 11212, USA"
+2159	2159	40.601	-73.961	1	"2301 Coney Island Ave, Brooklyn, NY 11223, USA"
+2160	2160	40.673	-73.796	6	"127-02 143rd St, Jamaica, NY 11436, USA"
+2161	2161	40.692	-73.969	20	"200 Clinton Ave, Brooklyn, NY 11205, USA"
+2162	2162	40.626	-73.743	1	"Incinerator Rd, Inwood, NY, USA"
+2163	2163	40.718	-74.059	1	"1-21 Prior St, Jersey City, NJ 07302, USA"
+2164	2164	40.743	-73.827	20	"138-24 60th Ave, Flushing, NY 11355, USA"
+2165	2165	40.733	-73.939	2	"37-18 Railroad Ave, Long Island City, NY 11101, USA"
+2166	2166	40.734	-74.037	1	"128 Eighteenth St, Jersey City, NJ 07310, USA"
+2167	2167	40.707	-73.958	7	"Brooklyn Queens Expy, Brooklyn, NY 11211, USA"
+2168	2168	40.677	-73.963	3	"626 Grand Ave, Brooklyn, NY 11238, USA"
+2169	2169	40.726	-73.91	2	"58-60 55th Dr, Maspeth, NY 11378, USA"
+2170	2170	40.717	-73.832	3	"76-35 Grand Central Pkwy, Flushing, NY 11375, USA"
+2171	2171	40.83	-73.929	1	"Jerome Ave, Bronx, NY 10452, USA"
+2172	2172	40.725	-73.855	1	"98-29 67th Ave, Flushing, NY 11374, USA"
+2173	2173	40.737	-73.702	1	"84-49 266th St, Queens, NY 11001, USA"
+2174	2174	40.788	-73.958	7	"Shuman Running Track, New York, NY 10128, USA"
+2175	2175	40.688	-73.74	1	"120-44 224th St, Jamaica, NY 11411, USA"
+2176	2176	40.739	-73.815	5	"59-39 Kissena Blvd, Flushing, NY 11355, USA"
+2177	2177	40.668	-73.798	17	"141-0-141-98 135th Ave, South Ozone Park, NY 11436, USA"
+2178	2178	40.757	-73.908	11	"50-16-50-24 31st Ave, Woodside, NY 11377, USA"
+2179	2179	40.765	-73.906	3	"25-15 47th St, Long Island City, NY 11103, USA"
+2180	2180	40.711	-73.993	18	"Manhattan Bridge Pedestrian Path, New York, NY 10002, USA"
+2181	2181	40.742	-74.013	1	"2 Bloomfield St, New York, NY 10014, USA"
+2182	2182	40.758	-73.914	23	"31-53 45th St, Long Island City, NY 11103, USA"
+2183	2183	40.763	-74.002	1	"2005 Hudson River Greenway, New York, NY 10036, USA"
+2184	2184	40.675	-73.873	7	"2682 Pitkin Ave, Brooklyn, NY 11208, USA"
+2185	2185	40.741	-73.919	12	"47-1 46th St, Woodside, NY 11377, USA"
+2186	2186	40.764	-73.861	12	"10801 Grand Central Pkwy, Corona, NY 11368, USA"
+2187	2187	41.109	-73.864	5	"Phelps Ln, Sleepy Hollow, NY 10591, USA"
+2188	2188	40.713	-73.988	3	"227 Madison St, New York, NY 10002, USA"
+2189	2189	40.653	-73.8	7	"Unnamed Road, Jamaica, NY 11430, USA"
+2190	2190	40.668	-73.98	6	"326 7th Ave, Brooklyn, NY 11215, USA"
+2191	2191	40.796	-73.92	2	"36 Central Rd, New York, NY 10035, USA"
+2192	2192	40.669	-73.782	7	"153-65-153-81 Rockaway Blvd, Jamaica, NY 11434, USA"
+2193	2193	40.739	-73.846	12	"66-20 Grand Central Pkwy, Forest Hills, NY 11375, USA"
+2194	2194	40.695	-73.956	19	"847 Bedford Ave, Brooklyn, NY 11205, USA"
+2195	2195	40.634	-74.03	1	"191 73rd St, Brooklyn, NY 11209, USA"
+2196	2196	40.759	-73.853	6	"Flushing Bay Promenade & Northern Blvd & Grand Central Pkwy, Queens, NY, USA"
+2197	2197	40.679	-73.721	1	"1145 Jasper St S, Valley Stream, NY 11580, USA"
+2198	2198	40.649	-73.794	2	"Perimeter Rd, Jamaica, NY 11430, USA"
+2199	2199	40.64	-73.775	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+2200	2200	40.797	-74.017	5	"6800 Smith Ave, North Bergen, NJ 07047, USA"
+2201	2201	40.706	-73.96	2	"176-184 Ross St, Brooklyn, NY 11211, USA"
+2202	2202	40.67	-73.993	4	"145 12th St, Brooklyn, NY 11215, USA"
+2203	2203	40.623	-73.961	6	"1082-1098 E 15th St, Brooklyn, NY 11230, USA"
+2204	2204	40.708	-73.996	1	"E River Bikeway, New York, NY 10038, USA"
+2205	2205	40.708	-73.968	6	"431 Kent Ave, Brooklyn, NY 11249, USA"
+2206	2206	40.654	-73.838	3	"162-01 Cross Bay Blvd, Jamaica, NY 11414, USA"
+2207	2207	40.702	-74.039	6	"Ellis Island Bridge, Jersey City, NJ, USA"
+2208	2208	40.74	-73.918	3	"47-31 47th St, Flushing, NY 11377, USA"
+2209	2209	40.754	-73.925	3	"36-07 37th St, Astoria, NY 11101, USA"
+2210	2210	40.761	-73.932	2	"34-23-34-25 24th St, Astoria, NY 11106, USA"
+2211	2211	40.739	-73.894	1	"70-24 47th Ave, Woodside, NY 11377, USA"
+2212	2212	40.679	-73.88	1	"7 Atkins Ave, Brooklyn, NY 11208, USA"
+2213	2213	40.726	-73.893	3	"57-31 69th Ln, Flushing, NY 11378, USA"
+2214	2214	40.641	-73.777	2	"Perimeter Rd, Jamaica, NY 11430, USA"
+2215	2215	40.648	-73.776	2	"Perimeter Rd, Jamaica, NY 11430, USA"
+2216	2216	40.708	-73.961	9	"333-341 Roebling St, Brooklyn, NY 11211, USA"
+2217	2217	40.825	-73.942	12	"102 Bradhurst Ave, New York, NY 10039, USA"
+2218	2218	40.759	-73.935	2	"23-2-23-12 36th Ave, Astoria, NY 11106, USA"
+2219	2219	40.75	-73.862	6	"103-21-103-23 Roosevelt Ave, Corona, NY 11368, USA"
+2220	2220	40.729	-74.033	1	"20 Newport Pkwy, Jersey City, NJ 07310, USA"
+2221	2221	40.729	-73.95	7	"234 Calyer St, Brooklyn, NY 11222, USA"
+2222	2222	40.659	-73.992	6	"735 6th Ave, Brooklyn, NY 11215, USA"
+2223	2223	40.649	-73.962	1	"25 Tennis Ct, Brooklyn, NY 11226, USA"
+2224	2224	40.761	-73.86	7	"109-19-109-55 Ditmars Blvd, East Elmhurst, NY 11369, USA"
+2225	2225	40.832	-73.856	2	"1995 Cross Bronx Expy, Bronx, NY 10462, USA"
+2226	2226	40.708	-73.947	9	"133 Leonard St, Brooklyn, NY 11206, USA"
+2227	2227	40.832	-73.848	2	"1167 Havemeyer Ave, Bronx, NY 10462, USA"
+2228	2228	40.745	-74.01	2	"59 Chelsea Piers, New York, NY 10011, USA"
+2229	2229	40.763	-0.123	1	"Unnamed Road, 44653 Torre de Arcas, Teruel, Spain"
+2230	2230	40.777	0	2	"A-1414, 44652 Monroyo, Teruel, Spain"
+2231	2231	40.652	-73.959	6	"833 Flatbush Ave, Brooklyn, NY 11226, USA"
+2232	2232	40.815	-73.837	1	"I-678, Bronx, NY 10465, USA"
+2233	2233	40.734	-73.97	1	"24 FDR Drive, New York, NY 10002, USA"
+2234	2234	40.858	-73.867	1	"729 Pelham Pkwy N, Bronx, NY 10467, USA"
+2235	2235	40.702	-73.809	1	"89-52-89-98 146th St, Jamaica, NY 11435, USA"
+2236	2236	40.739	-73.92	3	"48-16 46th St, Woodside, NY 11377, USA"
+2237	2237	40.643	-73.797	2	"241 S Service Rd, Jamaica, NY 11430, USA"
+2238	2238	40.776	-73.928	2	"25-28 14th St, Long Island City, NY 11102, USA"
+2239	2239	40.824	-73.939	13	"214 W 148th St, New York, NY 10039, USA"
+2240	2240	40.673	-73.962	4	"781 Washington Ave, Brooklyn, NY 11238, USA"
+2241	2241	40.68	-73.983	4	"305 Douglass St, Brooklyn, NY 11217, USA"
+2242	2242	40.852	-73.927	1	"120-142 Laurel Hill Terrace, New York, NY 10040, USA"
+2243	2243	40.723	-73.908	3	"59-14 Maspeth Ave, Flushing, NY 11378, USA"
+2244	2244	40.712	-74.03	1	"20 Hudson St, Jersey City, NJ 07302, USA"
+2245	2245	40.722	-74.013	3	"2 New York Plaza, New York, NY 10013, USA"
+2246	2246	40.682	-73.919	2	"444 Bainbridge St, Brooklyn, NY 11233, USA"
+2247	2247	40.644	-73.776	7	"JFK Access Rd, Jamaica, NY 11430, USA"
+2248	2248	40.715	-73.852	1	"69-0-69-58 Juno St, Forest Hills, NY 11375, USA"
+2249	2249	40.642	-73.777	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+2250	2250	40.824	-73.95	7	"511 W 142nd St, New York, NY 10031, USA"
+2251	2251	40.797	-73.919	5	"50 Central Rd, New York, NY 10035, USA"
+2252	2252	40.637	-73.96	3	"1818 Newkirk Ave Owners Corporation, 1818 Newkirk Ave, Brooklyn, NY 11226, USA"
+2253	2253	40.657	-73.889	3	"520 Stanley Ave, Brooklyn, NY 11207, USA"
+2254	2254	40.694	-73.85	3	"87-11 95th St, Jamaica, NY 11421, USA"
+2255	2255	40.768	-73.875	6	"95-02 23rd Ave, Flushing, NY 11369, USA"
+2256	2256	40.693	0	1	"Unnamed Road, 12319 Castell de Cabres, Castelló, Spain"
+2257	2257	40.764	-73.88	6	"24-49 89th St, East Elmhurst, NY 11369, USA"
+2258	2258	40.607	-74.033	5	"Shore Pkwy, Brooklyn, NY 11209, USA"
+2259	2259	40.809	-73.969	1	"Hudson River Greenway, New York, NY, USA"
+2260	2260	40.76	-70.317	6	NA
+2261	2261	40.713	-73.955	13	"38 Marcy Ave, Brooklyn, NY 11211, USA"
+2262	2262	40.85	-73.934	12	"612 W 182nd St, New York, NY 10033, USA"
+2263	2263	40.729	-73.841	6	"112-27 68th Ave, Flushing, NY 11375, USA"
+2264	2264	40.5	-73.993	1	"Romer Shoal Light, Beach 227th St, New Jersey, USA"
+2265	2265	40.828	-73.922	14	"910 Grand Concourse, Bronx, NY 10451, USA"
+2266	2266	40.688	-73.876	1	"766 Jamaica Ave, Brooklyn, NY 11208, USA"
+2267	2267	40.717	-73.948	11	"106 Withers St, Brooklyn, NY 11211, USA"
+2268	2268	40.675	-73.811	1	"126-18 Rockaway Blvd, Jamaica, NY 11420, USA"
+2269	2269	40.691	-73.972	12	"221 Carlton Ave, Brooklyn, NY 11205, USA"
+2270	2270	40.764	-74.044	1	"1318 14th St, North Bergen, NJ 07047, USA"
+2271	2271	40.846	-73.845	1	"1500 Blondell Ave, Bronx, NY 10461, USA"
+2272	2272	40.829	-73.944	2	"449 W 151st St, New York, NY 10031, USA"
+2273	2273	40.66	-73.774	5	"166-5-166-99 Rockaway Blvd, Jamaica, NY 11434, USA"
+2274	2274	40.749	-73.906	3	"57-10 38th Ave, Flushing, NY 11377, USA"
+2275	2275	40.676	-73.95	9	"658 Nostrand Ave, Brooklyn, NY 11216, USA"
+2276	2276	40.634	-73.964	6	"608-630 Rugby Rd, Brooklyn, NY 11230, USA"
+2277	2277	40.626	-73.976	1	"104 Avenue I, Brooklyn, NY 11230, USA"
+2278	2278	40.721	-74.055	1	"I-78, Jersey City, NJ 07302, USA"
+2279	2279	40.629	-73.738	6	"369 Rockaway Turnpike, Lawrence, NY 11559, USA"
+2280	2280	40.709	-73.935	5	"327 Meserole St, Brooklyn, NY 11206, USA"
+2281	2281	40.67	-73.958	5	"831 Franklin Ave, Brooklyn, NY 11225, USA"
+2282	2282	40.854	-73.93	14	"570 W 189th St, New York, NY 10040, USA"
+2283	2283	40.604	-74.085	1	"5 Grasmere Ave, Staten Island, NY 10304, USA"
+2284	2284	40.713	-73.801	1	"84-38 165th St, Jamaica, NY 11432, USA"
+2285	2285	40.659	-73.956	1	"136 Rutland Rd, Brooklyn, NY 11225, USA"
+2286	2286	40.771	-73.838	2	"31-07 Downing St, Flushing, NY 11354, USA"
+2287	2287	40.709	-73.944	6	"195 Graham Ave, Brooklyn, NY 11206, USA"
+2288	2288	40.758	-74.031	1	"1718 Adams St, Hoboken, NJ 07030, USA"
+2289	2289	40.608	-73.992	3	"2066 78th St, Brooklyn, NY 11214, USA"
+2290	2290	40.783	-73.961	1	"Shuman Running Track, New York, NY 10128, USA"
+2291	2291	40.711	-73.795	1	"87-27 168th St, Jamaica, NY 11432, USA"
+2292	2292	40.714	-73.939	6	"269 Devoe St, Brooklyn, NY 11211, USA"
+2293	2293	40.687	-74.001	4	"16 Tiffany Pl, Brooklyn, NY 11231, USA"
+2294	2294	40.799	-73.928	2	"Bobby Wagner Walk, New York, NY 10035, USA"
+2295	2295	40.736	-73.923	2	"50-60 43rd St, Flushing, NY 11377, USA"
+2296	2296	40.719	-73.93	1	"11 Maspeth Ave, Brooklyn, NY 11211, USA"
+2297	2297	40.69	-73.985	3	"227 Livingston St, Brooklyn, NY 11201, USA"
+2298	2298	40.686	-73.957	10	"372 Franklin Ave, Brooklyn, NY 11238, USA"
+2299	2299	40.653	-73.741	7	"241-62 148th Dr, Jamaica, NY 11422, USA"
+2300	2300	40.665	-73.892	1	"674-696 Livonia Ave, Brooklyn, NY 11207, USA"
+2301	2301	40.748	-73.898	8	"37-15 65th St, Flushing, NY 11377, USA"
+2302	2302	40.761	-74.058	1	"Postal Service Rd, Secaucus, NJ 07094, USA"
+2303	2303	40.835	-73.941	3	"501-509 W 160th St, New York, NY 10032, USA"
+2304	2304	40.648	-73.968	3	"66 Argyle Rd, Brooklyn, NY 11218, USA"
+2305	2305	40.732	-73.971	2	"E River Bikeway, New York, NY 10009, USA"
+2306	2306	40.762	-73.909	3	"28-34 47th St, Long Island City, NY 11103, USA"
+2307	2307	40.704	-73.925	3	"304 Troutman St, Brooklyn, NY 11237, USA"
+2308	2308	40.831	-73.868	3	"1242 Commonwealth Ave, Bronx, NY 10472, USA"
+2309	2309	40.757	-73.893	2	"31-45 74th Street, Flushing, NY 11370, USA"
+2310	2310	40.674	-74.016	1	"465 Van Brunt St, Brooklyn, NY 11231, USA"
+2311	2311	40.657	-73.959	2	"32 Hawthorne St, Brooklyn, NY 11225, USA"
+2312	2312	21.116	-83.061	1	NA
+2313	2313	40.708	-74.02	1	"Battery Park City Esplanade, New York, NY 10280, USA"
+2314	2314	40.827	-73.961	1	"679 Riverside Dr, New York, NY 10031, USA"
+2315	2315	40.833	-73.862	2	"1882-1888 Westchester Ave, Bronx, NY 10472, USA"
+2316	2316	40.776	-73.921	2	"21-16 24th Ave, Long Island City, NY 11102, USA"
+2317	2317	40.692	-73.957	2	"217 Franklin Ave, Brooklyn, NY 11205, USA"
+2318	2318	40.755	-73.832	2	"13230 Sanford Ave, Flushing, NY 11355, USA"
+2319	2319	40.692	-73.967	2	"222 Washington Ave, Brooklyn, NY 11205, USA"
+2320	2320	40.684	-73.859	1	"81-16 Rock Blvd, Ozone Park, NY 11416, USA"
+2321	2321	40.71	-73.793	12	"168-41 88th Ave, Jamaica, NY 11432, USA"
+2322	2322	40.747	-73.952	2	"10-15 46th Ave, Long Island City, NY 11101, USA"
+2323	2323	40.673	-73.993	6	"69 2nd Ave, Brooklyn, NY 11215, USA"
+2324	2324	40.702	-73.897	2	"70-2 60th Ln, Ridgewood, NY 11385, USA"
+2325	2325	40.76	-73.821	1	"144-03 Barclay Ave, Flushing, NY 11355, USA"
+2326	2326	40.667	-73.796	11	"144-02 N Conduit Ave, Jamaica, NY 11434, USA"
+2327	2327	41.142	-73.285	2	"Pease Ave & I-95, Southport, CT 06890, USA"
+2328	2328	40.65	-73.774	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+2329	2329	40.664	-73.942	1	"606-610 Empire Blvd, Brooklyn, NY 11213, USA"
+2330	2330	40.741	-73.885	6	"45-12 80th St, Flushing, NY 11373, USA"
+2331	2331	40.699	-73.96	4	"7488 Wallabout St, Brooklyn, NY 11211, USA"
+2332	2332	40.649	-73.777	2	"Perimeter Rd, Jamaica, NY 11430, USA"
+2333	2333	40.743	-73.886	1	"42-23-42-25 79th St, Elmhurst, NY 11373, USA"
+2334	2334	40.782	-73.912	1	"20-44 24th St, Queens, NY 11105, USA"
+2335	2335	40.733	-74.037	1	"125 Eighteenth St, Jersey City, NJ 07310, USA"
+2336	2336	40.669	-73.944	3	"730 Eastern Pkwy, Brooklyn, NY 11213, USA"
+2337	2337	40.753	-73.904	2	"33-19 57th St, Woodside, NY 11377, USA"
+2338	2338	41.004	-73.862	2	"Dassern Dr, Dobbs Ferry, NY 10522, USA"
+2339	2339	40.833	-73.943	4	"512 W 157th St, New York, NY 10032, USA"
+2340	2340	40.755	-73.913	1	"32-33 48th St, Long Island City, NY 11103, USA"
+2341	2341	40.727	-73.94	4	"663-675 Morgan Ave, Brooklyn, NY 11222, USA"
+2342	2342	40.771	-73.933	2	"11-29 30th Rd, Long Island City, NY 11102, USA"
+2343	2343	48.707	-72.246	1	"2343-2799 Chemin du Lac, Saint-Félicien, QC G0W, Canada"
+2344	2344	40.749	-73.833	1	"55-2 College Point Blvd, Flushing, NY 11355, USA"
+2345	2345	40.677	-73.914	1	"2025 Atlantic Ave, Brooklyn, NY 11233, USA"
+2346	2346	40.729	-73.864	2	"63-43 Booth St, Rego Park, NY 11374, USA"
+2347	2347	40.748	-73.799	5	"49-27 169th St, Flushing, NY 11365, USA"
+2348	2348	40.75	-73.865	1	"100-14 39th Ave, Corona, NY 11368, USA"
+2349	2349	40.771	-73.928	2	"14-37 29th Ave, Long Island City, NY 11102, USA"
+2350	2350	40.664	-73.829	1	"Aqueduct Rd, Jamaica, NY 11430, USA"
+2351	2351	40.776	-73.914	4	"22-57-22-65 28th St, Astoria, NY 11105, USA"
+2352	2352	40.706	-73.812	3	"87-29-87-41 144th St, Briarwood, NY 11435, USA"
+2353	2353	40.818	-73.97	4	"799 River Rd, Edgewater, NJ 07020, USA"
+2354	2354	40.751	-73.851	1	"Grand Central Pkwy, Corona, NY 11368, USA"
+2355	2355	40.625	-74.028	1	"384 83rd St, Brooklyn, NY 11209, USA"
+2356	2356	40.975	-74.103	3	"20-26 Circle Ave, Ridgewood, NJ 07450, USA"
+2357	2357	40.622	-73.987	1	"5921 18th Ave, Brooklyn, NY 11204, USA"
+2358	2358	40.698	-74.029	5	"513B Wheeler Ave, New York, NY 10004, USA"
+2359	2359	40.743	-73.729	2	"Cross Island Pkwy & Grand Central Pkwy, Queens, NY 11426, USA"
+2360	2360	40.729	-74.026	1	"Holland Tunnel, New Jersey, USA"
+2361	2361	40.694	-74.022	1	"Craig Rd N, Brooklyn, NY 11231, USA"
+2362	2362	40.696	-73.946	9	"911 Myrtle Ave, Brooklyn, NY 11206, USA"
+2363	2363	40.655	-73.81	1	"142 130th Pl, Jamaica, NY 11430, USA"
+2364	2364	40.67	-73.848	1	"1000 NY-27, Howard Beach, NY 11414, USA"
+2365	2365	40.755	-73.939	4	"39-26 23rd St, Long Island City, NY 11101, USA"
+2366	2366	40.74	-73.965	4	"Center Blvd, Long Island City, NY 11101, USA"
+2367	2367	40.775	-73.879	1	"Runway Drive, East Elmhurst, NY 11371, USA"
+2368	2368	40.728	-73.832	6	"134-2 Jewel Ave, Flushing, NY 11367, USA"
+2369	2369	40.765	-73.821	1	"144-81-144-99 Northern Blvd, Flushing, NY 11354, USA"
+2370	2370	40.644	-73.777	3	"JFK Access Rd, Jamaica, NY 11430, USA"
+2371	2371	40.626	-73.994	3	"1504 60th St, Brooklyn, NY 11219, USA"
+2372	2372	40.774	-73.972	3	"City Employees War Memorial Flag Pole, New York, NY 10019, USA"
+2373	2373	40.66	-73.773	1	"147-75 Farmers Blvd, Jamaica, NY 11434, USA"
+2374	2374	40.792	-74.011	1	"406 65th St, West New York, NJ 07093, USA"
+2375	2375	40.738	-73.869	2	"92-44 54th Ave, Flushing, NY 11373, USA"
+2376	2376	40.667	-73.781	4	"JFK Expressway, Jamaica, NY 11434, USA"
+2377	2377	40.778	-73.992	1	"9a Hudson River Greenway, New York, NY 10069, USA"
+2378	2378	41.014	-73.71	1	"Cross Westchester Expy, Rye, NY 10580, USA"
+2379	2379	40.751	-73.953	2	"43-82 Vernon Blvd, Long Island City, NY 11101, USA"
+2380	2380	40.684	-73.833	1	"108-18-108-20 Liberty Ave, South Richmond Hill, NY 11419, USA"
+2381	2381	40.716	-73.984	1	"19 1/2 Pitt St, New York, NY 10002, USA"
+2382	2382	40.664	-73.96	1	"18-44 Sullivan Pl, Brooklyn, NY 11225, USA"
+2383	2383	40.823	-73.879	1	"1488 Bruckner Blvd, Bronx, NY 10473, USA"
+2384	2384	40.61	-73.964	2	"905 Avenue P, Brooklyn, NY 11223, USA"
+2385	2385	40.609	-73.97	1	"1696-1704 E 4th St, Brooklyn, NY 11223, USA"
+2386	2386	40.692	-73.903	1	"300 Cooper St, Brooklyn, NY 11237, USA"
+2387	2387	40.773	-73.912	1	"23-17 33rd St, Long Island City, NY 11105, USA"
+2388	2388	40.733	-73.944	3	"371 Greenpoint Ave, Brooklyn, NY 11222, USA"
+2389	2389	40.826	-73.942	2	"327 Edgecombe Ave, New York, NY 10031, USA"
+2390	2390	38.676	-69.761	2	NA
+2391	2391	40.701	-73.818	2	"88-0-88-98 134th St, Richmond Hill, NY 11418, USA"
+2392	2392	40.586	-73.987	1	"144 Bay 50th St, Brooklyn, NY 11214, USA"
+2393	2393	40.702	-73.95	1	"79 Walton St, Brooklyn, NY 11206, USA"
+2394	2394	40.755	-73.911	2	"50-18 Broadway, Woodside, NY 11377, USA"
+2395	2395	41.233	-74.005	1	"181 NY-210, Stony Point, NY 10980, USA"
+2396	2396	33.909	-72.359	1	NA
+2397	2397	40.903	-73.879	1	"Jerome Ave, Bronx, NY 10470, USA"
+2398	2398	40.822	-73.929	1	"610 River Ave, Bronx, NY 10451, USA"
+2399	2399	40.805	-73.911	2	"Bruckner Expy, Bronx, NY 10454, USA"
+2400	2400	40.766	-73.833	1	"33-17 Prince St, Flushing, NY 11354, USA"
+2401	2401	40.689	-73.83	1	"114-5 101st Ave, South Richmond Hill, NY 11419, USA"
+2402	2402	40.715	-74.029	2	"Hudson River Waterfront Walkway, Jersey City, NJ 07302, USA"
+2403	2403	40.686	-73.976	3	"127 Fort Greene Pl, Brooklyn, NY 11217, USA"
+2404	2404	40.844	-73.858	1	"1649 Bronxdale Ave, Bronx, NY 10462, USA"
+2405	2405	40.64	-73.991	1	"4220 12th Ave, Brooklyn, NY 11219, USA"
+2406	2406	40.843	-73.889	1	"779 Fairmount Pl, Bronx, NY 10460, USA"
+2407	2407	40.624	-73.928	1	"1511 E 49th St, Brooklyn, NY 11234, USA"
+2408	2408	40.697	-73.923	6	"125-137 Himrod St, Brooklyn, NY 11221, USA"
+2409	2409	40.756	-73.866	1	"33-45 102nd St, Flushing, NY 11368, USA"
+2410	2410	40.656	-74.002	1	"177 33rd St, Brooklyn, NY 11232, USA"
+2411	2411	40.859	-73.914	2	"2060 Sedgwick Ave, Bronx, NY 10453, USA"
+2412	2412	40.875	-73.891	2	"3176-3398 Paul Ave, Bronx, NY 10468, USA"
+2413	2413	40.715	-73.773	1	"188-14 Hillside Avenue, Jamaica, NY 11423, USA"
+2414	2414	42.376	-78.727	1	"8731-8799 Crumb Hill Rd, East Otto, NY 14729, USA"
+2415	2415	40.66	-73.931	4	"553 Utica Ave, Brooklyn, NY 11203, USA"
+2416	2416	40.644	0	2	"Unnamed Road, 12319 Castell de Cabres, Castelló, Spain"
+2417	2417	40.495	-73.943	1	"Romer Shoal Light, Beach 227th St, New Jersey, USA"
+2418	2418	40.819	-73.892	1	"950-998 Bruckner Blvd, Bronx, NY 10459, USA"
+2419	2419	40.65	-73.919	1	"115 E 88th St, Brooklyn, NY 11236, USA"
+2420	2420	40.659	-73.804	14	"318 Federal Cir, Jamaica, NY 11430, USA"
+2421	2421	40.705	-73.938	5	"16 McKibbin Ct, Brooklyn, NY 11206, USA"
+2422	2422	40.883	-73.908	2	"3216-3240 Riverdale Ave, Bronx, NY 10463, USA"
+2423	2423	40.818	-73.943	1	"218 W 139th St, New York, NY 10030, USA"
+2424	2424	40.625	-73.927	1	"1452 E 51st St, Brooklyn, NY 11234, USA"
+2425	2425	40.774	-73.902	1	"20-68-20-70 42nd St, Astoria, NY 11105, USA"
+2426	2426	40.645	-73.973	1	"287-289 E 7th St, Brooklyn, NY 11218, USA"
+2427	2427	40.736	-73.939	1	"30-27-30-99 Review Ave, Long Island City, NY 11101, USA"
+2428	2428	40.633	-73.967	2	"1010 Coney Island Ave, Brooklyn, NY 11230, USA"
+2429	2429	40.78	-73.882	1	"Bowery Bay Blvd, East Elmhurst, NY 11369, USA"
+2430	2430	40.648	-74.077	1	"160 Richmond Terrace, Staten Island, NY 10301, USA"
+2431	2431	40.679	-74.008	3	"65-81 Richards St, Brooklyn, NY 11231, USA"
+2432	2432	40.755	-73.861	2	"34-41 107th St, Flushing, NY 11368, USA"
+2433	2433	40.835	-73.86	2	"1935 McGraw Ave, Bronx, NY 10462, USA"
+2434	2434	40.629	-73.962	1	"831-837 E 15th St, Brooklyn, NY 11230, USA"
+2435	2435	40.681	-73.791	1	"154-1-154-99 Foch Blvd, Jamaica, NY 11434, USA"
+2436	2436	40.722	-74.017	1	"215 West St, New York, NY 10013, USA"
+2437	2437	40.705	-73.765	2	"108-0-108-98 192nd St, St. Albans, NY 11412, USA"
+2438	2438	40.757	-73.911	2	"48-5 Broadway, Woodside, NY 11377, USA"
+2439	2439	40.597	-73.999	1	"8819-8849 Bay Pkwy, Brooklyn, NY 11214, USA"
+2440	2440	40.677	-73.911	3	"180 Rockaway Ave, Brooklyn, NY 11233, USA"
+2441	2441	40.783	-73.94	4	"92 Bobby Wagner Walk, New York, NY 10128, USA"
+2442	2442	40.576	-73.98	5	"1205 Surf Ave, Brooklyn, NY 11224, USA"
+2443	2443	40.688	-73.913	1	"1062-1064 Halsey St, Brooklyn, NY 11207, USA"
+2444	2444	40.753	-73.821	1	"44-65 Kissena Blvd, Flushing, NY 11355, USA"
+2445	2445	40.596	-73.962	2	"818 Avenue V, Brooklyn, NY 11223, USA"
+2446	2446	40.759	-73.849	3	"125-00 Northern Blvd, Corona, NY 11368, USA"
+2447	2447	40.711	-74.02	3	"Battery Park City Esplanade, New York, NY 10280, USA"
+2448	2448	40.705	-73.915	2	"449 Himrod St, Brooklyn, NY 11237, USA"
+2449	2449	40.761	-73.954	2	"John Finley Walk, New York, NY 10065, USA"
+2450	2450	40.698	-73.921	1	"238-240 Wilson Ave, Brooklyn, NY 11237, USA"
+2451	2451	40.677	-73.961	1	"409 St Marks Ave, Brooklyn, NY 11238, USA"
+2452	2452	40.751	-73.958	2	"157 E Rd, New York, NY 10044, USA"
+2453	2453	40.65	-74.016	1	"4808 2nd Ave, Brooklyn, NY 11232, USA"
+2454	2454	40.768	-74.021	1	"Boulevard E & NJ-495 & Kennedy Blvd E, Weehawken, NJ 07086, USA"
+2455	2455	40.684	-73.936	1	"480 Hancock St, Brooklyn, NY 11233, USA"
+2456	2456	40.7	-73.92	1	"225A Himrod St, Brooklyn, NY 11237, USA"
+2457	2457	40.664	-73.986	1	"309A 15th St, Brooklyn, NY 11215, USA"
+2458	2458	40.629	-73.973	1	"424 Foster Ave, Brooklyn, NY 11230, USA"
+2459	2459	40.713	-73.986	1	"257-297 Madison St, New York, NY 10002, USA"
+2460	2460	40.894	-73.857	1	"4210 White Plains Rd, Bronx, NY 10466, USA"
+2461	2461	40.773	-73.853	1	"1189A 29th Ave, Flushing, NY 11354, USA"
+2462	2462	40.63	-74.029	1	"270 77th St, Brooklyn, NY 11209, USA"
+2463	2463	40.645	-74.007	1	"573 48th St, Brooklyn, NY 11220, USA"
+2464	2464	40.798	-73.95	1	"1-7 W 111th St, New York, NY 10026, USA"
+2465	2465	40.738	-73.87	1	"92-16 54th Ave, Flushing, NY 11373, USA"
+2466	2466	40.852	-73.936	8	"44 Bennett Ave, New York, NY 10033, USA"
+2467	2467	40.852	-73.93	2	"416 Audubon Ave, New York, NY 10033, USA"
+2468	2468	40.64	-73.97	1	"351 E 9th St, Brooklyn, NY 11218, USA"
+2469	2469	40.615	-73.929	1	"2240 Flatbush Ave, Brooklyn, NY 11226, USA"
+2470	2470	40.705	-73.987	5	"10 Jay St, Brooklyn, NY 11201, USA"
+2471	2471	40.658	-73.963	2	"167-199 East Dr, Brooklyn, NY 11225, USA"
+2472	2472	40.717	-0.117	6	"Unnamed Road, 12311 Sorita Maestrat, Castelló, Spain"
+2473	2473	40.863	-73.905	6	"2401-2413 University Ave, Bronx, NY 10468, USA"
+2474	2474	40.789	-73.915	2	"McCarron Dr, New York, NY 11105, USA"
+2475	2475	40.772	-73.884	1	"5 Marine Terminal Rd, East Elmhurst, NY 11371, USA"
+2476	2476	40.639	-73.801	2	"S Service Rd, Jamaica, NY 11430, USA"
+2477	2477	40.756	-73.845	2	"123-01 Roosevelt Ave, Flushing, NY 11368, USA"
+2478	2478	40.741	-73.98	376	"221 E 27th St, New York, NY 10016, USA"
+2479	2479	40.735	-73.994	1718	"57 5th Ave, New York, NY 10003, USA"
+2480	2480	40.791	-73.966	306	"10 W 95th St, New York, NY 10025, USA"
+2481	2481	40.758	-73.988	3349	"St. James Theatre, 246 W 44th St, New York, NY 10036, USA"
+2482	2482	40.76	-73.988	7972	"307 W 46th St, New York, NY 10036, USA"
+2483	2483	40.752	-73.978	12632	"124 Park Ave, New York, NY 10016, USA"
+2484	2484	40.649	-73.783	11241	"Terminal 7, Jamaica, NY 11430, USA"
+2485	2485	40.649	-73.782	3390	"Terminal 7, Jamaica, NY 11430, USA"
+2486	2486	40.785	-73.954	1919	"75 E 93rd St, New York, NY 10128, USA"
+2487	2487	40.671	-73.985	10	"386 5th Ave, Brooklyn, NY 11215, USA"
+2488	2488	40.724	-74.005	2116	"121 Ave of the Americas, New York, NY 10013, USA"
+2489	2489	40.761	-73.989	687	"330 W 47th St, New York, NY 10036, USA"
+2490	2490	40.762	-73.978	18608	"53W53, 53 W 53rd St, New York, NY 10019, USA"
+2491	2491	40.772	-73.983	7982	"Jaffe Dr, New York, NY 10023, USA"
+2492	2492	40.786	-73.953	2108	"1220 Park Ave, New York, NY 10128, USA"
+2493	2493	40.812	-73.961	1355	"3080 Broadway, New York, NY 10027, USA"
+2494	2494	40.742	-74.001	3334	"151 8th Ave, New York, NY 10011, USA"
+2495	2495	40.73	-73.991	1548	"149-179 E 8th St, New York, NY 10003, USA"
+2496	2496	40.761	-73.985	12246	"208-220 W 49th St, New York, NY 10019, USA"
+2497	2497	40.763	-73.974	3392	"1 W 57th St, New York, NY 10019, USA"
+2498	2498	40.761	-74	2151	"1 River Pl, New York, NY 10036, USA"
+2499	2499	40.771	-73.994	31	"642 W 57th St, New York, NY 10019, USA"
+2500	2500	40.709	-74.002	1881	"324 Pearl St, New York, NY 10038, USA"
+2501	2501	40.707	-74.01	557	"Trump Bldg, New York, NY 10005, USA"
+2502	2502	40.803	-73.957	489	"2101 Frederick Douglass Blvd, New York, NY 10026, USA"
+2503	2503	40.755	-73.976	4080	"240 Park Ave, New York, NY 11205, USA"
+2504	2504	40.718	-74.003	512	"67 White St, New York, NY 10013, USA"
+2505	2505	40.747	-73.891	1339	"7413 Roosevelt Ave, Jackson Heights, NY 11372, USA"
+2506	2506	40.695	-73.984	988	"132-160 Flatbush Ave Ext, Brooklyn, NY 11201, USA"
+2507	2507	40.745	-73.979	4859	"164 E 33rd St, New York, NY 10016, USA"
+2508	2508	40.725	-74.006	552	"119 Varick St, New York, NY 10013, USA"
+2509	2509	40.741	-73.989	1787	"950 Broadway, New York, NY 10010, USA"
+2510	2510	40.742	-73.983	2857	"90-98 Lexington Ave, New York, NY 10016, USA"
+2511	2511	40.769	-73.952	2575	"1420 York Ave, New York, NY 10021, USA"
+2512	2512	40.791	-73.971	40	"127-129 W 92nd St, New York, NY 10025, USA"
+2513	2513	40.761	-73.966	803	"206 E 59th St, New York, NY 10022, USA"
+2514	2514	40.728	-74.007	1285	"82-98 King St, New York, NY 10014, USA"
+2515	2515	40.717	-74.013	820	"177-185 West St, New York, NY 10282, USA"
+2516	2516	40.757	-73.985	5856	"145 W 44th St, New York, NY 10036, USA"
+2517	2517	40.684	-73.977	420	"593-603 Atlantic Ave, Brooklyn, NY 11217, USA"
+2518	2518	40.722	-74.005	1139	"8 Thompson St, New York, NY 10013, USA"
+2519	2519	40.772	-73.919	423	"27 Hoyt Ave N, Astoria, NY 11102, USA"
+2520	2520	40.715	-74.007	308	"91 Chambers St, New York, NY 10007, USA"
+2521	2521	40.759	-73.98	1259	"Rockefeller Plaza, 45 Rockefeller Plaza, New York, NY 10111, USA"
+2522	2522	40.758	-73.971	4642	"599 Lexington Avenue, 599 Lexington Ave, New York, NY 10022, USA"
+2523	2523	40.766	-73.981	2333	"221 W 57th St, New York, NY 10019, USA"
+2524	2524	40.76	-73.968	2636	"940 3rd Ave, New York, NY 10022, USA"
+2525	2525	40.728	-74.003	2232	"226-238 Ave of the Americas, New York, NY 10014, USA"
+2526	2526	40.744	-73.886	58	"79-2-79-16 Woodside Ave, Elmhurst, NY 11373, USA"
+2527	2527	40.689	-73.989	1374	"80-88 Smith St, Brooklyn, NY 11201, USA"
+2528	2528	40.746	-73.973	2043	"337 E 37th St, New York, NY 10016, USA"
+2529	2529	40.751	-73.97	5276	"319 E 44th St, New York, NY 10017, USA"
+2530	2530	40.81	-73.959	2275	"1230 Amsterdam Ave, New York, NY 10027, USA"
+2531	2531	40.761	-73.991	2610	"663 9th Ave, New York, NY 10036, USA"
+2532	2532	40.759	-73.978	2160	"45 Rockefeller Plaza, New York, NY 10111, USA"
+2533	2533	40.724	-73.998	1379	"557-561 Broadway, New York, NY 10012, USA"
+2534	2534	40.794	-73.971	989	"206 W 96th St, New York, NY 10025, USA"
+2535	2535	40.743	-74	3580	"180 8th Ave, New York, NY 10011, USA"
+2536	2536	40.781	-73.954	1107	"146 E 89th St, New York, NY 10128, USA"
+2537	2537	40.791	-73.951	337	"37-55 E 102nd St, New York, NY 10029, USA"
+2538	2538	40.753	-73.975	5585	"438-450 Lexington Ave, New York, NY 10017, USA"
+2539	2539	40.749	-73.977	4460	"140 E 39th St, New York, NY 10016, USA"
+2540	2540	40.713	-73.958	230	"280 Grand St, Brooklyn, NY 11211, USA"
+2541	2541	40.793	-73.967	3098	"747 Columbus Ave, New York, NY 10025, USA"
+2542	2542	40.783	-73.978	3306	"172 W 79th St, New York, NY 10024, USA"
+2543	2543	40.74	-73.986	2987	"104-106 E 23rd St, New York, NY 10010, USA"
+2544	2544	40.754	-73.993	2294	"307 W 36th St, New York, NY 10018, USA"
+2545	2545	40.74	-73.998	998	"150 W 17th St, New York, NY 10011, USA"
+2546	2546	40.806	-73.965	2835	"549-599 W 113th St, New York, NY 10025, USA"
+2547	2547	40.769	-73.987	3663	"444 W 58th St, New York, NY 10019, USA"
+2548	2548	40.755	-73.962	424	"FDR Drive, New York, NY 10022, USA"
+2549	2549	40.74	-74.002	3200	"92 8th Ave, New York, NY 10011, USA"
+2550	2550	40.766	-73.988	382	"404 W 54th St, New York, NY 10019, USA"
+2551	2551	40.767	-73.99	2652	"800 10th Ave, New York, NY 10019, USA"
+2552	2552	40.697	-73.992	216	"2 Monroe Place, Brooklyn, NY 11201, USA"
+2553	2553	40.737	-74.001	1699	"2-14 7th Ave, New York, NY 10011, USA"
+2554	2554	40.778	-73.945	772	"1700 York Ave, New York, NY 10128, USA"
+2555	2555	40.733	-74.003	2012	"99 7th Ave S, New York, NY 10014, USA"
+2556	2556	40.734	-73.987	3023	"146-198 E 15th St, New York, NY 10003, USA"
+2557	2557	40.802	-73.945	262	"1463 5th Ave, New York, NY 10035, USA"
+2558	2558	40.766	-73.926	816	"3091 Crescent St, Astoria, NY 11102, USA"
+2559	2559	40.732	-73.985	1424	"228 2nd Ave, New York, NY 10003, USA"
+2560	2560	40.761	-73.924	976	"32-10 33rd St, Long Island City, NY 11106, USA"
+2561	2561	40.796	-73.971	2331	"240-254 W 98th St, New York, NY 10025, USA"
+2562	2562	40.78	-73.95	2522	"1720 2nd Ave, New York, NY 10128, USA"
+2563	2563	40.794	-73.969	304	"122 W 97th St, New York, NY 10025, USA"
+2564	2564	40.77	-73.982	2149	"1870 Broadway, New York, NY 10023, USA"
+2565	2565	40.772	-73.947	1894	"44 East End Ave, New York, NY 10028, USA"
+2566	2566	40.729	-73.981	1640	"194 Avenue A, New York, NY 10009, USA"
+2567	2567	40.748	-73.913	11	"39-26-39-28 51st St, Woodside, NY 11377, USA"
+2568	2568	40.731	-73.978	362	"Stuyvesant Walk, New York, NY 10009, USA"
+2569	2569	40.749	-73.984	3549	"02 E 35th St, New York, NY 10016, USA"
+2570	2570	40.8	-73.97	1672	"885 West End Ave, New York, NY 10025, USA"
+2571	2571	40.76	-73.97	3584	"666 Lexington Ave, New York, NY 10022, USA"
+2572	2572	40.741	-74	190	"236 W 17th St, New York, NY 10011, USA"
+2573	2573	40.744	-73.978	129	"221-223 E 32nd St, New York, NY 10016, USA"
+2574	2574	40.725	-73.945	2	"690 Humboldt St, Brooklyn, NY 11222, USA"
+2575	2575	40.77	-73.959	286	"215 E 73rd St, New York, NY 10021, USA"
+2576	2576	40.779	-73.98	111	"155 W 73rd St, New York, NY 10023, USA"
+2577	2577	40.751	-73.94	2851	"25-125--25-6725- Queens Plaza N, Long Island City, NY 11101, USA"
+2578	2578	40.775	-73.964	2962	"14 E 77th St, New York, NY 10075, USA"
+2579	2579	40.724	-74.001	597	"138 Spring St, New York, NY 10012, USA"
+2580	2580	40.68	-73.984	40	"280-300 Douglass St, Brooklyn, NY 11217, USA"
+2581	2581	40.717	-74.015	1237	"315 North End Ave, New York, NY 10282, USA"
+2582	2582	40.812	-73.938	232	"2201 5th Ave, New York, NY 10037, USA"
+2583	2583	40.756	-73.98	2147	"7 W 45th St, New York, NY 10036, USA"
+2584	2584	40.765	-73.927	447	"31-28-31-30 Crescent St, Astoria, NY 11106, USA"
+2585	2585	40.757	-74.001	1753	"548 W 36th St, New York, NY 10018, USA"
+2586	2586	40.777	-73.989	1480	"136 Riverside Blvd, New York, NY 10069, USA"
+2587	2587	40.728	-73.887	44	"Long Island Expy, Queens, NY, USA"
+2588	2588	40.726	-73.995	1246	"56-58 Bleecker St, New York, NY 10012, USA"
+2589	2589	40.73	-73.997	496	"65-77 Washington Square S, New York, NY 10012, USA"
+2590	2590	40.77	-73.935	4	"30-62-30-98 Vernon Blvd, Astoria, NY 11102, USA"
+2591	2591	40.763	-73.875	68	"94-5-94-7 Astoria Blvd, East Elmhurst, NY 11369, USA"
+2592	2592	40.771	-73.955	297	"349 E 76th St, New York, NY 10021, USA"
+2593	2593	40.709	-74.017	1366	"100-198 South End Ave, New York, NY 10280, USA"
+2594	2594	40.76	-73.979	2631	"45 Rockefeller Plaza, New York, NY 10020, USA"
+2595	2595	40.709	-74.008	524	"Home Insurance Plaza, New York, NY 10038, USA"
+2596	2596	40.755	-73.941	248	"21-2 40th Ave, Long Island City, NY 11101, USA"
+2597	2597	40.809	-73.952	769	"2290 Frederick Douglass Blvd, New York, NY 10027, USA"
+2598	2598	40.773	-73.915	47	"23-68 31st St, Astoria, NY 11105, USA"
+2599	2599	40.746	-73.896	88	"40-09 69th St, Flushing, NY 11377, USA"
+2600	2600	40.79	-73.898	5	"30-15 11 Ave, Queens, NY 11105, USA"
+2601	2601	40.741	-74.007	918	"421 W 13th St, New York, NY 10014, USA"
+2602	2602	40.741	-73.993	556	"48 W 21st St, New York, NY 10010, USA"
+2603	2603	40.714	-74.013	597	"140 West St, New York, NY 10007, USA"
+2604	2604	40.787	-73.948	334	"1777-1779 3rd Ave, New York, NY 10029, USA"
+2605	2605	40.806	-73.947	216	"241-245 Lenox Ave, New York, NY 10027, USA"
+2606	2606	40.693	-73.988	144	"375 Pearl St, Brooklyn, NY 11201, USA"
+2607	2607	40.734	-74.005	542	"223 W 10th St, New York, NY 10014, USA"
+2608	2608	40.794	-73.968	127	"101-125 W 97th St, New York, NY 10025, USA"
+2609	2609	40.781	-73.977	306	"113 W 77th St, New York, NY 10024, USA"
+2610	2610	40.722	-73.846	41	"1072-10720 Queens Blvd, Forest Hills, NY 11375, USA"
+2611	2611	40.752	-73.936	69	"3940-4016 29th St, Long Island City, NY 11101, USA"
+2612	2612	40.769	-73.964	268	"121 E 69th St, New York, NY 10021, USA"
+2613	2613	40.769	-73.918	78	"25-29 32nd St, Long Island City, NY 11102, USA"
+2614	2614	40.685	-73.991	117	"347 Baltic St, Brooklyn, NY 11201, USA"
+2615	2615	40.763	-73.975	2175	"6 W 57th St, New York, NY 10019, USA"
+2616	2616	40.682	-73.98	342	"82 4th Ave, Brooklyn, NY 11217, USA"
+2617	2617	40.851	-73.938	184	"729 W 181st St, New York, NY 10033, USA"
+2618	2618	40.764	-73.953	53	"525 E 68th St, New York, NY 10065, USA"
+2619	2619	40.784	-74.024	1	"1134 50th St, North Bergen, NJ 07047, USA"
+2620	2620	40.737	-73.973	41	"15 Waterside Plaza, New York, NY 10010, USA"
+2621	2621	40.697	-73.991	762	"250 Cadman Plaza W, Brooklyn, NY 11201, USA"
+2622	2622	40.757	-73.966	861	"320 E 54th St, New York, NY 10022, USA"
+2623	2623	40.709	-74.016	1516	"200-298 Rector Pl, New York, NY 10280, USA"
+2624	2624	40.681	-73.975	399	"239 Flatbush Ave, Brooklyn, NY 11217, USA"
+2625	2625	40.714	-74.001	51	"464 Pearl St, New York, NY 10007, USA"
+2626	2626	40.726	-73.949	76	"103 McGuinness Blvd, Brooklyn, NY 11222, USA"
+2627	2627	40.788	-73.955	1069	"7 E 96th St, New York, NY 10128, USA"
+2628	2628	40.775	-73.924	180	"24-6824--24-9824- 21st St, Astoria, NY 11102, USA"
+2629	2629	40.743	-73.923	302	"45-15 41st St, Long Island City, NY 11104, USA"
+2630	2630	40.809	-73.958	156	"100 Morningside Dr, New York, NY 10027, USA"
+2631	2631	40.795	-73.962	1017	"415 Central Park West, New York, NY 10025, USA"
+2632	2632	40.76	-73.998	103	"521 W 41st St, New York, NY 10036, USA"
+2633	2633	40.732	-73.869	44	"New York 25 Service & Queens Blvd & I-495, Queens, NY 11373, USA"
+2634	2634	40.727	-73.981	155	"300-340 E 10th St, New York, NY 10009, USA"
+2635	2635	40.84	-73.94	122	"3962 Broadway, New York, NY 10032, USA"
+2636	2636	40.712	-74.005	164	"Park Row Exit & Frankfort St & Park Row, New York, NY 10038, USA"
+2637	2637	40.694	-73.956	38	"871-873 Bedford Ave, Brooklyn, NY 11205, USA"
+2638	2638	40.745	-73.937	91	"30-20 Thomson Ave, Long Island City, NY 11101, USA"
+2639	2639	40.703	-74.005	15	"11 Bond St, New York, NY 10005, USA"
+2640	2640	40.755	-73.996	387	"425 W 36th St, New York, NY 10018, USA"
+2641	2641	40.682	-73.968	48	"787 Atlantic Ave, Brooklyn, NY 11238, USA"
+2642	2642	40.709	-73.958	35	"284 S 5th St, Brooklyn, NY 11211, USA"
+2643	2643	40.777	-73.925	33	"Robert F. Kennedy Bridge, Astoria, NY 11102, USA"
+2644	2644	40.753	-73.907	196	"33-33-33-61 54th St, Woodside, NY 11377, USA"
+2645	2645	40.791	-73.978	70	"333 W 88th St, New York, NY 10024, USA"
+2646	2646	40.733	-73.989	211	"114 E 13th St, New York, NY 10003, USA"
+2647	2647	40.653	-73.787	80	"JFK Expressway, Jamaica, NY 11430, USA"
+2648	2648	40.768	-73.958	418	"311 E 71st St, New York, NY 10021, USA"
+2649	2649	40.696	-73.986	87	"112-134 Tillary St, Brooklyn, NY 11201, USA"
+2650	2650	40.784	-73.977	882	"172 W 81st St, New York, NY 10024, USA"
+2651	2651	40.845	-73.92	2	"I-95, Bronx, NY 10452, USA"
+2652	2652	40.684	-73.979	228	"24 4th Ave, Brooklyn, NY 11217, USA"
+2653	2653	40.725	-73.99	1130	"44 2nd Ave, New York, NY 10003, USA"
+2654	2654	40.825	-73.951	252	"561 W 143rd St, New York, NY 10031, USA"
+2655	2655	40.707	-74.001	70	"E River Bikeway, New York, NY 10038, USA"
+2656	2656	40.766	-73.997	429	"606-690 W 49th St, New York, NY 10019, USA"
+2657	2657	40.749	-74	144	"281 9th Ave, New York, NY 10001, USA"
+2658	2658	40.807	-73.954	335	"300 W 120th St, New York, NY 10026, USA"
+2659	2659	40.753	-73.934	65	"39-06 30th St, Long Island City, NY 11101, USA"
+2660	2660	40.763	-73.913	52	"42-7-42-11 30th Ave, Astoria, NY 11103, USA"
+2661	2661	40.758	-73.997	145	"NY-495, New York, NY 10018, USA"
+2662	2662	40.685	-73.98	108	"538 Atlantic Ave, Brooklyn, NY 11217, USA"
+2663	2663	40.8	-73.943	38	"58 E 117th St, New York, NY 10035, USA"
+2664	2664	40.776	-73.922	22	"21-11 24th Rd, Long Island City, NY 11102, USA"
+2665	2665	40.69	-73.99	682	"64 Boerum Pl, Brooklyn, NY 11201, USA"
+2666	2666	40.704	-73.987	34	"145 Plymouth St, Brooklyn, NY 11201, USA"
+2667	2667	40.777	-73.984	44	"194 Amsterdam Ave, New York, NY 10023, USA"
+2668	2668	40.714	-73.957	233	"19 Hope St, Brooklyn, NY 11211, USA"
+2669	2669	40.739	-73.94	123	"29-30-29-56 Borden Ave, Long Island City, NY 11101, USA"
+2670	2670	40.689	-73.99	369	"271 Atlantic Ave, Brooklyn, NY 11201, USA"
+2671	2671	40.774	-73.907	64	"21-71 37th St, Long Island City, NY 11105, USA"
+2672	2672	40.731	-73.994	539	"52 E 8th St, New York, NY 10003, USA"
+2673	2673	40.702	-74.01	157	"South St & FDR Drive, New York, NY 10004, USA"
+2674	2674	40.739	-74.007	379	"69 Horatio St, New York, NY 10014, USA"
+2675	2675	40.81	-73.954	35	"353 W 123rd St, New York, NY 10027, USA"
+2676	2676	40.768	-73.876	293	"94-02 23rd Ave, Flushing, NY 11369, USA"
+2677	2677	40.69	-73.971	80	"259 Adelphi St, Brooklyn, NY 11205, USA"
+2678	2678	40.794	-73.949	96	"1573 Madison Ave, New York, NY 10029, USA"
+2679	2679	40.703	-74.009	244	"55 Water Street, New York, NY 10004, USA"
+2680	2680	40.73	-73.841	59	"66-36 Grand Central Pkwy, Forest Hills, NY 11375, USA"
+2681	2681	40.793	-73.943	47	"1967 3rd Ave, New York, NY 10029, USA"
+2682	2682	40.695	-73.94	1	"721 Willoughby Ave, Brooklyn, NY 11206, USA"
+2683	2683	40.708	-73.768	1	"101-10 Farmers Blvd, Jamaica, NY 11423, USA"
+2684	2684	40.714	-73.95	103	"572 Metropolitan Ave, Brooklyn, NY 11211, USA"
+2685	2685	40.768	-73.988	225	"432 W 56th St, New York, NY 10019, USA"
+2686	2686	40.705	-74.003	8	"16 Bond St, New York, NY 10038, USA"
+2687	2687	40.725	-74.002	964	"414 W Broadway, New York, NY 10012, USA"
+2688	2688	40.767	-73.952	410	"510-524 E 73rd St, New York, NY 10021, USA"
+2689	2689	45.9	-73.979	1	"107 115e Av, Saint-Hippolyte, QC J8A 2E4, Canada"
+2690	2690	40.88	-73.854	5	"1021 E 218th St, Bronx, NY 10469, USA"
+2691	2691	40.753	-73.893	14	"73-10 34th Ave, Flushing, NY 11372, USA"
+2692	2692	40.744	-73.897	8	"41-18 68th St, Flushing, NY 11377, USA"
+2693	2693	40.81	-73.963	259	"The Diana Center, 3009 Broadway, New York, NY 10027, USA"
+2694	2694	40.741	-73.977	76	"328 E 29th St, New York, NY 11226, USA"
+2695	2695	40.781	-73.979	156	"165 W 76th St, New York, NY 10023, USA"
+2696	2696	40.805	-73.952	42	"203 W 118th St, New York, NY 10026, USA"
+2697	2697	40.775	-73.956	540	"201 E 80th St, New York, NY 10075, USA"
+2698	2698	40.71	-73.964	147	"134 Broadway, Brooklyn, NY 11249, USA"
+2699	2699	40.812	-73.912	1	"376 St Ann's Ave, Bronx, NY 10454, USA"
+2700	2700	40.688	-73.808	63	"107-25-107-27 Van Wyck Expy, Jamaica, NY 11435, USA"
+2701	2701	40.755	-73.967	314	"324 E 51st St, New York, NY 10022, USA"
+2702	2702	40.88	-73.915	1	"555 W 227th St, Bronx, NY 10463, USA"
+2703	2703	40.792	-73.967	270	"55 W 95th St, New York, NY 10025, USA"
+2704	2704	40.688	-73.984	19	"51-61 Bond St, Brooklyn, NY 11217, USA"
+2705	2705	40.709	-73.995	32	"E River Bikeway, New York, NY 10002, USA"
+2706	2706	40.752	-74.008	34	"221 12th Ave, New York, NY 10011, USA"
+2707	2707	40.841	-73.942	139	"622 W 168th St, New York, NY 10032, USA"
+2708	2708	40.762	-73.86	11	"Grand Central Pkwy, East Elmhurst, NY 11369, USA"
+2709	2709	40.786	-73.943	357	"1951 1st Avenue, New York, NY 10029, USA"
+2710	2710	40.696	-73.97	15	"Brooklyn Queens Expy, Brooklyn, NY 11205, USA"
+2711	2711	40.732	-74.009	295	"642 Washington St, New York, NY 10014, USA"
+2712	2712	40.836	-73.916	4	"1272 Grand Concourse, Bronx, NY 10456, USA"
+2713	2713	40.774	-73.965	117	"4 E 75th St, New York, NY 10021, USA"
+2714	2714	40.648	-73.783	418	"Parking, JFK, Jamaica, NY 11430, USA"
+2715	2715	40.644	-73.778	12	"JFK Access Rd, Jamaica, NY 11430, USA"
+2716	2716	40.767	-73.948	7	"30 River Rd, New York, NY 10044, USA"
+2717	2717	40.765	-73.99	163	"443 W 51st St, New York, NY 10019, USA"
+2718	2718	40.652	-73.807	18	"S Service Rd, Jamaica, NY 11430, USA"
+2719	2719	40.766	-73.946	14	"732 Main St, New York, NY 10044, USA"
+2720	2720	40.664	-73.957	1	"1727 Bedford Ave, Brooklyn, NY 11225, USA"
+2721	2721	40.687	-73.974	22	"94 Lafayette Ave, Brooklyn, NY 11217, USA"
+2722	2722	40.716	-73.959	86	"147 N 4th St, Brooklyn, NY 11211, USA"
+2723	2723	40.706	-73.94	23	"178-208 Boerum St, Brooklyn, NY 11206, USA"
+2724	2724	40.686	-73.982	111	"475 Atlantic Ave, Brooklyn, NY 11217, USA"
+2725	2725	40.79	-73.927	27	"Hell Gate Cir & I-278, New York, NY 10035, USA"
+2726	2726	40.663	-73.803	66	"Van Wyck Expy, Jamaica, NY 11430, USA"
+2727	2727	40.691	-73.954	2	"560 Dekalb Ave, Brooklyn, NY 11205, USA"
+2728	2728	40.691	-73.995	95	"130 State St, Brooklyn, NY 11201, USA"
+2729	2729	40.727	-73.957	12	"98 Calyer St, Brooklyn, NY 11222, USA"
+2730	2730	40.796	-73.943	65	"163-165 E 112th St, New York, NY 10029, USA"
+2731	2731	40.7	-74.007	5	"16 E River Bikeway, New York, NY 10038, USA"
+2732	2732	40.77	-73.968	146	"6 E 69th St, New York, NY 10021, USA"
+2733	2733	40.722	-74.006	247	"68 Varick St, New York, NY 10013, USA"
+2734	2734	40.748	-73.953	12	"45-24 Vernon Blvd, Long Island City, NY 11101, USA"
+2735	2735	40.721	-73.957	62	"100-118 N 11th St, Brooklyn, NY 11249, USA"
+2736	2736	40.711	-73.94	35	"127-145 Bushwick Ave, Brooklyn, NY 11206, USA"
+2737	2737	40.708	-73.939	6	"247 Montrose Ave, Brooklyn, NY 11206, USA"
+2738	2738	40.753	-73.897	6	"33-43 69th St, Flushing, NY 11377, USA"
+2739	2739	40.759	-73.958	44	"John Finley Walk, New York, NY 10022, USA"
+2740	2740	40.768	-73.974	16	"East Dr, New York, NY 10019, USA"
+2741	2741	40.753	-73.93	22	"33-01 38th Ave, Long Island City, NY 11101, USA"
+2742	2742	40.743	-73.964	17	"Queens Midtown Tunnel, New York, NY, USA"
+2743	2743	40.676	-73.803	21	"135-19 120th Ave, Jamaica, NY 11420, USA"
+2744	2744	40.8	-73.927	122	"Robert F. Kennedy Bridge, Bronx, NY 10454, USA"
+2745	2745	40.738	-74.168	4	"24 E Park St, Newark, NJ 07102, USA"
+2746	2746	40.865	-73.927	33	"206 Dyckman St, New York, NY 10040, USA"
+2747	2747	40.683	-73.976	201	"622 Atlantic Ave, Brooklyn, NY 11217, USA"
+2748	2748	40.68	-73.959	6	"1007 Atlantic Ave, Brooklyn, NY 11238, USA"
+2749	2749	40.717	-73.992	154	"57 Allen St, New York, NY 10002, USA"
+2750	2750	40.772	-73.946	171	"2-98 Gracie Terrace, New York, NY 10028, USA"
+2751	2751	40.799	-73.961	221	"150 Manhattan Ave, New York, NY 10025, USA"
+2752	2752	40.716	-73.941	24	"250 Skillman Ave, Brooklyn, NY 11211, USA"
+2753	2753	40.8	-73.931	26	"20 Paladino Ave, New York, NY 10035, USA"
+2754	2754	40.81	-73.96	184	"Russell Hall, 525 W 120th St, New York, NY 10027, USA"
+2755	2755	40.801	-73.946	300	"1429 5th Ave, New York, NY 10035, USA"
+2756	2756	40.701	-73.992	25	"75 Poplar St, Brooklyn, NY 11201, USA"
+2757	2757	40.838	-73.946	1	"900 Riverside Dr, New York, NY 10032, USA"
+2758	2758	40.687	-73.983	4	"430-432 State St, Brooklyn, NY 11217, USA"
+2759	2759	40.68	-73.976	5	"50 St Marks Ave, Brooklyn, NY 11217, USA"
+2760	2760	40.723	-73.837	33	"Grand Central Pkwy, Forest Hills, NY 11375, USA"
+2761	2761	40.745	-73.926	36	"43 39th St, Sunnyside, NY 11104, USA"
+2762	2762	40.677	-73.949	2	"1215 Dean St, Brooklyn, NY 11216, USA"
+2763	2763	40.845	-73.938	17	"15 Wadsworth Ave, New York, NY 10033, USA"
+2764	2764	40.759	-73.957	5	"59 Bond St, New York, NY 10012, USA"
+2765	2765	40.768	-73.932	21	"14-02 31st Ave, Long Island City, NY 11106, USA"
+2766	2766	40.645	-73.779	147	"JFK Access Rd, Jamaica, NY 11430, USA"
+2767	2767	40.794	-73.944	26	"169 E 109th St, New York, NY 10029, USA"
+2768	2768	40.74	-74.029	2	"315 County Rd 679, Hoboken, NJ 07030, USA"
+2769	2769	40.77	-73.978	16	"West Dr, New York, NY 10023, USA"
+2770	2770	40.762	-73.931	2	"21-85 34th Ave, Queens, NY 11106, USA"
+2771	2771	40.974	-74.31	3	"12 Rochambeau Rd, Pompton Plains, NJ 07444, USA"
+2772	2772	40.832	-73.951	7	"W 158th St, New York, NY 10031, USA"
+2773	2773	40.852	-73.939	7	"106 Pinehurst Ave, New York, NY 10033, USA"
+2774	2774	40.676	-73.802	50	"118-17-118-99 Van Wyck Expy, Jamaica, NY 11436, USA"
+2775	2775	40.728	-74.008	67	"Hudson Street, 345 Hudson St, New York, NY 10014, USA"
+2776	2776	40.784	-73.967	29	"Bridle Path, New York, NY 10024, USA"
+2777	2777	40.703	-73.996	1	"Brooklyn Bridge Park Greenway, Brooklyn, NY 11201, USA"
+2778	2778	40.702	-74.003	1	"13 Bond St, New York, NY 10005, USA"
+2779	2779	40.7	-73.945	4	"692 Flushing Ave, Brooklyn, NY 11206, USA"
+2780	2780	40.762	-73.869	2	"100-1-100-9 Astoria Blvd, East Elmhurst, NY 11369, USA"
+2781	2781	40.677	-73.956	8	"925-943 Bergen St, Brooklyn, NY 11238, USA"
+2782	2782	40.738	-74.011	1	"Hudson River Greenway, New York, NY 10014, USA"
+2783	2783	40.846	-73.938	46	"619 W 175th St, New York, NY 10033, USA"
+2784	2784	40.82	-73.94	17	"2449 Adam Clayton Powell Jr Blvd, New York, NY 10030, USA"
+2785	2785	40.642	-73.785	9	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+2786	2786	40.697	-73.935	63	"1134-1142 Myrtle Ave, Brooklyn, NY 11221, USA"
+2787	2787	40.759	-73.91	8	"30-73-30-75 48th St, Astoria, NY 11103, USA"
+2788	2788	40.772	-73.874	134	"Grand Central Pkwy, East Elmhurst, NY 11371, USA"
+2789	2789	40.753	-73.906	83	"33-1-33-9 55th St, Woodside, NY 11377, USA"
+2790	2790	40.732	-73.918	40	"53 Queens Midtown Expy, Woodside, NY 11377, USA"
+2791	2791	40.698	-73.936	11	"14 Arion Pl, Brooklyn, NY 11206, USA"
+2792	2792	40.771	-73.922	37	"25-22-25-30 Astoria Blvd, Astoria, NY 11102, USA"
+2793	2793	40.763	-73.897	11	"Brooklyn Queens Expy E, Astoria, NY 11103, USA"
+2794	2794	40.643	-73.961	4	"266 E 19th St, Brooklyn, NY 11226, USA"
+2795	2795	40.749	-73.942	72	"43-05 Crescent St, Long Island City, NY 11104, USA"
+2796	2796	40.771	-73.923	219	"26-1-26-17 Crescent St, Astoria, NY 11102, USA"
+2797	2797	40.766	-73.929	1	"21-33 31st Rd, Long Island City, NY 11106, USA"
+2798	2798	40.694	-73.999	29	"Brooklyn Queens Expy, Brooklyn, NY 11201, USA"
+2799	2799	40.867	-73.923	17	"4880-4898 U.S. 9, New York, NY 10034, USA"
+2800	2800	40.832	-73.947	45	"3701-3739 Broadway, New York, NY 10032, USA"
+2801	2801	40.701	-74.01	22	"6 E River Bikeway, New York, NY 10006, USA"
+2802	2802	40.802	-73.938	16	"172 E 122nd St, New York, NY 10035, USA"
+2803	2803	40.677	-73.977	18	"162 6th Ave, Brooklyn, NY 11217, USA"
+2804	2804	40.807	-73.938	14	"2005 Madison Ave, New York, NY 10035, USA"
+2805	2805	40.754	-73.891	7	"33-30 76th St, Flushing, NY 11372, USA"
+2806	2806	40.718	-73.956	78	"185 N 8th St, Brooklyn, NY 11211, USA"
+2807	2807	40.746	-73.939	24	"Thomson Ave & Ed Koch Queensboro Bridge Upper Roadway, Long Island City, NY 11101, USA"
+2808	2808	40.844	-73.934	11	"2304 Amsterdam Ave, New York, NY 10033, USA"
+2809	2809	40.751	-73.899	10	"34-40 64th St, Flushing, NY 11377, USA"
+2810	2810	40.792	-73.942	94	"2085 2nd Ave, New York, NY 10029, USA"
+2811	2811	40.811	-73.965	6	"468 Riverside Dr, New York, NY 10027, USA"
+2812	2812	40.657	-73.96	20	"663 Flatbush Ave, Brooklyn, NY 11225, USA"
+2813	2813	40.6	-74.003	9	"8819-8831 20th Ave, Brooklyn, NY 11214, USA"
+2814	2814	40.771	-73.92	74	"28-21 Astoria Blvd, Astoria, NY 11102, USA"
+2815	2815	40.694	-73.991	72	"211 Montague St, Brooklyn, NY 11201, USA"
+2816	2816	40.866	-73.925	28	"650 Academy St, New York, NY 10034, USA"
+2817	2817	40.777	-73.908	9	"21-14 33rd St, Long Island City, NY 11105, USA"
+2818	2818	40.747	-73.917	29	"39-2-39-78 47th St, Sunnyside, NY 11104, USA"
+2819	2819	40.62	-74.029	2	"416 89th St, Brooklyn, NY 11209, USA"
+2820	2820	40.724	-73.974	12	"911 FDR Drive, New York, NY 10009, USA"
+2821	2821	40.755	-73.923	12	"35-50 38th St, Long Island City, NY 11101, USA"
+2822	2822	40.644	-73.792	77	"107-11 Van Wyck Expy, Jamaica, NY 11435, USA"
+2823	2823	40.701	-74.002	1	"Pier 2 walkway, Brooklyn, NY 11201, USA"
+2824	2824	40.759	-73.897	2	"30-37 70th St, Flushing, NY 11370, USA"
+2825	2825	40.677	-73.87	3	"1084 Glenmore Ave, Brooklyn, NY 11208, USA"
+2826	2826	40.76	0	20	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+2827	2827	40.762	-73.886	1	"25-48 83rd St, Flushing, NY 11370, USA"
+2828	2828	40.657	-73.953	6	"601 Rogers Ave, Brooklyn, NY 11225, USA"
+2829	2829	40.645	-73.775	9	"Perimeter Rd, Jamaica, NY 11430, USA"
+2830	2830	40.711	-73.953	24	"456 Grand St, Brooklyn, NY 11211, USA"
+2831	2831	40.753	-73.874	3	"93-1-93-11 35th Ave, Jackson Heights, NY 11372, USA"
+2832	2832	40.737	-74.009	14	"64 Bethune St, New York, NY 10014, USA"
+2833	2833	40.781	-73.971	20	"Bridle Path, New York, NY 10024, USA"
+2834	2834	40.706	-73.997	20	"Brooklyn Bridge, Brooklyn Bridge Promenade, New York, NY 10038, USA"
+2835	2835	40.681	-73.955	11	"1169-1171 Fulton St, Brooklyn, NY 11216, USA"
+2836	2836	40.704	-73.934	24	"234 Varet St, Brooklyn, NY 11206, USA"
+2837	2837	40.708	-73.991	12	"Manhattan Bridge, Brooklyn, NY 11201, USA"
+2838	2838	40.706	-73.996	3	"Brooklyn Bridge, New York, NY 10038, USA"
+2839	2839	40.827	-73.922	17	"900 Grand Concourse, Bronx, NY 10451, USA"
+2840	2840	40.73	-74.01	26	"75 Clarkson St, New York, NY 10014, USA"
+2841	2841	40.688	-73.982	6	"318 Livingston St, Brooklyn, NY 11217, USA"
+2842	2842	40.723	-73.943	5	"110 N Henry St, Brooklyn, NY 11222, USA"
+2843	2843	40.801	-73.974	2	"New York State Reference Rte 907V, New York, NY 10025, USA"
+2844	2844	40.821	-73.957	9	"629-703 W 135th St, New York, NY 10031, USA"
+2845	2845	40.8	-73.935	24	"2352-2360 2nd Ave, New York, NY 10035, USA"
+2846	2846	40.715	-73.985	49	"266 E Broadway, New York, NY 10002, USA"
+2847	2847	40.73	-74.038	9	"175 Provost St, Jersey City, NJ 07310, USA"
+2848	2848	40.758	-73.83	16	"133-41 41st Ave, Flushing, NY 11355, USA"
+2849	2849	40.739	-73.952	1	"Pulaski Bridge, New York, NY, USA"
+2850	2850	40.761	-73.846	5	"Whitestone Expressway & Grand Central Pkwy, Corona, NY 11368, USA"
+2851	2851	40.716	-73.808	16	"7-99 Grand Central Pkwy, Jamaica, NY 11435, USA"
+2852	2852	40.747	-73.947	20	"21-18 45th Ave, Long Island City, NY 11101, USA"
+2853	2853	40.79	-73.965	82	"West Dr, New York, NY 10025, USA"
+2854	2854	40.744	-73.938	20	"29-1 47th Ave, Long Island City, NY 11101, USA"
+2855	2855	40.815	-73.961	24	"547 Riverside Dr, New York, NY 10027, USA"
+2856	2856	40.765	-73.929	19	"24-0-24-98 31st Dr, Astoria, NY 11106, USA"
+2857	2857	40.715	-73.816	1	"143 Coolidge Ave, Briarwood, NY 11435, USA"
+2858	2858	40.665	-73.983	23	"406-420 12th St, Brooklyn, NY 11215, USA"
+2859	2859	40.719	-73.941	13	"252 Richardson St, Brooklyn, NY 11222, USA"
+2860	2860	40.753	-74.007	3	"601-699 W 28th St, New York, NY 10001, USA"
+2861	2861	40.865	-73.862	1	"2565 Bronxwood Ave, Bronx, NY 10469, USA"
+2862	2862	40.674	-73.984	51	"309-323 2nd St, Brooklyn, NY 11215, USA"
+2863	2863	40.661	-73.959	1	"108 Lincoln Rd, Brooklyn, NY 11225, USA"
+2864	2864	40.645	-73.975	2	"202 Ocean Pkwy, Brooklyn, NY 11218, USA"
+2865	2865	40.669	-73.936	6	"972 Eastern Pkwy, Brooklyn, NY 11213, USA"
+2866	2866	40.82	-73.941	3	"201-231 W 142nd St, New York, NY 10030, USA"
+2867	2867	40.75	-73.96	5	"1 FDR Drive, New York, NY 10044, USA"
+2868	2868	40.729	-73.723	3	"244-1-244-19 88th Rd, Bellerose, NY 11426, USA"
+2869	2869	40.739	-73.928	4	"49-65 38th St, Long Island City, NY 11101, USA"
+2870	2870	40.811	-73.932	4	"200 E 135th St, Bronx, NY 10415, USA"
+2871	2871	40.707	-73.955	17	"313 Division Ave, Brooklyn, NY 11211, USA"
+2872	2872	40.742	-74.02	1	"Frank Sinatra Dr, Hoboken, NJ 07030, USA"
+2873	2873	40.74	-74.071	1	"422 County Rd 646, Jersey City, NJ 07306, USA"
+2874	2874	40.751	-73.885	11	"35-21 81st St, Flushing, NY 11372, USA"
+2875	2875	40.729	-73.829	1	"136-17 Jewel Ave, Flushing, NY 11367, USA"
+2876	2876	40.814	-73.952	7	"409 W 129th St, New York, NY 10027, USA"
+2877	2877	40.73	-73.969	2	"E River Bikeway, New York, NY 10009, USA"
+2878	2878	40.728	-73.947	5	"80 Jewel St, Brooklyn, NY 11222, USA"
+2879	2879	40.683	-73.91	1	"1755 Broadway, Brooklyn, NY 11207, USA"
+2880	2880	40.694	-74.089	1	"48 Danforth Ave, Jersey City, NJ 07305, USA"
+2881	2881	40.683	-73.975	14	"630 Atlantic Ave, Brooklyn, NY 11217, USA"
+2882	2882	40.612	-73.963	1	"1880 Coney Island Ave, Brooklyn, NY 11230, USA"
+2883	2883	40.692	-73.922	8	"60 Grove St, Brooklyn, NY 11221, USA"
+2884	2884	40.741	-73.968	2	"5 FDR Drive, New York, NY 10016, USA"
+2885	2885	40.699	-73.93	5	"98 Troutman St, Brooklyn, NY 11206, USA"
+2886	2886	40.741	-73.846	16	"56-9 Grand Central Pkwy, Corona, NY 11368, USA"
+2887	2887	40.742	-73.924	10	"45-54 41st St, Long Island City, NY 11104, USA"
+2888	2888	40.697	-73.936	34	"1137 Myrtle Ave, Brooklyn, NY 11206, USA"
+2889	2889	40.675	-73.958	12	"566 Prospect Pl, Brooklyn, NY 11238, USA"
+2890	2890	40.757	-73.906	11	"5508 31st Ave, Woodside, NY 11377, USA"
+2891	2891	40.846	-73.933	8	"2372 Amsterdam Ave, New York, NY 10033, USA"
+2892	2892	40.669	-73.958	6	"1007 President St, Brooklyn, NY 11225, USA"
+2893	2893	40.804	-73.961	8	"400-498 W 113th St, New York, NY 10025, USA"
+2894	2894	40.714	-73.972	8	"70 Williamsburg Bridge, Brooklyn, NY 11249, USA"
+2895	2895	40.71	-73.955	20	"325 S 3rd St, Brooklyn, NY 11211, USA"
+2896	2896	40.756	-73.873	4	"33-25-33-27 Junction Blvd, Jackson Heights, NY 11372, USA"
+2897	2897	40.694	-73.963	1	"541 Myrtle Ave, Brooklyn, NY 11205, USA"
+2898	2898	40.879	-73.888	1	"3191 Jerome Ave, Bronx, NY 10468, USA"
+2899	2899	40.805	-73.935	12	"142-198 E 127th St, New York, NY 10035, USA"
+2900	2900	40.752	-73.824	1	"138-1-138-35 Elder Ave, Flushing, NY 11355, USA"
+2901	2901	40.68	-73.805	35	"115-28-115-38 Van Wyck Expy, South Ozone Park, NY 11420, USA"
+2902	2902	40.774	-73.892	1	"49-06 19th Ave, East Elmhurst, NY 11370, USA"
+2903	2903	40.587	-73.966	1	"2565 Ocean Pkwy, Brooklyn, NY 11235, USA"
+2904	2904	40.775	-73.908	17	"21-68 36th St, Long Island City, NY 11105, USA"
+2905	2905	40.68	-73.953	11	"1263 Bedford Ave, Brooklyn, NY 11216, USA"
+2906	2906	40.713	-73.989	8	"217 Madison St, New York, NY 10002, USA"
+2907	2907	40.718	-74.063	2	"49 Fairmount Ave, Jersey City, NJ 07304, USA"
+2908	2908	40.889	-73.852	2	"920 E 230th St, Bronx, NY 10466, USA"
+2909	2909	40.744	-73.89	16	"41-44-41-46 75th St, Elmhurst, NY 11373, USA"
+2910	2910	40.808	-73.956	13	"370-398 W 120th St, New York, NY 10027, USA"
+2911	2911	40.685	-73.984	15	"236-238 Dean St, Brooklyn, NY 11217, USA"
+2912	2912	40.68	-73.964	19	"589 Washington Ave, Brooklyn, NY 11238, USA"
+2913	2913	40.748	-73.943	18	"44-0-44-98 Crescent St, Long Island City, NY 11101, USA"
+2914	2914	40.782	-73.963	55	"Bridle Path, New York, NY 10128, USA"
+2915	2915	41.373	-73.873	2	"58 Horton Hollow Rd, Putnam Valley, NY 10579, USA"
+2916	2916	40.792	-73.882	1	"Hazen St, Bronx, NY 10474, USA"
+2917	2917	40.757	-73.919	19	"32-57 41st St, Long Island City, NY 11103, USA"
+2918	2918	40.76	-73.831	21	"135-40 39th Ave, Flushing, NY 11354, USA"
+2919	2919	40.759	-73.923	14	"32-53 35th St, Long Island City, NY 11106, USA"
+2920	2920	40.653	-74.009	6	"I-278, Brooklyn, NY 11232, USA"
+2921	2921	40.69	-73.927	7	"775 Quincy St, Brooklyn, NY 11221, USA"
+2922	2922	40.77	-73.977	29	"1802 65th St Transverse, New York, NY 10065, USA"
+2923	2923	40.662	-73.979	10	"179-191 Prospect Park West, Brooklyn, NY 11215, USA"
+2924	2924	40.714	-73.976	1	"East River Promenade, New York, NY 10002, USA"
+2925	2925	40.699	-73.995	22	"73 Willow St, Brooklyn, NY 11201, USA"
+2926	2926	40.708	-73.804	2	"150-78 87th Rd, Jamaica, NY 11432, USA"
+2927	2927	40.652	-73.909	6	"9715 Ditmas Ave, Brooklyn, NY 11236, USA"
+2928	2928	40.682	-73.807	9	"114-14-114-16 135th St, South Ozone Park, NY 11420, USA"
+2929	2929	40.666	-73.752	6	"143-13-143-33 225th St, Laurelton, NY 11413, USA"
+2930	2930	40.683	-73.994	37	"338 Degraw St, Brooklyn, NY 11231, USA"
+2931	2931	40.814	-73.95	11	"403-425 St Nicholas Ave, New York, NY 10027, USA"
+2932	2932	40.667	-73.794	19	"145-11 N Conduit Ave, Jamaica, NY 11436, USA"
+2933	2933	40.727	-73.955	6	"185 Guernsey St, Brooklyn, NY 11222, USA"
+2934	2934	40.742	-73.965	4	"Queens Midtown Tunnel, New York, NY, USA"
+2935	2935	40.69	-73.917	1	"1165 Putnam Ave, Brooklyn, NY 11221, USA"
+2936	2936	40.791	-74.054	4	"209 NJ-3, Secaucus, NJ 07094, USA"
+2937	2937	40.675	-73.981	7	"638 Carroll St, Brooklyn, NY 11215, USA"
+2938	2938	40.813	-73.92	1	"412 Willis Ave, Bronx, NY 10454, USA"
+2939	2939	40.674	-73.843	2	"134-15-134-99 Cross Bay Blvd, Ozone Park, NY 11417, USA"
+2940	2940	40.707	-73.951	7	"435 S 5th St, Brooklyn, NY 11211, USA"
+2941	2941	40.836	-73.857	3	"1450 Parkchester Rd, Bronx, NY 10462, USA"
+2942	2942	40.717	-73.767	1	"88-09 195th Pl, Jamaica, NY 11423, USA"
+2943	2943	40.675	-73.898	1	"85 Georgia Ave, Brooklyn, NY 11207, USA"
+2944	2944	40.781	-74.023	5	"509 47th St, Union City, NJ 07087, USA"
+2945	2945	40.748	-73.877	4	"89-22 Roosevelt Ave, Flushing, NY 11372, USA"
+2946	2946	40.685	-73.996	6	"32 Tompkins Pl, Brooklyn, NY 11231, USA"
+2947	2947	40.664	-73.938	2	"733 Empire Blvd, Brooklyn, NY 11213, USA"
+2948	2948	40.77	-73.852	1	"123-15 31st Ave, Flushing, NY 11354, USA"
+2949	2949	40.64	-73.784	8	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+2950	2950	41.029	-73.765	1	"149 Mamaroneck Ave, White Plains, NY 10601, USA"
+2951	2951	40.735	-73.876	30	"87-16 Queens Blvd, Flushing, NY 11373, USA"
+2952	2952	40.675	-73.954	7	"612 St Marks Ave, Brooklyn, NY 11216, USA"
+2953	2953	40.636	-74.054	1	"1 Bay St Landing, Staten Island, NY 10301, USA"
+2954	2954	40.647	-73.98	15	"283-333 McDonald Ave, Brooklyn, NY 11218, USA"
+2955	2955	40.746	-73.92	24	"41-26 44th St, Sunnyside, NY 11104, USA"
+2956	2956	40.774	-73.993	6	"9 Hudson River Greenway, New York, NY 10069, USA"
+2957	2957	40.738	-78.383	1	"9793 Janesville Pike, Smithmill, PA 16680, USA"
+2958	2958	40.697	-73.929	12	"568 Hart St, Brooklyn, NY 11221, USA"
+2959	2959	40.764	-73.896	15	"Brooklyn Queens Expy E, East Elmhurst, NY 11370, USA"
+2960	2960	40.689	-73.874	1	"2-18 Crescent St, Brooklyn, NY 11208, USA"
+2961	2961	40.733	-73.957	6	"113 Huron St, Brooklyn, NY 11222, USA"
+2962	2962	40.771	-73.892	13	"19-90-19-92 78th St, East Elmhurst, NY 11370, USA"
+2963	2963	40.687	-73.964	3	"195 Greene Ave, Brooklyn, NY 11238, USA"
+2964	2964	40.718	-73.974	1	"East River Promenade, New York, NY 10002, USA"
+2965	2965	40.826	-73.93	1	"50 E 153rd St, Bronx, NY 10451, USA"
+2966	2966	0.018	-1233.783	1	NA
+2967	2967	40.736	-73.971	2	"E River Esplanade, New York, NY 10016, USA"
+2968	2968	40.751	-73.901	12	"34-29 61st St, Flushing, NY 11377, USA"
+2969	2969	40.797	-73.921	8	"Central Rd & Robert F. Kennedy Bridge, New York, NY 10035, USA"
+2970	2970	40.705	-73.929	12	"125 Knickerbocker Ave, Brooklyn, NY 11237, USA"
+2971	2971	40.726	-73.906	7	"55-41-55-51 60th St, Maspeth, NY 11378, USA"
+2972	2972	40.705	-73.93	2	"50 Thames St, Brooklyn, NY 11237, USA"
+2973	2973	40.856	-73.934	1	"165 Bennett Ave, New York, NY 10040, USA"
+2974	2974	40.838	-73.968	2	"Moorings Ln, Edgewater, NJ 07020, USA"
+2975	2975	40.795	-74.012	2	"500 68th St, Guttenberg, NJ 07093, USA"
+2976	2976	40.633	-74.018	7	"605 68th St, Brooklyn, NY 11220, USA"
+2977	2977	40.732	-73.978	3	"66 Stuyvesant Oval, New York, NY 10009, USA"
+2978	2978	40.691	-74.105	5	"151-199 W 58th St, Bayonne, NJ 07002, USA"
+2979	2979	40.706	-74.002	6	"Fulton St, New York, NY 10038, USA"
+2980	2980	40.823	-73.926	1	"670-686 Walton Ave, Bronx, NY 10451, USA"
+2981	2981	40.71	-73.822	14	"27 Queens Blvd, Jamaica, NY 11435, USA"
+2982	2982	41.03	-73.814	5	"9 Frost Ln, Hartsdale, NY 10530, USA"
+2983	2983	40.824	-73.947	6	"336 Convent Ave, New York, NY 10031, USA"
+2984	2984	40.636	-74.023	3	"6748 4th Ave, Brooklyn, NY 11220, USA"
+2985	2985	40.68	-74.002	13	"110-124 Rapelye St, Brooklyn, NY 11231, USA"
+2986	2986	40.707	-73.807	8	"148-62 87th Rd, Jamaica, NY 11435, USA"
+2987	2987	40.706	-73.724	1	"109 Heathcote Rd, Elmont, NY 11003, USA"
+2988	2988	40.711	-73.791	3	"87-68 171st St, Jamaica, NY 11432, USA"
+2989	2989	40.866	-73.881	1	"Bronx Park Rd, Bronx, NY 10458, USA"
+2990	2990	40.728	-73.906	2	"59-42-59-98 Maurice Ave, Maspeth, NY 11378, USA"
+2991	2991	40.805	-73.913	7	"713 E 138th St, Bronx, NY 10454, USA"
+2992	2992	40.692	-73.948	1	"699 Dekalb Ave, Brooklyn, NY 11216, USA"
+2993	2993	40.723	-73.956	3	"180 N 14th St, Brooklyn, NY 11249, USA"
+2994	2994	40.769	-73.885	7	"Marine Terminal Rd, East Elmhurst, NY 11371, USA"
+2995	2995	40.654	-73.801	2	"9 N Service Rd, Jamaica, NY 11430, USA"
+2996	2996	40.83	-73.945	11	"505 W 152nd St, New York, NY 10031, USA"
+2997	2997	40.696	-73.962	2	"65 Emerson Pl, Brooklyn, NY 11205, USA"
+2998	2998	40.699	-74.072	1	"New Jersey Turnpike Ext, Jersey City, NJ 07305, USA"
+2999	2999	40.777	-73.877	1	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+3000	3000	40.642	-74.034	1	"6700 Shore Rd, Brooklyn, NY 11220, USA"
+3001	3001	40.726	-0.012	1	"Calle Arrabal, 20, 12317 Herbés, Castellón, Spain"
+3002	3002	40.68	-74.003	10	"639-701 Hicks St, Brooklyn, NY 11231, USA"
+3003	3003	40.67	-73.954	19	"436-450 Eastern Pkwy, Brooklyn, NY 11225, USA"
+3004	3004	40.696	-73.926	2	"48 1/2 Stockholm St, Brooklyn, NY 11221, USA"
+3005	3005	40.781	-73.91	2	"20-31 26th St, Long Island City, NY 11105, USA"
+3006	3006	40.85	-73.852	2	"1120-1130 Morris Park Ave, Bronx, NY 10461, USA"
+3007	3007	40.729	-73.956	12	"110 Milton St, Brooklyn, NY 11222, USA"
+3008	3008	40.812	-73.947	5	"211 W 129th St, New York, NY 10027, USA"
+3009	3009	40.795	-73.986	3	"79 Hudson River Greenway, New York, NY 10024, USA"
+3010	3010	40.742	-73.884	9	"42-54 81st St, Queens, NY 11373, USA"
+3011	3011	40.679	-73.97	4	"177 St Marks Ave, Brooklyn, NY 11238, USA"
+3012	3012	40.765	-74.005	1	"555 12th Ave, New York, NY 10019, USA"
+3013	3013	40.615	-73.969	1	"1384 Ocean Pkwy, Brooklyn, NY 11230, USA"
+3014	3014	40.765	-73.903	4	"24-1-24-25 Brooklyn Queens Expy W, Woodside, NY 11377, USA"
+3015	3015	40.725	-73.83	14	"Van Wyck Expy, Forest Hills, NY 11375, USA"
+3016	3016	40.809	-73.939	18	"22 E 130th St, New York, NY 10037, USA"
+3017	3017	51.83	-48.195	1	NA
+3018	3018	40.826	-73.921	3	"220 E 161st St, Bronx, NY 10451, USA"
+3019	3019	40.734	-74.067	1	"92 Tonnele Ave, Jersey City, NJ 07306, USA"
+3020	3020	40.666	-73.986	1	"502 6th Ave, Brooklyn, NY 11215, USA"
+3021	3021	40.761	-73.759	3	"220-55 46th Ave, Flushing, NY 11361, USA"
+3022	3022	40.764	-73.826	3	"36-0-36-30 Bowne St, Flushing, NY 11354, USA"
+3023	3023	40.707	-73.859	10	"7823 Woodhaven Blvd, Ridgewood, NY 11385, USA"
+3024	3024	40.706	-73.956	2	"241 Hooper St, Brooklyn, NY 11211, USA"
+3025	3025	40.778	-73.942	6	"91 Bobby Wagner Walk, New York, NY 10128, USA"
+3026	3026	40.675	-73.909	1	"1809-1841 Eastern Pkwy, Brooklyn, NY 11233, USA"
+3027	3027	40.641	-73.971	4	"804 Avenue C, Brooklyn, NY 11218, USA"
+3028	3028	40.853	-73.834	1	"2035 Mayflower Ave, Bronx, NY 10461, USA"
+3029	3029	40.835	-73.943	1	"563 W 159th St, New York, NY 10032, USA"
+3030	3030	40.715	-73.86	5	"68-19-68-23 Woodhaven Blvd, Rego Park, NY 11374, USA"
+3031	3031	40.82	-73.954	2	"527 W 135th St, New York, NY 10031, USA"
+3032	3032	41.042	-73.768	1	"2-10 Lenox Ave, White Plains, NY 10603, USA"
+3033	3033	40.695	-73.955	5	"703 Myrtle Ave, Brooklyn, NY 11205, USA"
+3034	3034	40.718	-73.831	2	"76-30 Grand Central Pkwy, Flushing, NY 11375, USA"
+3035	3035	40.666	-73.796	4	"Belt Pkwy, Queens, NY, USA"
+3036	3036	40.654	-73.949	2	"310 Lenox Rd, Brooklyn, NY 11226, USA"
+3037	3037	40.819	-73.94	9	"137 W 141st St, New York, NY 10030, USA"
+3038	3038	40.646	-73.971	11	"488 Coney Island Ave, Brooklyn, NY 11218, USA"
+3039	3039	40.673	-73.947	7	"920 Park Pl, Brooklyn, NY 11213, USA"
+3040	3040	40.643	-73.978	8	"203 Beverley Rd, Brooklyn, NY 11218, USA"
+3041	3041	40.755	-73.955	1	"3-299 E Loop Rd, New York, NY 10044, USA"
+3042	3042	40.722	-73.954	4	"50 Bedford Ave, Brooklyn, NY 11222, USA"
+3043	3043	40.866	-73.908	6	"2489 Sedgwick Ave, Bronx, NY 10468, USA"
+3044	3044	40.819	-73.955	4	"526 W 134th St, New York, NY 10031, USA"
+3045	3045	40.75	-73.904	1	"58-8 37th Ave, Woodside, NY 11377, USA"
+3046	3046	40.685	-73.945	1	"340 Madison St, Brooklyn, NY 11216, USA"
+3047	3047	40.72	-73.946	3	"481 Graham Ave, Brooklyn, NY 11222, USA"
+3048	3048	40.694	-73.95	6	"493 Willoughby Ave, Brooklyn, NY 11206, USA"
+3049	3049	40.655	-74.043	3	"58th St, Brooklyn, NY 11220, USA"
+3050	3050	40.681	-74.002	6	"62-70 Woodhull St, Brooklyn, NY 11231, USA"
+3051	3051	40.85	-73.94	4	"48 Pinehurst Ave, New York, NY 10033, USA"
+3052	3052	40.871	-73.919	1	"229 Seaman Ave, New York, NY 10034, USA"
+3053	3053	40.748	-73.966	12	"Queens Midtown Tunnel, New York, NY, USA"
+3054	3054	42.021	-79.272	1	"516 Pine Ridge Rd, Jamestown, NY 14701, USA"
+3055	3055	40.908	-73.907	1	"5833-5881 Arlington Ave, Bronx, NY 10471, USA"
+3056	3056	40.729	-73.974	2	"701-821 E 15th St, New York, NY 10009, USA"
+3057	3057	40.735	-73.943	6	"520 Kingsland Ave, Brooklyn, NY 11222, USA"
+3058	3058	40.754	-73.833	1	"42-20-42-22 College Point Blvd, Flushing, NY 11355, USA"
+3059	3059	40.69	-73.983	7	"7 Dekalb Ave, Brooklyn, NY 11201, USA"
+3060	3060	40.826	-73.935	2	"183 W 152nd St, New York, NY 10039, USA"
+3061	3061	40.811	-73.945	2	"139 W 129th St, New York, NY 10027, USA"
+3062	3062	40.74	-7.697	1	"Av. Capela 25, 3560, Portugal"
+3063	3063	40.679	-73.947	3	"36 New York Ave, Brooklyn, NY 11216, USA"
+3064	3064	40.691	-73.922	2	"39 Linden St, Brooklyn, NY 11221, USA"
+3065	3065	40.686	-73.825	3	"118-2 Liberty Ave, South Richmond Hill, NY 11419, USA"
+3066	3066	40.687	-73.965	13	"173 Greene Ave, Brooklyn, NY 11238, USA"
+3067	3067	40.686	-73.987	5	"156 Dean St, Brooklyn, NY 11217, USA"
+3068	3068	40.775	-73.922	12	"22-0-22-98 24th Dr, Astoria, NY 11102, USA"
+3069	3069	40.657	-73.773	1	"Old Rockaway Blvd, Jamaica, NY 11430, USA"
+3070	3070	40.682	-73.957	2	"35 Claver Pl, Brooklyn, NY 11238, USA"
+3071	3071	40.754	-73.929	7	"33-9 37th Ave, Astoria, NY 11106, USA"
+3072	3072	40.647	-73.975	11	"140 Ocean Pkwy, Brooklyn, NY 11218, USA"
+3073	3073	40.632	-73.975	1	"4110 18th Ave, Brooklyn, NY 11218, USA"
+3074	3074	40.647	-73.794	4	"Terminal 8, Jamaica, NY 11430, USA"
+3075	3075	40.729	-73.959	5	"38-78 Milton St, Brooklyn, NY 11222, USA"
+3076	3076	43.79	-70.283	1	"363-371 Range Rd, Cumberland, ME 04021, USA"
+3077	3077	40.745	-73.944	3	"45-55 Pearson St, Long Island City, NY 11101, USA"
+3078	3078	40.668	-73.786	2	"134-0-134-98 151st Pl, Jamaica, NY 11434, USA"
+3079	3079	40.782	-73.932	1	"E River Ln, New York, NY 10035, USA"
+3080	3080	40.697	-73.996	3	"128 Willow St, Brooklyn, NY 11201, USA"
+3081	3081	40.778	-73.93	2	"4-05 26th Ave, Long Island City, NY 11102, USA"
+3082	3082	40.733	-73.856	1	"99-27 63rd Rd, Flushing, NY 11374, USA"
+3083	3083	40.678	-73.871	1	"1016-1042 Liberty Ave, Brooklyn, NY 11208, USA"
+3084	3084	40.712	-73.882	1	"72-01 Metropolitan Ave, Flushing, NY 11379, USA"
+3085	3085	40.776	-73.992	6	"9a Hudson River Greenway, New York, NY 10069, USA"
+3086	3086	40.724	-73.92	6	"1 Galasso Pl, Maspeth, NY 11378, USA"
+3087	3087	40.675	-74.018	1	"298 Conover St, Brooklyn, NY 11231, USA"
+3088	3088	40.789	-74.051	1	"425 NJ-3, Secaucus, NJ 07094, USA"
+3089	3089	40.662	-74.177	6	"95 International Blvd, Elizabeth, NJ 07201, USA"
+3090	3090	40.705	-73.808	3	"88-09 148th St, Jamaica, NY 11435, USA"
+3091	3091	40.696	-73.743	1	"216-4-216-98 Linden Blvd, Cambria Heights, NY 11411, USA"
+3092	3092	40.736	-73.879	4	"86-38 Grand Ave, Flushing, NY 11373, USA"
+3093	3093	40.672	-73.998	10	"381 Hamilton Ave, Brooklyn, NY 11231, USA"
+3094	3094	40.777	-73.942	6	"90 John Finley Walk, New York, NY 10028, USA"
+3095	3095	40.752	-73.937	2	"40-11 28th St, Long Island City, NY 11101, USA"
+3096	3096	40.805	-73.924	1	"78-98 Bruckner Blvd, Bronx, NY 10454, USA"
+3097	3097	40.706	-73.858	1	"79-17 Woodhaven Blvd, Flushing, NY 11385, USA"
+3098	3098	40.749	-73.9	7	"62-13 37th Ave, Flushing, NY 11377, USA"
+3099	3099	-39.762	-18.637	1	NA
+3100	3100	40.755	-73.843	10	"40-15 126th St, Flushing, NY 11368, USA"
+3101	3101	40.649	-73.977	5	"2814 Fort Hamilton Pkwy, Brooklyn, NY 11218, USA"
+3102	3102	40.724	-74.041	5	"411-419 Marin Blvd, Jersey City, NJ 07302, USA"
+3103	3103	40.952	-74.271	1	"10 Hubbardton Rd, Wayne, NJ 07470, USA"
+3104	3104	40.646	-73.767	3	"Perimeter Rd, Jamaica, NY 11430, USA"
+3105	3105	40.654	-73.8	1	"Unnamed Road, Jamaica, NY 11430, USA"
+3106	3106	40.763	-73.806	2	"159-46-159-98 Northern Blvd, Flushing, NY 11358, USA"
+3107	3107	40.758	-74.286	2	"11-99 Cherry Ln, West Orange, NJ 07052, USA"
+3108	3108	40.765	-73.823	4	"144-09 Northern Blvd, Flushing, NY 11354, USA"
+3109	3109	40.862	-73.891	3	"2532-2648 Webster Ave, Bronx, NY 10458, USA"
+3110	3110	40.713	-73.834	6	"118-39-118-99 Union Turnpike, Forest Hills, NY 11375, USA"
+3111	3111	40.651	-73.954	1	"2527 Church Ave, Brooklyn, NY 11226, USA"
+3112	3112	40.719	-73.841	6	"109-01 Ascan Ave, Flushing, NY 11375, USA"
+3113	3113	40.661	-73.996	1	"196 23rd St, Brooklyn, NY 11232, USA"
+3114	3114	40.754	-73.819	2	"43-64 Bowne St, Flushing, NY 11355, USA"
+3115	3115	40.766	-73.941	2	"33-59-33-99 Vernon Blvd, Astoria, NY 11106, USA"
+3116	3116	40.763	-73.835	4	"34-69 Collins Pl, Flushing, NY 11354, USA"
+3117	3117	40.64	-73.783	3	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+3118	3118	40.715	-74.019	1	"Battery Park City Esplanade, New York, NY 10282, USA"
+3119	3119	40.668	-73.884	1	"937 Dumont Ave, Brooklyn, NY 11207, USA"
+3120	3120	40.774	0	8	"A-1414, 44652 Monroyo, Teruel, Spain"
+3121	3121	40.778	0	5	"A-1414, 44652 Monroyo, Teruel, Spain"
+3122	3122	40.746	-73.883	1	"40-14 Ithaca St, Flushing, NY 11373, USA"
+3123	3123	40.667	-74.328	2	"27 Sandra Cir, Westfield, NJ 07090, USA"
+3124	3124	40.702	-73.899	3	"60-02 69th Ave, Flushing, NY 11385, USA"
+3125	3125	40.869	-73.917	7	"5030 Broadway, New York, NY 10034, USA"
+3126	3126	40.702	-74.048	1	"Freedom Way, Jersey City, NJ 07305, USA"
+3127	3127	40.692	-73.859	3	"86-60 85th St, Jamaica, NY 11421, USA"
+3128	3128	40.816	-73.95	1	"85 St Nicholas Terrace, New York, NY 10027, USA"
+3129	3129	40.608	-74.023	1	"800 Poly Pl, Brooklyn, NY 11209, USA"
+3130	3130	40.666	-73.985	1	"348-354 12th St, Brooklyn, NY 11215, USA"
+3131	3131	40.834	-73.94	8	"974 St Nicholas Ave, New York, NY 10032, USA"
+3132	3132	40.835	-74.222	1	"33 Club St, Montclair, NJ 07042, USA"
+3133	3133	40.651	-73.789	5	"Perimeter Rd, Jamaica, NY 11430, USA"
+3134	3134	40.684	-73.951	4	"279 Putnam Ave, Brooklyn, NY 11216, USA"
+3135	3135	40.728	-73.854	3	"99-2 66th Rd, Rego Park, NY 11374, USA"
+3136	3136	40.669	-73.917	1	"1535 Pitkin Ave, Brooklyn, NY 11212, USA"
+3137	3137	40.707	-73.931	2	"27 Knickerbocker Ave, Brooklyn, NY 11237, USA"
+3138	3138	40.62	-73.97	2	"1170 Ocean Pkwy, Brooklyn, NY 11230, USA"
+3139	3139	40.722	-73.974	8	"E River Bikeway, New York, NY 10009, USA"
+3140	3140	40.577	-73.95	4	"201-207 Coleridge St, Brooklyn, NY 11235, USA"
+3141	3141	44.503	-72.394	2	"2-908 Wright Farm Rd, Hardwick, VT 05843, USA"
+3142	3142	40.812	-73.963	2	"The Riverside Cathedral, New York, NY 10027, USA"
+3143	3143	40.645	-0.033	1	"Unnamed Road, 12319 Morella, Castelló, Spain"
+3144	3144	40.831	-73.922	1	"1027 Walton Ave, Bronx, NY 10452, USA"
+3145	3145	40.683	-73.935	1	"361 Lewis Ave, Brooklyn, NY 11233, USA"
+3146	3146	40.975	-73.781	8	"159 Waverly Rd, Scarsdale, NY 10583, USA"
+3147	3147	40.711	-73.936	2	"23 Meadow St, Brooklyn, NY 11206, USA"
+3148	3148	40.67	-73.973	3	"40 Prospect Park West, Brooklyn, NY 11215, USA"
+3149	3149	40.791	-73.935	1	"1 Bond St, New York, NY 10029, USA"
+3150	3150	40.767	-73.946	3	"729 Main St N, New York, NY 10044, USA"
+3151	3151	40.667	-73.811	5	"129-1-129-3 N Conduit Ave, South Ozone Park, NY 11420, USA"
+3152	3152	40.695	-73.814	1	"134-09 97th Ave, Jamaica, NY 11419, USA"
+3153	3153	40.619	-73.926	5	"5019 Avenue N, Brooklyn, NY 11234, USA"
+3154	3154	40.818	-73.94	2	"151 W 140th St, New York, NY 10030, USA"
+3155	3155	40.767	-74.009	1	"Lincoln Tunnel, Weehawken, NJ 07086, USA"
+3156	3156	40.756	-73.859	2	"34-17 109th St, Flushing, NY 11368, USA"
+3157	3157	40.696	-73.899	1	"11-15 Cypress Ave, Flushing, NY 11385, USA"
+3158	3158	40.677	-73.919	2	"315 Howard Ave, Brooklyn, NY 11233, USA"
+3159	3159	40.684	-73.961	4	"58 Downing St, Brooklyn, NY 11238, USA"
+3160	3160	40.849	-73.93	8	"2475 Amsterdam Ave, New York, NY 10033, USA"
+3161	3161	40.732	-73.712	2	"86-09 254th St, Jamaica, NY 11426, USA"
+3162	3162	40.733	-73.855	3	"99-55 63rd Rd, Flushing, NY 11374, USA"
+3163	3163	40.714	-73.92	3	"47-5 Metro Ave, Maspeth, NY 11378, USA"
+3164	3164	40.632	-73.949	1	"2802-2890 Campus Rd, Brooklyn, NY 11210, USA"
+3165	3165	40.643	-73.912	1	"556 E 88th St, Brooklyn, NY 11236, USA"
+3166	3166	40.74	-73.949	1	"21-10 Borden Ave, Long Island City, NY 11101, USA"
+3167	3167	40.707	-73.744	1	"110-28 213th St, Queens Village, NY 11429, USA"
+3168	3168	40.684	-73.945	2	"321 Jefferson Ave, Brooklyn, NY 11216, USA"
+3169	3169	40.837	-73.902	1	"3788 Third Ave, Bronx, NY 10456, USA"
+3170	3170	40.743	-73.932	1	"45-11 33rd St, Long Island City, NY 11101, USA"
+3171	3171	40.773	-73.893	1	"77-1-77-99 19th Rd, East Elmhurst, NY 11370, USA"
+3172	3172	40.749	-73.925	2	"39-75-39-97 39th St, Long Island City, NY 11104, USA"
+3173	3173	40.738	-73.694	1	"938-942 N 4th St, North New Hyde Park, NY 11040, USA"
+3174	3174	40.778	-74.007	1	"30 Avenue At Port Imperial, West New York, NJ 07093, USA"
+3175	3175	40.636	-74.003	1	"958 55th St, Brooklyn, NY 11219, USA"
+3176	3176	40.71	-74.019	1	"Battery Park City Esplanade, New York, NY 10280, USA"
+3177	3177	40.7	-74.026	2	"22 Battery Pl, New York, NY 10004, USA"
+3178	3178	40.713	-73.843	1	"22 Ingram St, Flushing, NY 11375, USA"
+3179	3179	40.641	-73.964	2	"1510 Cortelyou Rd, Brooklyn, NY 11226, USA"
+3180	3180	40.789	-74.002	2	"6600 J F Kennedy Blvd E, West New York, NJ 07093, USA"
+3181	3181	40.682	-73.911	2	"451 Marion St, Brooklyn, NY 11233, USA"
+3182	3182	40.822	-73.944	8	"310-398 W 143rd St, New York, NY 10030, USA"
+3183	3183	40.677	-73.916	3	"263 Saratoga Ave, Brooklyn, NY 11233, USA"
+3184	3184	40.738	-73.889	3	"50-10 Kneeland St, Flushing, NY 11373, USA"
+3185	3185	40.875	-73.895	4	"2925 Goulden Ave, Bronx, NY 10468, USA"
+3186	3186	40.69	-73.962	1	"400-420 Dekalb Ave, Brooklyn, NY 11205, USA"
+3187	3187	40.651	-73.793	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+3188	3188	40.726	-73.792	1	"79-0-79-98 Utopia Pkwy, Fresh Meadows, NY 11366, USA"
+3189	3189	40.691	-73.981	1	"178 Willoughby St, Brooklyn, NY 11201, USA"
+3190	3190	40.606	-73.997	6	"1975 84th St, Brooklyn, NY 11214, USA"
+3191	3191	40.651	-73.782	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+3192	3192	40.69	-73.922	1	"1083 Gates Ave, Brooklyn, NY 11221, USA"
+3193	3193	40.702	-74.023	2	"Battery Park City Esplanade, New York, NY 10280, USA"
+3194	3194	40.57	-73.839	1	"123-1-123-99 Ocean Promenade Walkway, Rockaway Park, NY 11694, USA"
+3195	3195	40.709	-73.858	1	"75-11 Woodhaven Blvd, Flushing, NY 11385, USA"
+3196	3196	40.77	-74.018	1	"20 King Ave, Weehawken, NJ 07086, USA"
+3197	3197	40.77	-73.834	4	"30-5-30-99 Farrington St, Flushing, NY 11354, USA"
+3198	3198	40.765	-73.893	1	"Bulova Building, East Elmhurst, NY 11370, USA"
+3199	3199	40.761	-74.025	1	"Lincoln Harbor Road, Weehawken, NJ 07086, USA"
+3200	3200	40.667	-73.96	6	"40 Crown St, Brooklyn, NY 11225, USA"
+3201	3201	40.766	-73.831	1	"34-25 Linden Pl, Flushing, NY 11354, USA"
+3202	3202	40.646	-73.983	1	"20 Bills Pl, Brooklyn, NY 11218, USA"
+3203	3203	40.654	-73.957	1	"75 Lenox Rd, Brooklyn, NY 11226, USA"
+3204	3204	40.701	-73.584	6	"1st St, Uniondale, NY 11553, USA"
+3205	3205	40.77	-73.905	1	"22-57 43rd St, Long Island City, NY 11105, USA"
+3206	3206	40.818	-73.924	1	"247 E 149th St, Bronx, NY 10451, USA"
+3207	3207	40.826	-73.907	1	"1023 Boston Rd, Bronx, NY 10456, USA"
+3208	3208	40.739	-73.837	1	"Van Wyck Expy, Flushing, NY 11367, USA"
+3209	3209	40.793	-73.985	5	"79 Hudson River Greenway, New York, NY 10024, USA"
+3210	3210	40.812	-73.92	1	"410-412 E 143rd St, Bronx, NY 10454, USA"
+3211	3211	40.833	-73.829	1	"2875-2899 Bruckner Blvd, Bronx, NY 10465, USA"
+3212	3212	40.716	-73.818	2	"141-05 Grand Central Pkwy, Jamaica, NY 11435, USA"
+3213	3213	39.615	-67.399	2	NA
+3214	3214	40.631	-73.966	1	"1091 Coney Island Ave, Brooklyn, NY 11230, USA"
+3215	3215	40.677	-73.896	1	"117 New Jersey Ave, Brooklyn, NY 11207, USA"
+3216	3216	40.704	-73.736	1	"222-0-222-98 113th Ave, Queens Village, NY 11429, USA"
+3217	3217	40.765	-73.829	1	"35-09 Leavitt St, Flushing, NY 11354, USA"
+3218	3218	40.62	-73.955	2	"1723 Ocean Ave, Brooklyn, NY 11210, USA"
+3219	3219	40.778	-73.871	5	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+3220	3220	40.669	-73.821	2	"135-49 Lefferts Blvd, Jamaica, NY 11420, USA"
+3221	3221	40.68	-73.838	1	"104-40-104-42 102nd St, Ozone Park, NY 11417, USA"
+3222	3222	40.703	-73.796	1	"94-0-94-18 Guy R Brewer Blvd, Jamaica, NY 11451, USA"
+3223	3223	40.693	-73.832	6	"114-1-114-3 Atlantic Ave, Richmond Hill, NY 11418, USA"
+3224	3224	40.728	-73.842	6	"68-8-68-14 112th St, Forest Hills, NY 11375, USA"
+3225	3225	40.685	-73.944	7	"369 Tompkins Ave, Brooklyn, NY 11216, USA"
+3226	3226	40.739	-73.814	1	"154-25-154-27 Horace Harding Expy, Flushing, NY 11367, USA"
+3227	3227	40.81	-73.924	3	"351 E 138th St, Bronx, NY 10454, USA"
+3228	3228	40.715	-73.789	1	"175-32-175-98 Henley Rd, Jamaica, NY 11432, USA"
+3229	3229	40.826	-73.934	1	"Harlem River Dr, New York, NY, USA"
+3230	3230	40.655	-74.007	5	"I-278, Brooklyn, NY 11232, USA"
+3231	3231	40.637	-73.782	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+3232	3232	40.806	-73.879	1	"Food Center Dr, Bronx, NY 10474, USA"
+3233	3233	40.761	-73.902	2	"61 Brooklyn Queens Expy W, Woodside, NY 11377, USA"
+3234	3234	40.669	-73.798	2	"133-10 142nd St, Jamaica, NY 11436, USA"
+3235	3235	40.655	-74.01	1	"201-249 39th St, Brooklyn, NY 11232, USA"
+3236	3236	40.692	-74.188	3	"U.S. 9, Newark, NJ 07114, USA"
+3237	3237	40.703	-73.977	2	"Front Ave, Brooklyn, NY 11201, USA"
+3238	3238	40.634	-74.015	7	"680 65th St, Brooklyn, NY 11220, USA"
+3239	3239	40.763	-73.804	1	"35-88 162nd St, Flushing, NY 11358, USA"
+3240	3240	40.729	-73.709	1	"87-60 256th St, Queens, NY 11001, USA"
+3241	3241	40.781	-73.97	1	"West Dr, New York, NY 10024, USA"
+3242	3242	40.776	-73.935	1	"26-32 2nd St, Astoria, NY 11102, USA"
+3243	3243	40.626	-73.97	4	"925 Ocean Pkwy, Brooklyn, NY 11230, USA"
+3244	3244	40.678	-73.897	4	"80 Jamaica Ave, Brooklyn, NY 11207, USA"
+3245	3245	40.625	-73.956	5	"1521 Ocean Ave, Brooklyn, NY 11230, USA"
+3246	3246	40.861	-73.89	2	"441 E Fordham Rd, Bronx, NY 10458, USA"
+3247	3247	40.761	-73.874	1	"94-30 30th Ave, East Elmhurst, NY 11369, USA"
+3248	3248	40.668	-73.799	1	"137-41 135th Ave, Jamaica, NY 11436, USA"
+3249	3249	40.64	-73.942	1	"698 E 37th St, Brooklyn, NY 11203, USA"
+3250	3250	40.641	-73.782	1	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+3251	3251	40.721	-73.852	1	"68-01 Clyde St, Flushing, NY 11375, USA"
+3252	3252	40.769	-73.833	5	"135-18 31st Rd, Flushing, NY 11354, USA"
+3253	3253	40.808	-73.957	2	"51-53 Morningside Ave, New York, NY 10027, USA"
+3254	3254	40.777	-73.784	2	"26th Ave & I-295, Bayside, NY 11360, USA"
+3255	3255	40.672	-73.994	5	"2-112 10th St, Brooklyn, NY 11215, USA"
+3256	3256	40.825	-73.945	2	"410 W 146th St, New York, NY 10031, USA"
+3257	3257	40.795	-74.072	1	"2 Harmon Plaza, Secaucus, NJ 07094, USA"
+3258	3258	40.664	-73.819	7	"123-10 S Conduit Ave, South Ozone Park, NY 11420, USA"
+3259	3259	40.664	-73.951	1	"991 Nostrand Ave, Brooklyn, NY 11225, USA"
+3260	3260	40.634	-73.807	1	"269 S Service Rd, Jamaica, NY 11430, USA"
+3261	3261	40.654	-73.772	2	"Old Rockaway Blvd, Jamaica, NY 11430, USA"
+3262	3262	40.702	-73.838	2	"84-24 113th St, Jamaica, NY 11418, USA"
+3263	3263	40.701	-73.841	1	"109-0-109-4 Myrtle Ave, Richmond Hill, NY 11418, USA"
+3264	3264	40.668	-73.782	2	"153-90 Rockaway Blvd, Jamaica, NY 11434, USA"
+3265	3265	40.765	-73.904	2	"24-39 49th St, Astoria, NY 11103, USA"
+3266	3266	40.698	-73.935	2	"34 Melrose St, Brooklyn, NY 11206, USA"
+3267	3267	40.744	-73.868	7	"94-65 46th Ave, Queens, NY 11373, USA"
+3268	3268	40.757	-73.827	1	"42-02 Kissena Blvd, Flushing, NY 11355, USA"
+3269	3269	40.473	-73.824	5	"16702 Rockaway Beach Blvd, Rockaway Park, NY 11694, USA"
+3270	3270	40.624	-74.029	3	"352-354 85th St, Brooklyn, NY 11209, USA"
+3271	3271	40.62	-73.84	1	"Unnamed Road, Far Rockaway, NY 11693, USA"
+3272	3272	40.661	-73.944	2	"504 Maple St, Brooklyn, NY 11225, USA"
+3273	3273	40.66	-73.977	1	"37-51 Prospect Park Southwest, Brooklyn, NY 11215, USA"
+3274	3274	40.928	-74.124	1	"13-08 Morlot Ave, Fair Lawn, NJ 07410, USA"
+3275	3275	40.75	-74.013	2	"63 Chelsea Piers, New York, NY 10011, USA"
+3276	3276	40.688	-73.877	2	"723-735 Jamaica Ave, Brooklyn, NY 11208, USA"
+3277	3277	40.735	-73.883	1	"51-85 Codwise Pl, Flushing, NY 11373, USA"
+3278	3278	40.862	-73.921	1	"3798 10th Ave, New York, NY 10034, USA"
+3279	3279	40.716	-73.744	1	"213-22 Jamaica Ave, Queens Village, NY 11428, USA"
+3280	3280	40.679	-73.935	3	"1 Troy Ave, Brooklyn, NY 11213, USA"
+3281	3281	40.637	-74.019	2	"601-611 I-278, Brooklyn, NY 11220, USA"
+3282	3282	40.807	-73.985	1	"Marquis Ct, Edgewater, NJ 07020, USA"
+3283	3283	40.738	-73.879	3	"51-07 Van Loon St, Flushing, NY 11373, USA"
+3284	3284	40.729	-73.867	1	"62-78 Wetherole St, Flushing, NY 11374, USA"
+3285	3285	40.709	-73.794	1	"88-23-88-99 168th St, Jamaica, NY 11432, USA"
+3286	3286	40.625	-73.953	6	"1041 E 23rd St, Brooklyn, NY 11210, USA"
+3287	3287	40.757	-73.936	2	"37-16 24th St, Long Island City, NY 11101, USA"
+3288	3288	40.753	-73.892	7	"74-1-74-99 34th Ave, Jackson Heights, NY 11372, USA"
+3289	3289	23.921	-87.309	2	NA
+3290	3290	40.726	-73.848	1	"68-1-68-25 Yellowstone Blvd, Forest Hills, NY 11375, USA"
+3291	3291	40.742	-73.888	1	"42-52 77th St, Flushing, NY 11373, USA"
+3292	3292	40.662	-73.84	1	"157-07 Cross Bay Blvd, Jamaica, NY 11414, USA"
+3293	3293	40.866	-73.933	5	"New York State Reference Rte 907V, New York, NY 10040, USA"
+3294	3294	40.698	-73.973	1	"108 Flushing Ave, Brooklyn, NY 11205, USA"
+3295	3295	40.769	-73.905	1	"45-3 23rd Ave, Queens, NY 11105, USA"
+3296	3296	40.688	-73.92	2	"934 Madison St, Brooklyn, NY 11221, USA"
+3297	3297	40.709	-73.899	1	"6073 Gates Ave, Ridgewood, NY 11385, USA"
+3298	3298	40.678	-74.007	1	"13-57 Verona St, Brooklyn, NY 11231, USA"
+3299	3299	40.79	-73.957	2	"East Dr, New York, NY 10029, USA"
+3300	3300	40.693	-73.868	6	"85-61 Dexter Ct, Jamaica, NY 11421, USA"
+3301	3301	40.754	-73.96	1	"Rd 3, New York, NY 10044, USA"
+3302	3302	40.739	-0.36	1	"Unnamed Road, 44562 Castellote, Teruel, Spain"
+3303	3303	40.708	-73.844	1	"Jackie Robinson Pkwy, Flushing, NY 11381, USA"
+3304	3304	40.815	-73.926	1	"366 Canal Pl, Bronx, NY 10451, USA"
+3305	3305	40.584	-73.932	1	"2860-2872 Brigham St, Brooklyn, NY 11235, USA"
+3306	3306	40.851	-73.967	2	"131-143 Main St, Fort Lee, NJ 07024, USA"
+3307	3307	40.69	-73.85	4	"89-50 Woodhaven Blvd, Jamaica, NY 11421, USA"
+3308	3308	40.897	-74.217	1	"I-80, Totowa, NJ 07512, USA"
+3309	3309	40.606	-73.99	1	"2170 79th St, Brooklyn, NY 11214, USA"
+3310	3310	40.738	-74.008	1625	"777 Washington St, New York, NY 10014, USA"
+3311	3311	40.741	-73.979	2784	"493 2nd Ave, New York, NY 10016, USA"
+3312	3312	40.644	-73.782	6292	"Terminal 4, Jamaica, NY 11430, USA"
+3313	3313	40.727	-74.005	1665	"42 Charlton St, New York, NY 10014, USA"
+3314	3314	40.762	-73.98	6207	"Will Apartment, New York, NY 10019, USA"
+3315	3315	40.739	-74	1218	"211 W 14th St, New York, NY 10011, USA"
+3316	3316	40.758	-73.97	3200	"175-199 E 53rd St, New York, NY 10022, USA"
+3317	3317	40.765	-73.975	14207	"30 Central Park S, New York, NY 10019, USA"
+3318	3318	40.769	-73.982	2505	"1838-1854 Broadway, New York, NY 10023, USA"
+3319	3319	40.777	-73.95	1362	"350 E 86th St, New York, NY 10128, USA"
+3320	3320	40.756	-73.985	2553	"124 W 43rd St, New York, NY 10036, USA"
+3321	3321	40.756	-74.002	584	"407 11th Ave, New York, NY 10001, USA"
+3322	3322	40.772	-73.959	3630	"1322 3rd Ave, New York, NY 10021, USA"
+3323	3323	40.711	-74.01	5026	"Western Union Telegraph Building, 195 Broadway, New York, NY 10007, USA"
+3324	3324	40.726	-74.002	817	"113 Thompson St, New York, NY 10012, USA"
+3325	3325	40.759	-73.977	4435	"636 5th Ave, New York, NY 10020, USA"
+3326	3326	40.734	-73.992	476	"35 E 12th St, New York, NY 10003, USA"
+3327	3327	40.758	-73.985	5178	"Bertelsmann Building, New York, NY 10036, USA"
+3328	3328	40.745	-73.988	1552	"3 W 28th St, New York, NY 10001, USA"
+3329	3329	40.762	-73.985	4960	"Paramount Plaza, 1633 Broadway, New York, NY 10019, USA"
+3330	3330	40.77	-73.96	2590	"1265 3rd Ave, New York, NY 10021, USA"
+3331	3331	40.742	-73.981	5342	"166 E 28th St, New York, NY 10016, USA"
+3332	3332	40.723	-73.983	1185	"44 Avenue B, New York, NY 10009, USA"
+3333	3333	40.707	-74.016	861	"239 NY-9A, New York, NY 10280, USA"
+3334	3334	40.737	-73.981	1049	"310 E 22nd St, New York, NY 10010, USA"
+3335	3335	40.751	-73.99	1521	"New York, NY 10001, USA"
+3336	3336	40.733	-73.995	742	"6 E 10th St, New York, NY 10003, USA"
+3337	3337	40.747	-74	184	"359 W 24th St, New York, NY 10011, USA"
+3338	3338	40.738	-73.992	2456	"97 5th Ave, New York, NY 10003, USA"
+3339	3339	40.765	-73.967	685	"124 E 63rd St, New York, NY 10065, USA"
+3340	3340	40.692	-73.989	733	"1 Boerum Pl, Brooklyn, NY 11201, USA"
+3341	3341	40.76	-73.982	2283	"1251 Avenue of the Americas, 1251 Ave of the Americas, New York, NY 10020, USA"
+3342	3342	40.807	-73.967	61	"410 Riverside Dr, New York, NY 10025, USA"
+3343	3343	40.727	-73.979	231	"610 E 11th St, New York, NY 10009, USA"
+3344	3344	40.764	-73.972	2326	"9 E 59th St, New York, NY 10022, USA"
+3345	3345	40.776	-73.948	1389	"444 E 86th St, New York, NY 10028, USA"
+3346	3346	40.749	-73.98	6363	"98 E 37th St, New York, NY 10016, USA"
+3347	3347	40.731	-74.008	503	"627 Greenwich St, New York, NY 10014, USA"
+3348	3348	40.745	-73.989	5054	"1173 Broadway, New York, NY 10001, USA"
+3349	3349	40.726	-73.987	823	"345 E 5th St, New York, NY 10003, USA"
+3350	3350	40.749	-73.869	59	"40-05 Junction Blvd, Flushing, NY 11368, USA"
+3351	3351	40.766	-73.954	3185	"500 E 71st St, New York, NY 10021, USA"
+3352	3352	40.734	-73.983	403	"300-316 E 17th St, New York, NY 10003, USA"
+3353	3353	40.719	-73.977	31	"110 Baruch Dr, New York, NY 10002, USA"
+3354	3354	40.764	-73.971	1862	"645 Madison Ave, New York, NY 10022, USA"
+3355	3355	40.805	-73.938	946	"111 E 125th St, New York, NY 10035, USA"
+3356	3356	40.763	-73.989	1767	"728 9th Ave, New York, NY 10019, USA"
+3357	3357	40.75	-73.991	13292	"409-415 7th Ave, New York, NY 10001, USA"
+3358	3358	40.73	-73.952	55	"318 Eckford St, Brooklyn, NY 11222, USA"
+3359	3359	40.716	-74.004	946	"102-114 Avenue of the Strongest, New York, NY 10278, USA"
+3360	3360	40.646	-73.782	21	"JFK Access Rd, Jamaica, NY 11430, USA"
+3361	3361	40.722	-73.989	4456	"Allen Malls, New York, NY 10002, USA"
+3362	3362	40.755	-73.983	2818	"38-40 W 43rd St, New York, NY 10036, USA"
+3363	3363	40.686	-73.996	726	"219 Kane St, Brooklyn, NY 11231, USA"
+3364	3364	40.739	-73.996	2766	"575 Ave of the Americas, New York, NY 10011, USA"
+3365	3365	40.733	-73.988	2047	"141 E 13th St, New York, NY 10003, USA"
+3366	3366	40.786	-73.951	3718	"141 E 96th St, New York, NY 10128, USA"
+3367	3367	40.773	-73.92	221	"24-63 26th St, Long Island City, NY 11102, USA"
+3368	3368	40.751	-73.942	73	"23-0-23-10 Queens Plaza S, Long Island City, NY 11101, USA"
+3369	3369	40.749	-73.988	4445	"54 W 33rd St, New York, NY 10001, USA"
+3370	3370	40.766	-73.987	1961	"359 W 54th St, New York, NY 10019, USA"
+3371	3371	40.757	-73.999	252	"518-522 W 37th St, New York, NY 10018, USA"
+3372	3372	40.803	-73.945	632	"1486 5th Ave, New York, NY 10035, USA"
+3373	3373	40.773	-73.954	1048	"323 E 79th St, New York, NY 10075, USA"
+3374	3374	40.749	-73.993	2823	"213 W 30th St, New York, NY 10001, USA"
+3375	3375	40.744	-73.915	37	"43-12 50th St, Woodside, NY 11377, USA"
+3376	3376	40.766	-73.966	672	"130 E 65th St, New York, NY 10065, USA"
+3377	3377	40.738	-73.997	1102	"541 Ave of the Americas, New York, NY 10011, USA"
+3378	3378	40.818	-73.953	79	"1488 Amsterdam Ave, New York, NY 10027, USA"
+3379	3379	40.772	-73.982	4323	"1900-1916 Broadway, New York, NY 10023, USA"
+3380	3380	40.725	-73.981	1279	"175-185 E 7th St, New York, NY 10009, USA"
+3381	3381	40.724	-73.982	418	"76 Avenue B, New York, NY 10009, USA"
+3382	3382	40.821	-73.955	518	"601 W 136th St, New York, NY 10031, USA"
+3383	3383	40.704	-74.01	1443	"7 Hanover Square, New York, NY 10004, USA"
+3384	3384	40.693	-73.997	131	"276 Hicks St, Brooklyn, NY 11201, USA"
+3385	3385	40.729	-73.982	841	"436 E 12th St, New York, NY 10009, USA"
+3386	3386	40.766	-73.983	4699	"235-299 W 56th St, New York, NY 10019, USA"
+3387	3387	40.749	-73.99	1300	"128 W 32nd St, New York, NY 10001, USA"
+3388	3388	40.744	-73.986	5569	"76 Madison Ave, New York, NY 10016, USA"
+3389	3389	40.77	-73.958	1320	"1411 2nd Ave, New York, NY 10021, USA"
+3390	3390	40.768	-73.953	3045	"1375-1391 York Ave, New York, NY 10021, USA"
+3391	3391	40.707	-74.005	5691	"135 John St, New York, NY 10038, USA"
+3392	3392	40.79	-73.948	722	"1620 Lexington Ave, New York, NY 10029, USA"
+3393	3393	40.758	-73.92	95	"32-44 Steinway St, Long Island City, NY 11103, USA"
+3394	3394	40.776	-73.984	921	"162 Amsterdam Ave, New York, NY 10023, USA"
+3395	3395	40.645	-73.797	151	"241 S Service Rd, Jamaica, NY 11430, USA"
+3396	3396	40.717	-73.988	71	"60 Norfolk St, New York, NY 10002, USA"
+3397	3397	40.754	-73.968	597	"309 E 49th St, New York, NY 10022, USA"
+3398	3398	40.769	-73.986	621	"417-429 W 58th St, New York, NY 10019, USA"
+3399	3399	40.754	-73.965	149	"420 E 51st St, New York, NY 10022, USA"
+3400	3400	40.756	-73.967	1186	"301 E 52nd St, New York, NY 10022, USA"
+3401	3401	40.765	-73.987	508	"346 W 53rd St, New York, NY 10019, USA"
+3402	3402	40.789	-73.978	1949	"301 W 86th St, New York, NY 10024, USA"
+3403	3403	40.743	-73.998	224	"225 W 20th St, New York, NY 10011, USA"
+3404	3404	40.724	-73.989	131	"58 E 1st St, New York, NY 10003, USA"
+3405	3405	40.768	-73.921	241	"30-15-30-49 Newtown Ave, Astoria, NY 11102, USA"
+3406	3406	40.798	-73.906	1	"951 E 134th St, Bronx, NY 10454, USA"
+3407	3407	40.742	-73.991	925	"40 W 23rd St, New York, NY 10010, USA"
+3408	3408	40.72	-74.004	344	"316-320 Church St, New York, NY 10013, USA"
+3409	3409	40.687	-73.976	103	"727 Fulton St, Brooklyn, NY 11217, USA"
+3410	3410	40.705	-74.006	431	"129 Front St, New York, NY 10005, USA"
+3411	3411	40.702	-73.984	14	"204 Front St, Brooklyn, NY 11201, USA"
+3412	3412	40.725	-73.999	1388	"103 Prince St, New York, NY 10012, USA"
+3413	3413	40.777	-73.944	361	"180 East End Ave, New York, NY 10128, USA"
+3414	3414	40.721	-74.006	47	"50 Varick St, New York, NY 10013, USA"
+3415	3415	40.762	-73.966	2442	"1009 3rd Ave, New York, NY 10022, USA"
+3416	3416	40.72	-73.99	938	"Allen Malls, New York, NY 10002, USA"
+3417	3417	40.782	-73.975	730	"408 Columbus Ave, New York, NY 10024, USA"
+3418	3418	40.755	-73.99	563	"231 W 39th St, New York, NY 10018, USA"
+3419	3419	40.778	-73.984	246	"249 W 70th St, New York, NY 10023, USA"
+3420	3420	40.808	-73.959	81	"417 W 118th St, New York, NY 10027, USA"
+3421	3421	40.731	-74.002	1428	"313 Ave of the Americas, New York, NY 10014, USA"
+3422	3422	40.781	-73.957	1712	"71 E 87th St, New York, NY 10128, USA"
+3423	3423	40.734	-74	833	"2-8 Christopher St, New York, NY 10014, USA"
+3424	3424	40.68	-73.946	8	"1364 Fulton St, Brooklyn, NY 11216, USA"
+3425	3425	40.67	-73.989	165	"441-449 4th Ave, Brooklyn, NY 11215, USA"
+3426	3426	40.825	-73.954	8	"640 Riverside Dr, New York, NY 10031, USA"
+3427	3427	40.751	-73.999	40	"432-460 W 30th St, New York, NY 10001, USA"
+3428	3428	40.806	-73.953	55	"267-271 W 119th St, New York, NY 10026, USA"
+3429	3429	40.762	-74.001	403	"520 12th Ave, New York, NY 10036, USA"
+3430	3430	40.779	-73.95	296	"311 E 88th St, New York, NY 10128, USA"
+3431	3431	40.766	-73.952	1684	"530 E 72nd St, New York, NY 10021, USA"
+3432	3432	40.729	-74.011	54	"92 Hudson River Greenway, New York, NY 10014, USA"
+3433	3433	40.717	-74.006	892	"65 Worth St, New York, NY 10013, USA"
+3434	3434	40.826	-73.923	80	"840-858 Grand Concourse, Bronx, NY 10451, USA"
+3435	3435	40.685	-73.963	6	"129 Gates Ave, Brooklyn, NY 11238, USA"
+3436	3436	40.739	-73.998	189	"147 W 15th St, New York, NY 10011, USA"
+3437	3437	40.787	-73.956	406	"1136 5th Ave, New York, NY 10128, USA"
+3438	3438	40.775	-73.945	699	"552 E 86th St, New York, NY 10028, USA"
+3439	3439	40.782	-73.977	276	"129 W 78th St, New York, NY 10024, USA"
+3440	3440	40.729	-73.881	37	"80-19-80-21 57th Ave, Elmhurst, NY 11373, USA"
+3441	3441	40.684	-74	32	"200 Sackett St, Brooklyn, NY 11231, USA"
+3442	3442	40.746	-73.992	1639	"121 W 27th St, New York, NY 10001, USA"
+3443	3443	40.785	-73.98	653	"251 W 80th St, New York, NY 10024, USA"
+3444	3444	40.801	-73.963	21	"111 W 108th St, New York, NY 10025, USA"
+3445	3445	40.718	-73.988	778	"80 Essex St, New York, NY 10002, USA"
+3446	3446	40.713	-73.993	83	"30 Pike St, New York, NY 10002, USA"
+3447	3447	40.751	-74.004	367	"545 W 27th St, New York, NY 10001, USA"
+3448	3448	40.768	-73.961	319	"208 E 70th St, New York, NY 10021, USA"
+3449	3449	40.719	-73.997	286	"199 Grand St, New York, NY 10013, USA"
+3450	3450	40.777	-73.951	531	"321 E 85th St, New York, NY 10028, USA"
+3451	3451	40.748	-73.937	38	"116 NY-25, Long Island City, NY 11101, USA"
+3452	3452	40.795	-73.967	393	"808 Columbus Ave, New York, NY 10025, USA"
+3453	3453	40.767	-73.926	450	"30-60 Crescent St, Long Island City, NY 11102, USA"
+3454	3454	40.766	-73.914	135	"25-91 38th St, Long Island City, NY 11103, USA"
+3455	3455	40.781	-73.95	1152	"303 E 90th St, New York, NY 10128, USA"
+3456	3456	40.735	-73.996	282	"34 W 12th St, New York, NY 10011, USA"
+3457	3457	40.645	-73.799	133	"S Service Rd & I-678, Jamaica, NY 11430, USA"
+3458	3458	40.775	-73.99	698	"80 Riverside Blvd, New York, NY 10069, USA"
+3459	3459	40.742	-73.95	254	"11-45 50th Ave, Long Island City, NY 11101, USA"
+3460	3460	40.751	-73.932	10	"40-34-40-98 Honeywell St, Long Island City, NY 11101, USA"
+3461	3461	40.708	-73.82	66	"Van Wyck Expy, Richmond Hill, NY 11418, USA"
+3462	3462	40.764	-73.957	74	"406-430 E 67th St, New York, NY 10065, USA"
+3463	3463	40.742	-73.901	9	"43-03 64th St, Flushing, NY 11377, USA"
+3464	3464	40.703	-73.994	135	"1 Old Fulton St, Brooklyn, NY 11201, USA"
+3465	3465	40.756	-73.941	528	"39-34 21st St, Long Island City, NY 11101, USA"
+3466	3466	40.736	-74.003	178	"240 W 11th St, New York, NY 10014, USA"
+3467	3467	40.752	-73.943	149	"72 Ed Koch Queensboro Bridge Path, Long Island City, NY 11101, USA"
+3468	3468	40.722	-73.999	241	"44 Crosby St, New York, NY 10012, USA"
+3469	3469	40.75	-73.946	80	"43-39 21st St, Long Island City, NY 11101, USA"
+3470	3470	40.841	-73.854	6	"1718 Purdy St, Bronx, NY 10462, USA"
+3471	3471	40.681	-73.948	2	"6 Verona Pl, Brooklyn, NY 11216, USA"
+3472	3472	40.807	-73.946	337	"274 Lenox Ave, New York, NY 10027, USA"
+3473	3473	40.816	-73.947	82	"2511 Frederick Douglass Blvd, New York, NY 10030, USA"
+3474	3474	40.729	-73.979	261	"541-543 E 13th St, New York, NY 10009, USA"
+3475	3475	40.8	-73.94	77	"149 E 118th St, New York, NY 10035, USA"
+3476	3476	40.795	-73.975	102	"330 W 95th St, New York, NY 10025, USA"
+3477	3477	40.691	-73.984	237	"235 Duffield St, Brooklyn, NY 11201, USA"
+3478	3478	40.739	-73.974	205	"E 28th St, New York, NY 10016, USA"
+3479	3479	40.802	-73.946	111	"8 W 118th St, New York, NY 10026, USA"
+3480	3480	40.755	-73.927	30	"34-12 36th Ave, Long Island City, NY 11106, USA"
+3481	3481	40.833	-73.946	280	"613 W 155th St, New York, NY 10032, USA"
+3482	3482	40.798	-73.96	1490	"255 Central Park West, New York, NY 10025, USA"
+3483	3483	40.736	-73.995	156	"13 W 13th St, New York, NY 10011, USA"
+3484	3484	40.74	-73.973	96	"400 FDR Drive, New York, NY 10016, USA"
+3485	3485	40.773	-73.922	148	"25-08 Cres St S, Long Island City, NY 11102, USA"
+3486	3486	40.724	-73.984	107	"203 E 4th St, New York, NY 10009, USA"
+3487	3487	40.698	-73.968	5	"Building 4, Brooklyn, NY 11205, USA"
+3488	3488	40.647	-73.782	509	"JFK Access Rd, Jamaica, NY 11430, USA"
+3489	3489	40.771	-73.992	362	"847 11th Ave, New York, NY 10019, USA"
+3490	3490	40.786	-73.982	55	"80 Riverside Dr, New York, NY 10024, USA"
+3491	3491	40.75	-73.947	20	"43-1-43-99 13th St, Long Island City, NY 11101, USA"
+3492	3492	40.797	-73.963	60	"73-99 Manhattan Ave, New York, NY 10025, USA"
+3493	3493	40.755	-73.931	55	"37-1 31st St, Long Island City, NY 11101, USA"
+3494	3494	40.763	-73.871	3	"25-59 98th St, Flushing, NY 11369, USA"
+3495	3495	40.798	-73.963	204	"72 W 105th St, New York, NY 10025, USA"
+3496	3496	40.767	-73.911	9	"25-15 41st St, Long Island City, NY 11103, USA"
+3497	3497	40.644	-73.798	22	"241 S Service Rd, Jamaica, NY 11430, USA"
+3498	3498	40.712	-73.936	2	"324 Maujer St, Brooklyn, NY 11206, USA"
+3499	3499	40.814	-73.955	30	"488 W 128th St, New York, NY 10027, USA"
+3500	3500	40.765	-74.023	3	"383 J F Kennedy Blvd E, Weehawken, NJ 07086, USA"
+3501	3501	40.723	-73.985	418	"160 E 2nd St, New York, NY 10009, USA"
+3502	3502	40.805	-73.953	78	"256 W 118th St, New York, NY 10026, USA"
+3503	3503	40.73	-74.004	307	"32-34 Bedford St, New York, NY 10014, USA"
+3504	3504	40.687	-74	63	"Brooklyn Queens Expy, Brooklyn, NY 11231, USA"
+3505	3505	40.792	-73.976	735	"302 W 91st St, New York, NY 10024, USA"
+3506	3506	40.687	-73.955	38	"1100 Bedford Ave, Brooklyn, NY 11216, USA"
+3507	3507	40.769	-73.92	50	"26-49 30th St, Long Island City, NY 11102, USA"
+3508	3508	40.684	-73.98	25	"508 Pacific St, Brooklyn, NY 11217, USA"
+3509	3509	40.687	-73.978	32	"25 Lafayette Ave, Brooklyn, NY 11217, USA"
+3510	3510	40.691	-73.982	301	"343 Flatbush Ave Ext, Brooklyn, NY 11201, USA"
+3511	3511	40.686	-73.991	314	"166-170 Smith St, Brooklyn, NY 11201, USA"
+3512	3512	40.737	-73.94	7	"30-20 Review Ave, Long Island City, NY 11101, USA"
+3513	3513	40.796	-73.947	20	"55 E 110th St, New York, NY 10029, USA"
+3514	3514	40.722	-73.958	208	"80 Wythe Ave, Brooklyn, NY 11249, USA"
+3515	3515	40.802	-73.932	133	"300-398 Dr Martin Luther King Jr Blvd, New York, NY 10035, USA"
+3516	3516	40.837	-73.943	451	"3867-3875 Broadway, New York, NY 10032, USA"
+3517	3517	40.69	-73.809	38	"Van Wyck Expy, Jamaica, NY 11435, USA"
+3518	3518	40.765	-73.863	1	"106-39 Ditmars Blvd, Flushing, NY 11369, USA"
+3519	3519	40.666	-73.793	11	"S Conduit Ave & I-678, Queens, NY 11436, USA"
+3520	3520	40.761	-73.93	233	"25-10 34th Ave, Astoria, NY 11106, USA"
+3521	3521	40.745	-73.91	25	"54-11 Roosevelt Ave, Flushing, NY 11377, USA"
+3522	3522	40.766	-73.959	208	"333 E 68th St, New York, NY 10065, USA"
+3523	3523	40.774	-73.924	147	"21-05 25th Rd, Long Island City, NY 11102, USA"
+3524	3524	40.72	-73.997	233	"172B Mulberry St, New York, NY 10013, USA"
+3525	3525	40.678	-73.97	4	"199 Prospect Pl, Brooklyn, NY 11238, USA"
+3526	3526	40.671	-73.957	1	"349 Eastern Pkwy, Brooklyn, NY 11216, USA"
+3527	3527	40.73	-73.975	491	"277 Avenue C, New York, NY 10009, USA"
+3528	3528	40.684	-73.999	64	"226 Sackett St, Brooklyn, NY 11231, USA"
+3529	3529	40.77	-73.953	100	"419 E 76th St, New York, NY 10021, USA"
+3530	3530	40.669	-73.986	41	"316-324 9th St, Brooklyn, NY 11215, USA"
+3531	3531	40.694	-73.994	49	"109 Remsen St, Brooklyn, NY 11201, USA"
+3532	3532	40.751	-73.945	79	"42-32 21st St, Long Island City, NY 11101, USA"
+3533	3533	40.656	-73.808	52	"Federal Cir & I-678, Jamaica, NY 11430, USA"
+3534	3534	40.71	-74.008	404	"83-85 Nassau St, New York, NY 10038, USA"
+3535	3535	40.772	-73.869	111	"LaGuardia Rd, East Elmhurst, NY 11371, USA"
+3536	3536	40.773	-73.973	5	"Frisbee Hill, New York, NY 10019, USA"
+3537	3537	40.812	-73.941	48	"45 W 132nd St, New York, NY 10037, USA"
+3538	3538	40.795	-73.968	16	"788 Columbus Ave, New York, NY 10025, USA"
+3539	3539	40.853	-73.921	1	"275 Harlem River Dr, Bronx, NY 10453, USA"
+3540	3540	40.767	-73.976	100	"Center Drive, New York, NY 10019, USA"
+3541	3541	40.692	-73.835	2	"110-36-110-98 Atlantic Ave, South Richmond Hill, NY 11419, USA"
+3542	3542	40.749	-73.94	42	"27-20 42nd Rd, Long Island City, NY 11101, USA"
+3543	3543	40.731	-73.973	21	"E River Bikeway, New York, NY 10009, USA"
+3544	3544	40.721	-73.835	54	"75-10 Grand Central Pkwy, Flushing, NY 11375, USA"
+3545	3545	40.709	-73.947	19	"157 Leonard St, Brooklyn, NY 11206, USA"
+3546	3546	40.839	-73.941	323	"560 W 165th St, New York, NY 10032, USA"
+3547	3547	40.841	-73.946	6	"NY-9A, New York, NY 10032, USA"
+3548	3548	40.667	-73.992	58	"548 4th Ave, Brooklyn, NY 11215, USA"
+3549	3549	40.697	-73.985	94	"58-86 Flatbush Ave Ext, Brooklyn, NY 11201, USA"
+3550	3550	40.795	-73.923	31	"Robert F. Kennedy Bridge, New York, NY 10035, USA"
+3551	3551	40.729	-73.951	35	"201 McGuinness Blvd, Brooklyn, NY 11222, USA"
+3552	3552	40.788	-73.945	117	"230 E 102nd St, New York, NY 10029, USA"
+3553	3553	40.868	-73.92	8	"4960 U.S. 9, New York, NY 10034, USA"
+3554	3554	40.706	-73.958	3	"222 Williamsburg St E, Brooklyn, NY 11211, USA"
+3555	3555	40.746	-73.904	133	"39-43 60th St, Flushing, NY 11377, USA"
+3556	3556	40.785	-73.957	85	"12 E 92nd St, New York, NY 10128, USA"
+3557	3557	40.671	-73.962	26	"823-849 Washington Ave, Brooklyn, NY 11238, USA"
+3558	3558	40.697	-73.933	23	"34 Ditmars St, Brooklyn, NY 11221, USA"
+3559	3559	40.725	-74.011	76	"292-294 West St, New York, NY 10013, USA"
+3560	3560	40.671	-73.988	155	"411-419 4th Ave, Brooklyn, NY 11215, USA"
+3561	3561	40.713	-74.017	23	"1 South End Ave, New York, NY 10280, USA"
+3562	3562	40.745	-73.922	70	"43-7 42nd St, Sunnyside, NY 11104, USA"
+3563	3563	40.698	-73.814	82	"93-30 Van Wyck Expy, Richmond Hill, NY 11418, USA"
+3564	3564	40.693	-73.994	79	"139 Joralemon St, Brooklyn, NY 11201, USA"
+3565	3565	40.736	-73.916	4	"Laurel Hill Blvd, Woodside, NY 11377, USA"
+3566	3566	40.717	-74	112	"Manhattan Detention Complex, New York, NY 10013, USA"
+3567	3567	40.744	-74.005	52	"436 W 18th St, New York, NY 10011, USA"
+3568	3568	40.796	-73.933	53	"455 E 117th St, New York, NY 10035, USA"
+3569	3569	40.827	-73.946	26	"474 W 148th St, New York, NY 10031, USA"
+3570	3570	40.708	-73.956	41	"343 Broadway, Brooklyn, NY 11211, USA"
+3571	3571	40.826	-73.947	11	"1739 Amsterdam Ave, New York, NY 10031, USA"
+3572	3572	40.687	-73.808	78	"109-11 Van Wyck Expy, Jamaica, NY 11435, USA"
+3573	3573	40.678	-73.983	202	"204 4th Ave, Brooklyn, NY 11217, USA"
+3574	3574	40.717	-73.957	238	"564 1/2 Driggs Ave, Brooklyn, NY 11211, USA"
+3575	3575	40.702	-73.986	32	"8793 Jay St, Brooklyn, NY 11201, USA"
+3576	3576	40.651	-73.806	30	"S Service Rd, Jamaica, NY 11430, USA"
+3577	3577	40.772	-73.924	17	"25-71 23rd St, Long Island City, NY 11102, USA"
+3578	3578	40.755	-73.885	5	"33-17 82nd St, Flushing, NY 11372, USA"
+3579	3579	40.809	-73.965	116	"445 Riverside Dr, New York, NY 10027, USA"
+3580	3580	40.735	-74.001	238	"12 Charles St, New York, NY 10014, USA"
+3581	3581	40.717	-74.002	269	"40 Franklin St, New York, NY 10013, USA"
+3582	3582	40.74	-73.978	28	"335 E 27th St, New York, NY 10016, USA"
+3583	3583	40.734	-73.997	139	"36 W 10th St, New York, NY 10011, USA"
+3584	3584	40.743	-73.963	3	"Queens Midtown Tunnel, New York, NY, USA"
+3585	3585	40.712	-73.992	24	"45 Pike St, New York, NY 10002, USA"
+3586	3586	40.678	-73.954	4	"1154 Pacific St, Brooklyn, NY 11216, USA"
+3587	3587	40.812	-73.954	27	"152 Morningside Ave, New York, NY 10027, USA"
+3588	3588	40.682	-74.002	35	"117-149 Monsignor Delveccio Pl, Brooklyn, NY 11231, USA"
+3589	3589	40.716	-73.988	89	"385 Grand St, New York, NY 10002, USA"
+3590	3590	40.701	-74.015	5	"Battery Park Underpass, New York, NY 10004, USA"
+3591	3591	40.69	-73.975	37	"146-150 Dekalb Ave, Brooklyn, NY 11217, USA"
+3592	3592	40.775	-73.904	14	"20-76 Steinway St, Long Island City, NY 11105, USA"
+3593	3593	40.77	-73.995	95	"17 Hudson River Greenway, New York, NY 10019, USA"
+3594	3594	40.754	-73.903	14	"32-61-32-99 58th St, Woodside, NY 11377, USA"
+3595	3595	40.801	0	6	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+3596	3596	40.797	-73.946	33	"50 E 112th St, New York, NY 10029, USA"
+3597	3597	40.755	-73.891	38	"757-759 Northern Blvd, Jackson Heights, NY 11372, USA"
+3598	3598	40.843	-73.937	9	"550 W 172nd St, New York, NY 10032, USA"
+3599	3599	40.803	-73.966	51	"234 W 109th St, New York, NY 10025, USA"
+3600	3600	40.718	-74.002	85	"79 Walker St, New York, NY 10013, USA"
+3601	3601	40.77	-73.913	24	"24-15 36th St, Long Island City, NY 11103, USA"
+3602	3602	40.765	-73.917	124	"36-05 30th Ave, Astoria, NY 11103, USA"
+3603	3603	40.742	-73.915	18	"50-02 Queens Blvd, Woodside, NY 11377, USA"
+3604	3604	40.742	-73.873	1	"91-14 Corona Ave, Flushing, NY 11373, USA"
+3605	3605	40.666	-73.915	1	"162 Herzl St, Brooklyn, NY 11212, USA"
+3606	3606	40.704	-73.927	5	"181 Knickerbocker Ave, Brooklyn, NY 11237, USA"
+3607	3607	40.779	-73.915	46	"24-08 Ditmars Blvd, Long Island City, NY 11105, USA"
+3608	3608	40.759	-73.92	131	"32-7-32-11 38th St, Astoria, NY 11103, USA"
+3609	3609	40.787	-73.981	31	"101 Riverside Dr, New York, NY 10024, USA"
+3610	3610	40.8	-73.932	7	"2396 1st Avenue, New York, NY 10035, USA"
+3611	3611	40.693	-73.972	43	"154 Adelphi St, Brooklyn, NY 11205, USA"
+3612	3612	40.747	-73.9	14	"37-68 64th St, Flushing, NY 11377, USA"
+3613	3613	40.759	-73.925	110	"33-09 34th Ave, Long Island City, NY 11106, USA"
+3614	3614	40.776	-73.991	35	"Joe DiMaggio Hwy, New York, NY 10069, USA"
+3615	3615	40.647	-73.801	15	"72 N Service Rd, Jamaica, NY 11430, USA"
+3616	3616	40.719	-73.954	103	"475 Driggs Ave, Brooklyn, NY 11211, USA"
+3617	3617	40.718	-73.996	50	"82 Elizabeth St, New York, NY 10013, USA"
+3618	3618	40.756	-73.947	2	"41-2 Vernon Blvd, Long Island City, NY 11101, USA"
+3619	3619	40.695	-73.931	14	"17 Lawton St, Brooklyn, NY 11221, USA"
+3620	3620	40.746	-73.958	9	"4-09 47th Rd, Long Island City, NY 11101, USA"
+3621	3621	40.676	-73.983	10	"559561 Carroll St, Brooklyn, NY 11215, USA"
+3622	3622	40.832	-73.941	12	"930-938 St Nicholas Ave, New York, NY 10032, USA"
+3623	3623	40.69	-73.973	131	"204 Washington Park, Brooklyn, NY 11205, USA"
+3624	3624	40.797	-73.932	18	"361 Pleasant Ave, New York, NY 10035, USA"
+3625	3625	40.759	-73.915	10	"31-36 44th St, Long Island City, NY 11103, USA"
+3626	3626	40.773	-73.974	7	"Nell Singer Lilac Walk, New York, NY 10019, USA"
+3627	3627	40.678	-73.985	24	"576 Union St, Brooklyn, NY 11215, USA"
+3628	3628	40.732	-73.926	3	"Laurel Hill Blvd, Maspeth, NY 11378, USA"
+3629	3629	40.806	-73.959	25	"60 Morningside Dr, New York, NY 10027, USA"
+3630	3630	40.684	-74.005	7	"46 President St, Brooklyn, NY 11231, USA"
+3631	3631	40.748	-73.944	29	"2 Court Square, Long Island City, NY 11101, USA"
+3632	3632	40.722	-73.847	2	"106-28 Queens Blvd, Flushing, NY 11375, USA"
+3633	3633	40.694	-73.988	142	"333 Adams St, Brooklyn, NY 11201, USA"
+3634	3634	40.743	-73.976	48	"330 E 33rd St, New York, NY 10016, USA"
+3635	3635	40.769	-73.924	28	"27-40 27th St, Long Island City, NY 11102, USA"
+3636	3636	40.674	-73.965	4	"388 St Johns Pl, Brooklyn, NY 11238, USA"
+3637	3637	40.741	-73.996	199	"130 W 19th St, New York, NY 10011, USA"
+3638	3638	40.766	-73.996	23	"683 11th Ave, New York, NY 10019, USA"
+3639	3639	40.739	-73.849	15	"59-37 Van Doren St, Flushing, NY 11368, USA"
+3640	3640	40.75	-73.863	24	"39-20 103rd St, Flushing, NY 11368, USA"
+3641	3641	40.68	-73.968	14	"587 Vanderbilt Ave, Brooklyn, NY 11238, USA"
+3642	3642	40.728	-73.882	6	"57-34 80th St, Flushing, NY 11379, USA"
+3643	3643	40.581	-73.965	1	"317 Neptune Ave, Brooklyn, NY 11235, USA"
+3644	3644	40.688	-73.997	21	"155 Warren St, Brooklyn, NY 11201, USA"
+3645	3645	40.687	-73.991	75	"61 Bergen St, Brooklyn, NY 11201, USA"
+3646	3646	40.754	-73.908	20	"32-50 53rd Pl, Flushing, NY 11377, USA"
+3647	3647	40.717	-74.024	1	"Hudson River Waterfront Walkway, Jersey City, NJ 07302, USA"
+3648	3648	40.662	-73.931	15	"471 Utica Ave, Brooklyn, NY 11203, USA"
+3649	3649	40.689	-73.97	23	"279-281 Clermont Ave, Brooklyn, NY 11205, USA"
+3650	3650	40.769	-73.893	26	"21-49 76th St, Flushing, NY 11370, USA"
+3651	3651	40.66	-73.951	1	"292 Midwood St, Brooklyn, NY 11225, USA"
+3652	3652	40.706	-73.939	3	"218 Boerum St, Brooklyn, NY 11206, USA"
+3653	3653	40.679	-73.984	4	"610 Degraw St, Brooklyn, NY 11217, USA"
+3654	3654	40.878	-73.908	5	"127 Marble Hill Ave, Bronx, NY 10463, USA"
+3655	3655	40.73	-74.042	30	"183 12th St, Jersey City, NJ 07310, USA"
+3656	3656	40.648	-73.973	1	"701 Caton Ave, Brooklyn, NY 11218, USA"
+3657	3657	40.747	-73.938	2	"42-24 Orchard St, Long Island City, NY 11101, USA"
+3658	3658	40.795	-73.978	8	"NY-9A, New York, NY 10025, USA"
+3659	3659	40.812	-73.955	72	"448-17 W 125th St, New York, NY 10027, USA"
+3660	3660	40.757	-74.102	4	"NJ Tpke, Kearny, NJ 07032, USA"
+3661	3661	40.735	0	1	"CV-110, 44586 Peñarroya de Tastavíns, Teruel, Spain"
+3662	3662	40.817	-73.961	17	"560 Riverside Dr, New York, NY 10027, USA"
+3663	3663	40.717	0	2	"CV-110, 12317 Herbés, Castellón, Spain"
+3664	3664	40.793	-73.953	4	"1220-1228 5th Ave, New York, NY 10029, USA"
+3665	3665	40.723	-73.981	31	"279 E 4th St, New York, NY 10009, USA"
+3666	3666	40.858	-73.932	40	"4481-4497 U.S. 9, New York, NY 10040, USA"
+3667	3667	40.737	-73.853	36	"Long Island Expy, Corona, NY 11368, USA"
+3668	3668	40.698	-73.984	17	"1-23 Duffield St, Brooklyn, NY 11201, USA"
+3669	3669	40.684	-73.985	2	"231 Wyckoff St, Brooklyn, NY 11217, USA"
+3670	3670	40.774	-73.918	22	"26-16 24th Ave, Long Island City, NY 11102, USA"
+3671	3671	40.867	-73.922	10	"4896 Broadway, New York, NY 10034, USA"
+3672	3672	40.774	-73.967	5	"927-928 5th Ave, New York, NY 10021, USA"
+3673	3673	40.704	-73.931	25	"1031 Flushing Ave, Brooklyn, NY 11237, USA"
+3674	3674	40.77	-73.927	33	"21-12 29th Ave, Long Island City, NY 11102, USA"
+3675	3675	40.734	-73.985	28	"15 Rutherford Pl, New York, NY 10003, USA"
+3676	3676	40.735	-73.861	28	"Long Island Expy, Rego Park, NY 11374, USA"
+3677	3677	40.701	-74.014	16	"Battery Park Underpass, New York, NY 10004, USA"
+3678	3678	40.749	-73.919	1	"39-09 Locust St, Long Island City, NY 11104, USA"
+3679	3679	40.775	-73.875	18	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+3680	3680	29.149	-78.083	1	NA
+3681	3681	40.77	-73.925	32	"23-18 28th Ave, Long Island City, NY 11102, USA"
+3682	3682	40.685	-73.974	3	"143 S Portland Ave, Brooklyn, NY 11217, USA"
+3683	3683	40.67	-73.991	8	"197 11th St, Brooklyn, NY 11215, USA"
+3684	3684	40.726	-73.855	2	"66-51 Booth St, Flushing, NY 11374, USA"
+3685	3685	40.722	-73.867	9	"63-85-63-93 Woodhaven Blvd, Rego Park, NY 11374, USA"
+3686	3686	40.644	-73.796	9	"107-11 Van Wyck Expy, Jamaica, NY 11435, USA"
+3687	3687	40.755	-73.935	23	"38-11 27th St, Long Island City, NY 11101, USA"
+3688	3688	40.733	-73.924	20	"Queens Midtown Expy & Borden Ave & I-278, Queens, NY 11378, USA"
+3689	3689	40.745	-73.895	11	"409-4037 70th St, Woodside, NY 11377, USA"
+3690	3690	40.761	-73.955	12	"John Finley Walk, New York, NY 10065, USA"
+3691	3691	40.693	-73.998	16	"22 Willow Pl, Brooklyn, NY 11201, USA"
+3692	3692	40.834	-73.917	7	"190 E 167th St, Bronx, NY 10456, USA"
+3693	3693	40.665	-73.946	6	"570 Montgomery St, Brooklyn, NY 11225, USA"
+3694	3694	40.713	-73.972	3	"70 Williamsburg Bridge, Brooklyn, NY 11249, USA"
+3695	3695	40.806	-73.968	9	"400 Riverside Dr, New York, NY 10025, USA"
+3696	3696	40.691	-73.815	1	"101-67 131st St, Jamaica, NY 11419, USA"
+3697	3697	40.731	-73.926	8	"Brooklyn Queens Expy, Maspeth, NY 11378, USA"
+3698	3698	40.639	-73.979	4	"640 McDonald Ave, Brooklyn, NY 11218, USA"
+3699	3699	40.799	-73.954	99	"131 Central Park N, New York, NY 10026, USA"
+3700	3700	40.823	-73.946	3	"53 Hamilton Terrace, New York, NY 10031, USA"
+3701	3701	40.689	-73.956	22	"478 Lafayette Ave, Brooklyn, NY 11205, USA"
+3702	3702	40.7	-73.992	37	"28 Henry St, Brooklyn, NY 11201, USA"
+3703	3703	40.719	-73.951	9	"1-45 Bayard St, Brooklyn, NY 11211, USA"
+3704	3704	40.684	-73.968	20	"471 Vanderbilt Ave, Brooklyn, NY 11238, USA"
+3705	3705	40.732	-73.92	33	"46-1-46-99 Queens Midtown Expy, Maspeth, NY 11378, USA"
+3706	3706	40.724	-73.851	2	"67-87 Booth St, Forest Hills, NY 11375, USA"
+3707	3707	40.697	-73.979	2	"43 Park Ave, Brooklyn, NY 11201, USA"
+3708	3708	40.714	-73.831	113	"802 Queens Blvd, Kew Gardens, NY 11415, USA"
+3709	3709	40.69	-73.954	20	"32 Kosciuszko St, Brooklyn, NY 11205, USA"
+3710	3710	40.776	-73.943	13	"181 East End Ave, New York, NY 10028, USA"
+3711	3711	40.812	-73.927	2	"239-265 E 139th St, Bronx, NY 10454, USA"
+3712	3712	40.709	-73.969	9	"442 Kent Ave, Brooklyn, NY 11249, USA"
+3713	3713	40.677	-73.952	3	"1135 Dean St, Brooklyn, NY 11216, USA"
+3714	3714	40.828	-73.944	11	"455 W 150th St, New York, NY 10031, USA"
+3715	3715	40.721	-73.977	1	"30 Avenue D, New York, NY 10009, USA"
+3716	3716	40.616	-73.981	2	"2146 62nd St, Brooklyn, NY 11204, USA"
+3717	3717	40.636	-73.974	7	"501 Ditmas Ave, Brooklyn, NY 11218, USA"
+3718	3718	40.741	-73.92	14	"47-5 45th St, Woodside, NY 11377, USA"
+3719	3719	40.754	-74.003	32	"334-364 11th Ave, New York, NY 10001, USA"
+3720	3720	40.814	-73.943	4	"124 W 134th St, New York, NY 10030, USA"
+3721	3721	40.819	-73.937	12	"58-98 W 143rd St, New York, NY 10037, USA"
+3722	3722	40.774	-73.973	3	"Terrace Dr, New York, NY 10023, USA"
+3723	3723	40.654	-73.746	1	"240-0 148th Rd, Rosedale, NY 11422, USA"
+3724	3724	40.806	-73.95	47	"168 W 121st St, New York, NY 10027, USA"
+3725	3725	40.745	-73.966	6	"Queens Midtown Tunnel, New York, NY, USA"
+3726	3726	40.665	-73.794	13	"Nassau Expy, South Ozone Park, NY 11436, USA"
+3727	3727	40.698	-73.959	7	"50 Franklin Ave, Brooklyn, NY 11205, USA"
+3728	3728	40.691	-73.914	1	"1205 Jefferson Ave, Brooklyn, NY 11221, USA"
+3729	3729	40.687	-73.737	14	"120-45 227th St, Jamaica, NY 11411, USA"
+3730	3730	40.668	-73.989	3	"249-251 12th St, Brooklyn, NY 11215, USA"
+3731	3731	40.719	-73.982	19	"90-96 Pitt St, New York, NY 10002, USA"
+3732	3732	40.704	-73.798	5	"161-10 Jamaica Ave, Jamaica, NY 11432, USA"
+3733	3733	40.716	-73.954	8	"248 N 8th St, Brooklyn, NY 11211, USA"
+3734	3734	40.775	-73.918	3	"23-76 26th St, Long Island City, NY 11105, USA"
+3735	3735	40.668	-73.767	3	"172-19-172-99 144th Rd, Jamaica, NY 11434, USA"
+3736	3736	40.741	-73.935	21	"31-30-31-98 48th Ave, Woodside, NY 11377, USA"
+3737	3737	40.743	-73.846	7	"Meridian Rd, Corona, NY 11368, USA"
+3738	3738	40.746	-73.911	22	"53-03 Skillman Ave, Flushing, NY 11377, USA"
+3739	3739	40.713	-73.954	56	"Brooklyn Queens Expy, Brooklyn, NY 11211, USA"
+3740	3740	40.817	-73.942	45	"120 W 138th St, Bronx, NY 10451, USA"
+3741	3741	40.715	-73.807	1	"83-22 159th St, Jamaica, NY 11432, USA"
+3742	3742	40.803	-73.962	6	"419 Cathedral Pkwy, New York, NY 10025, USA"
+3743	3743	40.812	-73.925	6	"2610 Third Ave, Bronx, NY 10454, USA"
+3744	3744	40.816	-73.941	15	"119 W 137th St, New York, NY 10030, USA"
+3745	3745	40.735	-73.977	32	"3 Peter Cooper Rd, New York, NY 10010, USA"
+3746	3746	40.695	-73.949	25	"585 Marcy Ave, Brooklyn, NY 11206, USA"
+3747	3747	40.726	-73.946	4	"18 Jewel St, Brooklyn, NY 11222, USA"
+3748	3748	40.688	-73.991	17	"47 Dean St, Brooklyn, NY 11201, USA"
+3749	3749	40.73	-73.824	6	"141-25 Jewel Ave, Flushing, NY 11367, USA"
+3750	3750	40.699	-73.918	4	"1445 Myrtle Ave, Brooklyn, NY 11237, USA"
+3751	3751	40.646	-73.96	22	"681 Ocean Ave, Brooklyn, NY 11226, USA"
+3752	3752	40.731	-73.958	8	"137 Franklin St, Brooklyn, NY 11222, USA"
+3753	3753	40.816	-73.934	6	"Harlem River Dr, New York, NY 10037, USA"
+3754	3754	40.854	-73.934	40	"4365 Broadway, New York, NY 10033, USA"
+3755	3755	40.74	-73.948	2	"21-32-21-98 Borden Ave, Long Island City, NY 11101, USA"
+3756	3756	40.69	-74.002	1	"62-76 Columbia St, Brooklyn, NY 11201, USA"
+3757	3757	40.716	-73.948	8	"340 1/2 Leonard St, Brooklyn, NY 11211, USA"
+3758	3758	40.749	-73.886	4	"37-15 80th St, Jackson Heights, NY 11372, USA"
+3759	3759	40.737	-73.949	1	"59 Paidge Ave, Brooklyn, NY 11222, USA"
+3760	3760	40.738	-73.924	9	"41-1-41-15 50th Ave, Sunnyside, NY 11104, USA"
+3761	3761	40.743	-73.913	55	"51-23 Queens Blvd, Flushing, NY 11377, USA"
+3762	3762	40.65	-73.791	9	"Perimeter Rd, Jamaica, NY 11430, USA"
+3763	3763	40.687	-73.924	1	"956 Putnam Ave, Brooklyn, NY 11221, USA"
+3764	3764	40.751	-73.893	13	"34-99 73rd St, Jackson Heights, NY 11372, USA"
+3765	3765	40.756	-73.939	4	"38-38 22nd St, Long Island City, NY 11101, USA"
+3766	3766	40.711	-73.827	6	"123-30 83rd Ave, Kew Gardens, NY 11415, USA"
+3767	3767	40.808	-73.944	12	"66 W 126th St, New York, NY 10027, USA"
+3768	3768	40.7	-74.005	1	"11 Bond St, New York, NY 10005, USA"
+3769	3769	40.733	-73.844	12	"65-06 Grand Central Pkwy, Flushing, NY 11375, USA"
+3770	3770	40.803	-73.948	24	"34 W 118th St, New York, NY 10026, USA"
+3771	3771	40.768	-73.898	7	"21-47 71st St, Flushing, NY 11370, USA"
+3772	3772	40.74	-73.938	4	"3018 Hunters Point Ave, Long Island City, NY 11101, USA"
+3773	3773	40.752	-73.946	15	"42-26 13th St, Long Island City, NY 11101, USA"
+3774	3774	40.718	-73.846	2	"46 71st Ave, Flushing, NY 11375, USA"
+3775	3775	40.758	-74.002	3	"655 W 34th St, New York, NY 10001, USA"
+3776	3776	40.695	-73.745	2	"117-45-117-49 Nashville Blvd, Cambria Heights, NY 11411, USA"
+3777	3777	40.745	-73.848	3	"52-1 Grand Central Pkwy, Corona, NY 11368, USA"
+3778	3778	40.711	-73.824	15	"126-6 Queens Blvd, Kew Gardens, NY 11415, USA"
+3779	3779	40.669	-73.98	16	"461 6th St, Brooklyn, NY 11215, USA"
+3780	3780	40.764	-73.827	1	"138-28 Northern Blvd, Flushing, NY 11354, USA"
+3781	3781	40.713	-74.047	1	"11 Marin Blvd, Jersey City, NJ 07302, USA"
+3782	3782	40.75	-73.892	3	"35-46-35-60 74th Street, Jackson Heights, NY 11372, USA"
+3783	3783	40.683	-73.995	12	"309 Sackett St, Brooklyn, NY 11231, USA"
+3784	3784	40.678	-73.923	1	"922 Herkimer St, Brooklyn, NY 11233, USA"
+3785	3785	40.805	-73.798	1	"4768 Shepard Ave, Bronx, NY 10465, USA"
+3786	3786	40.782	-73.987	4	"New York State Reference Rte 907V, New York, NY 10024, USA"
+3787	3787	40.747	-73.889	35	"76-14 Roosevelt Ave, Jackson Heights, NY 11372, USA"
+3788	3788	40.798	-73.943	2	"130 E 115th St, New York, NY 10029, USA"
+3789	3789	40.772	-73.938	1	"1-24 Astoria Blvd, Astoria, NY 11102, USA"
+3790	3790	40.695	-73.831	2	"116-06 91st Ave, Jamaica, NY 11418, USA"
+3791	3791	40.671	-73.983	1	"369-371 5th St, Brooklyn, NY 11215, USA"
+3792	3792	41.104	-74.025	1	"14 Spring Valley Market Pl, Spring Valley, NY 10977, USA"
+3793	3793	40.777	-70.233	1	NA
+3794	3794	40.779	-73.927	8	"Robert F. Kennedy Bridge, Astoria, NY 11102, USA"
+3795	3795	40.684	-73.776	1	"168-42 118th Rd, Jamaica, NY 11434, USA"
+3796	3796	40.753	-73.85	4	"Stadium Pl S, Corona, NY 11368, USA"
+3797	3797	40.655	-73.882	1	"1020 Van Siclen Ave, Brooklyn, NY 11207, USA"
+3798	3798	40.678	-74.002	22	"221-237 Hamilton Ave, Brooklyn, NY 11231, USA"
+3799	3799	40.102	-73.632	1	United States
+3800	3800	40.756	-77.317	1	"6301 Back Mountain Rd, McClure, PA 17841, USA"
+3801	3801	40.756	-73.883	37	"84-15 Northern Blvd, Flushing, NY 11372, USA"
+3802	3802	40.682	-73.95	17	"492 Nostrand Ave, Brooklyn, NY 11216, USA"
+3803	3803	40.734	-74.012	5	"46 Edward M Morgan Pl, New York, NY 10014, USA"
+3804	3804	39.953	-86.348	4	"el Paso St, Whitestown, IN 46075, USA"
+3805	3805	40.682	-73.955	1	"3-29 Hancock St, Brooklyn, NY 11216, USA"
+3806	3806	40.652	-74.005	6	"435 39th St, Brooklyn, NY 11232, USA"
+3807	3807	40.77	0	17	"A-1414, 44652 Monroyo, Teruel, Spain"
+3808	3808	40.773	-73.845	1	"28-11 28th Ave, Flushing, NY 11356, USA"
+3809	3809	40.807	-73.924	15	"411 E 135th St, Bronx, NY 10454, USA"
+3810	3810	40.687	-74.002	3	"148 Columbia St, Brooklyn, NY 11231, USA"
+3811	3811	40.737	-73.926	8	"50-38 40th St, Long Island City, NY 11104, USA"
+3812	3812	40.756	-73.956	9	"1 W Loop Rd, New York, NY 10044, USA"
+3813	3813	0.981	0	1	NA
+3814	3814	40.794	-73.913	6	"43 Sunken Meadow Loop, New York, NY 11105, USA"
+3815	3815	40.758	-73.86	6	"32-61 110th St, Flushing, NY 11369, USA"
+3816	3816	40.664	-73.947	1	"454 Empire Blvd, Brooklyn, NY 11225, USA"
+3817	3817	40.76	-73.909	5	"30-29 48th St, Long Island City, NY 11103, USA"
+3818	3818	40.8	-74.03	1	"5903 West Side Ave, North Bergen, NJ 07047, USA"
+3819	3819	40.783	-73.97	3	"W 85th St, New York, NY 10024, USA"
+3820	3820	40.537	-74.018	5	"Romer Shoal Light, Beach 227th St, New Jersey, USA"
+3821	3821	40.704	-73.995	12	"Brooklyn Bridge, New York, NY 10038, USA"
+3822	3822	40.72	-74.066	1	"134-142 Fairmount Ave, Jersey City, NJ 07304, USA"
+3823	3823	40.751	-73.882	6	"35-16-35-50 85th St, Jackson Heights, NY 11372, USA"
+3824	3824	40.689	-73.933	1	"643-653 Quincy St, Brooklyn, NY 11221, USA"
+3825	3825	40.718	-73.777	2	"186-27 Henley Rd, Jamaica, NY 11432, USA"
+3826	3826	40.793	-73.923	13	"130 Central Rd, New York, NY 10035, USA"
+3827	3827	40.778	-73.911	3	"21-45 28th St, Long Island City, NY 11105, USA"
+3828	3828	40.745	-73.88	1	"41-19 Ithaca St, Flushing, NY 11373, USA"
+3829	3829	40.853	-73.89	2	"2201-2251 Arthur Ave, Bronx, NY 10458, USA"
+3830	3830	40.664	-73.769	9	"145-74B Guy R Brewer Blvd, Jamaica, NY 11434, USA"
+3831	3831	40.777	-74.007	5	"30 Avenue At Port Imperial, West New York, NJ 07093, USA"
+3832	3832	40.64	-74.025	6	"Shore Pkwy, Brooklyn, NY 11220, USA"
+3833	3833	40.73	-74.037	2	"130-150 12th St, Jersey City, NJ 07310, USA"
+3834	3834	40.765	-73.818	2	"147-22 Northern Blvd, Flushing, NY 11354, USA"
+3835	3835	40.75	-73.915	1	"49-0-49-90 Barnett Ave, Sunnyside, NY 11104, USA"
+3836	3836	40.734	-73.723	6	"84-05 Cross Island Pkwy, Jamaica, NY 11426, USA"
+3837	3837	40.661	-73.989	2	"330 18th St, Brooklyn, NY 11215, USA"
+3838	3838	40.727	-73.954	7	"75 Meserole Ave, Brooklyn, NY 11222, USA"
+3839	3839	40.773	-73.909	3	"22-50 37th St, Long Island City, NY 11105, USA"
+3840	3840	40.68	-74.006	5	"17 Seabring St, Brooklyn, NY 11231, USA"
+3841	3841	40.654	-73.942	1	"139 E 38th St, Brooklyn, NY 11203, USA"
+3842	3842	40.695	-73.953	1	"741 Myrtle Ave, Brooklyn, NY 11205, USA"
+3843	3843	40.665	-73.964	5	"416-428 Flatbush Ave, Brooklyn, NY 11225, USA"
+3844	3844	40.759	-73.893	6	"30-50 75th St, Flushing, NY 11370, USA"
+3845	3845	40.685	-73.955	4	"97 Monroe St, Brooklyn, NY 11216, USA"
+3846	3846	40.73	-73.977	6	"651 E 14th St, New York, NY 10009, USA"
+3847	3847	40.659	-73.952	2	"260 Rutland Rd, Brooklyn, NY 11225, USA"
+3848	3848	40.757	-73.933	2	"36-11 28th St, Long Island City, NY 11106, USA"
+3849	3849	40.825	-73.953	6	"621-623 W 142nd St, New York, NY 10031, USA"
+3850	3850	40.76	-73.834	2	"133-31 39th Ave, Flushing, NY 11354, USA"
+3851	3851	40.725	-73.821	2	"72-62 Main St, Flushing, NY 11367, USA"
+3852	3852	40.619	-73.935	6	"4109 Avenue P, Brooklyn, NY 11234, USA"
+3853	3853	40.741	-73.886	6	"78-18 45th Ave, Flushing, NY 11373, USA"
+3854	3854	40.688	-73.832	1	"111-16 101st Ave, Jamaica, NY 11419, USA"
+3855	3855	40.752	-73.877	1	"35-17 90th St, Flushing, NY 11372, USA"
+3856	3856	40.748	-73.928	1	"37-10 Skillman Ave, Long Island City, NY 11101, USA"
+3857	3857	40.781	-73.913	2	"21-12 24th St, Long Island City, NY 11105, USA"
+3858	3858	40.795	-73.934	14	"Church of Our Lady of Mt. Carmel, New York, NY 10029, USA"
+3859	3859	40.94	-73.833	1	"85 Pondfield Rd, Bronxville, NY 10708, USA"
+3860	3860	40.697	-73.964	2	"26 Steuben St, Brooklyn, NY 11205, USA"
+3861	3861	40.937	-73.808	1	"603 California Rd, Bronxville, NY 10708, USA"
+3862	3862	40.689	-74.001	19	"90 Columbia St, Brooklyn, NY 11201, USA"
+3863	3863	40.68	-73.985	4	"519-573 Degraw St, Brooklyn, NY 11217, USA"
+3864	3864	40.732	-73.864	1	"94 62nd Dr, Rego Park, NY 11374, USA"
+3865	3865	40.706	-73.93	1	"77 Grattan St, Brooklyn, NY 11237, USA"
+3866	3866	40.777	-73.94	1	"90 John Finley Walk, New York, NY 10028, USA"
+3867	3867	40.813	-73.929	4	"195 E 138th St, Bronx, NY 10451, USA"
+3868	3868	40.642	-73.979	4	"501 McDonald Ave, Brooklyn, NY 11218, USA"
+3869	3869	40.63	-73.765	1	"50 Peppe Rd, Inwood, NY 11096, USA"
+3870	3870	40.632	-73.967	13	"1002 Foster Ave, Brooklyn, NY 11230, USA"
+3871	3871	40.706	-73.834	2	"83-43 118th St, Kew Gardens, NY 11415, USA"
+3872	3872	40.679	-73.99	6	"333 Bond St, Brooklyn, NY 11231, USA"
+3873	3873	40.856	-73.905	1	"6 Anthony Baez Pl, Bronx, NY 10453, USA"
+3874	3874	40.704	-73.856	3	"81 Woodhaven Blvd, Ridgewood, NY 11385, USA"
+3875	3875	40.72	-73.866	1	"84-55 Furmanville Ave, Flushing, NY 11379, USA"
+3876	3876	40.835	-73.938	2	"400-414 W 162nd St, New York, NY 10032, USA"
+3877	3877	40.7	-74.012	3	"Battery Maritime Building, 10 South St, New York, NY 10005, USA"
+3878	3878	40.833	-73.925	4	"1064-1208 Jerome Ave, Bronx, NY 10452, USA"
+3879	3879	40.633	-74.054	1	"1 Bay St Landing, Staten Island, NY 10301, USA"
+3880	3880	40.774	-73.915	11	"23-33-23-35 29th St, Astoria, NY 11105, USA"
+3881	3881	40.666	-73.783	1	"153-98 S Conduit Ave, Jamaica, NY 11434, USA"
+3882	3882	40.773	-73.902	3	"42-20 21st Ave, Long Island City, NY 11105, USA"
+3883	3883	40.691	-73.948	1	"174-176 Kosciuszko St, Brooklyn, NY 11216, USA"
+3884	3884	40.657	-73.65	5	"2 Lincoln Ave, Rockville Centre, NY 11570, USA"
+3885	3885	40.75	-73.825	1	"55-02 Main St, Flushing, NY 11355, USA"
+3886	3886	40.707	0	1	"Unnamed Road, 12317 Herbés, Castellón, Spain"
+3887	3887	40.764	-73.881	10	"881-8827 Astoria Blvd, East Elmhurst, NY 11369, USA"
+3888	3888	40.873	-73.889	5	"8 Bedford Park Blvd, Bronx, NY 10468, USA"
+3889	3889	40.659	-73.795	11	"Cargo Plaza, Jamaica, NY 11430, USA"
+3890	3890	40.702	-73.977	1	"Eastway, Brooklyn, NY 11201, USA"
+3891	3891	40.83	-73.863	2	"1160 Leland Ave, Bronx, NY 10472, USA"
+3892	3892	40.621	-73.987	1	"1829 61st St, Brooklyn, NY 11204, USA"
+3893	3893	40.836	-73.915	3	"200-218 E 169th St, Bronx, NY 10456, USA"
+3894	3894	40.771	-73.901	1	"21-41 46th St, Long Island City, NY 11105, USA"
+3895	3895	40.859	-73.93	1	"4 Bogardus Pl, New York, NY 10040, USA"
+3896	3896	40.767	-73.927	12	"23-30 30th Dr, Long Island City, NY 11102, USA"
+3897	3897	40.839	-73.945	2	"664 W 163rd St, New York, NY 10032, USA"
+3898	3898	40.693	-73.955	12	"382 Willoughby Ave, Brooklyn, NY 11205, USA"
+3899	3899	40.732	-73.95	1	"250 Java St, Brooklyn, NY 11222, USA"
+3900	3900	40.649	-73.943	1	"3602 Snyder Ave, Brooklyn, NY 11203, USA"
+3901	3901	41.514	-74.709	1	"Hartwood Club Rd, Forestburgh, NY 12777, USA"
+3902	3902	40.75	-73.864	4	"102-05 Roosevelt Ave, Flushing, NY 11368, USA"
+3903	3903	40.682	-74.025	2	"926 Craig Rd S, Brooklyn, NY 11231, USA"
+3904	3904	40.66	-73.959	1	"36 Maple St, Brooklyn, NY 11225, USA"
+3905	3905	40.583	-73.954	1	"10 Shore Blvd, Brooklyn, NY 11235, USA"
+3906	3906	40.686	-73.863	2	"91-15 77th St REAR, Woodhaven, NY 11421, USA"
+3907	3907	63.28	-31.99	1	NA
+3908	3908	40.763	-73.91	2	"28-19 45th St, Long Island City, NY 11103, USA"
+3909	3909	40.663	-73.8	5	"NY-878 & Nassau Expy & I-678, Queens, NY 11430, USA"
+3910	3910	40.77	-73.893	1	"21-10 77th St, Flushing, NY 11370, USA"
+3911	3911	23.548	-60.834	1	NA
+3912	3912	40.679	-74.007	3	"19 Delavan St, Brooklyn, NY 11231, USA"
+3913	3913	40.82	-73.891	2	"950-998 Bruckner Blvd, Bronx, NY 10459, USA"
+3914	3914	40.599	-74.005	1	"1946-1998 19th Ln, Brooklyn, NY 11214, USA"
+3915	3915	40.642	-73.968	4	"277 Stratford Rd, Brooklyn, NY 11218, USA"
+3916	3916	40.84	-73.913	9	"1454 Grand Concourse, Bronx, NY 10457, USA"
+3917	3917	40.686	-73.951	10	"390 Gates Ave, Brooklyn, NY 11216, USA"
+3918	3918	40.758	-74.012	1	"Lincoln Tunnel, New York, NY 10018, USA"
+3919	3919	40.633	-74.03	1	"7301-7399 Ridge Blvd, Brooklyn, NY 11209, USA"
+3920	3920	40.742	-73.858	1	"51-27 103rd St, Flushing, NY 11368, USA"
+3921	3921	40.686	-73.913	1	"37 Covert St, Brooklyn, NY 11207, USA"
+3922	3922	41.013	-73.726	1	"Corporate Park Dr, White Plains, NY 10605, USA"
+3923	3923	40.706	-73.933	2	"14 Harrison Pl, Brooklyn, NY 11206, USA"
+3924	3924	40.736	-73.873	2	"89-7 Justice Ave, Queens, NY 11373, USA"
+3925	3925	40.998	-73.733	1	"5 Quincy Ln, White Plains, NY 10605, USA"
+3926	3926	40.706	-73.794	2	"91-13-91-99 Merrick Blvd, Jamaica, NY 11432, USA"
+3927	3927	40.731	-73.972	6	"E River Bikeway, New York, NY 10009, USA"
+3928	3928	40.823	-73.907	1	"895 Cauldwell Ave, Bronx, NY 10456, USA"
+3929	3929	40.755	-73.94	11	"39-40-39-50 22nd St, Long Island City, NY 11101, USA"
+3930	3930	40.638	-73.953	12	"1351 Flatbush Ave, Brooklyn, NY 11210, USA"
+3931	3931	40.761	-74.006	2	"Lincoln Tunnel, New York, NY 10018, USA"
+3932	3932	40.621	-73.965	2	"1151 E 10th St, Brooklyn, NY 11230, USA"
+3933	3933	40.704	-73.794	1	"164-99 Archer Ave, Jamaica, NY 11433, USA"
+3934	3934	40.685	-73.726	1	"Laurelton Pkwy & Belt Pkwy & Southern State Pkwy, Queens, NY, USA"
+3935	3935	40.763	-73.909	18	"29-1-29-99 46th St, Astoria, NY 11103, USA"
+3936	3936	40.701	-73.895	1	"60-93 Myrtle Ave, Flushing, NY 11385, USA"
+3937	3937	40.706	-73.943	11	"121-123 Graham Ave, Brooklyn, NY 11206, USA"
+3938	3938	40.704	-73.938	7	"168 Moore St, Brooklyn, NY 11206, USA"
+3939	3939	40.63	-73.945	1	"1664 Flatbush Ave, Brooklyn, NY 11210, USA"
+3940	3940	40.715	-73.829	1	"Jackie Robinson Pkwy & Grand Central Pkwy, Forest Hills, NY 11375, USA"
+3941	3941	40.733	-73.723	1	"84-12 Cross Island Pkwy, Jamaica, NY 11426, USA"
+3942	3942	40.814	-73.913	4	"535 St Ann's Ave, Bronx, NY 10455, USA"
+3943	3943	40.669	-73.846	4	"150-09 89th St, Jamaica, NY 11430, USA"
+3944	3944	40.685	-73.929	1	"651 Hancock St, Brooklyn, NY 11233, USA"
+3945	3945	40.832	-73.935	2	"159-10 Harlem River Dr, New York, NY 10039, USA"
+3946	3946	40.78	-73.99	4	"500 W 70th St, New York, NY 10069, USA"
+3947	3947	40.673	-73.979	4	"154 Garfield Pl, Brooklyn, NY 11215, USA"
+3948	3948	40.764	-73.821	1	"146-1-146-99 37th Avenue, Flushing, NY 11354, USA"
+3949	3949	40.688	-73.947	2	"360 Lexington Ave, Brooklyn, NY 11216, USA"
+3950	3950	40.667	-74.019	1	"5 Erie Basin, Brooklyn, NY 11231, USA"
+3951	3951	40.851	-73.933	1	"1469 St Nicholas Ave, New York, NY 10033, USA"
+3952	3952	40.774	-73.92	8	"2437 Crescent St, Astoria, NY 11102, USA"
+3953	3953	40.646	-73.994	4	"3802 New Utrecht Ave, Brooklyn, NY 11219, USA"
+3954	3954	40.81	-73.945	10	"128 W 128th St, New York, NY 10027, USA"
+3955	3955	40.672	-73.959	7	"527 Lincoln Pl, Brooklyn, NY 11238, USA"
+3956	3956	40.674	-73.82	3	"130-04 Lefferts Blvd, Jamaica, NY 11420, USA"
+3957	3957	40.691	-73.938	2	"207 Van Buren St, Brooklyn, NY 11221, USA"
+3958	3958	40.667	-73.809	7	"133-1-133-99 NY-27, South Ozone Park, NY 11420, USA"
+3959	3959	40.753	-73.793	2	"172-10 46th Ave, Flushing, NY 11358, USA"
+3960	3960	40.786	-73.941	2	"1940 E 100th St, New York, NY 10029, USA"
+3961	3961	40.833	-73.926	1	"1038 Anderson Ave, Bronx, NY 10452, USA"
+3962	3962	40.863	-73.909	3	"2374-2380 Sedgwick Ave, Bronx, NY 10468, USA"
+3963	3963	40.62	-73.942	1	"3321 Avenue M, Brooklyn, NY 11210, USA"
+3964	3964	40.682	-73.856	1	"97-42 84th St, Jamaica, NY 11416, USA"
+3965	3965	40.71	-73.81	1	"85-27 148th St, Jamaica, NY 11435, USA"
+3966	3966	40.667	-73.872	1	"525-555 Fountain Ave, Brooklyn, NY 11208, USA"
+3967	3967	40.648	-73.804	1	"269 S Service Rd, Jamaica, NY 11430, USA"
+3968	3968	40.72	-73.857	1	"67-50-67-86 Thornton Pl, Forest Hills, NY 11375, USA"
+3969	3969	40.754	-73.892	2	"33-26 75th St, Flushing, NY 11372, USA"
+3970	3970	40.776	-73.996	7	"9a Hudson River Greenway, New York, NY 10069, USA"
+3971	3971	40.719	-73.981	1	"219 Stanton St, New York, NY 10002, USA"
+3972	3972	40.753	-73.901	1	"33-38 61st St, Flushing, NY 11377, USA"
+3973	3973	40.696	-73.929	1	"12 Cedar St, Brooklyn, NY 11221, USA"
+3974	3974	40.865	-73.919	2	"147A Post Ave, New York, NY 10034, USA"
+3975	3975	40.714	-73.857	1	"67-80 Selfridge St, Flushing, NY 11375, USA"
+3976	3976	40.717	-73.798	1	"83-0-83-98 168th St, Jamaica, NY 11432, USA"
+3977	3977	73.969	0	1	NA
+3978	3978	40.743	-73.943	1	"47-0-47-40 Davis Ct, Long Island City, NY 11101, USA"
+3979	3979	40.727	-73.847	1	"67-66 108th St, Flushing, NY 11375, USA"
+3980	3980	40.644	-735.27	1	NA
+3981	3981	40.743	-73.967	2	"Queens Midtown Tunnel, New York, NY, USA"
+3982	3982	40.633	-74.023	1	"440 Ovington Ave, Brooklyn, NY 11209, USA"
+3983	3983	40.333	-73.982	2	"16 Borden St, Monmouth Beach, NJ 07750, USA"
+3984	3984	40.77	-0.342	1	"TE-8101, 44562 Castellote, Teruel, Spain"
+3985	3985	40.785	-74.021	1	"530 52nd St, West New York, NJ 07093, USA"
+3986	3986	40.765	-74.022	1	"NJ-495, Weehawken, NJ 07086, USA"
+3987	3987	40.671	-73.736	4	"Laurelton Pkwy, Rosedale, NY 11422, USA"
+3988	3988	40.761	-98.433	2	"11335-11999 S Monitor Rd, Doniphan, NE 68832, USA"
+3989	3989	40.702	-73.929	6	"187 Jefferson St, Brooklyn, NY 11206, USA"
+3990	3990	40.817	-73.931	6	"364-412 Exterior Street, Bronx, NY 10451, USA"
+3991	3991	40.725	-73.902	5	"55-70 64th St, Flushing, NY 11378, USA"
+3992	3992	40.676	-73.901	3	"20 Williams Ave, Brooklyn, NY 11207, USA"
+3993	3993	40.616	-73.974	3	"1513 McDonald Ave, Brooklyn, NY 11230, USA"
+3994	3994	40.769	-73.93	1	"14-27 30th Dr, Long Island City, NY 11102, USA"
+3995	3995	40.682	-73.893	1	"242 Highland Blvd, Brooklyn, NY 11207, USA"
+3996	3996	40.627	-73.962	1	"918 E 15th St, Brooklyn, NY 11230, USA"
+3997	3997	31.876	-79.026	1	NA
+3998	3998	40.776	-73.703	1	"437 Community Dr, Manhasset, NY 11030, USA"
+3999	3999	40.753	-73.818	4	"45-28 Bowne St, Flushing, NY 11355, USA"
+4000	4000	40.742	-73.868	1	"94-60 Corona Ave, Flushing, NY 11373, USA"
+4001	4001	40.603	-73.995	4	"2127 86th St, Brooklyn, NY 11214, USA"
+4002	4002	40.695	-73.93	1	"21 Dodworth St, Brooklyn, NY 11221, USA"
+4003	4003	40.877	-73.902	2	"3050 Heath Ave, Bronx, NY 10463, USA"
+4004	4004	40.68	-74.005	7	"340-352 Columbia St, Brooklyn, NY 11231, USA"
+4005	4005	40.767	-73.839	1	"31-40 Whitestone Expy, Flushing, NY 11354, USA"
+4006	4006	40.74	-73.881	1	"83-02 Cornish Ave, Flushing, NY 11373, USA"
+4007	4007	40.696	-74.022	3	"Craig Rd N, Brooklyn, NY 11231, USA"
+4008	4008	40.766	-73.95	1	"74 John Finley Walk, New York, NY 10021, USA"
+4009	4009	40.761	-73.949	1	"536 Main St N, New York, NY 10044, USA"
+4010	4010	41.128	-73.579	1	"1815 Long Ridge Rd, Stamford, CT 06903, USA"
+4011	4011	40.666	-73.74	3	"7272 NY-27, Laurelton, NY 11413, USA"
+4012	4012	40.843	-73.823	1	"1429 Kennellworth Pl, Bronx, NY 10465, USA"
+4013	4013	40.761	-73.826	1	"39-17 Union St, Flushing, NY 11354, USA"
+4014	4014	40.7	-73.915	1	"294 Menahan St, Brooklyn, NY 11237, USA"
+4015	4015	40.715	-73.901	1	"60-73 Fresh Pond Rd, Flushing, NY 11378, USA"
+4016	4016	40.763	-73.952	6	"John Finley Walk, New York, NY 10065, USA"
+4017	4017	40.751	-74	6	"401-487 W 29th St, New York, NY, USA"
+4018	4018	40.756	-73.825	3	"42-65 Kissena Blvd, Flushing, NY 11355, USA"
+4019	4019	40.705	-73.801	5	"89-25 Parsons Blvd, Jamaica, NY 11432, USA"
+4020	4020	40.719	-73.95	1	"60 Bayard St, Brooklyn, NY 11222, USA"
+4021	4021	40.771	-74.008	3	"1300 Avenue At Port Imperial, Weehawken, NJ 07086, USA"
+4022	4022	40.769	-73.936	2	"31-0-31-28 Vernon Blvd, Astoria, NY 11102, USA"
+4023	4023	40.656	-73.789	2	"S Cargo Rd, Jamaica, NY 11430, USA"
+4024	4024	40.786	-73.967	7	"Bridle Path, New York, NY 10128, USA"
+4025	4025	40.621	-74.029	1	"8801-8811 4th Ave, Brooklyn, NY 11209, USA"
+4026	4026	40.716	-73.792	1	"84-47 Homelawn Street, Jamaica, NY 11432, USA"
+4027	4027	40.832	-73.862	1	"1252 White Plains Rd, Bronx, NY 10472, USA"
+4028	4028	40.76	-73.881	5	"87-07 31st Ave, Flushing, NY 11369, USA"
+4029	4029	40.678	-73.958	1	"972 Dean St, Brooklyn, NY 11238, USA"
+4030	4030	40.798	-73.989	6	"5-13 Cove Ln, North Bergen, NJ 07047, USA"
+4031	4031	40.712	-73.891	1	"66-58-66-70 Metropolitan Ave, Flushing, NY 11381, USA"
+4032	4032	40.694	-73.946	1	"155 Tompkins Ave, Brooklyn, NY 11206, USA"
+4033	4033	40.699	-74.016	4	"Hugh L. Carey Tunnel, New York, NY, USA"
+4034	4034	40.717	-73.987	1	"1-61 Suffolk St, New York, NY 10002, USA"
+4035	4035	40.843	-73.94	5	"617 W 170th St, New York, NY 10032, USA"
+4036	4036	40.777	-74.032	1	"654 37th St, Union City, NJ 07087, USA"
+4037	4037	40.617	-73.959	1	"1344 East 16th Street, Brooklyn, NY 11230, USA"
+4038	4038	40.7	-73.903	1	"936-950 Seneca Ave, Ridgewood, NY 11385, USA"
+4039	4039	40.683	-73.983	7	"280-308 Wyckoff St, Brooklyn, NY 11217, USA"
+4040	4040	40.753	-73.827	3	"42-87 Main St, Flushing, NY 11355, USA"
+4041	4041	40.73	-73.915	1	"53 Queens Midtown Expy, Woodside, NY 11377, USA"
+4042	4042	40.732	-73.815	1	"152-74 Jewel Ave, Flushing, NY 11367, USA"
+4043	4043	3.973	-0.002	1	NA
+4044	4044	40.648	-73.961	1	"608 Ocean Ave, Brooklyn, NY 11226, USA"
+4045	4045	40.691	-73.85	5	"93-11 90th Ave, Jamaica, NY 11421, USA"
+4046	4046	40.759	-73.883	6	"31-17 85th St, Flushing, NY 11370, USA"
+4047	4047	40.705	-73.902	1	"66-83-66-85 Forest Ave, Ridgewood, NY 11385, USA"
+4048	4048	40.837	-73.934	5	"Harlem River Dr, New York, NY, USA"
+4049	4049	40.718	-73.951	2	"28 Richardson St, Brooklyn, NY 11211, USA"
+4050	4050	41.117	-73.974	1	"13-21 Oak Spring Rd, West Nyack, NY 10994, USA"
+4051	4051	40.652	-73.785	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+4052	4052	40.85	-73.916	1	"1766-1778 University Ave, Bronx, NY 10453, USA"
+4053	4053	40.679	-73.871	1	"398 Crescent St, Brooklyn, NY 11208, USA"
+4054	4054	40.701	-74.008	1	"16 E River Bikeway, New York, NY 10038, USA"
+4055	4055	40.654	-73.98	5	"41 Terrace Pl, Brooklyn, NY 11218, USA"
+4056	4056	40.787	-73.888	1	"Rikers Island Bridge, Astoria, NY 11105, USA"
+4057	4057	40.722	-73.856	1	"67-0-67-30 Clyde St, Forest Hills, NY 11375, USA"
+4058	4058	40.729	-73.904	4	"53-99 62nd St, Maspeth, NY 11378, USA"
+4059	4059	40.675	-73.812	2	"125-14 Rockaway Blvd, Jamaica, NY 11420, USA"
+4060	4060	40.736	-74.063	1	"3002-3024 John F. Kennedy Blvd, Jersey City, NJ 07306, USA"
+4061	4061	40.738	-73.86	1	"57-08 99th St, Corona, NY 11368, USA"
+4062	4062	40.747	-73.869	2	"41-15 Warren St, Flushing, NY 11373, USA"
+4063	4063	40.615	-73.965	1	"902-906 Avenue N, Brooklyn, NY 11230, USA"
+4064	4064	40.835	-73.959	2	"Hudson River Greenway, New York, NY 10031, USA"
+4065	4065	40.68	-74.012	2	"95 Bowne St, Brooklyn, NY 11231, USA"
+4066	4066	40.828	-73.844	1	"Cross Bronx Expy, Bronx, NY 10473, USA"
+4067	4067	40.673	-73.749	1	"137-70 224th St, Jamaica, NY 11413, USA"
+4068	4068	40.669	-73.979	1	"512 5th St, Brooklyn, NY 11215, USA"
+4069	4069	40.663	-73.957	1	"1767 Bedford Ave, Brooklyn, NY 11225, USA"
+4070	4070	40.668	-73.951	1	"1192 President St, Brooklyn, NY 11225, USA"
+4071	4071	40.709	-74.151	1	"New Jersey Turnpike Newark Bay Ext & I-78, Newark, NJ 07114, USA"
+4072	4072	40.83	-74.092	1	"91 NJ-17, East Rutherford, NJ 07073, USA"
+4073	4073	40.897	-74.117	1	"253 Marginal Rd, Elmwood Park, NJ 07407, USA"
+4074	4074	40.754	-73.86	3	"108-5-108-7 37th Ave, Corona, NY 11368, USA"
+4075	4075	40.739	-73.893	4	"70-23 47th Ave, Woodside, NY 11377, USA"
+4076	4076	40.719	-73.942	1	"226 Richardson St, Brooklyn, NY 11222, USA"
+4077	4077	40.708	-73.86	1	"89-1-89-99 76th Ave, Glendale, NY 11385, USA"
+4078	4078	40.628	-73.943	2	"1724 Flatbush Ave, Brooklyn, NY 11210, USA"
+4079	4079	40.675	-73.961	2	"500-538 Park Pl, Brooklyn, NY 11238, USA"
+4080	4080	40.68	-73.874	1	"Conduit Blvd, Brooklyn, NY 11208, USA"
+4081	4081	40.742	-73.941	2	"47-55 27th St, Long Island City, NY 11101, USA"
+4082	4082	40.768	-73.819	2	"33-29 147th Pl, Flushing, NY 11354, USA"
+4083	4083	40.664	-73.734	1	"246-15 Francis Lewis Blvd, Jamaica, NY 11422, USA"
+4084	4084	40.77	-73.942	2	"900 Main St, New York, NY 10044, USA"
+4085	4085	40.749	-73.757	2	"220-48-220-98 Horace Harding Expy, Oakland Gardens, NY 11364, USA"
+4086	4086	40.838	-73.911	3	"1410 Morris Ave, Bronx, NY 10456, USA"
+4087	4087	40.613	-73.912	2	"6163 Strickland Ave, Brooklyn, NY 11234, USA"
+4088	4088	40.671	-73.809	1	"130-0-130-14 131st Ave, South Ozone Park, NY 11420, USA"
+4089	4089	40.726	-74.04	1	"49 Mall Dr W, Jersey City, NJ 07310, USA"
+4090	4090	40.842	-73.929	1	"121 Depot Pl, Bronx, NY 10452, USA"
+4091	4091	40.663	-73.96	2	"44 Empire Blvd, Brooklyn, NY 11225, USA"
+4092	4092	40.847	-73.909	1	"1773-1787 Grand Concourse, Bronx, NY 10453, USA"
+4093	4093	40.683	-73.952	1	"140-142 Jefferson Ave, Brooklyn, NY 11216, USA"
+4094	4094	40.653	-73.948	6	"305 Linden Blvd, Brooklyn, NY 11226, USA"
+4095	4095	40.86	-73.883	1	"671 E Fordham Rd, Bronx, NY 10458, USA"
+4096	4096	40.742	-73.879	1	"86-11 Whitney Ave, Flushing, NY 11373, USA"
+4097	4097	49.75	-73.979	1	"Unnamed Road, Lac-Ashuapmushuan, QC G0W, Canada"
+4098	4098	40.884	-73.91	1	"3201 Oxford Ave, Bronx, NY 10463, USA"
+4099	4099	41.065	-73.921	1	"138 River Rd, Grand View-On-Hudson, NY 10960, USA"
+4100	4100	40.689	-73.822	6	"102-0-102-98 123rd St, South Richmond Hill, NY 11419, USA"
+4101	4101	40.757	-73.861	1	"33-28 108th St, Flushing, NY 11368, USA"
+4102	4102	40.841	-73.967	3	"18 Vela Way, Edgewater, NJ 07020, USA"
+4103	4103	40.693	-73.921	1	"75-95 Grove St, Brooklyn, NY 11221, USA"
+4104	4104	40.693	-73.943	1	"330 Throop Ave, Brooklyn, NY 11206, USA"
+4105	4105	40.708	-73.99	1	"82 Manhattan Bridge Lower Roadway, Brooklyn, NY 11201, USA"
+4106	4106	40.776	-73.939	1	"27-02 1st St, Long Island City, NY 11102, USA"
+4107	4107	40.735	-73.837	1	"Meadow Lake Dr, Flushing, NY 11367, USA"
+4108	4108	40.813	-73.885	1	"616 Bryant Ave, Bronx, NY 10474, USA"
+4109	4109	6.983	-0.382	1	"Unnamed Road, Ghana"
+4110	4110	40.643	-73.795	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+4111	4111	40.633	-73.961	1	"718 E 17th St, Brooklyn, NY 11230, USA"
+4112	4112	40.739	-73.74	1	"Vanderbilt Pkwy, Queens, NY, USA"
+4113	4113	40.768	-73.937	1	"10-35 Broadway, Queens, NY 11221, USA"
+4114	4114	40.802	-73.778	6	"Totten Rd, Bayside, NY 11359, USA"
+4115	4115	40.861	-73.881	2	"2574 Southern Blvd, Bronx, NY 10458, USA"
+4116	4116	40.701	-73.928	5	"125 Central Ave, Brooklyn, NY 11221, USA"
+4117	4117	40.689	-73.842	2	"94-09 102nd St, Jamaica, NY 11416, USA"
+4118	4118	40.705	-73.856	1	"81-2 Margaret Pl, Glendale, NY 11385, USA"
+4119	4119	40.714	-73.873	1	"66-63-66-67 79th Pl, Middle Village, NY 11379, USA"
+4120	4120	40.713	-73.953	1	"37 Ainslie St, Brooklyn, NY 11211, USA"
+4121	4121	40.818	-73.971	1	"799 River Rd, Edgewater, NJ 07020, USA"
+4122	4122	40.676	-73.976	1	"128 Lincoln Pl, Brooklyn, NY 11217, USA"
+4123	4123	40.655	-73.917	2	"9409 Church Ave, Brooklyn, NY 11212, USA"
+4124	4124	40.742	-73.88	3	"44-10 Macnish St, Elmhurst, NY 11373, USA"
+4125	4125	40.668	-73.851	1	"149-44 84th St, Jamaica, NY 11414, USA"
+4126	4126	40.605	-74.017	1	"1455 Independence Ave, Brooklyn, NY 11228, USA"
+4127	4127	40.644	-73.975	1	"230 Ocean Pkwy, Brooklyn, NY 11218, USA"
+4128	4128	40.687	-73.944	1	"567-569 Gates Ave, Brooklyn, NY 11221, USA"
+4129	4129	40.752	-74.019	1	"1 Sinatra Dr N, Hoboken, NJ 07030, USA"
+4130	4130	40.623	-73.965	1	"1420 Coney Island Ave, Brooklyn, NY 11230, USA"
+4131	4131	40.691	-73.986	1	"487 Fulton St, Brooklyn, NY 11201, USA"
+4132	4132	40.588	-73.946	1	"2630 E 24th St, Brooklyn, NY 11235, USA"
+4133	4133	40.763	-73.87	1	"25-70 100th St, Flushing, NY 11369, USA"
+4134	4134	40.826	-73.92	1	"238-260 E 161st St, Bronx, NY 10451, USA"
+4135	4135	40.789	-73.945	5	"232 103rd St, New York, NY 10029, USA"
+4136	4136	40.83	-73.882	3	"1250 Bronx River Ave, Bronx, NY 10472, USA"
+4137	4137	40.656	-74.006	1	"I-278, Brooklyn, NY 11232, USA"
+4138	4138	40.746	-70.583	1	NA
+4139	4139	40.706	-73.843	3	"Jackie Robinson Pkwy, Flushing, NY 11381, USA"
+4140	4140	40.853	-73.939	1	"140 Pinehurst Ave, New York, NY 10033, USA"
+4141	4141	0	-0.03	1	NA
+4142	4142	40.78	-74.142	1	"9 Bennett Ave, Kearny, NJ 07032, USA"
+4143	4143	40.886	-73.907	1	"3535-3537 Riverdale Ave, Bronx, NY 10463, USA"
+4144	4144	40.849	-73.845	1	"1812 Eastchester Rd, Bronx, NY 10461, USA"
+4145	4145	40.66	-73.74	1	"144-20 243rd St, Jamaica, NY 11422, USA"
+4146	4146	40.712	-73.807	1	"157-0-157-98 85th Ave, Jamaica, NY 11432, USA"
+4147	4147	40.749	-73.978	5737	"125-127 E 38th St, New York, NY 10016, USA"
+4148	4148	40.761	-73.97	4531	"114 E 57th St, New York, NY 10022, USA"
+4149	4149	40.755	-73.981	4840	"522 5th Ave, New York, NY 10036, USA"
+4150	4150	40.708	-74.015	403	"50 West Street, 50 West St, New York, NY 10006, USA"
+4151	4151	40.746	-74.005	1199	"180 10th Ave, New York, NY 10011, USA"
+4152	4152	40.765	-73.978	5562	"119 W 57th St, New York, NY 10019, USA"
+4153	4153	40.756	-73.988	1491	"214 W 42nd St, New York, NY 10036, USA"
+4154	4154	40.765	-73.977	3733	"100 W 58th St, New York, NY 10019, USA"
+4155	4155	40.748	-73.985	4687	"338-350 5th Ave, New York, NY 10118, USA"
+4156	4156	40.731	-73.983	4391	"225 1st Avenue, New York, NY 10003, USA"
+4157	4157	40.741	-73.976	1086	"350 E 30th St, New York, NY 10016, USA"
+4158	4158	40.723	-73.988	1534	"78 E 1 St, New York, NY 10009, USA"
+4159	4159	40.689	-73.981	497	"395 Flatbush Ave Ext, Brooklyn, NY 11201, USA"
+4160	4160	40.771	-73.981	1284	"15 W 63rd St, New York, NY 10023, USA"
+4161	4161	40.746	-73.984	6177	"135 Madison Ave, New York, NY 10016, USA"
+4162	4162	40.754	-73.994	2773	"330 W 36th St, New York, NY 10018, USA"
+4163	4163	40.741	-73.981	3001	"373 3rd Ave, New York, NY 10016, USA"
+4164	4164	40.721	-74.01	3984	"390-406 Greenwich St, New York, NY 10013, USA"
+4165	4165	40.725	-73.987	2075	"60 1st Avenue, New York, NY 10009, USA"
+4166	4166	40.734	-73.981	4072	"353 E 18th St, New York, NY 10003, USA"
+4167	4167	40.75	-73.972	11989	"800 2nd Ave, New York, NY 10017, USA"
+4168	4168	40.797	-73.97	2277	"2636 Broadway, New York, NY 10025, USA"
+4169	4169	40.804	-73.937	1677	"2282 3rd Ave, New York, NY 10035, USA"
+4170	4170	40.737	-73.984	1945	"247 3rd Ave, New York, NY 10010, USA"
+4171	4171	40.768	-73.956	4556	"1345 1st Avenue, New York, NY 10021, USA"
+4172	4172	40.75	-73.975	3654	"633-637 3rd Ave, New York, NY 10017, USA"
+4173	4173	40.73	-73.981	1788	"211 Ave A apartments, 211 Avenue A, New York, NY 10009, USA"
+4174	4174	40.804	-73.967	4008	"2833 Broadway, New York, NY 10025, USA"
+4175	4175	40.766	-73.961	996	"235 E 67th St, New York, NY 10065, USA"
+4176	4176	40.766	-73.972	1432	"999 5th Ave, New York, NY 10065, USA"
+4177	4177	40.729	-73.984	3332	"170 1st Avenue, New York, NY 10009, USA"
+4178	4178	40.816	-73.958	421	"3204 Broadway, New York, NY 10027, USA"
+4179	4179	40.735	-74.006	1802	"548 1/2 Hudson St, New York, NY 10014, USA"
+4180	4180	40.721	-74.005	2780	"288-298 W Broadway, New York, NY 10013, USA"
+4181	4181	40.765	-73.982	5113	"1740 Broadway, New York, NY 10019, USA"
+4182	4182	40.77	-73.967	695	"828 Madison Ave, New York, NY 10021, USA"
+4183	4183	40.829	-73.949	627	"3613 Broadway, New York, NY 10031, USA"
+4184	4184	40.734	-74.002	1123	"51 Christopher St, New York, NY 10014, USA"
+4185	4185	40.734	-73.995	1717	"1 E 11th St, New York, NY 10003, USA"
+4186	4186	40.725	-74.003	849	"190 Spring St, New York, NY 10012, USA"
+4187	4187	40.762	-73.982	17508	"AXA Equitable Building, New York, NY 10019, USA"
+4188	4188	40.781	-73.981	5347	"2144 Broadway, New York, NY 10023, USA"
+4189	4189	40.762	-73.974	3514	"717 5th Ave, New York, NY 10022, USA"
+4190	4190	40.784	-73.974	2314	"461-463 Columbus Ave, New York, NY 10024, USA"
+4191	4191	40.74	-73.983	2315	"160 E 25th St, New York, NY 10010, USA"
+4192	4192	40.72	-74.01	3997	"68 N Moore St, New York, NY 10013, USA"
+4193	4193	40.747	-73.995	172	"220 W 27th St, New York, NY 10001, USA"
+4194	4194	40.771	-73.863	75	"E End Rd, East Elmhurst, NY 11371, USA"
+4195	4195	40.739	-73.999	1867	"77 7th Ave, New York, NY 10011, USA"
+4196	4196	40.723	-73.999	1684	"525 Broadway, New York, NY 10012, USA"
+4197	4197	40.771	-73.967	176	"11 E 70th St, New York, NY 10021, USA"
+4198	4198	40.765	-73.969	916	"52 E 62nd St, New York, NY 10065, USA"
+4199	4199	40.726	-73.986	1263	"410 E 6th St, New York, NY 10009, USA"
+4200	4200	40.759	-73.999	133	"PABT Ramp & W 40th St & Lincoln Tunnel, New York, NY 10018, USA"
+4201	4201	40.728	-74	785	"180-184 Thompson St, New York, NY 10012, USA"
+4202	4202	40.758	-73.932	37	"35-44-35-52 28th St, Astoria, NY 11106, USA"
+4203	4203	40.692	-73.993	620	"38 Livingston St, Brooklyn, NY 11201, USA"
+4204	4204	40.777	-73.909	17	"21-35 32nd St, Long Island City, NY 11105, USA"
+4205	4205	40.81	-73.948	95	"2122 Adam Clayton Powell Jr Blvd, New York, NY 10027, USA"
+4206	4206	40.739	-74.006	684	"641 Hudson St, New York, NY 10014, USA"
+4207	4207	40.719	-74.011	639	"40 Harrison St, New York, NY 10013, USA"
+4208	4208	40.745	-73.906	84	"40-14 59th St, Flushing, NY 11377, USA"
+4209	4209	40.641	-73.788	3246	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+4210	4210	40.767	-73.983	4535	"301 W 57th St, New York, NY 10019, USA"
+4211	4211	40.727	-73.98	1146	"343 E 10th St, New York, NY 10009, USA"
+4212	4212	40.851	-73.939	69	"812 W 181st St, New York, NY 10033, USA"
+4213	4213	40.765	-73.924	77	"30-87-30-95 30th St, Astoria, NY 11102, USA"
+4214	4214	40.746	-73.991	5771	"106 W 28th St, New York, NY 10001, USA"
+4215	4215	40.756	-73.968	3086	"977 2nd Ave, New York, NY 10022, USA"
+4216	4216	40.765	-73.98	4343	"Carnegie Hall, 152 W 57th St, New York, NY 10019, USA"
+4217	4217	40.657	-73.794	715	"Center Cargo Rd, Jamaica, NY 11430, USA"
+4218	4218	40.793	-73.971	1131	"711 Amsterdam Ave, New York, NY 10025, USA"
+4219	4219	40.766	-73.985	314	"331 W 55th St, New York, NY 10019, USA"
+4220	4220	40.779	-73.946	302	"423 E 90th St, New York, NY 10128, USA"
+4221	4221	40.724	-73.988	1793	"84-88 E 2nd St, New York, NY 10003, USA"
+4222	4222	40.754	-73.983	1788	"62-82 W 42nd St, New York, NY 10036, USA"
+4223	4223	40.712	-74.014	225	"106-112 West St, New York, NY 10080, USA"
+4224	4224	40.744	-73.951	167	"47-27 11th St, Long Island City, NY 11101, USA"
+4225	4225	40.727	-73.991	799	"57 E 4th St, New York, NY 10003, USA"
+4226	4226	40.762	-73.957	818	"1192-1214 York Ave, New York, NY 10065, USA"
+4227	4227	40.723	-74.004	1225	"32 Thompson St, New York, NY 10013, USA"
+4228	4228	40.753	-73.976	2007	"420 Lexington Ave, New York, NY 10170, USA"
+4229	4229	40.764	-73.965	1394	"1062 3rd Ave, New York, NY 10065, USA"
+4230	4230	40.798	-73.949	247	"1330 5th Ave, New York, NY 10026, USA"
+4231	4231	40.747	-73.989	2103	"44-46 W 30th St, New York, NY 10001, USA"
+4232	4232	40.771	-73.991	625	"600 W 58th St, New York, NY 10019, USA"
+4233	4233	40.745	-73.972	1323	"630 1st Avenue, New York, NY 10016, USA"
+4234	4234	40.773	-73.886	2610	"5 Marine Terminal Rd, East Elmhurst, NY 11371, USA"
+4235	4235	40.704	-74.007	665	"50 South St, New York, NY 10043, USA"
+4236	4236	40.752	-74.001	228	"494-498 W 30th St, New York, NY 10001, USA"
+4237	4237	40.775	-73.988	1973	"103 West End Ave, New York, NY 10023, USA"
+4238	4238	40.711	-73.963	107	"141 Willamsburg Bridge Bicycle Path, Brooklyn, NY, USA"
+4239	4239	40.752	-73.989	934	"161 W 36th St, New York, NY 10018, USA"
+4240	4240	40.711	-73.964	152	"4800 Williamsburg Bridge, Brooklyn, NY 11211, USA"
+4241	4241	40.742	-73.993	2365	"62 W 22nd St, New York, NY 10010, USA"
+4242	4242	40.769	-73.988	2121	"467 W 57th St, New York, NY 10019, USA"
+4243	4243	40.771	-73.949	643	"515 E 79th St, New York, NY 10075, USA"
+4244	4244	40.788	-73.951	32	"115 E 98th St, New York, NY 10029, USA"
+4245	4245	40.807	-73.961	2342	"1140-1142 Amsterdam Ave, New York, NY 10027, USA"
+4246	4246	40.735	-73.923	84	"Queens Midtown Expy, Woodside, NY 11377, USA"
+4247	4247	40.753	-73.99	879	"206 W 37th St, New York, NY 10018, USA"
+4248	4248	40.755	-73.988	2356	"560 Fashion Ave, New York, NY 10018, USA"
+4249	4249	40.724	-73.992	720	"95 E Houston St, New York, NY 10002, USA"
+4250	4250	40.745	-74.005	153	"453 W 19th St, New York, NY 10011, USA"
+4251	4251	40.82	-73.955	1124	"3330-3334 Broadway, New York, NY 10031, USA"
+4252	4252	40.731	-73.986	1913	"232-298 E 12th St, New York, NY 10003, USA"
+4253	4253	40.767	-73.967	1424	"620 Park Ave, New York, NY 10065, USA"
+4254	4254	40.756	-73.97	3318	"831 3rd Ave, New York, NY 10022, USA"
+4255	4255	40.685	-73.997	593	"350 Clinton St, Brooklyn, NY 11231, USA"
+4256	4256	40.715	-74.011	915	"275 Greenwich St, New York, NY 10007, USA"
+4257	4257	40.752	-73.947	6	"42-26 12th St, Long Island City, NY 11101, USA"
+4258	4258	40.664	-73.788	8	"4108 Nassau Expy, Jamaica, NY 11434, USA"
+4259	4259	40.773	-73.87	2356	"LaGuardia Ext & Grand Central Pkwy, East Elmhurst, NY 11371, USA"
+4260	4260	40.735	-73.988	663	"20 Irving Pl, New York, NY 10003, USA"
+4261	4261	40.727	-74.007	1129	"330 Hudson St, New York, NY 10013, USA"
+4262	4262	40.771	-73.927	267	"28-04 21st St, Astoria, NY 11102, USA"
+4263	4263	40.801	-73.929	148	"Robert F. Kennedy Bridge, Bronx, NY 10454, USA"
+4264	4264	40.738	-74.003	197	"16 Jane St, New York, NY 10014, USA"
+4265	4265	40.778	-73.959	1575	"962 Park Ave, New York, NY 10028, USA"
+4266	4266	40.677	-74	37	"143 Nelson St, Brooklyn, NY 11231, USA"
+4267	4267	40.775	-73.946	516	"529 E 85th St, New York, NY 10028, USA"
+4268	4268	40.71	-74.006	298	"156-164 William St, New York, NY 10038, USA"
+4269	4269	40.76	-73.999	719	"511-517 11th Ave, New York, NY 10018, USA"
+4270	4270	40.739	-73.997	269	"120 W 16th St, New York, NY 10011, USA"
+4271	4271	40.733	-73.992	279	"65 E 11th St, New York, NY 10003, USA"
+4272	4272	40.808	-73.96	991	"420-498 W 118th St, New York, NY 10027, USA"
+4273	4273	40.776	-73.978	248	"34 W 71st St, New York, NY 10023, USA"
+4274	4274	40.745	-73.947	351	"22-12 Jackson Ave, Long Island City, NY 11101, USA"
+4275	4275	40.769	-73.89	43	"21-62 80th St, Flushing, NY 11370, USA"
+4276	4276	40.762	-74	903	"635 W 42nd St, New York, NY 10036, USA"
+4277	4277	40.721	-73.943	68	"553 Meeker Ave, Brooklyn, NY 11222, USA"
+4278	4278	40.764	-73.915	538	"28-56 Steinway St, Astoria, NY 11103, USA"
+4279	4279	40.643	-73.786	395	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+4280	4280	40.783	-73.972	156	"10 W 82nd St, New York, NY 10024, USA"
+4281	4281	40.755	-73.994	438	"347 W 37th St, New York, NY 10018, USA"
+4282	4282	40.72	-74.003	624	"324 Canal St, New York, NY 10013, USA"
+4283	4283	40.718	-74.012	24	"Borough Of Manhattan Comminity College, 199 Chambers St, New York, NY 10007, USA"
+4284	4284	40.646	-73.789	274	"Parking, JFK, Jamaica, NY 11430, USA"
+4285	4285	40.719	-73.998	100	"143 Baxter St, New York, NY 10013, USA"
+4286	4286	40.765	-73.995	636	"682 11th Ave, New York, NY 10019, USA"
+4287	4287	40.744	-73.927	467	"38-2-38-98 NY-25, Long Island City, NY 11101, USA"
+4288	4288	40.795	-73.964	128	"4 Manhattan Ave, New York, NY 10025, USA"
+4289	4289	40.767	-73.989	221	"443 W 54th St, New York, NY 10019, USA"
+4290	4290	40.744	-73.926	375	"4445-4483 39th St, Sunnyside, NY 11104, USA"
+4291	4291	40.718	-74.007	307	"185 W Broadway, New York, NY 10013, USA"
+4292	4292	40.755	-73.844	29	"119-125 Roosevelt Ave, Corona, NY 11368, USA"
+4293	4293	40.783	-73.952	318	"159-163 E 92nd St, New York, NY 10128, USA"
+4294	4294	40.724	-74.01	117	"135 Watts St, New York, NY 10013, USA"
+4295	4295	40.719	-73.963	69	"151 Kent Ave, Brooklyn, NY 11249, USA"
+4296	4296	40.706	-74.003	161	"E River Bikeway, New York, NY 10038, USA"
+4297	4297	40.795	-73.949	138	"22 E 108th St, New York, NY 10029, USA"
+4298	4298	40.766	-73.986	348	"350 W 55th St, New York, NY 10019, USA"
+4299	4299	40.64	-73.786	673	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+4300	4300	40.757	-73.996	249	"PABT Ramp & Lincoln Tunnel & NY-495, New York, NY 10018, USA"
+4301	4301	40.778	-73.925	9	"Robert F. Kennedy Bridge Trail, New York, NY, USA"
+4302	4302	40.773	-73.964	483	"33 E 74th St, New York, NY 10021, USA"
+4303	4303	40.725	-73.838	25	"69-68-69-70 Grand Central Pkwy, Forest Hills, NY 11375, USA"
+4304	4304	40.727	-73.995	565	"3 Bond St, New York, NY 10003, USA"
+4305	4305	40.794	-73.951	183	"1249 5th Ave, New York, NY 10029, USA"
+4306	4306	40.665	-73.8	2	"NY-878 & Nassau Expy & I-678, Queens, NY 11430, USA"
+4307	4307	40.738	-73.995	167	"24 W 16th St, New York, NY 10011, USA"
+4308	4308	40.736	-73.978	87	"1-3 Peter Cooper Rd, New York, NY 10010, USA"
+4309	4309	40.748	-73.894	114	"37-26 72nd St, Flushing, NY 11372, USA"
+4310	4310	40.765	-73.956	227	"1273 York Ave, New York, NY 10065, USA"
+4311	4311	40.733	-73.867	44	"Long Island Expy, Rego Park, NY 11374, USA"
+4312	4312	40.751	-73.936	9	"29-2-29-98 41st Ave, Long Island City, NY 11101, USA"
+4313	4313	40.761	-73.931	169	"34-12 Crescent St, Astoria, NY 11106, USA"
+4314	4314	40.769	-73.975	43	"Center Drive, New York, NY 10019, USA"
+4315	4315	40.72	-73.834	66	"75-10 Grand Central Pkwy, Flushing, NY 11375, USA"
+4316	4316	40.759	-73.961	334	"430 E 59th St, New York, NY 10022, USA"
+4317	4317	40.767	-73.968	969	"42A E 65th St, New York, NY 10065, USA"
+4318	4318	40.789	-73.927	31	"Hell Gate Cir, New York, NY 10035, USA"
+4319	4319	40.742	-73.988	423	"2 Madison Ave, New York, NY 10010, USA"
+4320	4320	40.752	-74.004	158	"525 W 28th St, New York, NY 10001, USA"
+4321	4321	40.716	-74.01	195	"153 Chambers St, New York, NY 10007, USA"
+4322	4322	40.75	-73.936	305	"119 Northern Blvd, Long Island City, NY 11101, USA"
+4323	4323	40.819	-73.956	413	"3301-3333 Broadway, New York, NY 10031, USA"
+4324	4324	40.793	-73.977	58	"190 Riverside Dr, New York, NY 10024, USA"
+4325	4325	40.819	-73.958	9	"605-699 W 132nd St, New York, NY 10027, USA"
+4326	4326	40.78	-73.971	43	"West Dr, New York, NY 10024, USA"
+4327	4327	40.74	-73.891	5	"72-01 Queens Blvd, Woodside, NY 11377, USA"
+4328	4328	40.756	-73.884	96	"83-11 Northern Blvd, Flushing, NY 11372, USA"
+4329	4329	40.828	-73.949	409	"562 W 148th St, New York, NY 10031, USA"
+4330	4330	40.646	-73.781	276	"JFK Access Rd & Van Wyck Expy, Jamaica, NY 11430, USA"
+4331	4331	40.75	-73.87	106	"37-60-37-62 Junction Blvd, Corona, NY 11368, USA"
+4332	4332	40.738	-73.904	24	"Brooklyn Queens Expy, Woodside, NY 11377, USA"
+4333	4333	40.769	-73.957	237	"318 E 73rd St, New York, NY 10021, USA"
+4334	4334	40.733	-73.997	431	"12 W 9th St, New York, NY 10011, USA"
+4335	4335	40.784	-73.972	82	"35 W 83rd St, New York, NY 10024, USA"
+4336	4336	40.831	-73.942	26	"460 W 155th St, New York, NY 10032, USA"
+4337	4337	40.693	-73.976	7	"294-298 Myrtle Ave, Brooklyn, NY 11205, USA"
+4338	4338	40.645	-73.786	324	"Van Wyck Expy, Jamaica, NY 11430, USA"
+4339	4339	40.762	-73.929	68	"33-22 28th St, Long Island City, NY 11106, USA"
+4340	4340	40.737	-73.983	112	"224 E 21st St, New York, NY 10010, USA"
+4341	4341	40.682	-73.805	59	"Van Wyck Expy & I-678, Queens, NY, USA"
+4342	4342	40.789	-73.94	68	"405 E 105th St, New York, NY 10029, USA"
+4343	4343	40.703	-73.995	44	"2-4 Old Fulton St, Brooklyn, NY 11201, USA"
+4344	4344	40.718	-73.963	14	"157 Kent St, Brooklyn, NY 11222, USA"
+4345	4345	40.777	-73.912	89	"28-16 Ditmars Blvd, Long Island City, NY 11105, USA"
+4346	4346	40.727	-73.953	54	"98 Meserole Ave, Brooklyn, NY 11222, USA"
+4347	4347	40.71	-73.95	28	"20 Maujer St, Brooklyn, NY 11206, USA"
+4348	4348	40.722	-73.844	282	"70-31 108th St, Forest Hills, NY 11375, USA"
+4349	4349	40.807	-73.941	18	"11 E 126th St, New York, NY 10035, USA"
+4350	4350	40.718	-73.952	33	"2-18 Richardson St, Brooklyn, NY 11211, USA"
+4351	4351	40.737	-73.976	29	"393 Asser Levy Pl, New York, NY 10010, USA"
+4352	4352	40.567	-73.992	2	"37 West St, Brooklyn, NY 11222, USA"
+4353	4353	40.771	-73.878	231	"Grand Central Pkwy, East Elmhurst, NY 11369, USA"
+4354	4354	40.643	-73.782	11	"Terminal 4, Jamaica, NY 11430, USA"
+4355	4355	40.661	-73.98	13	"Bartel-Pritchard Circle War Memorial, Brooklyn, NY 11215, USA"
+4356	4356	40.732	-73.977	113	"18 Stuyvesant Oval, New York, NY 10009, USA"
+4357	4357	40.743	-73.922	362	"42-18 Queens Blvd, Long Island City, NY 11104, USA"
+4358	4358	40.729	-74.004	87	"38 Downing St, New York, NY 10014, USA"
+4359	4359	40.789	-73.938	60	"106-1-106-99 FDR Drive, New York, NY 10029, USA"
+4360	4360	40.746	-73.902	89	"39-23 62nd St, Woodside, NY 11377, USA"
+4361	4361	40.65	-73.793	5	"Terminal 8, Jamaica, NY 11430, USA"
+4362	4362	40.78	-73.979	96	"140 W 75th St, New York, NY 10023, USA"
+4363	4363	40.751	-73.937	45	"41-10 29th St, Long Island City, NY 11101, USA"
+4364	4364	40.706	-74.004	294	"171-179 John St, New York, NY 10038, USA"
+4365	4365	40.674	-73.986	92	"274-284 3rd St, Brooklyn, NY 11215, USA"
+4366	4366	40.688	-73.979	36	"590 Fulton St, Brooklyn, NY 11201, USA"
+4367	4367	40.8	-73.926	48	"38 Bronx Shore Rd, New York, NY 10035, USA"
+4368	4368	40.728	-73.855	26	"66-02 99th St, Flushing, NY 11374, USA"
+4369	4369	40.753	-73.908	74	"53-2-53-12 Northern Blvd, Woodside, NY 11377, USA"
+4370	4370	40.738	-73.937	163	"Queens Midtown Expy, Long Island City, NY 11101, USA"
+4371	4371	40.715	-73.956	53	"231 N 5th St, Brooklyn, NY 11211, USA"
+4372	4372	40.719	-73.952	53	"1-45 Bayard St, Brooklyn, NY 11211, USA"
+4373	4373	40.792	-73.926	30	"Harlem River Pathway, New York, NY 10035, USA"
+4374	4374	40.788	-73.972	58	"120 W 88th St, New York, NY 10024, USA"
+4375	4375	40.691	-74.186	1	"Lindbergh Rd, Newark, NJ 07114, USA"
+4376	4376	40.734	-73.865	35	"Long Island Expy, Elmhurst, NY 11373, USA"
+4377	4377	40.657	-73.792	16	"JFK Expressway, Jamaica, NY 11430, USA"
+4378	4378	40.765	-74.024	12	"NJ-495, Weehawken, NJ 07086, USA"
+4379	4379	40.686	-73.973	71	"9 Greene Ave, Brooklyn, NY 11238, USA"
+4380	4380	40.745	-73.911	34	"41-23 53rd St, Flushing, NY 11377, USA"
+4381	4381	40.722	-73.946	27	"30 Broome St, Brooklyn, NY 11222, USA"
+4382	4382	40.734	-73.863	30	"250 Horace Harding Expy, Rego Park, NY 11374, USA"
+4383	4383	40.765	-73.884	20	"85-05 Astoria Blvd, East Elmhurst, NY 11370, USA"
+4384	4384	40.692	-73.928	2	"22 Patchen Ave, Brooklyn, NY 11221, USA"
+4385	4385	40.682	-73.806	33	"114-2-114-28 Van Wyck Expy, South Ozone Park, NY 11420, USA"
+4386	4386	40.694	-73.827	7	"119-1-119-99 94th Ave, Richmond Hill, NY 11418, USA"
+4387	4387	40.785	-73.944	54	"1909-1923 1st Avenue, New York, NY 10029, USA"
+4388	4388	40.707	-73.988	1	"65 Manhattan Bridge Lower Roadway, Brooklyn, NY 11201, USA"
+4389	4389	40.776	-73.969	4	"271 W 71st St, New York, NY 10023, USA"
+4390	4390	40.688	-73.99	220	"268 Pacific St, Brooklyn, NY 11201, USA"
+4391	4391	33.791	-73.131	1	NA
+4392	4392	40.65	-73.804	28	"23 N Service Rd, Jamaica, NY 11430, USA"
+4393	4393	40.654	-73.962	17	"123 Woodruff Ave, Brooklyn, NY 11226, USA"
+4394	4394	40.711	-73.985	57	"86-98 Montgomery St, New York, NY 10002, USA"
+4395	4395	40.673	-73.975	6	"771 Carroll St, Brooklyn, NY 11215, USA"
+4396	4396	40.723	-74.01	107	"440 Greenwich St, New York, NY 10013, USA"
+4397	4397	40.71	-73.966	11	"390 Berry St, Brooklyn, NY 11249, USA"
+4398	4398	40.715	-73.977	43	"Williamsburg Bridge Pedestrian Path, New York, NY 10002, USA"
+4399	4399	40.736	-73.953	8	"375-387 McGuinness Blvd, Brooklyn, NY 11222, USA"
+4400	4400	40.731	-73.949	3	"267 Greenpoint Ave, Brooklyn, NY 11222, USA"
+4401	4401	40.712	-73.951	82	"380 Union Ave, Brooklyn, NY 11211, USA"
+4402	4402	40.803	-73.931	7	"2460 2nd Ave, New York, NY 10035, USA"
+4403	4403	40.727	-73.972	7	"13-1 FDR Drive, New York, NY 10009, USA"
+4404	4404	40.758	-73.934	84	"36-14 Crescent St, Long Island City, NY 11106, USA"
+4405	4405	40.814	-73.936	49	"10 E 138th St, New York, NY 10037, USA"
+4406	4406	40.769	-73.907	55	"23-34-23-98 Sound St, Astoria, NY 11105, USA"
+4407	4407	40.79	-73.949	27	"114 E 102nd St, New York, NY 10029, USA"
+4408	4408	40.829	-73.938	3	"2917 Frederick Douglass Blvd, New York, NY 10039, USA"
+4409	4409	40.77	-73.974	62	"Center Drive, New York, NY 10019, USA"
+4410	4410	40.603	-73.989	3	"8123 23rd Ave, Brooklyn, NY 11214, USA"
+4411	4411	40.649	-73.804	93	"Van Wyck Expy, Jamaica, NY 11430, USA"
+4412	4412	40.711	-73.958	82	"172 Havemeyer St, Brooklyn, NY 11211, USA"
+4413	4413	40.751	-74.001	77	"422-486 W 29th St, New York, NY 10001, USA"
+4414	4414	40.678	-73.993	11	"78 2nd St, Brooklyn, NY 11231, USA"
+4415	4415	40.831	-73.948	103	"3671 Broadway, New York, NY 10031, USA"
+4416	4416	40.769	-73.891	66	"21-56 79th St, Flushing, NY 11370, USA"
+4417	4417	40.797	-73.964	59	"875 Columbus Ave, New York, NY 10025, USA"
+4418	4418	40.713	-74.016	83	"Battery Park City Esplanade, New York, NY 10080, USA"
+4419	4419	40.793	-73.947	19	"105 E 106th St, New York, NY 10029, USA"
+4420	4420	40.738	-73.936	138	"2-35 Borden Ave, Long Island City, NY 11101, USA"
+4421	4421	40.772	-73.985	51	"161 W 62nd St, New York, NY 10023, USA"
+4422	4422	40.766	-73.974	109	"Gapstow Bridge, New York, NY 10019, USA"
+4423	4423	40.768	-73.994	25	"601 W 52nd St, New York, NY 10019, USA"
+4424	4424	40.741	0	1	"Unnamed Road, 44586 Peñarroya de Tastavíns, Teruel, Spain"
+4425	4425	40.694	-73.997	68	"46 Grace Ct, Brooklyn, NY 11201, USA"
+4426	4426	40.624	-73.998	1	"6426 New Utrecht Ave, Brooklyn, NY 11219, USA"
+4427	4427	40.755	-74.002	49	"553 W 33rd St, New York, NY 10001, USA"
+4428	4428	40.736	-73.896	1	"50-31 69th St, Flushing, NY 11377, USA"
+4429	4429	40.768	-73.901	43	"22-27 49th St, Long Island City, NY 11105, USA"
+4430	4430	40.799	-73.935	21	"322 E 120th St, New York, NY 10035, USA"
+4431	4431	40.795	-73.951	175	"1252-1254 5th Ave, New York, NY 10029, USA"
+4432	4432	40.787	-73.938	18	"Bobby Wagner Walk, New York, NY 10029, USA"
+4433	4433	40.767	-73.896	37	"22-38 73rd St, Flushing, NY 11370, USA"
+4434	4434	40.662	-73.962	16	"494 Flatbush Ave, Brooklyn, NY 11225, USA"
+4435	4435	40.723	-74.009	50	"443 Greenwich St, New York, NY 10013, USA"
+4436	4436	40.709	-73.926	3	"525 Johnson Ave, Brooklyn, NY 11237, USA"
+4437	4437	40.691	-73.956	25	"521 Dekalb Ave, Brooklyn, NY 11205, USA"
+4438	4438	40.714	-73.955	184	"404-416 Metropolitan Ave, Brooklyn, NY 11211, USA"
+4439	4439	40.732	-73.81	2	"70-9 Parsons Blvd, Fresh Meadows, NY 11365, USA"
+4440	4440	40.718	-73.997	51	"116 Mott St, New York, NY 10013, USA"
+4441	4441	40.748	-73.905	2	"58-07 39th Ave, Flushing, NY 11377, USA"
+4442	4442	40.729	-73.871	13	"61-9 Woodhaven Blvd, Rego Park, NY 11374, USA"
+4443	4443	40.71	-73.992	34	"Manhattan Bridge, New York, NY 10002, USA"
+4444	4444	40.742	-73.934	20	"47-11 Van Dam St, Long Island City, NY 11101, USA"
+4445	4445	40.806	-73.946	60	"22 W 123rd St, New York, NY 10027, USA"
+4446	4446	40.733	-73.871	14	"Woodhaven Blvd, Elmhurst, NY 11373, USA"
+4447	4447	40.677	-73.866	2	"554 Grant Ave, Brooklyn, NY 11208, USA"
+4448	4448	40.766	-73.887	52	"23-1-23-99 82nd St, East Elmhurst, NY 11370, USA"
+4449	4449	40.716	-74.008	392	"142 Duane St, New York, NY 10013, USA"
+4450	4450	40.734	-73.924	4	"Brooklyn Queens Expy, Maspeth, NY 11378, USA"
+4451	4451	40.768	-73.896	29	"73-06 Ditmars Blvd, Flushing, NY 11370, USA"
+4452	4452	40.812	-73.921	2	"353-391 Willis Ave, Bronx, NY 10454, USA"
+4453	4453	40.645	-73.952	1	"2601-2699 Beverley Rd, Brooklyn, NY 11226, USA"
+4454	4454	40.74	-73.878	6	"84-07 Broadway, Flushing, NY 11373, USA"
+4455	4455	40.801	-73.964	30	"163 W 107th St, New York, NY 10025, USA"
+4456	4456	40.672	-73.988	44	"410 4th Ave, Brooklyn, NY 11215, USA"
+4457	4457	40.716	-73.953	11	"275 N 8th St, Brooklyn, NY 11211, USA"
+4458	4458	40.768	-73.903	39	"47-1-47-99 Astoria Blvd N, Astoria, NY 11105, USA"
+4459	4459	40.797	-73.951	14	"31-33 W 110th St, New York, NY 10026, USA"
+4460	4460	40.722	-74.007	90	"28 Laight St, New York, NY 10013, USA"
+4461	4461	40.784	-73.966	30	"50 85th St Transverse, New York, NY 10128, USA"
+4462	4462	40.83	-73.97	1	"1033 River Rd, Edgewater, NJ 07020, USA"
+4463	4463	40.751	-73.938	14	"41-0-41-98 28th St, Long Island City, NY 11101, USA"
+4464	4464	40.74	-73.975	49	"350-450 E 29th St, New York, NY 10016, USA"
+4465	4465	40.766	-73.903	8	"24-37 49th St, Long Island City, NY 11103, USA"
+4466	4466	40.827	-73.942	15	"404 W 150th St, New York, NY 10031, USA"
+4467	4467	40.683	-73.999	54	"212 Union St, Brooklyn, NY 11231, USA"
+4468	4468	40.846	-73.94	22	"647 W 174th St, New York, NY 10033, USA"
+4469	4469	40.766	-73.886	7	"23-45 83rd St, East Elmhurst, NY 11370, USA"
+4470	4470	40.756	-74.011	1	"Hudson River Greenway, New York, NY 10011, USA"
+4471	4471	40.747	-73.919	53	"39-86 45th St, Sunnyside, NY 11104, USA"
+4472	4472	40.812	-73.909	1	"505 Concord Ave, Bronx, NY 10455, USA"
+4473	4473	40.851	-73.931	3	"394 Audubon Ave, New York, NY 10033, USA"
+4474	4474	40.757	-73.914	85	"31-77-31-81 46th St, Astoria, NY 11103, USA"
+4475	4475	40.738	-73.849	25	"109-50-109-98 62nd Ave, Forest Hills, NY 11375, USA"
+4476	4476	40.756	-74.006	5	"Hudson River Greenway, New York, NY, USA"
+4477	4477	40.744	-73.931	70	"46-0-46-98 34th St, Long Island City, NY 11101, USA"
+4478	4478	40.771	-73.926	10	"21-17 28th Ave, Long Island City, NY 11102, USA"
+4479	4479	40.817	-73.947	63	"2 Edgecombe Ave, New York, NY 10030, USA"
+4480	4480	40.718	-73.864	5	"6605 Woodhaven Blvd, Rego Park, NY 11374, USA"
+4481	4481	40.71	-73.996	11	"400-432 Water St, Brooklyn, NY 11201, USA"
+4482	4482	40.773	-73.977	18	"Bridle Path, New York, NY 10023, USA"
+4483	4483	40.666	-73.806	16	"148-18-148-98 134th St, Jamaica, NY 11430, USA"
+4484	4484	40.622	-74.011	5	"1144 Bay Ridge Pkwy, Brooklyn, NY 11228, USA"
+4485	4485	40.713	-73.997	23	"21 Catherine St, New York, NY 10038, USA"
+4486	4486	40.773	-73.991	11	"W 60th St, New York, NY 10023, USA"
+4487	4487	40.758	-73.925	11	"34-15 34th St, Long Island City, NY 11106, USA"
+4488	4488	40.742	-73.902	28	"43-15 63rd St, Flushing, NY 11377, USA"
+4489	4489	40.703	-73.898	4	"60-40 Catalpa Ave, Flushing, NY 11385, USA"
+4490	4490	40.711	-73.986	12	"286 South St, New York, NY 10002, USA"
+4491	4491	40.74	-73.879	9	"83-37 St James Ave, Flushing, NY 11373, USA"
+4492	4492	40.701	-73.911	1	"310 St Nicholas Ave, Brooklyn, NY 11237, USA"
+4493	4493	40.757	-73.873	14	"95-1 Northern Blvd, East Elmhurst, NY 11369, USA"
+4494	4494	40.767	-73.834	8	"134-02 32nd Ave, Flushing, NY 11354, USA"
+4495	4495	40.773	-73.987	10	"217 W 62nd St, New York, NY 10023, USA"
+4496	4496	40.718	-73.998	147	"126 Mulberry St, New York, NY 10013, USA"
+4497	4497	40.658	-73.961	8	"638 Flatbush Ave, Brooklyn, NY 11225, USA"
+4498	4498	40.749	-73.946	25	"21-21 44th Rd, Long Island City, NY 11101, USA"
+4499	4499	40.808	-73.919	2	"245 Brook Ave, Bronx, NY 10454, USA"
+4500	4500	40.852	-73.935	71	"4309 U.S. 9, New York, NY 10033, USA"
+4501	4501	40.716	-73.764	1	"89-34 197th St, Jamaica, NY 11423, USA"
+4502	4502	40.717	-73.982	24	"214-248 Delancey St, New York, NY 10002, USA"
+4503	4503	40.75	-73.935	32	"29-50 Northern Blvd, Long Island City, NY 11101, USA"
+4504	4504	40.708	-74.002	42	"24 Peck Slip, New York, NY 10038, USA"
+4505	4505	40.746	-73.906	53	"39-69 58th St, Flushing, NY 11377, USA"
+4506	4506	40.822	-73.911	6	"815-859 Brook Ave, Bronx, NY 10451, USA"
+4507	4507	40.722	-73.835	14	"Willow Lake Preserve Trail, Forest Hills, NY 11375, USA"
+4508	4508	40.729	-73.713	2	"87-58 253rd St, Jamaica, NY 11426, USA"
+4509	4509	40.74	-73.97	2	"500 E 30th St, New York, NY 10016, USA"
+4510	4510	40.844	-73.945	1	"New York State Reference Rte 907V, New York, NY 10032, USA"
+4511	4511	40.677	-73.959	10	"679 Classon Ave, Brooklyn, NY 11238, USA"
+4512	4512	40.714	-73.854	6	"91-14-91-18 69th Ave, Forest Hills, NY 11375, USA"
+4513	4513	40.737	-73.865	4	"56-0-56-98 96th St, Corona, NY 11368, USA"
+4514	4514	40.633	-73.972	13	"629 Ocean Pkwy, Brooklyn, NY 11230, USA"
+4515	4515	40.819	-73.946	1	"323 W 138th St, New York, NY 10030, USA"
+4516	4516	40.687	-73.957	20	"125 Lexington Ave, Brooklyn, NY 11238, USA"
+4517	4517	40.586	-73.879	1	"1 Aviation Rd, Brooklyn, NY 11234, USA"
+4518	4518	40.746	-73.965	12	"Queens Midtown Tunnel, New York, NY, USA"
+4519	4519	40.694	-73.99	52	"225 Joralemon St, Brooklyn, NY 11201, USA"
+4520	4520	40.687	-73.967	2	"361 Clinton Ave, Brooklyn, NY 11238, USA"
+4521	4521	40.674	-73.972	3	"253-279 Berkeley Pl, Brooklyn, NY 11217, USA"
+4522	4522	40.595	-73.908	1	"Marine Pkwy & Flatbush Ave & Belt Pkwy, Brooklyn, NY 11234, USA"
+4523	4523	40.767	-73.908	2	"24-17-24-39 44th St, Astoria, NY 11103, USA"
+4524	4524	40.71	-73.94	14	"147-169 Bushwick Ave, Brooklyn, NY 11206, USA"
+4525	4525	40.733	-73.955	50	"162-164 Huron St, Brooklyn, NY 11222, USA"
+4526	4526	40.695	-73.952	9	"756 Myrtle Ave, Brooklyn, NY 11206, USA"
+4527	4527	40.685	-74	11	"182 Degraw St, Brooklyn, NY 11231, USA"
+4528	4528	40.757	-73.876	14	"32-59-32-61 92nd St, East Elmhurst, NY 11369, USA"
+4529	4529	40.696	-73.997	26	"24 Pierrepont St, Brooklyn, NY 11201, USA"
+4530	4530	40.808	-73.954	11	"310-312 W 121st St, New York, NY 10027, USA"
+4531	4531	40.75	-73.899	58	"63-07 Broadway, Woodside, NY 11377, USA"
+4532	4532	40.69	-73.953	4	"543 Lafayette Ave, Brooklyn, NY 11205, USA"
+4533	4533	40.77	-73.921	9	"26-19 28th St, Long Island City, NY 11102, USA"
+4534	4534	40.77	-74.027	2	"S Marginal Hwy, Union City, NJ 07087, USA"
+4535	4535	40.799	-73.934	30	"301-399 E 120th St, New York, NY 10035, USA"
+4536	4536	40.728	-74.027	1	"Holland Tunnel, New York, USA"
+4537	4537	40.722	-73.943	4	"73 N Henry St, Brooklyn, NY 11222, USA"
+4538	4538	40.681	-73.944	1	"69 MacDonough St, Brooklyn, NY 11216, USA"
+4539	4539	40.765	-73.94	3	"34-12 9th St, Long Island City, NY 11106, USA"
+4540	4540	40.724	-73.949	22	"131 Eckford St, Brooklyn, NY 11222, USA"
+4541	4541	40.748	-73.999	68	"348 W 26th St, New York, NY 10001, USA"
+4542	4542	40.739	-73.896	5	"67-34-67-98 47th Ave, Woodside, NY 11377, USA"
+4543	4543	40.671	-73.982	4	"364 4th St, Brooklyn, NY 11215, USA"
+4544	4544	40.816	-73.936	5	"15 W 139th St, New York, NY 10037, USA"
+4545	4545	40.821	-73.958	5	"571-575 Riverside Dr, New York, NY 10031, USA"
+4546	4546	40.667	-73.977	2	"588 6th St, Brooklyn, NY 11215, USA"
+4547	4547	40.845	-73.94	20	"300 Fort Washington Ave, New York, NY 10032, USA"
+4548	4548	40.686	-73.999	10	"29 Cheever Pl, Brooklyn, NY 11231, USA"
+4549	4549	11.059	-81.525	1	NA
+4550	4550	40.8	-73.972	6	"300-305 Riverside Dr, New York, NY 10025, USA"
+4551	4551	40.696	-73.993	16	"35 Monroe Place, Brooklyn, NY 11201, USA"
+4552	4552	40.734	-73.873	25	"89-24-89-30 Queens Blvd, Elmhurst, NY 11373, USA"
+4553	4553	40.735	-73.718	6	"24904 Hillside Avenue, Jamaica, NY 11426, USA"
+4554	4554	40.705	-73.996	29	"Brooklyn Bridge, New York, NY 10038, USA"
+4555	4555	40.836	-74.009	1	NA
+4556	4556	40.817	-73.954	36	NA
+4557	4557	40.803	-73.932	1	NA
+4558	4558	40.706	-73.936	1	NA
+4559	4559	40.661	-73.726	11	NA
+4560	4560	40.768	-73.922	8	NA
+4561	4561	40.757	-73.959	8	NA
+4562	4562	40.666	-73.977	8	NA
+4563	4563	40.677	-73.97	4	NA
+4564	4564	40.678	-73.925	1	NA
+4565	4565	40.776	-73.906	2	NA
+4566	4566	40.813	-73.955	43	NA
+4567	4567	40.714	-73.965	9	NA
+4568	4568	40.595	-73.758	1	NA
+4569	4569	40.812	-73.983	1	NA
+4570	4570	40.666	-73.98	6	NA
+4571	4571	40.709	-73.819	30	NA
+4572	4572	40.646	-73.799	5	NA
+4573	4573	40.799	-73.945	30	NA
+4574	4574	40.838	-73.944	13	NA
+4575	4575	40.847	-73.934	3	NA
+4576	4576	40.815	-73.937	9	NA
+4577	4577	40.764	-73.901	2	NA
+4578	4578	40.768	-73.882	4	NA
+4579	4579	40.718	-73.964	31	NA
+4580	4580	40.732	-73.824	3	NA
+4581	4581	40.72	-73.838	2	NA
+4582	4582	40.66	-74.003	4	NA
+4583	4583	40.758	-73.911	3	NA
+4584	4584	40.739	-73.938	4	NA
+4585	4585	40.674	-73.979	1	NA
+4586	4586	40.727	-73.942	2	NA
+4587	4587	40.771	-74.012	1	NA
+4588	4588	40.847	-73.939	11	NA
+4589	4589	40.755	-73.938	5	NA
+4590	4590	40.847	-73.937	12	NA
+4591	4591	40.665	-73.831	4	NA
+4592	4592	40.708	-73.967	11	NA
+4593	4593	40.761	-73.845	1	NA
+4594	4594	40.739	-73.945	10	NA
+4595	4595	40.664	-73.74	1	NA
+4596	4596	40.678	-73.951	11	NA
+4597	4597	40.737	-73.783	1	NA
+4598	4598	40.669	-73.939	6	NA
+4599	4599	40.746	-73.947	45	NA
+4600	4600	40.865	-73.931	2	NA
+4601	4601	40.812	-73.966	1	NA
+4602	4602	40.685	-73.982	6	NA
+4603	4603	40.725	-73.9	3	NA
+4604	4604	40.671	-73.852	7	NA
+4605	4605	40.78	-73.989	20	NA
+4606	4606	40.654	-73.952	1	NA
+4607	4607	40.708	-73.941	15	NA
+4608	4608	40.857	-73.935	1	NA
+4609	4609	40.746	-73.848	6	NA
+4610	4610	40.812	-73.929	8	NA
+4611	4611	40.77	-73.891	1	NA
+4612	4612	40.736	-73.859	22	NA
+4613	4613	40.699	-73.808	8	NA
+4614	4614	40.661	-73.99	6	NA
+4615	4615	40.777	-73.997	1	NA
+4616	4616	40.724	-74.007	16	NA
+4617	4617	40.747	-73.954	4	NA
+4618	4618	40.679	-74.011	7	NA
+4619	4619	40.749	-73.914	12	NA
+4620	4620	40.662	-73.782	5	NA
+4621	4621	40.644	-73.779	5	NA
+4622	4622	0	-73.791	1	NA
+4623	4623	40.667	-73.792	2	NA
+4624	4624	40.73	-73.868	6	NA
+4625	4625	40.665	-73.977	2	NA
+4626	4626	40.754	-73.92	17	NA
+4627	4627	40.705	-73.995	20	NA
+4628	4628	40.698	-73.975	6	NA
+4629	4629	40.725	-73.839	2	NA
+4630	4630	40.72	-73.835	4	NA
+4631	4631	40.729	-73.927	11	NA
+4632	4632	40.86	-73.887	1	NA
+4633	4633	40.761	-73.802	1	NA
+4634	4634	40.672	-73.982	3	NA
+4635	4635	40.801	-73.941	9	NA
+4636	4636	40.675	-73.974	10	NA
+4637	4637	40.76	-0.012	1	NA
+4638	4638	40.704	-73.941	3	NA
+4639	4639	40.864	-73.888	3	NA
+4640	4640	40.747	-73.929	18	NA
+4641	4641	40.647	-73.881	1	NA
+4642	4642	40.703	-73.832	6	NA
+4643	4643	40.704	-73.857	3	NA
+4644	4644	40.848	-73.936	3	NA
+4645	4645	40.658	-73.751	1	NA
+4646	4646	40.751	-73.965	15	NA
+4647	4647	40.977	-74.284	1	NA
+4648	4648	40.622	-73.936	1	NA
+4649	4649	40.708	-73.891	1	NA
+4650	4650	40.751	-73.964	2	NA
+4651	4651	0.667	0	1	NA
+4652	4652	40.871	-73.886	1	NA
+4653	4653	40.751	-73.878	2	NA
+4654	4654	40.74	-73.768	1	NA
+4655	4655	40.657	-73.877	1	NA
+4656	4656	40.758	-73.865	3	NA
+4657	4657	40.691	-73.952	3	NA
+4658	4658	40.807	-73.935	6	NA
+4659	4659	40.855	-73.935	10	NA
+4660	4660	40.683	-73.881	6	NA
+4661	4661	40.783	-73.933	1	NA
+4662	4662	40.742	-73.914	7	NA
+4663	4663	40.69	-73.926	3	NA
+4664	4664	40.691	-73.747	1	NA
+4665	4665	40.802	-73.917	3	NA
+4666	4666	40.739	-74.071	4	NA
+4667	4667	40.729	-73.957	3	NA
+4668	4668	40.772	-73.976	9	NA
+4669	4669	40.74	-73.805	4	NA
+4670	4670	40.684	-74.002	5	NA
+4671	4671	40.812	-73.926	5	NA
+4672	4672	40.79	-74.029	2	NA
+4673	4673	40.643	-73.92	4	NA
+4674	4674	40.728	-73.862	1	NA
+4675	4675	40.672	-74.011	1	NA
+4676	4676	40.623	-73.956	2	NA
+4677	4677	40.753	-74.013	2	NA
+4678	4678	40.704	-73.918	2	NA
+4679	4679	40.754	-73.899	10	NA
+4680	4680	40.745	-73.902	7	NA
+4681	4681	40.832	-73.945	17	NA
+4682	4682	40.715	-74.025	1	NA
+4683	4683	40.688	-73.939	1	NA
+4684	4684	40.718	-73.795	1	NA
+4685	4685	40.679	-73.951	3	NA
+4686	4686	40.757	-73.87	4	NA
+4687	4687	40.692	-73.97	24	NA
+4688	4688	40.745	-73.963	4	NA
+4689	4689	40.706	-74.062	1	NA
+4690	4690	40.717	-73.947	6	NA
+4691	4691	40.77	-73.886	7	NA
+4692	4692	40.582	-73.955	1	NA
+4693	4693	40.832	-73.921	2	NA
+4694	4694	40.819	-73.914	11	NA
+4695	4695	40.704	-74.004	4	NA
+4696	4696	40.68	-73.969	6	NA
+4697	4697	40.743	-73.924	30	NA
+4698	4698	40.791	-73.988	2	NA
+4699	4699	40.708	-73.998	3	NA
+4700	4700	40.7	-73.854	2	NA
+4701	4701	40.829	-73.897	2	NA
+4702	4702	40.663	-73.816	4	NA
+4703	4703	40.759	-73.914	7	NA
+4704	4704	40.612	-73.951	2	NA
+4705	4705	40.8	-73.975	7	NA
+4706	4706	40.745	0	2	NA
+4707	4707	40.831	-73.936	2	NA
+4708	4708	40.679	-73.836	1	NA
+4709	4709	40.829	-73.946	8	NA
+4710	4710	40.696	-73.924	2	NA
+4711	4711	40.822	-73.931	1	NA
+4712	4712	40.724	-73.941	10	NA
+4713	4713	40.7	-73.83	1	NA
+4714	4714	40.662	-73.95	1	NA
+4715	4715	54.375	-64.396	1	NA
+4716	4716	40.655	-73.792	12	NA
+4717	4717	40.729	-74.038	1	NA
+4718	4718	40.719	-74.017	2	NA
+4719	4719	40.712	-73.822	7	NA
+4720	4720	73.991	0	1	NA
+4721	4721	40.78	-73.918	15	NA
+4722	4722	40.758	-74.006	5	NA
+4723	4723	40.778	-73.906	1	NA
+4724	4724	40.687	-73.807	3	NA
+4725	4725	40.704	-73.799	4	NA
+4726	4726	40.893	-74.077	1	NA
+4727	4727	40.7	-73.94	5	NA
+4728	4728	40.77	-77.267	5	NA
+4729	4729	40.824	-73.87	3	NA
+4730	4730	40.58	-73.967	1	NA
+4731	4731	40.717	-73.98	7	NA
+4732	4732	40.845	-73.902	2	NA
+4733	4733	40.663	-73.821	1	NA
+4734	4734	40.623	-73.933	6	NA
+4735	4735	40.659	-73.775	2	NA
+4736	4736	40.671	-73.774	1	NA
+4737	4737	40.676	-73.817	1	NA
+4738	4738	40.668	-73.994	2	NA
+4739	4739	40.662	-73.981	8	NA
+4740	4740	40.757	-73.903	7	NA
+4741	4741	40.684	-74.003	9	NA
+4742	4742	40.742	-73.899	1	NA
+4743	4743	40.749	-73.912	14	NA
+4744	4744	40.764	-74	3	NA
+4745	4745	40.683	-73.845	6	NA
+4746	4746	40.785	-74.157	1	NA
+4747	4747	40.766	-73.813	2	NA
+4748	4748	40.847	-73.933	3	NA
+4749	4749	40.657	-73.961	1	NA
+4750	4750	40.72	-73.818	1	NA
+4751	4751	40.779	-73.966	2	NA
+4752	4752	40.767	-73.915	2	NA
+4753	4753	40.67	-73.936	1	NA
+4754	4754	40.762	-73.928	7	NA
+4755	4755	40.741	-73.894	6	NA
+4756	4756	40.755	-73.957	1	NA
+4757	4757	41.217	-73.977	6	NA
+4758	4758	40.804	-73.979	5	NA
+4759	4759	40.756	-73.838	3	NA
+4760	4760	40.642	-73.745	1	NA
+4761	4761	40.704	-73.96	2	NA
+4762	4762	40.745	-73.884	3	NA
+4763	4763	40.686	-73.828	8	NA
+4764	4764	40.617	-73.971	2	NA
+4765	4765	40.814	-73.962	4	NA
+4766	4766	40.756	-73.957	2	NA
+4767	4767	40.645	-73.936	1	NA
+4768	4768	40.733	-73.836	4	NA
+4769	4769	40.715	-73.979	3	NA
+4770	4770	40.673	-73.856	3	NA
+4771	4771	40.766	-73.934	6	NA
+4772	4772	40.662	-73.85	1	NA
+4773	4773	40.752	-73.87	2	NA
+4774	4774	40.694	-73.958	1	NA
+4775	4775	40.714	-73.938	2	NA
+4776	4776	40.655	-73.961	5	NA
+4777	4777	40.687	-73.739	2	NA
+4778	4778	40.694	-73.96	4	NA
+4779	4779	40.748	-73.881	17	NA
+4780	4780	40.692	-73.851	3	NA
+4781	4781	40.687	-73.726	4	NA
+4782	4782	40.804	-73.971	4	NA
+4783	4783	40.835	-73.836	5	NA
+4784	4784	40.634	-74.023	2	NA
+4785	4785	40.722	-74.048	2	NA
+4786	4786	40.826	-73.862	1	NA
+4787	4787	40.84	-73.939	1	NA
+4788	4788	40.76	-74.005	1	NA
+4789	4789	40.774	-73.886	1	NA
+4790	4790	40.782	-73.911	2	NA
+4791	4791	40.771	-73.882	2	NA
+4792	4792	40.727	-73.716	1	NA
+4793	4793	40.746	-73.927	15	NA
+4794	4794	40.715	-73.98	3	NA
+4795	4795	40.739	-73.919	2	NA
+4796	4796	40.807	-74.039	1	NA
+4797	4797	40.828	-73.853	3	NA
+4798	4798	40.705	-73.795	1	NA
+4799	4799	40.672	-73.993	5	NA
+4800	4800	40.685	-73.858	1	NA
+4801	4801	40.851	-73.936	1	NA
+4802	4802	40.845	-73.951	1	NA
+4803	4803	73.973	0	5	NA
+4804	4804	40.721	-73.951	1	NA
+4805	4805	40.684	-73.989	6	NA
+4806	4806	40.666	-73.835	5	NA
+4807	4807	40.833	-73.944	4	NA
+4808	4808	40.704	-73.967	1	NA
+4809	4809	40.826	-73.938	1	NA
+4810	4810	40.695	-73.828	1	NA
+4811	4811	40.69	-73.91	1	NA
+4812	4812	40.709	-74.035	1	NA
+4813	4813	40.777	-73.966	2	NA
+4814	4814	40.756	-73.821	1	NA
+4815	4815	40.918	-73.897	7	NA
+4816	4816	40.765	-73.872	3	NA
+4817	4817	40.636	-73.96	1	NA
+4818	4818	40.771	-73.881	1	NA
+4819	4819	40.74	-73.928	10	NA
+4820	4820	40.67	-73.957	6	NA
+4821	4821	40.761	-73.883	5	NA
+4822	4822	40.731	-73.919	7	NA
+4823	4823	40.745	-73.942	1	NA
+4824	4824	40.667	-73.804	5	NA
+4825	4825	40.682	-73.938	1	NA
+4826	4826	40.774	-73.867	5	NA
+4827	4827	40.729	-74.022	1	NA
+4828	4828	40.769	-73.85	2	NA
+4829	4829	40.855	-73.961	3	NA
+4830	4830	40.703	-73.812	2	NA
+4831	4831	40.674	-73.978	2	NA
+4832	4832	40.836	-73.917	5	NA
+4833	4833	40.763	-73.907	2	NA
+4834	4834	40.724	-73.847	1	NA
+4835	4835	40.652	-73.789	1	NA
+4836	4836	40.76	-73.954	1	NA
+4837	4837	40.653	-73.963	1	NA
+4838	4838	40.665	-73.93	1	NA
+4839	4839	40.703	-73.981	2	NA
+4840	4840	50.974	-77.747	1	NA
+4841	4841	40.752	-73.91	9	NA
+4842	4842	40.702	-73.981	5	NA
+4843	4843	40.857	-73.845	2	NA
+4844	4844	40.675	-73.969	3	NA
+4845	4845	40.798	-73.974	5	NA
+4846	4846	40.748	-73.962	1	NA
+4847	4847	40.742	-73.893	2	NA
+4848	4848	40.799	-73.993	1	NA
+4849	4849	40.691	-74	1	NA
+4850	4850	40.653	-73.809	1	NA
+4851	4851	41.208	-74.282	1	NA
+4852	4852	40.726	-73.944	8	NA
+4853	4853	40.647	-73.803	4	NA
+4854	4854	40.711	-73.811	1	NA
+4855	4855	40.678	-73.79	1	NA
+4856	4856	40.701	-74.018	1	NA
+4857	4857	40.774	-73.934	1	NA
+4858	4858	40.817	-73.941	3	NA
+4859	4859	40.578	-74.175	6	NA
+4860	4860	40.808	-73.925	1	NA
+4861	4861	40.816	-73.929	1	NA
+4862	4862	40.689	-73.815	1	NA
+4863	4863	40.688	-73.826	1	NA
+4864	4864	40.707	-73.919	2	NA
+4865	4865	40.674	-73.974	1	NA
+4866	4866	40.63	-73.958	5	NA
+4867	4867	40.683	-73.943	4	NA
+4868	4868	40.743	-74.043	6	NA
+4869	4869	40.694	-73.922	1	NA
+4870	4870	40.82	-73.93	1	NA
+4871	4871	40.626	-73.965	1	NA
+4872	4872	40.676	-73.964	6	NA
+4873	4873	40.838	-73.939	2	NA
+4874	4874	40.754	-73.894	2	NA
+4875	4875	40.756	-74.028	1	NA
+4876	4876	40.632	-74.006	3	NA
+4877	4877	40.756	-73.876	2	NA
+4878	4878	40.76	-73.858	8	NA
+4879	4879	40.65	-74.006	1	NA
+4880	4880	40.832	-73.922	3	NA
+4881	4881	40.834	-73.939	1	NA
+4882	4882	40.632	-74.025	2	NA
+4883	4883	40.776	-73.883	2	NA
+4884	4884	40.759	-73.903	1	NA
+4885	4885	40.692	-73.908	5	NA
+4886	4886	40.533	-73.782	1	NA
+4887	4887	40.73	-73.956	5	NA
+4888	4888	0	-0.278	1	NA
+4889	4889	40.775	-73.868	1	NA
+4890	4890	40.731	-73.858	6	NA
+4891	4891	40.773	-73.888	1	NA
+4892	4892	40.709	-74.019	2	NA
+4893	4893	40.664	-73.924	1	NA
+4894	4894	40.837	-73.837	1	NA
+4895	4895	40.683	-73.808	1	NA
+4896	4896	40.766	-73.862	2	NA
+4897	4897	40.719	-73.98	1	NA
+4898	4898	40.574	-73.996	1	NA
+4899	4899	40.671	-73.981	1	NA
+4900	4900	40.714	-73.864	1	NA
+4901	4901	40.737	-74.02	1	NA
+4902	4902	40.684	-73.911	1	NA
+4903	4903	40.662	-73.928	1	NA
+4904	4904	40.653	-73.932	1	NA
+4905	4905	40.686	-73.612	1	NA
+4906	4906	40.698	-73.986	6	NA
+4907	4907	40.664	-73.894	1	NA
+4908	4908	40.7	-73.978	1	NA
+4909	4909	40.768	-73.831	2	NA
+4910	4910	40.706	-73.826	1	NA
+4911	4911	40.666	-73.786	4	NA
+4912	4912	40.713	-73.872	1	NA
+4913	4913	40.655	-73.974	1	NA
+4914	4914	40.691	-73.961	1	NA
+4915	4915	40.725	-73.887	1	NA
+4916	4916	40.643	-74.226	5	NA
+4917	4917	40.901	-73.825	1	NA
+4918	4918	32.723	-76.493	3	NA
+4919	4919	40.829	-73.939	4	NA
+4920	4920	40.85	-73.983	1	NA
+4921	4921	40.761	-73.947	1	NA
+4922	4922	40.842	-73.825	1	NA
+4923	4923	40.686	-73.925	1	NA
+4924	4924	40.848	-73.915	1	NA
+4925	4925	40.706	-73.767	1	NA
+4926	4926	40.735	-73.87	1	NA
+4927	4927	40.738	-73.96	1	NA
+4928	4928	40.726	-73.815	3	NA
+4929	4929	40.823	-73.916	1	NA
+4930	4930	40.758	-73.875	3	NA
+4931	4931	40.841	-73.826	1	NA
+4932	4932	40.734	-74.013	2	NA
+4933	4933	40.722	-73.893	2	NA
+4934	4934	40.675	-73.987	1	NA
+4935	4935	40.721	-73.855	1	NA
+4936	4936	40.738	-74.023	1	NA
+4937	4937	40.74	-73.953	7	NA
+4938	4938	40.773	-73.858	1	NA
+4939	4939	40.669	-73.984	1	NA
+4940	4940	40.703	-73.824	1	NA
+4941	4941	40.673	-73.994	1	NA
+4942	4942	40.637	-73.972	1	NA
+4943	4943	40.768	-73.942	2	NA
+4944	4944	40.735	-73.968	1	NA
+4945	4945	40.741	-73.786	1	NA
+4946	4946	40.688	-73.921	1	NA
+4947	4947	40.692	-73.734	4	NA
+4948	4948	40.726	-73.841	1	NA
+4949	4949	40.716	-74.041	5	NA
+4950	4950	40.773	-74.01	1	NA
+4951	4951	40.641	-74.019	4	NA
+4952	4952	40.831	-73.952	1	NA
+4953	4953	40.787	-73.985	2	NA
+4954	4954	40.713	-73.802	1	NA
+4955	4955	40.855	-74.046	1	NA
+4956	4956	40.672	-73.813	2	NA
+4957	4957	40.616	-73.955	1	NA
+4958	4958	40.776	-73.903	2	NA
+4959	4959	40.636	-73.968	1	NA
+4960	4960	40.668	-73.847	1	NA
+4961	4961	40.731	-73.726	1	NA
+4962	4962	40.874	-73.826	1	NA
+4963	4963	40.638	-73.958	1	NA
+4964	4964	40.847	-73.837	1	NA
+4965	4965	40.792	-73.958	2	NA
+4966	4966	40.826	-73.925	1	NA
+4967	4967	40.76	-1.177	1	NA
+4968	4968	40.813	-73.908	5	NA
+4969	4969	40.757	-73.993	3155	NA
+4970	4970	40.722	-74.004	8775	NA
+4971	4971	40.645	-73.782	26852	NA
+4972	4972	40.751	-73.974	12387	NA
+4973	4973	40.744	-73.98	2602	NA
+4974	4974	40.756	-73.993	4913	NA
+4975	4975	40.74	-73.988	564	NA
+4976	4976	40.647	-73.79	21544	NA
+4977	4977	40.702	-74.011	1028	NA
+4978	4978	40.722	-73.993	1261	NA
+4979	4979	40.768	-73.985	8188	NA
+4980	4980	40.721	-73.959	32	NA
+4981	4981	40.711	-74.003	217	NA
+4982	4982	40.729	-73.978	1761	NA
+4983	4983	40.739	-73.985	2386	NA
+4984	4984	40.746	-73.979	5410	NA
+4985	4985	40.733	-74	3654	NA
+4986	4986	40.778	-73.957	1296	NA
+4987	4987	40.777	-73.949	2937	NA
+4988	4988	40.775	-73.953	382	NA
+4989	4989	40.732	-74.003	519	NA
+4990	4990	40.752	-74.005	347	NA
+4991	4991	40.777	-73.955	3498	NA
+4992	4992	40.78	-73.959	1099	NA
+4993	4993	40.751	-73.993	836	NA
+4994	4994	40.755	-73.992	2986	NA
+4995	4995	40.766	-73.958	954	NA
+4996	4996	40.75	-73.986	6645	NA
+4997	4997	40.772	-73.95	3922	NA
+4998	4998	40.797	-73.947	102	NA
+4999	4999	40.757	-73.994	2071	NA
+5000	5000	40.756	-73.991	8632	NA
+5001	5001	40.714	-73.98	40	NA
+5002	5002	40.762	-73.973	2808	NA
+5003	5003	40.737	-73.978	1810	NA
+5004	5004	40.739	-73.991	1572	NA
+5005	5005	40.746	-73.975	3126	NA
+5006	5006	40.85	-73.941	2	NA
+5007	5007	40.741	-74.009	1094	NA
+5008	5008	40.741	-73.983	993	NA
+5009	5009	40.739	-73.983	5068	NA
+5010	5010	40.738	-73.989	405	NA
+5011	5011	40.742	-74.007	467	NA
+5012	5012	40.748	-73.993	3147	NA
+5013	5013	40.699	-73.833	4	NA
+5014	5014	40.764	-73.967	1847	NA
+5015	5015	40.734	-73.98	1607	NA
+5016	5016	40.773	-73.873	54	NA
+5017	5017	40.719	-73.991	874	NA
+5018	5018	40.807	-73.937	19	NA
+5019	5019	40.79	-73.952	975	NA
+5020	5020	40.734	-74.003	1883	NA
+5021	5021	40.802	-73.968	3051	NA
+5022	5022	40.756	-73.976	3972	NA
+5023	5023	40.734	-73.956	12	NA
+5024	5024	40.727	-74.003	1868	NA
+5025	5025	40.784	-73.978	2671	NA
+5026	5026	40.741	-73.952	481	NA
+5027	5027	40.861	-73.928	1	NA
+5028	5028	40.787	-73.973	984	NA
+5029	5029	40.749	-73.995	1678	NA
+5030	5030	40.788	-73.971	1817	NA
+5031	5031	40.769	-73.955	4803	NA
+5032	5032	40.741	-73.953	2266	NA
+5033	5033	40.72	-73.991	118	NA
+5034	5034	40.772	-73.949	504	NA
+5035	5035	40.71	-74.01	2173	NA
+5036	5036	40.758	-73.992	1261	NA
+5037	5037	40.781	-73.984	1314	NA
+5038	5038	40.749	-73.982	3041	NA
+5039	5039	40.778	-73.979	1446	NA
+5040	5040	40.739	-74.003	2576	NA
+5041	5041	40.811	-73.943	199	NA
+5042	5042	40.802	-73.935	167	NA
+5043	5043	40.682	-73.999	273	NA
+5044	5044	40.817	-73.938	10	NA
+5045	5045	40.699	-73.994	145	NA
+5046	5046	40.759	-73.919	744	NA
+5047	5047	40.776	-73.987	1166	NA
+5048	5048	40.687	-73.975	53	NA
+5049	5049	40.782	-73.96	673	NA
+5050	5050	40.645	-73.791	1780	NA
+5051	5051	40.754	-73.973	2791	NA
+5052	5052	40.809	-73.945	266	NA
+5053	5053	40.815	-73.946	9	NA
+5054	5054	40.72	-73.985	364	NA
+5055	5055	40.779	-73.961	240	NA
+5056	5056	40.758	-73.967	1714	NA
+5057	5057	40.761	-73.961	2659	NA
+5058	5058	40.768	-73.964	726	NA
+5059	5059	40.777	-73.959	910	NA
+5060	5060	40.691	-73.989	741	NA
+5061	5061	40.802	-73.956	46	NA
+5062	5062	40.836	-73.944	237	NA
+5063	5063	40.748	-73.975	856	NA
+5064	5064	40.772	-73.979	1764	NA
+5065	5065	40.697	-73.908	5	NA
+5066	5066	40.768	-73.883	33	NA
+5067	5067	40.745	-73.907	57	NA
+5068	5068	40.729	-73.985	1188	NA
+5069	5069	40.746	-73.946	182	NA
+5070	5070	40.751	-74.003	571	NA
+5071	5071	40.752	-73.996	309	NA
+5072	5072	40.732	-73.983	371	NA
+5073	5073	40.749	-73.969	274	NA
+5074	5074	40.741	-73.994	3009	NA
+5075	5075	40.775	-73.984	2023	NA
+5076	5076	40.717	-73.963	93	NA
+5077	5077	40.754	-73.99	729	NA
+5078	5078	40.723	-73.989	2220	NA
+5079	5079	40.795	-73.966	2098	NA
+5080	5080	40.773	-73.953	1359	NA
+5081	5081	40.714	-74.008	762	NA
+5082	5082	40.759	-73.962	2356	NA
+5083	5083	40.743	-73.977	1271	NA
+5084	5084	40.81	-73.953	131	NA
+5085	5085	40.743	-73.974	2245	NA
+5086	5086	40.773	-73.947	571	NA
+5087	5087	40.734	-73.993	1014	NA
+5088	5088	40.715	-74.013	838	NA
+5089	5089	40.769	-73.962	514	NA
+5090	5090	40.731	-74.001	1997	NA
+5091	5091	40.805	-73.967	328	NA
+5092	5092	40.769	-73.965	1040	NA
+5093	5093	40.771	-73.984	1195	NA
+5094	5094	40.76	-73.959	557	NA
+5095	5095	40.753	-73.983	1672	NA
+5096	5096	40.676	-73.972	184	NA
+5097	5097	40.771	-73.979	384	NA
+5098	5098	40.648	-73.952	5	NA
+5099	5099	40.806	-73.964	182	NA
+5100	5100	40.75	-73.994	750	NA
+5101	5101	40.767	-73.995	68	NA
+5102	5102	40.774	-73.961	491	NA
+5103	5103	40.734	-74.007	752	NA
+5104	5104	40.786	-73.976	1708	NA
+5105	5105	40.699	-73.815	64	NA
+5106	5106	40.717	-74.005	311	NA
+5107	5107	40.814	-73.961	242	NA
+5108	5108	40.76	-73.921	212	NA
+5109	5109	40.71	-74.018	191	NA
+5110	5110	40.823	-73.94	20	NA
+5111	5111	40.745	-73.99	482	NA
+5112	5112	40.772	-73.966	470	NA
+5113	5113	40.743	-74.001	257	NA
+5114	5114	40.692	-73.985	56	NA
+5115	5115	40.766	-73.915	36	NA
+5116	5116	40.767	-73.902	93	NA
+5117	5117	40.771	-73.875	320	NA
+5118	5118	40.726	-73.931	9	NA
+5119	5119	40.668	-73.796	91	NA
+5120	5120	40.744	-73.885	47	NA
+5121	5121	40.71	-73.961	40	NA
+5122	5122	40.678	-73.973	507	NA
+5123	5123	40.713	-74.013	122	NA
+5124	5124	40.745	-73.952	17	NA
+5125	5125	40.779	-73.977	1355	NA
+5126	5126	40.801	-73.938	124	NA
+5127	5127	40.769	-73.959	1242	NA
+5128	5128	40.733	-73.869	47	NA
+5129	5129	40.756	-73.997	718	NA
+5130	5130	40.682	-74.014	278	NA
+5131	5131	40.769	-73.95	94	NA
+5132	5132	40.696	-73.988	312	NA
+5133	5133	40.654	-73.788	53	NA
+5134	5134	40.765	-73.932	360	NA
+5135	5135	40.805	-73.963	222	NA
+5136	5136	40.728	-74.006	717	NA
+5137	5137	40.806	-73.939	142	NA
+5138	5138	40.826	-73.951	587	NA
+5139	5139	40.726	-73.977	324	NA
+5140	5140	40.833	-73.945	27	NA
+5141	5141	40.712	-74.013	104	NA
+5142	5142	40.813	-73.961	207	NA
+5143	5143	40.69	-73.979	42	NA
+5144	5144	40.773	-73.99	746	NA
+5145	5145	40.84	-73.941	308	NA
+5146	5146	40.688	-73.981	66	NA
+5147	5147	40.707	-74.014	225	NA
+5148	5148	40.753	-73.965	290	NA
+5149	5149	40.77	-73.909	15	NA
+5150	5150	40.726	-73.952	65	NA
+5151	5151	40.824	-73.944	117	NA
+5152	5152	40.764	-73.96	370	NA
+5153	5153	40.706	-73.944	1	NA
+5154	5154	40.752	-73.935	90	NA
+5155	5155	40.766	-73.896	27	NA
+5156	5156	40.737	-73.992	293	NA
+5157	5157	40.785	-73.953	507	NA
+5158	5158	40.719	-73.964	113	NA
+5159	5159	40.646	-73.787	596	NA
+5160	5160	40.805	-73.964	127	NA
+5161	5161	40.718	-74.004	137	NA
+5162	5162	40.743	-73.99	586	NA
+5163	5163	40.745	-73.932	137	NA
+5164	5164	40.8	-73.938	49	NA
+5165	5165	40.691	-73.827	2	NA
+5166	5166	40.771	-73.978	14	NA
+5167	5167	40.728	-73.99	163	NA
+5168	5168	40.718	-74.016	229	NA
+5169	5169	40.778	-73.944	97	NA
+5170	5170	40.736	-73.858	23	NA
+5171	5171	40.847	-73.938	147	NA
+5172	5172	40.784	-73.963	2	NA
+5173	5173	40.729	-73.84	34	NA
+5174	5174	40.771	-73.874	159	NA
+5175	5175	40.817	-73.946	73	NA
+5176	5176	40.675	-73.975	21	NA
+5177	5177	40.737	-73.878	80	NA
+5178	5178	40.769	-73.928	141	NA
+5179	5179	40.73	-74.039	4	NA
+5180	5180	40.812	-73.943	84	NA
+5181	5181	40.814	-73.941	257	NA
+5182	5182	40.747	-73.903	75	NA
+5183	5183	40.79	-73.979	120	NA
+5184	5184	40.835	-73.947	22	NA
+5185	5185	40.785	-73.972	146	NA
+5186	5186	40.736	-73.924	22	NA
+5187	5187	40.762	-73.875	11	NA
+5188	5188	40.819	-73.944	22	NA
+5189	5189	40.8	-73.936	108	NA
+5190	5190	40.763	-73.86	4	NA
+5191	5191	40.642	-73.953	3	NA
+5192	5192	40.744	-73.964	13	NA
+5193	5193	40.803	-73.939	74	NA
+5194	5194	40.729	-73.983	110	NA
+5195	5195	40.767	-73.97	49	NA
+5196	5196	40.741	-73.938	16	NA
+5197	5197	40.664	-73.72	1	NA
+5198	5198	40.743	-73.916	265	NA
+5199	5199	40.715	-73.962	9	NA
+5200	5200	40.763	-73.992	294	NA
+5201	5201	40.689	-73.992	27	NA
+5202	5202	40.774	-73.923	53	NA
+5203	5203	40.763	-73.927	415	NA
+5204	5204	40.786	-73.974	40	NA
+5205	5205	40.754	-73.943	111	NA
+5206	5206	40.772	-73.921	19	NA
+5207	5207	40.696	-73.933	14	NA
+5208	5208	40.646	-73.8	73	NA
+5209	5209	40.826	-73.945	13	NA
+5210	5210	40.747	-73.896	35	NA
+5211	5211	40.799	-73.942	292	NA
+5212	5212	40.763	-73.832	81	NA
+5213	5213	40.694	-73.982	40	NA
+5214	5214	40.772	-73.91	9	NA
+5215	5215	40.677	-73.997	10	NA
+5216	5216	40.762	-73.897	16	NA
+5217	5217	40.763	-73.916	51	NA
+5218	5218	40.721	-73.944	31	NA
+5219	5219	40.787	-73.943	47	NA
+5220	5220	40.775	-73.986	97	NA
+5221	5221	40.814	-73.93	7	NA
+5222	5222	40.728	-73.886	26	NA
+5223	5223	40.808	-73.929	44	NA
+5224	5224	40.691	-73.906	2	NA
+5225	5225	40.799	-73.944	58	NA
+5226	5226	40.731	-73.872	21	NA
+5227	5227	40.805	-73.965	184	NA
+5228	5228	40.717	-74.01	129	NA
+5229	5229	40.748	-73.889	6	NA
+5230	5230	40.663	-73.985	17	NA
+5231	5231	40.763	-73.934	296	NA
+5232	5232	40.83	-73.94	15	NA
+5233	5233	40.747	-74.008	170	NA
+5234	5234	40.676	-73.951	3	NA
+5235	5235	40.763	-74.024	8	NA
+5236	5236	40.68	-73.955	14	NA
+5237	5237	40.677	-73.76	2	NA
+5238	5238	40.758	-73.845	10	NA
+5239	5239	40.767	-73.964	195	NA
+5240	5240	40.764	-73.875	46	NA
+5241	5241	40.788	-73.929	15	NA
+5242	5242	40.745	-73.919	84	NA
+5243	5243	40.756	-73.928	147	NA
+5244	5244	40.724	-73.952	22	NA
+5245	5245	40.736	-73.881	2	NA
+5246	5246	40.683	-73.807	12	NA
+5247	5247	40.751	-73.852	1	NA
+5248	5248	40.741	-73.966	2	NA
+5249	5249	40.661	-73.998	7	NA
+5250	5250	40.775	-73.874	21	NA
+5251	5251	40.73	-73.954	237	NA
+5252	5252	40.639	-73.962	1	NA
+5253	5253	40.665	-73.981	1	NA
+5254	5254	40.849	-73.938	63	NA
+5255	5255	40.759	-73.926	128	NA
+5256	5256	40.686	-74	29	NA
+5257	5257	40.655	-73.859	1	NA
+5258	5258	40.489	-74.097	5	NA
+5259	5259	40.658	-73.96	15	NA
+5260	5260	40.714	-73.757	1	NA
+5261	5261	40.669	-73.989	12	NA
+5262	5262	40.748	-73.945	72	NA
+5263	5263	40.69	-73.965	14	NA
+5264	5264	40.727	-73.952	11	NA
+5265	5265	40.697	-73.981	18	NA
+5266	5266	40.651	-73.787	27	NA
+5267	5267	40.793	-73.939	17	NA
+5268	5268	40.657	-73.807	76	NA
+5269	5269	40.733	-73.732	18	NA
+5270	5270	40.751	-73.832	1	NA
+5271	5271	40.827	-73.947	31	NA
+5272	5272	40.744	-73.953	12	NA
+5273	5273	40.649	-73.791	17	NA
+5274	5274	40.672	-73.947	3	NA
+5275	5275	40.716	-73.998	29	NA
+5276	5276	40.641	-73.983	5	NA
+5277	5277	40.745	-73.894	16	NA
+5278	5278	40.816	-73.938	18	NA
+5279	5279	40.732	-73.975	18	NA
+5280	5280	40.728	-74.01	7	NA
+5281	5281	40.713	-73.952	64	NA
+5282	5282	40.751	-73.886	22	NA
+5283	5283	40.754	-73.934	32	NA
+5284	5284	40.709	-73.956	21	NA
+5285	5285	40.681	-73.974	13	NA
+5286	5286	40.832	-73.93	1	NA
+5287	5287	40.798	-73.959	10	NA
+5288	5288	40.795	-73.932	23	NA
+5289	5289	40.695	-73.937	1	NA
+5290	5290	40.748	-73.911	1	NA
+5291	5291	40.787	-73.912	1	NA
+5292	5292	40.684	-73.846	4	NA
+5293	5293	40.683	-73.953	5	NA
+5294	5294	40.694	-73.857	2	NA
+5295	5295	40.731	-73.869	7	NA
+5296	5296	40.736	-73.876	46	NA
+5297	5297	40.649	-73.976	6	NA
+5298	5298	40.745	-73.929	38	NA
+5299	5299	40.651	-73.959	16	NA
+5300	5300	40.767	-73.892	20	NA
+5301	5301	40.67	-73.953	24	NA
+5302	5302	40.734	-73.864	56	NA
+5303	5303	40.901	-73.862	2	NA
+5304	5304	40.791	-73.963	4	NA
+5305	5305	40.67	-73.878	2	NA
+5306	5306	40.68	-74.108	2	NA
+5307	5307	40.679	-74.004	9	NA
+5308	5308	40.695	-73.985	26	NA
+5309	5309	40.753	-73.913	6	NA
+5310	5310	40.728	-73.978	14	NA
+5311	5311	40.95	-73.731	1	NA
+5312	5312	40.823	-73.949	22	NA
+5313	5313	40.737	-73.928	48	NA
+5314	5314	40.701	-73.816	104	NA
+5315	5315	40.741	-73.974	15	NA
+5316	5316	40.735	-73.865	7	NA
+5317	5317	40.758	-73.874	15	NA
+5318	5318	40.666	-73.785	32	NA
+5319	5319	40.7	-73.996	17	NA
+5320	5320	40.752	-73.999	48	NA
+5321	5321	40.689	-73.814	2	NA
+5322	5322	40.725	-74.036	1	NA
+5323	5323	40.784	-73.994	1	NA
+5324	5324	40.718	-73.962	43	NA
+5325	5325	40.716	-73.937	1	NA
+5326	5326	40.799	-74.014	5	NA
+5327	5327	40.762	-73.833	9	NA
+5328	5328	40.724	-73.973	11	NA
+5329	5329	40.747	-73.886	20	NA
+5330	5330	40.73	-73.914	55	NA
+5331	5331	40.708	-73.943	23	NA
+5332	5332	40.764	-73.832	6	NA
+5333	5333	40.717	-73.828	14	NA
+5334	5334	40.73	-73.861	82	NA
+5335	5335	40.688	-73.961	2	NA
+5336	5336	40.714	-73.981	35	NA
+5337	5337	40.715	-73.95	26	NA
+5338	5338	40.689	-73.974	19	NA
+5339	5339	40.674	-73.999	9	NA
+5340	5340	40.777	-73.974	8	NA
+5341	5341	40.73	-73.976	43	NA
+5342	5342	40.709	-73.948	4	NA
+5343	5343	40.765	-74	2	NA
+5344	5344	40.843	-73.944	2	NA
+5345	5345	40.646	-73.972	11	NA
+5346	5346	40.696	-73.975	10	NA
+5347	5347	40.7	-73.983	9	NA
+5348	5348	40.694	-73.852	14	NA
+5349	5349	40.737	-73.852	46	NA
+5350	5350	40.727	-73.951	4	NA
+5351	5351	40.723	-73.849	12	NA
+5352	5352	40.702	-73.943	12	NA
+5353	5353	40.713	-73.982	1	NA
+5354	5354	40.697	-73.998	8	NA
+5355	5355	40.742	-73.897	26	NA
+5356	5356	40.705	-73.959	14	NA
+5357	5357	40.712	-74.08	2	NA
+5358	5358	40.743	-73.95	16	NA
+5359	5359	40.768	-73.895	16	NA
+5360	5360	40.665	-73.989	5	NA
+5361	5361	40.736	-73.927	133	NA
+5362	5362	40.785	-73.997	1	NA
+5363	5363	40.743	-73.896	38	NA
+5364	5364	40.791	-73.97	63	NA
+5365	5365	40.737	-73.705	1	NA
+5366	5366	40.809	-73.938	9	NA
+5367	5367	40.683	-73.951	7	NA
+5368	5368	40.821	-73.939	17	NA
+5369	5369	40.775	-73.92	9	NA
+5370	5370	40.72	-73.943	21	NA
+5371	5371	40.71	-73.944	1	NA
+5372	5372	40.675	-73.977	8	NA
+5373	5373	40.749	-73.959	2	NA
+5374	5374	40.664	-73.792	10	NA
+5375	5375	40.809	-73.93	10	NA
+5376	5376	40.804	-73.947	67	NA
+5377	5377	40.695	-73.926	6	NA
+5378	5378	40.682	-73.997	3	NA
+5379	5379	40.698	-73.934	13	NA
+5380	5380	40.693	-73.99	22	NA
+5381	5381	40.72	-73.975	15	NA
+5382	5382	40.65	-73.787	5	NA
+5383	5383	40.746	-73.948	61	NA
+5384	5384	40.791	-73.964	1	NA
+5385	5385	40.762	-73.92	26	NA
+5386	5386	40.712	-73.824	6	NA
+5387	5387	40.716	-73.939	20	NA
+5388	5388	40.694	-73.998	18	NA
+5389	5389	40.769	-73.914	9	NA
+5390	5390	40.807	-73.963	7	NA
+5391	5391	40.727	-73.849	3	NA
+5392	5392	40.87	-73.916	13	NA
+5393	5393	40.759	-73.845	19	NA
+5394	5394	40.767	-73.945	3	NA
+5395	5395	40.748	-73.876	12	NA
+5396	5396	40.814	-73.947	22	NA
+5397	5397	40.792	-73.95	28	NA
+5398	5398	40.723	-73.946	8	NA
+5399	5399	40.76	-73.875	11	NA
+5400	5400	40.811	-73.906	1	NA
+5401	5401	40.764	-73.95	1	NA
+5402	5402	40.814	-73.967	1	NA
+5403	5403	40.701	-73.94	9	NA
+5404	5404	40.712	-73.949	14	NA
+5405	5405	40.735	-73.836	7	NA
+5406	5406	40.705	-73.989	4	NA
+5407	5407	40.67	-73.998	17	NA
+5408	5408	40.648	-73.958	5	NA
+5409	5409	40.758	-73.936	6	NA
+5410	5410	40.802	-73.975	1	NA
+5411	5411	40.762	-73.91	17	NA
+5412	5412	40.835	-73.917	2	NA
+5413	5413	40.71	-74	4	NA
+5414	5414	40.74	-73.904	3	NA
+5415	5415	40.722	-73.949	9	NA
+5416	5416	40.748	-73.952	24	NA
+5417	5417	40.639	-73.936	1	NA
+5418	5418	40.835	-73.942	3	NA
+5419	5419	40.753	-73.872	13	NA
+5420	5420	40.728	-73.942	4	NA
+5421	5421	40.748	-73.924	1	NA
+5422	5422	40.688	-74.181	6	NA
+5423	5423	40.688	-73.849	5	NA
+5424	5424	40.711	-73.978	1	NA
+5425	5425	40.677	-73.954	6	NA
+5426	5426	40.743	-73.942	3	NA
+5427	5427	40.767	-73.914	9	NA
+5428	5428	40.747	-73.946	3	NA
+5429	5429	40.774	-73.927	12	NA
+5430	5430	40.798	-73.946	20	NA
+5431	5431	40.806	-73.925	9	NA
+5432	5432	40.692	-73.974	19	NA
+5433	5433	40.661	-73.779	18	NA
+5434	5434	40.609	-74.015	3	NA
+5435	5435	40.78	-73.914	5	NA
+5436	5436	40.687	-73.96	15	NA
+5437	5437	40.859	-73.886	3	NA
+5438	5438	40.691	-73.968	8	NA
+5439	5439	40.762	-0.038	1	NA
+5440	5440	40.684	-73.932	3	NA
+5441	5441	40.76	-73.91	3	NA
+5442	5442	40.712	-73.954	21	NA
+5443	5443	40.752	-73.962	8	NA
+5444	5444	40.71	-73.984	21	NA
+5445	5445	40.741	-73.97	5	NA
+5446	5446	40.75	-73.849	4	NA
+5447	5447	40.65	-73.959	10	NA
+5448	5448	40.596	-73.934	1	NA
+5449	5449	40.727	-73.959	3	NA
+5450	5450	40.747	-73.915	3	NA
+5451	5451	40.768	-73.91	7	NA
+5452	5452	40.711	-73.793	4	NA
+5453	5453	40.679	-74.074	1	NA
+5454	5454	40.616	-73.918	4	NA
+5455	5455	40.926	-73.905	1	NA
+5456	5456	40.634	-73.963	1	NA
+5457	5457	40.732	-73.951	1	NA
+5458	5458	40.75	0	19	NA
+5459	5459	0	-0.027	8	NA
+5460	5460	40.737	-73.958	3	NA
+5461	5461	40.721	-73.848	1	NA
+5462	5462	40.634	-74.004	1	NA
+5463	5463	40.724	-73.843	1	NA
+5464	5464	40.754	-73.881	3	NA
+5465	5465	40.599	-73.959	1	NA
+5466	5466	40.735	-73.873	13	NA
+5467	5467	40.693	-73.758	1	NA
+5468	5468	40.744	-73.881	3	NA
+5469	5469	40.761	-73.887	3	NA
+5470	5470	40.703	-73.932	3	NA
+5471	5471	40.768	-73.838	2	NA
+5472	5472	40.73	-73.84	9	NA
+5473	5473	40.673	-73.999	11	NA
+5474	5474	40.828	-73.926	15	NA
+5475	5475	40.595	-73.751	1	NA
+5476	5476	40.74	-73.925	13	NA
+5477	5477	40.714	-73.792	1	NA
+5478	5478	40.666	-73.742	6	NA
+5479	5479	40.666	-73.726	1	NA
+5480	5480	40.806	-73.91	1	NA
+5481	5481	40.643	-73.979	18	NA
+5482	5482	40.773	-73.867	5	NA
+5483	5483	40.659	-73.794	3	NA
+5484	5484	40.7	-73.809	6	NA
+5485	5485	40.802	-74.029	6	NA
+5486	5486	40.839	-73.911	2	NA
+5487	5487	40.667	-73.837	3	NA
+5488	5488	40.678	-73.873	1	NA
+5489	5489	40.68	-73.954	7	NA
+5490	5490	40.729	-73.724	14	NA
+5491	5491	40.758	-74.098	1	NA
+5492	5492	40.806	-73.97	2	NA
+5493	5493	40.765	-73.791	1	NA
+5494	5494	40.681	-73.929	1	NA
+5495	5495	40.764	-73.925	23	NA
+5496	5496	40.721	-73.761	4	NA
+5497	5497	40.837	-73.948	2	NA
+5498	5498	40.669	-73.953	3	NA
+5499	5499	40.76	-73.914	34	NA
+5500	5500	40.73	-73.957	13	NA
+5501	5501	40.734	-73.845	6	NA
+5502	5502	40.671	-73.977	1	NA
+5503	5503	40.739	-73.805	7	NA
+5504	5504	40.699	-73.914	11	NA
+5505	5505	40.681	-73.996	9	NA
+5506	5506	40.698	-73.97	3	NA
+5507	5507	40.675	-73.866	5	NA
+5508	5508	40.833	-73.938	1	NA
+5509	5509	40.729	-73.972	22	NA
+5510	5510	40.776	-74.041	1	NA
+5511	5511	40.676	-73.876	1	NA
+5512	5512	40.598	-73.966	1	NA
+5513	5513	40.693	-74.001	1	NA
+5514	5514	40.67	-73.939	4	NA
+5515	5515	40.743	-73.885	8	NA
+5516	5516	40.719	-74.014	4	NA
+5517	5517	40.719	-73.966	2	NA
+5518	5518	40.666	-73.807	33	NA
+5519	5519	40.657	-74.005	6	NA
+5520	5520	40.834	-73.856	2	NA
+5521	5521	40.629	-73.975	1	NA
+5522	5522	40.834	-73.919	5	NA
+5523	5523	40.695	-73.969	6	NA
+5524	5524	40.775	-74	1	NA
+5525	5525	40.627	-73.892	1	NA
+5526	5526	40.857	-73.869	1	NA
+5527	5527	40.758	-73.901	4	NA
+5528	5528	40.683	-74.009	5	NA
+5529	5529	40.712	-74.023	1	NA
+5530	5530	40.82	-73.942	3	NA
+5531	5531	40.713	-73.991	7	NA
+5532	5532	40.702	-73.827	1	NA
+5533	5533	40.66	-73.998	14	NA
+5534	5534	40.732	-73.923	1	NA
+5535	5535	40.69	-73.806	1	NA
+5536	5536	40.728	-73.948	2	NA
+5537	5537	40.66	-73.804	2	NA
+5538	5538	40.686	-73.96	2	NA
+5539	5539	40.732	-74.011	4	NA
+5540	5540	40.682	-73.966	20	NA
+5541	5541	40.853	-73.918	1	NA
+5542	5542	40.706	-73.831	16	NA
+5543	5543	40.735	-73.972	1	NA
+5544	5544	40.678	-73.763	1	NA
+5545	5545	40.724	-73.828	1	NA
+5546	5546	40.641	-73.956	9	NA
+5547	5547	40.805	-73.868	1	NA
+5548	5548	40.749	-73.915	9	NA
+5549	5549	40.802	-73.972	6	NA
+5550	5550	40.737	-73.92	6	NA
+5551	5551	40.734	-73.724	8	NA
+5552	5552	40.712	-73.99	1	NA
+5553	5553	40.722	-73.945	9	NA
+5554	5554	40.648	-73.971	4	NA
+5555	5555	40.654	-73.96	4	NA
+5556	5556	40.678	-73.946	8	NA
+5557	5557	40.695	-73.846	1	NA
+5558	5558	40.728	-73.974	4	NA
+5559	5559	40.64	0	7	NA
+5560	5560	40.628	-73.942	2	NA
+5561	5561	40.721	-73.9	4	NA
+5562	5562	40.831	-73.911	8	NA
+5563	5563	40.822	-73.952	15	NA
+5564	5564	40.856	-73.848	1	NA
+5565	5565	40.818	-73.979	1	NA
+5566	5566	40.758	-0.002	1	NA
+5567	5567	40.731	-73.795	1	NA
+5568	5568	40.738	0	2	NA
+5569	5569	40.724	-73.918	1	NA
+5570	5570	40.647	-73.96	1	NA
+5571	5571	40.685	-73.967	24	NA
+5572	5572	40.716	-73.947	4	NA
+5573	5573	40.833	-73.941	8	NA
+5574	5574	40.782	-73.841	1	NA
+5575	5575	40.772	-73.901	1	NA
+5576	5576	40.7	-73.6	2	NA
+5577	5577	40.577	-73.998	1	NA
+5578	5578	40.854	-73.908	1	NA
+5579	5579	40.683	-73.858	4	NA
+5580	5580	40.7	-73.967	1	NA
+5581	5581	40.713	-73.792	3	NA
+5582	5582	40.769	-73.877	6	NA
+5583	5583	40.65	-73.778	1	NA
+5584	5584	40.666	-73.808	4	NA
+5585	5585	40.717	-73.833	4	NA
+5586	5586	40.726	-73.87	3	NA
+5587	5587	40.846	-73.863	1	NA
+5588	5588	40.768	-73.943	1	NA
+5589	5589	40.869	-73.923	3	NA
+5590	5590	40.684	-73.956	5	NA
+5591	5591	40.801	-73.918	2	NA
+5592	5592	40.653	-73.863	1	NA
+5593	5593	40.721	-73.845	4	NA
+5594	5594	40.904	-73.896	1	NA
+5595	5595	40.779	-73.94	5	NA
+5596	5596	40.674	-73.987	5	NA
+5597	5597	40.771	-74.037	2	NA
+5598	5598	40.667	-74.22	1	NA
+5599	5599	40.727	-73.812	2	NA
+5600	5600	40.743	-73.905	5	NA
+5601	5601	40.674	-73.968	4	NA
+5602	5602	40.682	-73.988	3	NA
+5603	5603	40.683	-73.944	1	NA
+5604	5604	40.785	-73.931	1	NA
+5605	5605	40.614	-74.024	1	NA
+5606	5606	40.698	-73.916	2	NA
+5607	5607	40.823	-73.82	2	NA
+5608	5608	40.725	-73.755	1	NA
+5609	5609	40.843	-73.871	1	NA
+5610	5610	40.71	-73.936	1	NA
+5611	5611	40.758	-73.895	3	NA
+5612	5612	40.668	-73.81	3	NA
+5613	5613	40.752	-73.893	1	NA
+5614	5614	40.805	-73.969	1	NA
+5615	5615	40.686	-74.017	3	NA
+5616	5616	40.778	-74.047	1	NA
+5617	5617	40.763	-73.869	2	NA
+5618	5618	40.775	-73.877	1	NA
+5619	5619	40.691	-73.999	4	NA
+5620	5620	40.751	-73.857	4	NA
+5621	5621	40.648	-73.976	3	NA
+5622	5622	40.718	-73.834	1	NA
+5623	5623	40.853	-73.913	1	NA
+5624	5624	40.712	-74.021	1	NA
+5625	5625	40.696	-73.836	3	NA
+5626	5626	40.777	-73.868	2	NA
+5627	5627	40.713	-73.823	1	NA
+5628	5628	40.794	-73.978	3	NA
+5629	5629	40.665	-73.846	1	NA
+5630	5630	40.745	-73.881	2	NA
+5631	5631	40.747	-73.937	3	NA
+5632	5632	40.684	-73.941	5	NA
+5633	5633	40.864	-73.889	3	NA
+5634	5634	40.693	-73.948	5	NA
+5635	5635	40.686	-73.95	2	NA
+5636	5636	40.64	-73.987	1	NA
+5637	5637	40.754	-73.854	3	NA
+5638	5638	40.755	-73.902	3	NA
+5639	5639	40.74	-73.955	2	NA
+5640	5640	40.598	-74.006	1	NA
+5641	5641	40.761	-73.952	6	NA
+5642	5642	40.683	-73.955	4	NA
+5643	5643	40.832	-73.919	1	NA
+5644	5644	48.406	-89.331	1	NA
+5645	5645	40.787	-73.96	1	NA
+5646	5646	40.663	-73.999	3	NA
+5647	5647	40.769	-73.873	6	NA
+5648	5648	40.787	-73.94	3	NA
+5649	5649	40.723	-73.958	1	NA
+5650	5650	45.932	-78.226	1	NA
+5651	5651	40.616	-74.033	1	NA
+5652	5652	40.774	-73.833	1	NA
+5653	5653	40.706	-73.961	4	NA
+5654	5654	40.806	-73.937	9	NA
+5655	5655	40.619	-74.024	2	NA
+5656	5656	40.675	-74.2	2	NA
+5657	5657	40.689	-73.965	1	NA
+5658	5658	40.679	-73.7	4	NA
+5659	5659	40.815	-73.963	2	NA
+5660	5660	40.689	-73.813	1	NA
+5661	5661	40.624	-73.965	11	NA
+5662	5662	40.649	-73.793	1	NA
+5663	5663	40.853	-74.138	1	NA
+5664	5664	40.717	-74.022	2	NA
+5665	5665	40.623	-74.031	1	NA
+5666	5666	40.733	-73.725	2	NA
+5667	5667	40.72	-73.863	2	NA
+5668	5668	40.665	-73.928	1	NA
+5669	5669	40.768	-73.879	7	NA
+5670	5670	40.739	-73.884	2	NA
+5671	5671	40.76	-73.772	3	NA
+5672	5672	40.829	-73.936	1	NA
+5673	5673	40.67	-73.98	4	NA
+5674	5674	40.607	-73.978	1	NA
+5675	5675	40.775	-73.968	8	NA
+5676	5676	40.691	-73.925	1	NA
+5677	5677	40.847	-73.792	2	NA
+5678	5678	40.778	-73.991	1	NA
+5679	5679	40.804	-73.97	1	NA
+5680	5680	40.662	-73.724	1	NA
+5681	5681	40.744	-73.86	1	NA
+5682	5682	40.656	-73.93	1	NA
+5683	5683	40.729	0	1	NA
+5684	5684	40.733	-73.729	1	NA
+5685	5685	40.577	-74.001	1	NA
+5686	5686	40.717	-74.025	1	NA
+5687	5687	40.696	-73.961	2	NA
+5688	5688	40.761	-74.004	1	NA
+5689	5689	40.604	-74.005	1	NA
+5690	5690	40.701	-73.912	2	NA
+5691	5691	40.709	-74.022	6	NA
+5692	5692	40.722	-74.015	1	NA
+5693	5693	40.773	-73.908	14	NA
+5694	5694	40.776	-73.993	2	NA
+5695	5695	40.861	-73.889	1	NA
+5696	5696	40.732	-73.805	2	NA
+5697	5697	40.761	-73.934	6	NA
+5698	5698	40.667	-73.938	2	NA
+5699	5699	40.83	-73.941	7	NA
+5700	5700	40.847	-73.943	6	NA
+5701	5701	40.838	-74.135	1	NA
+5702	5702	40.706	-73.953	3	NA
+5703	5703	40.724	0	6	NA
+5704	5704	40.642	-73.782	2	NA
+5705	5705	40.728	-73.952	6	NA
+5706	5706	40.663	-73.841	2	NA
+5707	5707	40.619	-73.958	4	NA
+5708	5708	40.679	-73.971	1	NA
+5709	5709	40.754	-74.001	4	NA
+5710	5710	40.726	-73.97	1	NA
+5711	5711	40.689	-73.917	3	NA
+5712	5712	40.665	-73.976	5	NA
+5713	5713	40.704	-73.916	2	NA
+5714	5714	40.67	-73.94	1	NA
+5715	5715	40.645	-73.96	6	NA
+5716	5716	40.687	-73.852	2	NA
+5717	5717	40.755	-73.943	1	NA
+5718	5718	40.751	-73.88	1	NA
+5719	5719	40.865	-73.932	2	NA
+5720	5720	40.681	-73.989	6	NA
+5721	5721	40.705	-73.928	3	NA
+5722	5722	40.633	-73.947	1	NA
+5723	5723	40.732	-73.962	1	NA
+5724	5724	40.671	-73.951	1	NA
+5725	5725	40.656	-74.008	1	NA
+5726	5726	40.855	-73.932	1	NA
+5727	5727	40.712	-73.932	1	NA
+5728	5728	40.742	-73.93	2	NA
+5729	5729	40.725	-73.829	1	NA
+5730	5730	40.661	-73.995	1	NA
+5731	5731	40.716	-74.025	1	NA
+5732	5732	40.65	-74.066	1	NA
+5733	5733	29.502	-78.432	1	NA
+5734	5734	40.703	-73.912	5	NA
+5735	5735	40.663	-73.978	7	NA
+5736	5736	40.661	-73.984	1	NA
+5737	5737	40.818	-73.911	1	NA
+5738	5738	40.721	-73.846	3	NA
+5739	5739	40.796	-73.94	1	NA
+5740	5740	40.744	-73.844	3	NA
+5741	5741	40.751	-74.013	4	NA
+5742	5742	40.697	-73.827	1	NA
+5743	5743	40.713	-73.783	6	NA
+5744	5744	40.645	-73.941	1	NA
+5745	5745	40.762	-73.863	1	NA
+5746	5746	40.68	-73.966	1	NA
+5747	5747	40.688	-73.962	2	NA
+5748	5748	40.703	-73.908	2	NA
+5749	5749	40.757	-73.879	2	NA
+5750	5750	45.283	-73.981	1	NA
+5751	5751	40.73	-73.834	7	NA
+5752	5752	40.747	-74.016	1	NA
+5753	5753	40.715	-73.836	2	NA
+5754	5754	40.658	-73.982	2	NA
+5755	5755	40.758	-73.864	9	NA
+5756	5756	40.707	-73.922	1	NA
+5757	5757	40.733	-73.897	3	NA
+5758	5758	40.754	-73.824	1	NA
+5759	5759	40.831	-73.853	3	NA
+5760	5760	40.661	-73.755	5	NA
+5761	5761	40.602	-74.058	1	NA
+5762	5762	40.684	-73.949	1	NA
+5763	5763	40.734	-73.725	6	NA
+5764	5764	40.781	-73.992	1	NA
+5765	5765	40.745	-73.889	1	NA
+5766	5766	40.664	-73.778	1	NA
+5767	5767	40.718	-73.967	1	NA
+5768	5768	40.673	-73.959	3	NA
+5769	5769	40.621	-73.984	1	NA
+5770	5770	40.757	-73.905	1	NA
+5771	5771	40.756	-73.874	2	NA
+5772	5772	40.688	-73.953	2	NA
+5773	5773	40.61	-73.952	1	NA
+5774	5774	40.661	-73.782	1	NA
+5775	5775	40.815	-73.906	3	NA
+5776	5776	40.649	-73.975	1	NA
+5777	5777	40.832	-73.94	3	NA
+5778	5778	40.757	-73.881	1	NA
+5779	5779	40.695	-73.908	1	NA
+5780	5780	40.779	-73.938	2	NA
+5781	5781	40.796	-73.931	1	NA
+5782	5782	40.778	-73.972	1	NA
+5783	5783	40.885	-73.908	2	NA
+5784	5784	40.766	-74.015	2	NA
+5785	5785	40.733	-73.727	3	NA
+5786	5786	43.618	-69.974	2	NA
+5787	5787	40.646	-73.977	3	NA
+5788	5788	40.826	-73.926	1	NA
+5789	5789	40.702	-74.002	1	NA
+5790	5790	40.737	-74.041	1	NA
+5791	5791	40.686	-74.037	5	NA
+5792	5792	40.743	-73.851	1	NA
+5793	5793	40.642	-73.781	4	NA
+5794	5794	40.733	-73.94	1	NA
+5795	5795	40.696	-73.815	1	NA
+5796	5796	40.705	-73.81	1	NA
+5797	5797	40.764	-73.81	2	NA
+5798	5798	40.746	-73.872	1	NA
+5799	5799	40.702	-73.965	6	NA
+5800	5800	40.824	-73.855	1	NA
+5801	5801	40.667	-73.954	2	NA
+5802	5802	40.668	-73.809	1	NA
+5803	5803	40.72	-73.94	1	NA
+5804	5804	40.709	-74.023	2	NA
+5805	5805	40.842	-73.847	1	NA
+5806	5806	40.703	-73.97	1	NA
+5807	5807	40.677	-73.967	1	NA
+5808	5808	40.786	-73.933	1	NA
+5809	5809	40.696	-74.178	1	NA
+5810	5810	40.74	-73.883	1	NA
+5811	5811	40.717	-73.934	1	NA
+5812	5812	40.604	-73.992	1	NA
+5813	5813	40.766	-73.878	6	NA
+5814	5814	35.467	-76.576	1	NA
+5815	5815	40.766	-74.047	6	NA
+5816	5816	40.82	-73.903	1	NA
+5817	5817	40.629	-73.998	1	NA
+5818	5818	40.884	-74.057	1	NA
+5819	5819	41.094	-74.463	5	NA
+5820	5820	40.746	-73.959	1	NA
+5821	5821	40.66	-73.979	1	NA
+5822	5822	40.283	-73.951	5	NA
+5823	5823	40.72	-73.808	1	NA
+5824	5824	40.504	-73.707	1	NA
+5825	5825	40.8	-73.978	1	NA
+5826	5826	3.982	-0.273	1	NA
+5827	5827	74.006	0	3	NA
+5828	5828	40.725	-73.818	1	NA
+5829	5829	40.794	-73.927	1	NA
+5830	5830	40.575	-73.981	1	NA
+5831	5831	40.831	-73.915	6	NA
+5832	5832	40.78	0	1	NA
+5833	5833	40.68	-73.94	1	NA
+5834	5834	40.731	-74.04	1	NA
+5835	5835	40.834	-73.981	5	NA
+5836	5836	40.716	-74.077	2	NA
+5837	5837	40.787	-74.867	1	NA
+5838	5838	40.776	-74.007	5	NA
+5839	5839	40.672	-73.929	1	NA
+5840	5840	40.751	-73.988	993	NA
+5841	5841	40.777	-73.983	1707	NA
+5842	5842	40.802	-73.969	591	NA
+5843	5843	40.757	-73.984	4686	NA
+5844	5844	40.766	-73.982	2910	NA
+5845	5845	40.759	-73.973	5671	NA
+5846	5846	40.71	-74.012	715	NA
+5847	5847	40.761	-73.987	13050	NA
+5848	5848	40.759	-73.974	2761	NA
+5849	5849	40.647	-73.791	1481	NA
+5850	5850	40.764	-73.976	2240	NA
+5851	5851	40.752	-73.97	2899	NA
+5852	5852	40.759	-73.97	2953	NA
+5853	5853	40.73	-73.998	613	NA
+5854	5854	40.725	-73.996	2066	NA
+5855	5855	40.733	-74.004	1091	NA
+5856	5856	40.779	-73.953	1153	NA
+5857	5857	40.735	-73.992	1708	NA
+5858	5858	40.781	-73.982	2240	NA
+5859	5859	40.794	-73.963	1445	NA
+5860	5860	40.78	-73.977	2025	NA
+5861	5861	40.752	-73.994	4750	NA
+5862	5862	40.716	-74.009	2511	NA
+5863	5863	40.732	-73.992	779	NA
+5864	5864	40.77	-73.991	1390	NA
+5865	5865	40.762	-73.964	812	NA
+5866	5866	40.757	-73.971	3299	NA
+5867	5867	40.68	-73.975	223	NA
+5868	5868	40.799	-73.969	2216	NA
+5869	5869	40.803	-73.952	169	NA
+5870	5870	40.728	-73.987	416	NA
+5871	5871	40.842	-73.939	340	NA
+5872	5872	40.734	-73.998	416	NA
+5873	5873	40.728	-73.994	1171	NA
+5874	5874	40.708	-74.004	2888	NA
+5875	5875	40.726	-73.992	4974	NA
+5876	5876	40.717	-73.998	657	NA
+5877	5877	40.811	-73.953	565	NA
+5878	5878	40.758	-73.979	1522	NA
+5879	5879	40.782	-73.956	2296	NA
+5880	5880	40.754	-73.979	2870	NA
+5881	5881	40.805	-73.94	632	NA
+5882	5882	40.761	-73.99	1105	NA
+5883	5883	40.782	-73.958	1951	NA
+5884	5884	40.762	-73.972	3563	NA
+5885	5885	40.759	-73.96	509	NA
+5886	5886	40.732	-74.006	445	NA
+5887	5887	40.76	-73.971	1603	NA
+5888	5888	40.781	-73.947	1865	NA
+5889	5889	40.799	-73.966	73	NA
+5890	5890	40.731	-73.991	1414	NA
+5891	5891	40.793	-73.966	337	NA
+5892	5892	40.778	-73.981	504	NA
+5893	5893	40.757	-73.987	2505	NA
+5894	5894	40.78	-73.955	2039	NA
+5895	5895	40.726	-73.996	1219	NA
+5896	5896	40.73	-73.999	409	NA
+5897	5897	40.753	-73.971	1681	NA
+5898	5898	40.766	-73.893	69	NA
+5899	5899	40.737	-73.993	3106	NA
+5900	5900	40.79	-73.966	1552	NA
+5901	5901	40.733	-74.006	1799	NA
+5902	5902	40.712	-74.01	4918	NA
+5903	5903	40.734	-73.988	753	NA
+5904	5904	40.771	-73.947	288	NA
+5905	5905	40.695	-73.996	243	NA
+5906	5906	40.738	-73.994	154	NA
+5907	5907	40.733	-73.978	236	NA
+5908	5908	40.715	-73.832	260	NA
+5909	5909	40.694	-73.983	1849	NA
+5910	5910	40.723	-73.998	1997	NA
+5911	5911	40.725	-73.982	502	NA
+5912	5912	40.79	-73.974	600	NA
+5913	5913	40.751	-74.002	843	NA
+5914	5914	40.705	-74.014	888	NA
+5915	5915	40.723	-73.996	459	NA
+5916	5916	40.749	-73.975	1895	NA
+5917	5917	40.77	-73.985	1134	NA
+5918	5918	40.753	-73.997	1020	NA
+5919	5919	40.722	-73.997	2737	NA
+5920	5920	40.758	-73.991	1178	NA
+5921	5921	40.751	-73.996	87	NA
+5922	5922	40.743	-73.984	2529	NA
+5923	5923	40.734	-73.991	1026	NA
+5924	5924	40.765	-73.972	4248	NA
+5925	5925	40.736	-73.975	218	NA
+5926	5926	40.7	-73.917	2	NA
+5927	5927	40.752	-73.984	942	NA
+5928	5928	40.746	-73.944	162	NA
+5929	5929	40.754	-73.949	44	NA
+5930	5930	40.722	-74.002	423	NA
+5931	5931	40.786	-73.956	126	NA
+5932	5932	40.798	-73.973	37	NA
+5933	5933	40.713	-73.994	36	NA
+5934	5934	40.756	-73.998	2769	NA
+5935	5935	40.764	-73.956	1775	NA
+5936	5936	40.713	-73.829	74	NA
+5937	5937	40.756	-73.961	693	NA
+5938	5938	40.655	-73.795	8	NA
+5939	5939	40.742	-73.978	1335	NA
+5940	5940	40.704	-74	1	NA
+5941	5941	40.706	-74.007	3965	NA
+5942	5942	40.67	-73.801	91	NA
+5943	5943	40.73	-74.008	117	NA
+5944	5944	40.747	-73.942	225	NA
+5945	5945	40.754	-73.969	4521	NA
+5946	5946	40.815	-73.947	5	NA
+5947	5947	40.784	-73.952	1207	NA
+5948	5948	40.745	-73.987	2173	NA
+5949	5949	40.709	-73.798	42	NA
+5950	5950	40.793	-73.938	85	NA
+5951	5951	40.759	-73.992	2868	NA
+5952	5952	40.75	-73.99	693	NA
+5953	5953	40.767	-73.965	617	NA
+5954	5954	40.838	-73.942	415	NA
+5955	5955	40.767	-73.958	173	NA
+5956	5956	40.689	-73.969	32	NA
+5957	5957	40.777	-73.954	250	NA
+5958	5958	40.809	-73.96	893	NA
+5959	5959	40.736	-73.909	21	NA
+5960	5960	40.766	-73.89	65	NA
+5961	5961	40.701	-73.987	121	NA
+5962	5962	40.796	-73.93	48	NA
+5963	5963	40.727	-73.956	5	NA
+5964	5964	40.781	-73.985	50	NA
+5965	5965	40.78	-73.985	1132	NA
+5966	5966	40.764	-73.955	641	NA
+5967	5967	40.708	-74.013	1111	NA
+5968	5968	40.747	-73.971	611	NA
+5969	5969	40.706	-74.018	658	NA
+5970	5970	40.801	-73.961	247	NA
+5971	5971	40.772	-73.899	5	NA
+5972	5972	40.734	-73.996	295	NA
+5973	5973	40.746	-74	860	NA
+5974	5974	40.733	-74.007	836	NA
+5975	5975	40.714	-74.006	688	NA
+5976	5976	40.678	-73.997	2	NA
+5977	5977	40.79	-73.954	470	NA
+5978	5978	40.743	-73.952	107	NA
+5979	5979	40.705	-74.011	423	NA
+5980	5980	40.797	-73.941	55	NA
+5981	5981	40.767	-73.972	42	NA
+5982	5982	40.667	-73.758	5	NA
+5983	5983	40.743	-73.972	207	NA
+5984	5984	40.738	-73.983	1048	NA
+5985	5985	40.791	-73.939	176	NA
+5986	5986	40.748	-73.984	942	NA
+5987	5987	40.803	-73.947	23	NA
+5988	5988	40.762	-73.999	415	NA
+5989	5989	40.726	-73.981	410	NA
+5990	5990	40.762	-73.955	85	NA
+5991	5991	40.714	-73.994	140	NA
+5992	5992	40.738	-73.987	943	NA
+5993	5993	40.712	-73.993	34	NA
+5994	5994	40.812	-73.958	72	NA
+5995	5995	40.743	-74.002	112	NA
+5996	5996	40.648	-73.789	626	NA
+5997	5997	40.762	-73.926	810	NA
+5998	5998	40.715	-73.997	220	NA
+5999	5999	40.772	-73.97	5	NA
+6000	6000	40.791	-73.947	301	NA
+6001	6001	40.747	-73.957	77	NA
+6002	6002	40.71	-74.017	640	NA
+6003	6003	40.796	-73.962	807	NA
+6004	6004	40.673	-73.801	74	NA
+6005	6005	40.745	-73.905	103	NA
+6006	6006	40.805	-73.962	588	NA
+6007	6007	40.683	-73.977	308	NA
+6008	6008	40.724	-74.002	501	NA
+6009	6009	40.77	-73.868	120	NA
+6010	6010	40.791	-73.962	72	NA
+6011	6011	40.773	-73.981	516	NA
+6012	6012	40.731	-73.987	194	NA
+6013	6013	40.765	-73.993	85	NA
+6014	6014	40.749	-73.901	5	NA
+6015	6015	40.768	-73.924	107	NA
+6016	6016	40.712	-73.823	81	NA
+6017	6017	40.647	-73.777	414	NA
+6018	6018	40.788	-73.976	1463	NA
+6019	6019	40.768	-73.884	47	NA
+6020	6020	40.729	-73.878	11	NA
+6021	6021	40.788	-73.947	417	NA
+6022	6022	40.738	-73.939	95	NA
+6023	6023	40.695	-73.983	61	NA
+6024	6024	40.746	-73.916	97	NA
+6025	6025	40.801	-73.942	55	NA
+6026	6026	40.772	-73.925	22	NA
+6027	6027	40.749	-73.997	170	NA
+6028	6028	40.757	0	11	NA
+6029	6029	40.668	-73.802	5	NA
+6030	6030	40.745	-73.935	92	NA
+6031	6031	40.711	-74.001	44	NA
+6032	6032	40.726	-73.853	10	NA
+6033	6033	40.737	-73.998	411	NA
+6034	6034	40.751	-73.939	122	NA
+6035	6035	40.747	-74.009	31	NA
+6036	6036	40.73	-73.985	146	NA
+6037	6037	40.784	-73.943	214	NA
+6038	6038	40.757	-73.854	5	NA
+6039	6039	40.806	-73.944	29	NA
+6040	6040	40.769	-73.913	78	NA
+6041	6041	40.806	-73.958	12	NA
+6042	6042	40.678	-73.844	4	NA
+6043	6043	40.75	-74.004	139	NA
+6044	6044	40.715	-73.958	159	NA
+6045	6045	40.71	-73.962	134	NA
+6046	6046	40.768	-73.92	133	NA
+6047	6047	40.776	-73.977	475	NA
+6048	6048	40.752	-73.851	5	NA
+6049	6049	40.775	-73.873	422	NA
+6050	6050	40.71	-73.987	22	NA
+6051	6051	40.807	-73.952	21	NA
+6052	6052	40.748	-73.891	22	NA
+6053	6053	40.769	-73.971	31	NA
+6054	6054	40.766	-73.956	191	NA
+6055	6055	40.662	-73.804	75	NA
+6056	6056	40.747	-73.968	44	NA
+6057	6057	40.759	-73.955	2	NA
+6058	6058	40.688	-73.999	34	NA
+6059	6059	40.812	-73.96	54	NA
+6060	6060	40.745	-73.903	92	NA
+6061	6061	40.688	-73.972	4	NA
+6062	6062	40.741	-73.9	197	NA
+6063	6063	40.745	-73.898	13	NA
+6064	6064	40.709	-73.996	53	NA
+6065	6065	40.778	-73.964	13	NA
+6066	6066	40.771	-73.869	211	NA
+6067	6067	40.846	-73.939	67	NA
+6068	6068	40.791	-73.979	40	NA
+6069	6069	40.815	-73.934	4	NA
+6070	6070	40.769	-73.929	159	NA
+6071	6071	40.766	-73.973	63	NA
+6072	6072	40.723	-73.978	10	NA
+6073	6073	40.701	-74.013	30	NA
+6074	6074	40.734	-73.844	28	NA
+6075	6075	40.78	-73.986	134	NA
+6076	6076	40.68	-74	42	NA
+6077	6077	40.734	-74.01	52	NA
+6078	6078	40.676	-73.971	180	NA
+6079	6079	40.633	-74.005	8	NA
+6080	6080	40.748	-73.883	78	NA
+6081	6081	40.725	-73.895	61	NA
+6082	6082	40.768	-73.881	7	NA
+6083	6083	40.797	-73.935	210	NA
+6084	6084	40.735	-73.993	309	NA
+6085	6085	40.696	-73.972	12	NA
+6086	6086	40.721	-73.941	15	NA
+6087	6087	40.685	-73.979	211	NA
+6088	6088	40.666	-73.784	26	NA
+6089	6089	40.672	-73.801	50	NA
+6090	6090	40.716	-73.952	63	NA
+6091	6091	40.705	-73.934	4	NA
+6092	6092	40.742	-73.926	7	NA
+6093	6093	40.681	-73.961	10	NA
+6094	6094	40.757	-73.929	70	NA
+6095	6095	40.76	-73.919	8	NA
+6096	6096	40.696	-73.982	51	NA
+6097	6097	40.742	-73.962	2	NA
+6098	6098	40.714	-73.946	53	NA
+6099	6099	40.77	-73.993	23	NA
+6100	6100	40.796	-73.932	31	NA
+6101	6101	40.775	-73.919	11	NA
+6102	6102	40.778	-73.966	20	NA
+6103	6103	40.692	-73.964	16	NA
+6104	6104	40.778	-73.967	38	NA
+6105	6105	40.746	-73.876	1	NA
+6106	6106	40.74	-74.004	523	NA
+6107	6107	40.676	-73.97	11	NA
+6108	6108	40.744	-73.901	14	NA
+6109	6109	40.812	-73.939	36	NA
+6110	6110	40.744	-73.932	41	NA
+6111	6111	40.731	-73.93	1	NA
+6112	6112	40.773	-73.916	31	NA
+6113	6113	40.767	0	6	NA
+6114	6114	40.666	-73.996	10	NA
+6115	6115	40.761	-74.001	106	NA
+6116	6116	40.743	-73.898	15	NA
+6117	6117	40.757	-73.874	62	NA
+6118	6118	40.669	-73.786	5	NA
+6119	6119	4.078	-73.969	1	NA
+6120	6120	40.69	-73.978	43	NA
+6121	6121	40.75	-73.967	32	NA
+6122	6122	40.746	-73.967	14	NA
+6123	6123	40.758	-73.956	26	NA
+6124	6124	40.807	-73.959	48	NA
+6125	6125	40.73	-73.912	62	NA
+6126	6126	40.767	-73.912	55	NA
+6127	6127	40.729	-74.048	2	NA
+6128	6128	40.807	-73.925	7	NA
+6129	6129	40.761	-73.928	14	NA
+6130	6130	40.764	-74.024	6	NA
+6131	6131	40.719	-73.962	16	NA
+6132	6132	40.807	-73.956	27	NA
+6133	6133	40.678	-73.949	19	NA
+6134	6134	40.848	-73.939	81	NA
+6135	6135	40.761	-73.929	5	NA
+6136	6136	40.749	-73.968	35	NA
+6137	6137	40.812	-73.953	21	NA
+6138	6138	40.731	-73.842	38	NA
+6139	6139	40.668	-73.957	2	NA
+6140	6140	40.646	-73.958	2	NA
+6141	6141	40.733	-73.922	50	NA
+6142	6142	40.741	-73.879	7	NA
+6143	6143	40.712	-73.941	165	NA
+6144	6144	40.717	-73.83	45	NA
+6145	6145	40.761	-73.832	10	NA
+6146	6146	40.754	-73.904	31	NA
+6147	6147	40.8	-73.973	3	NA
+6148	6148	40.817	-73.96	57	NA
+6149	6149	40.777	-73.913	13	NA
+6150	6150	40.754	-73.915	73	NA
+6151	6151	40.73	-74.036	59	NA
+6152	6152	40.776	-73.966	2	NA
+6153	6153	40.698	-73.985	31	NA
+6154	6154	40.683	-73.967	31	NA
+6155	6155	40.813	-73.932	18	NA
+6156	6156	40.768	-73.952	68	NA
+6157	6157	40.82	-73.951	18	NA
+6158	6158	40.76	-70.933	5	NA
+6159	6159	40.71	-73.819	5	NA
+6160	6160	40.715	-73.976	25	NA
+6161	6161	40.763	-73.949	34	NA
+6162	6162	40.707	-73.999	11	NA
+6163	6163	40.691	-73.963	1	NA
+6164	6164	40.756	-73.935	50	NA
+6165	6165	40.758	-73.829	8	NA
+6166	6166	40.707	-0.027	1	NA
+6167	6167	40.793	-73.934	37	NA
+6168	6168	40.826	-73.939	9	NA
+6169	6169	40.758	-70.967	4	NA
+6170	6170	40.739	-73.934	8	NA
+6171	6171	40.646	-73.98	5	NA
+6172	6172	40.758	-73.857	20	NA
+6173	6173	40.865	-74.14	1	NA
+6174	6174	40.687	-73.993	21	NA
+6175	6175	40.754	-73.844	1	NA
+6176	6176	40.678	-73.963	1	NA
+6177	6177	40.73	-74.04	8	NA
+6178	6178	40.776	-73.915	37	NA
+6179	6179	40.802	-73.971	5	NA
+6180	6180	40.753	-73.931	42	NA
+6181	6181	40.673	-73.833	8	NA
+6182	6182	40.711	-73.945	11	NA
+6183	6183	40.725	-74.007	56	NA
+6184	6184	40.716	-73.826	27	NA
+6185	6185	40.67	-73.847	4	NA
+6186	6186	40.671	-73.978	15	NA
+6187	6187	40.709	-73.998	54	NA
+6188	6188	40.739	-73.942	67	NA
+6189	6189	40.801	-73.939	18	NA
+6190	6190	40.689	-73.746	1	NA
+6191	6191	40.692	-73.929	2	NA
+6192	6192	40.63	-73.965	1	NA
+6193	6193	40.742	-73.955	32	NA
+6194	6194	40.725	-73.892	17	NA
+6195	6195	40.792	-73.951	120	NA
+6196	6196	40.705	-73.817	27	NA
+6197	6197	40.835	-73.855	3	NA
+6198	6198	40.763	-73.935	10	NA
+6199	6199	40.757	-73.917	6	NA
+6200	6200	40.763	-73.921	61	NA
+6201	6201	40.681	-74	7	NA
+6202	6202	40.666	-73.929	1	NA
+6203	6203	40.77	-73.855	5	NA
+6204	6204	40.757	-73.957	15	NA
+6205	6205	40.689	-73.973	9	NA
+6206	6206	40.86	-73.932	1	NA
+6207	6207	40.728	-74.011	24	NA
+6208	6208	40.742	-73.91	22	NA
+6209	6209	40.684	-73.954	14	NA
+6210	6210	40.679	-73.985	12	NA
+6211	6211	40.675	-73.976	13	NA
+6212	6212	40.738	-73.932	9	NA
+6213	6213	40.767	-73.973	58	NA
+6214	6214	40.668	-74.003	1	NA
+6215	6215	40.824	-73.951	12	NA
+6216	6216	40.64	-73.966	4	NA
+6217	6217	40.709	-73.955	14	NA
+6218	6218	40.684	-73.976	68	NA
+6219	6219	40.771	-73.88	47	NA
+6220	6220	40.7	-73.912	10	NA
+6221	6221	40.67	-73.919	2	NA
+6222	6222	40.818	-73.925	3	NA
+6223	6223	40.683	-73.992	9	NA
+6224	6224	40.63	-73.971	16	NA
+6225	6225	40.62	-74.002	1	NA
+6226	6226	40.639	-73.973	4	NA
+6227	6227	40.778	-73.912	1	NA
+6228	6228	40.713	-73.819	3	NA
+6229	6229	40.709	-73.953	5	NA
+6230	6230	40.749	-73.967	14	NA
+6231	6231	40.638	-73.91	3	NA
+6232	6232	40.662	-73.951	1	NA
+6233	6233	40.693	-73.925	1	NA
+6234	6234	40.765	-73.922	32	NA
+6235	6235	40.672	-73.974	14	NA
+6236	6236	40.748	-73.9	1	NA
+6237	6237	40.759	-73.913	6	NA
+6238	6238	40.779	-73.914	32	NA
+6239	6239	40.797	-73.936	5	NA
+6240	6240	40.702	-73.924	7	NA
+6241	6241	40.832	-73.944	31	NA
+6242	6242	40.687	-73.999	19	NA
+6243	6243	40.788	-74.018	1	NA
+6244	6244	40.686	-73.998	15	NA
+6245	6245	40.7	-73.942	5	NA
+6246	6246	41.771	-70.839	1	NA
+6247	6247	40.81	-73.947	25	NA
+6248	6248	40.678	-74.012	2	NA
+6249	6249	40.859	-73.932	7	NA
+6250	6250	40.771	-73.871	60	NA
+6251	6251	40.756	-73.888	3	NA
+6252	6252	40.816	-73.953	6	NA
+6253	6253	40.764	-73.934	10	NA
+6254	6254	40.713	-73.826	4	NA
+6255	6255	40.822	-73.955	15	NA
+6256	6256	40.729	-73.872	5	NA
+6257	6257	40.714	-73.973	13	NA
+6258	6258	40.682	-73.962	14	NA
+6259	6259	40.685	-73.968	9	NA
+6260	6260	40.673	-73.976	8	NA
+6261	6261	40.828	-73.942	14	NA
+6262	6262	40.76	-73.885	2	NA
+6263	6263	40.684	-73.996	15	NA
+6264	6264	40.777	-73.907	19	NA
+6265	6265	40.775	-73.869	2	NA
+6266	6266	40.75	-73.889	14	NA
+6267	6267	40.663	-73.812	3	NA
+6268	6268	40.841	-73.845	4	NA
+6269	6269	40.665	-73.993	34	NA
+6270	6270	40.663	-73.805	3	NA
+6271	6271	40.746	-73.934	23	NA
+6272	6272	40.82	-73.952	14	NA
+6273	6273	40.755	-73.919	8	NA
+6274	6274	40.754	-73.923	20	NA
+6275	6275	40.724	-73.944	4	NA
+6276	6276	40.766	-73.863	32	NA
+6277	6277	40.714	-73.433	1	NA
+6278	6278	40.717	-73.945	13	NA
+6279	6279	40.653	-74.007	6	NA
+6280	6280	40.759	-73.887	6	NA
+6281	6281	40.698	-73.982	14	NA
+6282	6282	40.746	-73.932	14	NA
+6283	6283	40.668	-73.982	6	NA
+6284	6284	40.71	-73.991	17	NA
+6285	6285	40.753	-73.889	11	NA
+6286	6286	40.679	-73.979	33	NA
+6287	6287	40.496	-73.984	1	NA
+6288	6288	40.78	-73.915	8	NA
+6289	6289	40.675	-73.899	3	NA
+6290	6290	40.677	-73.934	1	NA
+6291	6291	40.814	-73.951	15	NA
+6292	6292	40.649	-73.945	1	NA
+6293	6293	40.715	-73.963	36	NA
+6294	6294	40.67	-73.949	4	NA
+6295	6295	40.713	-73.973	3	NA
+6296	6296	40.798	-73.954	3	NA
+6297	6297	40.65	-73.782	23	NA
+6298	6298	40.703	-73.937	18	NA
+6299	6299	40.848	-73.93	1	NA
+6300	6300	40.642	-73.78	8	NA
+6301	6301	40.775	-73.905	2	NA
+6302	6302	40.676	-73.953	11	NA
+6303	6303	40.716	-74.019	3	NA
+6304	6304	40.704	-73.809	4	NA
+6305	6305	40.73	-73.724	1	NA
+6306	6306	40.616	-73.979	1	NA
+6307	6307	40.804	-73.933	38	NA
+6308	6308	40.685	-73.986	15	NA
+6309	6309	40.698	-73.926	3	NA
+6310	6310	40.746	-73.966	22	NA
+6311	6311	40.774	-73.883	5	NA
+6312	6312	40.811	-73.955	8	NA
+6313	6313	40.662	-73.825	4	NA
+6314	6314	40.711	-73.787	1	NA
+6315	6315	40.605	-73.756	6	NA
+6316	6316	40.678	-73.999	12	NA
+6317	6317	40.769	-73.991	47	NA
+6318	6318	40.816	-73.955	23	NA
+6319	6319	40.779	-73.532	2	NA
+6320	6320	40.657	-73.974	1	NA
+6321	6321	40.642	-73.877	2	NA
+6322	6322	40.803	-73.941	24	NA
+6323	6323	40.663	-73.814	4	NA
+6324	6324	40.685	-73.958	8	NA
+6325	6325	40.704	-74.02	8	NA
+6326	6326	40.756	-73.946	4	NA
+6327	6327	40.819	-73.961	4	NA
+6328	6328	40.651	-73.953	3	NA
+6329	6329	40.682	-73.974	5	NA
+6330	6330	40.767	-73.861	19	NA
+6331	6331	40.632	-74.004	4	NA
+6332	6332	40.764	-73.828	15	NA
+6333	6333	40.739	-73.925	11	NA
+6334	6334	40.688	-73.957	8	NA
+6335	6335	40.808	-73.971	6	NA
+6336	6336	0.669	0	1	NA
+6337	6337	40.764	-73.917	15	NA
+6338	6338	40.696	-73.817	1	NA
+6339	6339	40.733	-73.959	6	NA
+6340	6340	40.743	-73.825	9	NA
+6341	6341	40.831	-73.95	2	NA
+6342	6342	40.747	-73.894	28	NA
+6343	6343	40.701	-73.93	3	NA
+6344	6344	40.661	-73.979	2	NA
+6345	6345	40.724	-73.958	1	NA
+6346	6346	40.743	-74.012	1	NA
+6347	6347	40.743	-73.868	1	NA
+6348	6348	40.64	-73.962	10	NA
+6349	6349	40.745	-73.962	1	NA
+6350	6350	40.735	-73.969	7	NA
+6351	6351	40.867	-73.931	3	NA
+6352	6352	40.707	-73.983	4	NA
+6353	6353	40.654	-74.008	2	NA
+6354	6354	40.742	-73.929	7	NA
+6355	6355	40.701	-74.003	2	NA
+6356	6356	40.712	-73.787	6	NA
+6357	6357	40.979	-74.013	6	NA
+6358	6358	40.715	-73.949	25	NA
+6359	6359	40.668	-73.985	2	NA
+6360	6360	40.754	-73.828	2	NA
+6361	6361	40.685	-73.999	25	NA
+6362	6362	40.691	-73.806	2	NA
+6363	6363	40.685	-74.031	1	NA
+6364	6364	40.718	-73.949	10	NA
+6365	6365	40.752	0	1	NA
+6366	6366	40.805	-73.921	1	NA
+6367	6367	40.804	-73.931	12	NA
+6368	6368	40.76	-73.912	1	NA
+6369	6369	40.584	-73.965	4	NA
+6370	6370	40.744	-73.968	2	NA
+6371	6371	40.602	-74.014	6	NA
+6372	6372	40.733	-73.724	1	NA
+6373	6373	40.675	-73.81	2	NA
+6374	6374	40.721	-73.811	1	NA
+6375	6375	40.765	-73.905	1	NA
+6376	6376	40.75	-73.933	1	NA
+6377	6377	40.677	-73.825	1	NA
+6378	6378	40.813	-73.924	8	NA
+6379	6379	40.705	-74	3	NA
+6380	6380	40.743	-73.88	7	NA
+6381	6381	40.827	-73.94	10	NA
+6382	6382	40.689	-73.971	3	NA
+6383	6383	40.763	-73.908	5	NA
+6384	6384	40.745	-73.855	1	NA
+6385	6385	40.586	-73.938	5	NA
+6386	6386	40.709	-73.943	8	NA
+6387	6387	40.683	-74.001	8	NA
+6388	6388	40.766	-73.917	10	NA
+6389	6389	40.771	-73.899	3	NA
+6390	6390	40.765	-74.007	1	NA
+6391	6391	40.681	-74.014	29	NA
+6392	6392	40.727	-73.709	1	NA
+6393	6393	40.807	-73.962	5	NA
+6394	6394	40.735	-73.973	2	NA
+6395	6395	40.68	-73.947	7	NA
+6396	6396	40.769	-73.898	3	NA
+6397	6397	40.658	-74.001	5	NA
+6398	6398	40.818	-73.935	2	NA
+6399	6399	40.705	-73.949	8	NA
+6400	6400	40.825	-73.917	6	NA
+6401	6401	40.851	-73.949	1	NA
+6402	6402	40.724	-73.747	1	NA
+6403	6403	40.77	-73.859	2	NA
+6404	6404	40.66	-73.984	7	NA
+6405	6405	40.631	-74.021	1	NA
+6406	6406	40.781	-73.826	1	NA
+6407	6407	40.733	-73.954	4	NA
+6408	6408	40.658	-73.986	2	NA
+6409	6409	40.67	-73.978	5	NA
+6410	6410	40.834	-73.925	3	NA
+6411	6411	40.76	-73.882	1	NA
+6412	6412	40.808	-73.935	6	NA
+6413	6413	40.66	-73.982	2	NA
+6414	6414	40.691	-73.811	1	NA
+6415	6415	40.74	-73.88	6	NA
+6416	6416	40.696	-73.92	5	NA
+6417	6417	40.645	-73.948	2	NA
+6418	6418	40.752	-73.837	1	NA
+6419	6419	40.699	-73.978	1	NA
+6420	6420	40.671	-73.954	4	NA
+6421	6421	40.641	-73.951	1	NA
+6422	6422	40.656	-73.646	1	NA
+6423	6423	40.772	-73.86	1	NA
+6424	6424	40.755	-73.909	9	NA
+6425	6425	40.74	-74.074	2	NA
+6426	6426	40.735	-73.863	1	NA
+6427	6427	40.67	-73.943	4	NA
+6428	6428	40.728	-73.946	1	NA
+6429	6429	40.812	-73.932	1	NA
+6430	6430	40.668	-73.976	2	NA
+6431	6431	40.662	-73.982	19	NA
+6432	6432	40.633	-73.968	2	NA
+6433	6433	40.844	-73.905	2	NA
+6434	6434	40.663	-74.243	1	NA
+6435	6435	40.693	-73.428	2	NA
+6436	6436	40.701	-73.929	9	NA
+6437	6437	40.799	-73.975	2	NA
+6438	6438	40.714	-73.967	7	NA
+6439	6439	40.754	-73.836	1	NA
+6440	6440	40.696	-74.086	1	NA
+6441	6441	40.697	-74.002	3	NA
+6442	6442	40.77	-73.922	14	NA
+6443	6443	40.692	-73.861	2	NA
+6444	6444	40.737	-73.899	1	NA
+6445	6445	40.688	-73.938	7	NA
+6446	6446	40.748	-73.906	3	NA
+6447	6447	40.67	-73.81	1	NA
+6448	6448	40.667	-73.76	1	NA
+6449	6449	40.691	-73.947	6	NA
+6450	6450	40.757	-73.871	12	NA
+6451	6451	40.679	-73.894	1	NA
+6452	6452	40.822	-73.891	2	NA
+6453	6453	40.662	-73.999	4	NA
+6454	6454	40.622	-73.724	1	NA
+6455	6455	40.771	-73.891	1	NA
+6456	6456	40.71	-73.818	5	NA
+6457	6457	40.683	-73.924	1	NA
+6458	6458	40.74	-73.956	4	NA
+6459	6459	40.669	-74.003	2	NA
+6460	6460	40.826	-73.859	1	NA
+6461	6461	40.698	-73.978	2	NA
+6462	6462	40.662	-73.957	2	NA
+6463	6463	40.751	-73.949	6	NA
+6464	6464	40.84	-73.925	5	NA
+6465	6465	40.737	-73.882	6	NA
+6466	6466	40.643	-73.753	1	NA
+6467	6467	40.778	-74.063	1	NA
+6468	6468	40.763	-73.94	6	NA
+6469	6469	40.746	-73.853	3	NA
+6470	6470	40.86	-73.882	9	NA
+6471	6471	40.843	-73.904	3	NA
+6472	6472	40.723	-74.026	1	NA
+6473	6473	40.755	-73.929	10	NA
+6474	6474	40.755	-73.944	1	NA
+6475	6475	40.668	-73.776	5	NA
+6476	6476	44.083	-73.79	1	NA
+6477	6477	40.76	-73.888	1	NA
+6478	6478	40.684	-73.969	7	NA
+6479	6479	40.669	-73.995	1	NA
+6480	6480	40.808	-73.934	1	NA
+6481	6481	40.718	-73.936	1	NA
+6482	6482	40.616	-73.954	1	NA
+6483	6483	40.759	-74.029	1	NA
+6484	6484	40.865	-73.856	2	NA
+6485	6485	40.702	-74.005	5	NA
+6486	6486	40.786	-73.935	1	NA
+6487	6487	40.73	-73.869	1	NA
+6488	6488	40.702	-73.881	1	NA
+6489	6489	40.688	-73.813	2	NA
+6490	6490	40.585	-73.954	1	NA
+6491	6491	40.817	-74.011	1	NA
+6492	6492	40.911	-73.903	1	NA
+6493	6493	40.766	-73.939	4	NA
+6494	6494	40.745	-73.869	1	NA
+6495	6495	40.869	-73.916	1	NA
+6496	6496	40.828	-73.97	1	NA
+6497	6497	40.77	-73.874	3	NA
+6498	6498	40.702	-73.952	2	NA
+6499	6499	40.865	-73.869	3	NA
+6500	6500	46.966	-67.451	1	NA
+6501	6501	40.861	-74.069	6	NA
+6502	6502	40.647	-73.799	1	NA
+6503	6503	40.701	-73.893	5	NA
+6504	6504	40.707	-73.923	8	NA
+6505	6505	40.83	-73.946	7	NA
+6506	6506	40.777	-73.902	2	NA
+6507	6507	40.76	-74.017	2	NA
+6508	6508	40.768	-74	3	NA
+6509	6509	40.586	-73.68	1	NA
+6510	6510	40.78	-73.911	3	NA
+6511	6511	40.78	-0.002	1	NA
+6512	6512	40.792	-74.004	1	NA
+6513	6513	40.708	-73.959	1	NA
+6514	6514	40.667	-74.02	1	NA
+6515	6515	40.757	-73.849	2	NA
+6516	6516	40.755	-75.233	1	NA
+6517	6517	40.769	-73.856	1	NA
+6518	6518	40.741	-73.962	1	NA
+6519	6519	40.853	-73.833	1	NA
+6520	6520	40.667	-73.84	7	NA
+6521	6521	40.727	-73.947	1	NA
+6522	6522	60.535	-33.724	1	NA
+6523	6523	40.688	-73.825	2	NA
+6524	6524	40.569	-74.01	6	NA
+6525	6525	40.713	-73.82	1	NA
+6526	6526	40.647	-73.997	2	NA
+6527	6527	40.668	-73.94	1	NA
+6528	6528	40.828	-73.978	1	NA
+6529	6529	40.75	-73.874	8	NA
+6530	6530	40.749	-73.966	2	NA
+6531	6531	40.752	-73.892	1	NA
+6532	6532	40.742	-73.837	1	NA
+6533	6533	40.693	-73.947	1	NA
+6534	6534	40.697	-73.921	1	NA
+6535	6535	40.665	-73.823	1	NA
+6536	6536	40.74	-73.898	4	NA
+6537	6537	4.1	-73.956	1	NA
+6538	6538	40.755	-73.847	20	NA
+6539	6539	40.714	-73.796	2	NA
+6540	6540	40.736	-73.959	1	NA
+6541	6541	40.865	-73.929	3	NA
+6542	6542	48.957	-81.403	2	NA
+6543	6543	40.915	-74.137	1	NA
+6544	6544	40.753	-73.886	1	NA
+6545	6545	40.74	-73.888	2	NA
+6546	6546	40.722	-73.575	1	NA
+6547	6547	40.625	-73.964	2	NA
+6548	6548	40.751	-73.903	2	NA
+6549	6549	40.659	-73.953	5	NA
+6550	6550	40.662	-73.994	4	NA
+6551	6551	40.76	-73.902	1	NA
+6552	6552	40.705	-73.816	2	NA
+6553	6553	40.853	-73.902	2	NA
+6554	6554	40.7	-73.93	4	NA
+6555	6555	40.836	-73.923	2	NA
+6556	6556	40.641	-73.96	1	NA
+6557	6557	40.638	-74.158	1	NA
+6558	6558	40.656	-73.609	1	NA
+6559	6559	40.676	-73.973	2	NA
+6560	6560	40.796	-74.389	1	NA
+6561	6561	40.673	-73.948	1	NA
+6562	6562	40.779	-74.008	1	NA
+6563	6563	40.632	-73.966	1	NA
+6564	6564	40.738	-73.92	1	NA
+6565	6565	40.711	-73.942	1	NA
+6566	6566	40.712	-73.998	13	NA
+6567	6567	40.728	-73.933	3	NA
+6568	6568	40.737	-73.952	1	NA
+6569	6569	40.661	-73.803	5	NA
+6570	6570	40.693	-73.826	2	NA
+6571	6571	40.723	-73.954	3	NA
+6572	6572	40.745	-74.011	4	NA
+6573	6573	40.678	-73.935	2	NA
+6574	6574	40.723	-73.762	1	NA
+6575	6575	40.725	-73.938	1	NA
+6576	6576	40.615	-74.086	5	NA
+6577	6577	40.588	-73.805	1	NA
+6578	6578	40.761	-73.893	3	NA
+6579	6579	40.675	-73.777	5	NA
+6580	6580	40.76	-73.939	3	NA
+6581	6581	40.721	-73.964	1	NA
+6582	6582	40.617	-73.972	1	NA
+6583	6583	40.607	-73.971	1	NA
+6584	6584	40.755	-73.744	1	NA
+6585	6585	15.345	-77.14	1	NA
+6586	6586	40.735	-73.971	1	NA
+6587	6587	40.773	-73.998	1	NA
+6588	6588	40.779	-74	1	NA
+6589	6589	40.597	-73.952	1	NA
+6590	6590	40.714	-73.799	1	NA
+6591	6591	40.644	-73.976	7	NA
+6592	6592	40.676	-74.006	1	NA
+6593	6593	40.661	-74	3	NA
+6594	6594	40.612	-73.947	1	NA
+6595	6595	40.86	-73.866	1	NA
+6596	6596	40.678	-73.86	3	NA
+6597	6597	40.672	-73.749	1	NA
+6598	6598	40.615	-73.928	2	NA
+6599	6599	40.685	-74.007	1	NA
+6600	6600	40.656	-73.946	1	NA
+6601	6601	40.839	-73.969	3	NA
+6602	6602	40.697	-73.807	1	NA
+6603	6603	40.708	-73.828	1	NA
+6604	6604	40.777	-74.031	3	NA
+6605	6605	40.654	-73.979	1	NA
+6606	6606	40.693	-73.938	1	NA
+6607	6607	40.758	-0.02	1	NA
+6608	6608	40.616	-73.971	3	NA
+6609	6609	40.681	-73.939	2	NA
+6610	6610	40.659	-73.986	1	NA
+6611	6611	40.766	-74.003	2	NA
+6612	6612	40.812	-74.039	1	NA
+6613	6613	40.752	-74.009	2	NA
+6614	6614	40.638	-74.019	1	NA
+6615	6615	40.596	-73.958	4	NA
+6616	6616	40.746	-73.847	1	NA
+6617	6617	40.583	-73.964	1	NA
+6618	6618	40.969	-73.853	1	NA
+6619	6619	40.688	-73.819	1	NA
+6620	6620	40.653	-74.017	1	NA
+6621	6621	40.605	-73.754	1	NA
+6622	6622	48.765	-71.322	1	NA
+6623	6623	40.667	-73.805	1	NA
+6624	6624	40.777	-73.995	1	NA
+6625	6625	40.735	-74.125	2	NA
+6626	6626	40.599	-73.951	1	NA
+6627	6627	43.217	-73.979	1	NA
+6628	6628	40.667	-73.869	1	NA
+6629	6629	40.702	-73.995	1	NA
+6630	6630	40.742	-73.89	1	NA
+6631	6631	40.74	-73.877	1	NA
+6632	6632	40.621	-74.026	1	NA
+6633	6633	40.847	-73.936	1	NA
+6634	6634	40.758	-74.003	1	NA
+6635	6635	40.863	-73.899	1	NA
+6636	6636	40.756	-73.219	1	NA
+6637	6637	40.714	-73.888	1	NA
+6638	6638	40.863	-73.92	2	NA
+6639	6639	40.692	-73.931	2	NA
+6640	6640	40.758	-73.877	3	NA
+6641	6641	40.809	-73.967	3	NA
+6642	6642	40.753	-73.853	6	NA
+6643	6643	40.726	-73.844	2	NA
+6644	6644	40.701	-73.951	1	NA
+6645	6645	40.634	-74.016	2	NA
+6646	6646	40.788	-74.022	1	NA
+6647	6647	43.898	-70.593	1	NA
+6648	6648	40.722	-73.939	1	NA
+6649	6649	40.747	-74.011	1	NA
+6650	6650	40.881	-73.902	1	NA
+6651	6651	40.685	-73.824	2	NA
+6652	6652	40.689	-73.961	2	NA
+6653	6653	40.739	-73.883	5	NA
+6654	6654	40.65	-73.924	2	NA
+6655	6655	40.729	-73.953	1	NA
+6656	6656	35.715	-78.085	1	NA
+6657	6657	40.83	-73.914	2	NA
+6658	6658	40.631	-73.971	1	NA
+6659	6659	40.757	-73.925	1	NA
+6660	6660	40.647	-73.957	6	NA
+6661	6661	40.606	-74.045	1	NA
+6662	6662	40.964	-74.221	1	NA
+6663	6663	40.76	-73.947	1	NA
+6664	6664	40.602	-74.007	2	NA
+6665	6665	40.733	-73.915	1	NA
+6666	6666	40.636	-73.977	1	NA
+6667	6667	40.857	-73.865	6	NA
+6668	6668	40.695	-73.986	1	NA
+6669	6669	40.757	-73.846	3	NA
+6670	6670	40.735	-73.867	1	NA
+6671	6671	40.718	-73.775	5	NA
+6672	6672	40.739	-73.84	1	NA
+6673	6673	40.834	-73.909	2	NA
+6674	6674	40.681	-73.969	1	NA
+6675	6675	40.833	-73.917	2	NA
+6676	6676	40.72	-73.994	1711	NA
+6677	6677	40.709	-73.993	10	NA
+6678	6678	40.746	-73.998	1278	NA
+6679	6679	40.727	-73.989	2373	NA
+6680	6680	40.753	-73.973	7176	NA
+6681	6681	40.753	-73.98	3546	NA
+6682	6682	40.76	-73.985	15150	NA
+6683	6683	40.747	-73.984	2544	NA
+6684	6684	40.77	-73.988	1333	NA
+6685	6685	40.75	-73.984	4436	NA
+6686	6686	40.77	-73.865	1982	NA
+6687	6687	40.759	-73.971	3542	NA
+6688	6688	40.746	-73.993	1193	NA
+6689	6689	40.726	-74.006	3394	NA
+6690	6690	40.748	-73.976	2509	NA
+6691	6691	40.802	-73.957	1247	NA
+6692	6692	40.76	-73.969	1814	NA
+6693	6693	40.756	-73.986	3215	NA
+6694	6694	40.778	-73.952	2787	NA
+6695	6695	40.771	-73.962	1002	NA
+6696	6696	40.76	-73.958	1719	NA
+6697	6697	40.723	-73.986	1656	NA
+6698	6698	40.707	-74.013	1037	NA
+6699	6699	40.756	-73.982	12757	NA
+6700	6700	40.728	-73.975	2	NA
+6701	6701	40.725	-73.984	1999	NA
+6702	6702	40.771	-73.951	3997	NA
+6703	6703	40.749	-73.974	1607	NA
+6704	6704	40.747	-73.892	837	NA
+6705	6705	40.768	-73.97	386	NA
+6706	6706	40.749	-74.006	727	NA
+6707	6707	40.721	-73.984	1163	NA
+6708	6708	40.738	-73.984	3811	NA
+6709	6709	40.716	-73.996	512	NA
+6710	6710	40.754	-73.978	5238	NA
+6711	6711	40.751	-73.972	3456	NA
+6712	6712	40.749	-73.996	1621	NA
+6713	6713	40.763	-73.97	3166	NA
+6714	6714	40.774	-73.952	3033	NA
+6715	6715	40.698	-73.81	7	NA
+6716	6716	40.757	-73.989	4919	NA
+6717	6717	40.746	-74.008	216	NA
+6718	6718	40.754	-73.996	1547	NA
+6719	6719	40.648	-73.781	221	NA
+6720	6720	40.646	-73.79	757	NA
+6721	6721	40.751	-73.971	5203	NA
+6722	6722	40.656	-73.793	14	NA
+6723	6723	40.719	-73.989	1638	NA
+6724	6724	40.769	-73.862	3009	NA
+6725	6725	40.763	-73.968	2814	NA
+6726	6726	40.743	-73.983	1388	NA
+6727	6727	40.726	-73.999	901	NA
+6728	6728	40.75	-73.969	3231	NA
+6729	6729	40.724	-74.008	603	NA
+6730	6730	40.73	-74.007	890	NA
+6731	6731	40.746	-73.977	762	NA
+6732	6732	40.751	-73.991	3751	NA
+6733	6733	40.72	-73.999	1652	NA
+6734	6734	40.733	-73.981	2369	NA
+6735	6735	40.78	-73.946	2073	NA
+6736	6736	40.768	-73.955	832	NA
+6737	6737	40.79	-73.98	257	NA
+6738	6738	40.765	-73.961	2387	NA
+6739	6739	40.751	-73.975	5383	NA
+6740	6740	40.765	-73.974	3626	NA
+6741	6741	40.758	-73.977	2035	NA
+6742	6742	40.77	-73.918	2893	NA
+6743	6743	40.789	-73.974	1577	NA
+6744	6744	40.778	-73.948	1980	NA
+6745	6745	40.737	-73.986	238	NA
+6746	6746	40.745	-73.916	29	NA
+6747	6747	40.771	-73.957	2850	NA
+6748	6748	40.738	-74.005	1245	NA
+6749	6749	40.736	-73.998	3347	NA
+6750	6750	40.797	-73.961	1553	NA
+6751	6751	40.747	-73.993	2665	NA
+6752	6752	40.72	-73.984	296	NA
+6753	6753	40.732	-73.982	3431	NA
+6754	6754	40.739	-73.988	1264	NA
+6755	6755	40.787	-73.977	838	NA
+6756	6756	40.794	-73.967	2100	NA
+6757	6757	40.76	-73.992	1755	NA
+6758	6758	40.773	-73.949	3643	NA
+6759	6759	40.783	-73.979	6907	NA
+6760	6760	40.75	-73.977	4547	NA
+6761	6761	40.718	-73.957	295	NA
+6762	6762	40.748	-73.98	2838	NA
+6763	6763	40.756	-73.899	38	NA
+6764	6764	40.747	-73.98	1170	NA
+6765	6765	40.768	-73.909	14	NA
+6766	6766	40.756	-73.966	581	NA
+6767	6767	40.788	-73.956	797	NA
+6768	6768	40.772	-73.952	1388	NA
+6769	6769	40.791	-73.974	1770	NA
+6770	6770	40.728	-73.982	2154	NA
+6771	6771	40.762	-73.925	1256	NA
+6772	6772	40.741	-73.982	3557	NA
+6773	6773	40.77	-73.924	436	NA
+6774	6774	40.711	-73.967	20	NA
+6775	6775	40.727	-74.006	3028	NA
+6776	6776	40.755	-73.991	2982	NA
+6777	6777	40.708	-74.006	1103	NA
+6778	6778	40.775	-73.951	4468	NA
+6779	6779	40.743	-73.917	473	NA
+6780	6780	40.768	-73.962	4161	NA
+6781	6781	40.746	-73.903	483	NA
+6782	6782	40.75	-73.988	3210	NA
+6783	6783	40.788	-73.978	1186	NA
+6784	6784	40.76	-73.964	1101	NA
+6785	6785	40.769	-73.954	172	NA
+6786	6786	40.764	-73.995	765	NA
+6787	6787	40.688	-73.998	34	NA
+6788	6788	40.787	-73.953	1607	NA
+6789	6789	40.759	-73.972	3637	NA
+6790	6790	40.728	-74.002	1328	NA
+6791	6791	40.777	-73.981	175	NA
+6792	6792	40.736	-73.986	920	NA
+6793	6793	40.718	-73.837	30	NA
+6794	6794	40.727	-73.983	1641	NA
+6795	6795	40.774	-73.958	2511	NA
+6796	6796	40.802	-73.961	1445	NA
+6797	6797	40.768	-73.968	939	NA
+6798	6798	40.647	-73.78	200	NA
+6799	6799	40.813	-73.96	491	NA
+6800	6800	40.751	-73.935	415	NA
+6801	6801	40.757	-73.961	1384	NA
+6802	6802	40.761	-73.971	3494	NA
+6803	6803	40.747	-73.981	4052	NA
+6804	6804	40.696	-73.989	234	NA
+6805	6805	40.739	-73.99	959	NA
+6806	6806	40.812	-73.957	352	NA
+6807	6807	40.749	-73.972	2965	NA
+6808	6808	40.648	-73.785	406	NA
+6809	6809	40.751	-73.944	22	NA
+6810	6810	40.774	-73.959	500	NA
+6811	6811	40.78	-73.949	389	NA
+6812	6812	40.692	-73.997	50	NA
+6813	6813	40.799	-73.971	857	NA
+6814	6814	40.74	-73.991	2008	NA
+6815	6815	40.804	-73.938	1117	NA
+6816	6816	40.727	-74.004	430	NA
+6817	6817	40.739	-73.995	1230	NA
+6818	6818	40.779	-73.959	206	NA
+6819	6819	40.634	-74.013	4	NA
+6820	6820	40.654	-73.807	71	NA
+6821	6821	40.796	-73.935	413	NA
+6822	6822	40.675	-73.863	5	NA
+6823	6823	40.736	-73.991	571	NA
+6824	6824	40.716	-74.012	208	NA
+6825	6825	40.753	-74.004	1212	NA
+6826	6826	40.758	-73.9	44	NA
+6827	6827	40.782	-73.955	311	NA
+6828	6828	40.76	-73.927	211	NA
+6829	6829	40.717	-73.835	71	NA
+6830	6830	40.789	-73.954	266	NA
+6831	6831	40.688	-73.959	8	NA
+6832	6832	40.807	-73.955	70	NA
+6833	6833	40.77	-73.964	393	NA
+6834	6834	40.781	-73.945	211	NA
+6835	6835	40.799	-73.962	394	NA
+6836	6836	40.784	-73.944	118	NA
+6837	6837	40.787	-73.954	2077	NA
+6838	6838	40.743	-73.978	303	NA
+6839	6839	40.745	-73.984	2366	NA
+6840	6840	40.714	-73.959	37	NA
+6841	6841	40.714	-73.962	204	NA
+6842	6842	40.693	-73.966	18	NA
+6843	6843	40.759	-73.993	1463	NA
+6844	6844	40.714	-74.02	3	NA
+6845	6845	40.77	-73.928	214	NA
+6846	6846	40.752	-73.945	53	NA
+6847	6847	40.635	-73.776	1	NA
+6848	6848	40.782	-73.947	284	NA
+6849	6849	40.772	-73.871	450	NA
+6850	6850	40.691	-73.985	54	NA
+6851	6851	40.779	-73.947	972	NA
+6852	6852	40.733	-73.993	599	NA
+6853	6853	40.737	-74.003	46	NA
+6854	6854	40.769	-73.953	387	NA
+6855	6855	40.707	-74	19	NA
+6856	6856	40.747	-73.885	20	NA
+6857	6857	40.643	-73.974	33	NA
+6858	6858	40.742	-74.009	46	NA
+6859	6859	40.641	-73.787	2126	NA
+6860	6860	40.797	-73.937	130	NA
+6861	6861	40.834	-73.941	22	NA
+6862	6862	40.801	-73.967	431	NA
+6863	6863	40.741	-73.947	147	NA
+6864	6864	40.71	-74.001	319	NA
+6865	6865	40.821	-73.954	429	NA
+6866	6866	40.82	-73.913	15	NA
+6867	6867	40.714	-73.997	217	NA
+6868	6868	40.679	-74	543	NA
+6869	6869	40.737	-73.934	120	NA
+6870	6870	40.769	-73.865	229	NA
+6871	6871	40.736	-73.926	149	NA
+6872	6872	40.781	-73.983	601	NA
+6873	6873	40.723	-73.991	652	NA
+6874	6874	40.748	-73.969	80	NA
+6875	6875	40.651	-73.786	181	NA
+6876	6876	40.798	-73.964	605	NA
+6877	6877	40.769	-73.949	70	NA
+6878	6878	40.709	-73.942	16	NA
+6879	6879	40.804	-73.935	40	NA
+6880	6880	40.812	-73.944	8	NA
+6881	6881	40.708	-73.819	39	NA
+6882	6882	40.747	-73.956	164	NA
+6883	6883	40.736	-73.988	438	NA
+6884	6884	40.789	-73.947	161	NA
+6885	6885	40.786	-73.946	119	NA
+6886	6886	40.884	-73.888	1	NA
+6887	6887	40.693	-73.969	84	NA
+6888	6888	40.73	-73.958	22	NA
+6889	6889	40.793	-73.944	140	NA
+6890	6890	40.741	-73.987	468	NA
+6891	6891	40.755	-74.001	53	NA
+6892	6892	40.746	-74.004	37	NA
+6893	6893	40.821	-73.94	12	NA
+6894	6894	40.711	-73.946	14	NA
+6895	6895	40.766	-73.864	19	NA
+6896	6896	40.79	-73.953	213	NA
+6897	6897	40.798	-73.965	21	NA
+6898	6898	40.806	-73.955	178	NA
+6899	6899	40.733	-74.001	197	NA
+6900	6900	40.773	-73.906	206	NA
+6901	6901	40.715	-73.96	255	NA
+6902	6902	40.759	-73.928	46	NA
+6903	6903	40.767	-73.977	308	NA
+6904	6904	40.71	-73.989	34	NA
+6905	6905	40.71	-73.949	27	NA
+6906	6906	40.714	-73.963	29	NA
+6907	6907	40.705	-73.812	33	NA
+6908	6908	40.689	-73.988	13	NA
+6909	6909	40.645	-73.784	21	NA
+6910	6910	40.761	-73.858	29	NA
+6911	6911	40.751	-73.872	2	NA
+6912	6912	40.795	-73.948	58	NA
+6913	6913	40.815	-73.929	3	NA
+6914	6914	40.821	-73.938	21	NA
+6915	6915	40.784	-73.951	449	NA
+6916	6916	40.778	-73.909	42	NA
+6917	6917	40.778	-73.99	26	NA
+6918	6918	40.687	-73.98	110	NA
+6919	6919	40.814	-73.957	102	NA
+6920	6920	40.762	-73.935	91	NA
+6921	6921	40.672	-73.964	60	NA
+6922	6922	40.713	-73.96	35	NA
+6923	6923	40.758	-73.933	173	NA
+6924	6924	40.799	-73.952	255	NA
+6925	6925	40.662	-73.793	11	NA
+6926	6926	40.778	-73.988	150	NA
+6927	6927	40.723	-73.99	705	NA
+6928	6928	40.754	-73.927	2	NA
+6929	6929	40.688	-73.963	1	NA
+6930	6930	40.765	-73.886	24	NA
+6931	6931	40.755	-73.949	21	NA
+6932	6932	40.809	-73.929	40	NA
+6933	6933	40.735	-74.01	74	NA
+6934	6934	40.732	-73.946	1	NA
+6935	6935	34.881	-76.73	1	NA
+6936	6936	40.76	-74.001	38	NA
+6937	6937	40.821	-73.959	2	NA
+6938	6938	40.724	-73.85	24	NA
+6939	6939	40.744	-73.949	143	NA
+6940	6940	40.767	-73.864	19	NA
+6941	6941	40.745	-73.953	129	NA
+6942	6942	40.682	-73.967	78	NA
+6943	6943	40.743	-73.958	28	NA
+6944	6944	40.642	-73.907	1	NA
+6945	6945	40.678	-73.972	22	NA
+6946	6946	40.768	-73.991	196	NA
+6947	6947	40.78	-73.983	184	NA
+6948	6948	40.794	-73.95	51	NA
+6949	6949	40.844	-73.938	26	NA
+6950	6950	40.714	-73.979	21	NA
+6951	6951	40.735	-73.935	1	NA
+6952	6952	40.728	-73.992	53	NA
+6953	6953	40.747	-73.967	31	NA
+6954	6954	40.71	-73.963	90	NA
+6955	6955	40.665	-73.789	9	NA
+6956	6956	40.839	-73.853	6	NA
+6957	6957	40.745	-73.93	37	NA
+6958	6958	40.714	-73.807	14	NA
+6959	6959	40.763	-73.922	83	NA
+6960	6960	40.779	-73.848	1	NA
+6961	6961	40.729	-73.961	4	NA
+6962	6962	40.766	-73.91	17	NA
+6963	6963	40.691	-73.919	1	NA
+6964	6964	40.751	-73.946	52	NA
+6965	6965	40.727	-73.889	28	NA
+6966	6966	40.696	-73.969	20	NA
+6967	6967	40.693	-73.975	9	NA
+6968	6968	40.742	-73.905	93	NA
+6969	6969	40.741	-73.899	41	NA
+6970	6970	40.746	-73.901	101	NA
+6971	6971	40.747	-73.895	27	NA
+6972	6972	40.731	-73.917	70	NA
+6973	6973	40.755	-73.903	7	NA
+6974	6974	40.81	-73.946	6	NA
+6975	6975	40.817	-73.935	8	NA
+6976	6976	40.77	-73.976	24	NA
+6977	6977	40.805	-73.96	41	NA
+6978	6978	40.689	-73.865	1	NA
+6979	6979	40.818	-73.96	19	NA
+6980	6980	40.767	-73.951	73	NA
+6981	6981	40.833	-73.851	9	NA
+6982	6982	40.677	-73.973	97	NA
+6983	6983	40.785	-73.93	32	NA
+6984	6984	40.748	-73.968	56	NA
+6985	6985	40.689	-73.955	33	NA
+6986	6986	40.754	-73.917	51	NA
+6987	6987	40.719	-73.838	98	NA
+6988	6988	40.745	-73.92	88	NA
+6989	6989	40.738	-73.845	46	NA
+6990	6990	40.756	-73.852	2	NA
+6991	6991	40.68	-73.943	6	NA
+6992	6992	40.681	-73.997	23	NA
+6993	6993	40.759	-73.911	17	NA
+6994	6994	40.809	-74.003	1	NA
+6995	6995	40.75	-73.9	9	NA
+6996	6996	40.707	-73.95	59	NA
+6997	6997	40.698	-73.995	186	NA
+6998	6998	40.742	-73.932	4	NA
+6999	6999	40.71	-73.957	33	NA
+7000	7000	40.764	-73.998	119	NA
+7001	7001	40.667	-73.931	2	NA
+7002	7002	40.813	-73.949	29	NA
+7003	7003	40.669	-73.987	12	NA
+7004	7004	40.738	-73.94	10	NA
+7005	7005	40.765	-73.999	210	NA
+7006	7006	40.805	-73.949	23	NA
+7007	7007	40.802	-73.97	51	NA
+7008	7008	40.756	-73.916	15	NA
+7009	7009	40.791	-73.919	6	NA
+7010	7010	40.717	-73.975	11	NA
+7011	7011	40.677	-73.861	4	NA
+7012	7012	40.623	-73.939	1	NA
+7013	7013	40.826	-73.949	27	NA
+7014	7014	40.836	-73.94	10	NA
+7015	7015	40.801	-73.945	7	NA
+7016	7016	40.679	-73.956	9	NA
+7017	7017	40.776	-73.884	19	NA
+7018	7018	40.756	-73.932	6	NA
+7019	7019	40.684	-73.984	21	NA
+7020	7020	40.763	-73.999	74	NA
+7021	7021	40.747	-73.935	18	NA
+7022	7022	41.005	-73.8	5	NA
+7023	7023	40.755	-73.951	29	NA
+7024	7024	40.712	-73.997	21	NA
+7025	7025	40.752	-73.907	10	NA
+7026	7026	40.665	-73.99	9	NA
+7027	7027	40.8	-73.933	32	NA
+7028	7028	40.841	-73.939	39	NA
+7029	7029	40.764	-73.911	23	NA
+7030	7030	40.82	-73.96	6	NA
+7031	7031	40.749	-73.89	28	NA
+7032	7032	40.747	-73.94	54	NA
+7033	7033	40.765	-73.916	26	NA
+7034	7034	40.782	-73.984	36	NA
+7035	7035	40.796	-73.921	7	NA
+7036	7036	40.732	-73.867	23	NA
+7037	7037	40.774	-73.884	5	NA
+7038	7038	40.678	-73.803	47	NA
+7039	7039	40.685	-73.971	20	NA
+7040	7040	40.679	-73.896	1	NA
+7041	7041	40.79	-73.945	13	NA
+7042	7042	40.685	-73.985	6	NA
+7043	7043	40.831	-73.928	3	NA
+7044	7044	40.704	-73.988	20	NA
+7045	7045	40.822	-73.94	20	NA
+7046	7046	41.099	-74.074	1	NA
+7047	7047	40.763	-73.892	8	NA
+7048	7048	39.509	-73.289	1	NA
+7049	7049	40.676	-73.956	3	NA
+7050	7050	40.667	-73.795	32	NA
+7051	7051	40.764	-73.781	4	NA
+7052	7052	40.823	-73.948	11	NA
+7053	7053	40.734	-73.957	1	NA
+7054	7054	40.767	-73.916	11	NA
+7055	7055	40.674	-73.976	16	NA
+7056	7056	40.738	-73.972	10	NA
+7057	7057	40.72	-73.982	25	NA
+7058	7058	40.736	-73.933	15	NA
+7059	7059	40.662	-73.992	5	NA
+7060	7060	40.735	-73.866	8	NA
+7061	7061	40.813	-73.951	15	NA
+7062	7062	40.692	-73.864	5	NA
+7063	7063	40.752	-73.897	32	NA
+7064	7064	40.808	-73.947	88	NA
+7065	7065	40.698	-73.938	1	NA
+7066	7066	40.814	-73.946	12	NA
+7067	7067	40.671	-73.973	4	NA
+7068	7068	40.609	-73.911	1	NA
+7069	7069	40.824	-73.949	24	NA
+7070	7070	40.794	-73.935	5	NA
+7071	7071	40.727	-73.948	4	NA
+7072	7072	40.798	-74.058	1	NA
+7073	7073	40.793	-73.949	15	NA
+7074	7074	40.677	-73.98	51	NA
+7075	7075	40.756	-73.891	3	NA
+7076	7076	40.717	-73.964	37	NA
+7077	7077	40.636	-73.965	1	NA
+7078	7078	40.779	-73.91	12	NA
+7079	7079	40.642	-73.961	2	NA
+7080	7080	40.694	-74.001	1	NA
+7081	7081	40.741	-73.877	2	NA
+7082	7082	40.739	-73.89	26	NA
+7083	7083	40.856	-73.938	8	NA
+7084	7084	40.824	-73.909	3	NA
+7085	7085	40.74	-73.935	43	NA
+7086	7086	40.752	-73.852	6	NA
+7087	7087	40.721	-73.826	4	NA
+7088	7088	40.634	-73.971	9	NA
+7089	7089	40.715	-73.811	1	NA
+7090	7090	40.739	-73.816	1	NA
+7091	7091	40.665	-73.956	6	NA
+7092	7092	40.705	-73.914	1	NA
+7093	7093	40.697	-73.815	9	NA
+7094	7094	40.611	-74.009	1	NA
+7095	7095	40.916	-73.841	5	NA
+7096	7096	40.755	-73.918	7	NA
+7097	7097	40.767	-73.89	29	NA
+7098	7098	40.696	-73.981	29	NA
+7099	7099	40.688	-73.809	27	NA
+7100	7100	40.779	-73.902	1	NA
+7101	7101	-0.562	0	1	NA
+7102	7102	40.701	-73.994	10	NA
+7103	7103	40.752	-73.886	21	NA
+7104	7104	40.807	-73.934	6	NA
+7105	7105	42.25	-73.977	5	NA
+7106	7106	40.855	-73.934	8	NA
+7107	7107	40.804	-73.95	32	NA
+7108	7108	40.727	-73.838	14	NA
+7109	7109	40.764	-74.001	4	NA
+7110	7110	40.761	-73.914	14	NA
+7111	7111	40.797	-73.933	1	NA
+7112	7112	40.825	-73.939	8	NA
+7113	7113	40.683	-73.653	1	NA
+7114	7114	40.744	-73.969	8	NA
+7115	7115	40.755	-73.917	10	NA
+7116	7116	40.676	-73.844	3	NA
+7117	7117	40.693	-73.932	1	NA
+7118	7118	40.775	-73.87	42	NA
+7119	7119	40.668	-73.789	18	NA
+7120	7120	40.764	-73.937	3	NA
+7121	7121	41.286	-73.773	1	NA
+7122	7122	40.696	-73.947	7	NA
+7123	7123	40.791	-73.95	9	NA
+7124	7124	40.853	-73.935	14	NA
+7125	7125	40.67	-73.942	8	NA
+7126	7126	40.837	-73.941	2	NA
+7127	7127	40.692	-73.966	10	NA
+7128	7128	40.71	-73.954	13	NA
+7129	7129	40.751	-73.906	2	NA
+7130	7130	40.676	-73.969	8	NA
+7131	7131	42.2	-96.369	1	NA
+7132	7132	40.813	-73.943	9	NA
+7133	7133	40.802	-73.94	7	NA
+7134	7134	40.778	-73.921	2	NA
+7135	7135	40.675	-73.808	1	NA
+7136	7136	40.653	-73.951	4	NA
+7137	7137	40.646	-74.157	6	NA
+7138	7138	40.661	-73.792	41	NA
+7139	7139	40.787	-73.944	8	NA
+7140	7140	40.664	-73.979	7	NA
+7141	7141	40.741	-73.888	2	NA
+7142	7142	40.771	-73.941	1	NA
+7143	7143	40.671	-73.986	3	NA
+7144	7144	40.754	-73.888	1	NA
+7145	7145	40.39	-73.851	5	NA
+7146	7146	40.723	-74.061	1	NA
+7147	7147	40.753	-73.942	2	NA
+7148	7148	40.743	-73.899	7	NA
+7149	7149	40.778	-73.861	1	NA
+7150	7150	40.738	-73.877	8	NA
+7151	7151	40.537	-73.914	1	NA
+7152	7152	40.476	-74.277	1	NA
+7153	7153	40.739	-73.976	13	NA
+7154	7154	40.766	-73.842	1	NA
+7155	7155	40.66	-73.949	1	NA
+7156	7156	40.762	-73.934	7	NA
+7157	7157	40.742	-73.933	6	NA
+7158	7158	40.736	-73.875	6	NA
+7159	7159	40.731	-73.871	3	NA
+7160	7160	40.812	-73.928	7	NA
+7161	7161	40.736	-73.87	5	NA
+7162	7162	40.811	-73.925	2	NA
+7163	7163	40.838	-73.913	11	NA
+7164	7164	40.863	-73.837	1	NA
+7165	7165	40.688	-73.814	1	NA
+7166	7166	40.631	-73.945	1	NA
+7167	7167	40.673	-73.79	2	NA
+7168	7168	40.872	-73.882	1	NA
+7169	7169	40.786	-73.984	4	NA
+7170	7170	40.743	-73.959	16	NA
+7171	7171	40.659	-73.803	4	NA
+7172	7172	40.661	-73.963	11	NA
+7173	7173	40.744	-73.884	16	NA
+7174	7174	40.78	-73.969	5	NA
+7175	7175	40.816	-73.913	2	NA
+7176	7176	40.748	-73.833	7	NA
+7177	7177	40.687	-73.989	7	NA
+7178	7178	40.78	-73.97	37	NA
+7179	7179	40.731	-73.901	2	NA
+7180	7180	40.807	-73.933	6	NA
+7181	7181	40.666	-73.991	3	NA
+7182	7182	40.783	-73.836	2	NA
+7183	7183	40.722	0	6	NA
+7184	7184	40.771	-73.93	7	NA
+7185	7185	40.68	-73.957	5	NA
+7186	7186	40.759	-73.855	8	NA
+7187	7187	40.777	-73.828	1	NA
+7188	7188	40.706	-73.963	1	NA
+7189	7189	40.717	-73.96	19	NA
+7190	7190	40.746	-73.952	6	NA
+7191	7191	40.75	-73.882	9	NA
+7192	7192	40.753	-0.883	1	NA
+7193	7193	40.747	-73.879	3	NA
+7194	7194	40.874	-73.91	2	NA
+7195	7195	40.759	-73.956	1	NA
+7196	7196	40.762	-73.892	6	NA
+7197	7197	40.768	-73.917	2	NA
+7198	7198	40.7	-73.995	4	NA
+7199	7199	40.756	-73.831	1	NA
+7200	7200	40.769	-73.837	1	NA
+7201	7201	40.707	-73.805	3	NA
+7202	7202	40.732	-73.842	9	NA
+7203	7203	40.718	-73.854	5	NA
+7204	7204	40.727	-73.905	15	NA
+7205	7205	40.702	-73.938	3	NA
+7206	7206	40.808	-73.926	3	NA
+7207	7207	40.796	-73.977	4	NA
+7208	7208	40.726	-73.839	5	NA
+7209	7209	40.728	-73.858	11	NA
+7210	7210	40.821	-73.913	4	NA
+7211	7211	40.829	-73.947	7	NA
+7212	7212	40.727	-73.965	1	NA
+7213	7213	40.722	-73.978	12	NA
+7214	7214	40.741	-73.889	1	NA
+7215	7215	40.769	-73.948	13	NA
+7216	7216	40.886	-74.094	1	NA
+7217	7217	40.667	-73.957	2	NA
+7218	7218	40.759	-73.953	5	NA
+7219	7219	40.692	-73.992	12	NA
+7220	7220	40.629	-74.026	7	NA
+7221	7221	40.763	-73.807	1	NA
+7222	7222	40.739	-73.877	1	NA
+7223	7223	40.638	-73.966	3	NA
+7224	7224	40.667	-73.988	11	NA
+7225	7225	40.763	-73.873	6	NA
+7226	7226	40.835	-73.924	1	NA
+7227	7227	40.789	-73.964	6	NA
+7228	7228	40.716	-73.85	2	NA
+7229	7229	40.64	-73.98	1	NA
+7230	7230	40.827	-73.916	1	NA
+7231	7231	40.763	-73.834	2	NA
+7232	7232	40.693	-73.906	4	NA
+7233	7233	40.737	-73.876	11	NA
+7234	7234	40.648	-73.975	11	NA
+7235	7235	40.741	-73.838	3	NA
+7236	7236	40.657	-73.789	2	NA
+7237	7237	40.764	-73.833	5	NA
+7238	7238	40.622	-73.917	1	NA
+7239	7239	40.585	-73.983	1	NA
+7240	7240	40.677	-73.942	2	NA
+7241	7241	40.625	-73.965	7	NA
+7242	7242	40.777	-73.919	6	NA
+7243	7243	40.719	-73.834	9	NA
+7244	7244	40.658	-73.94	2	NA
+7245	7245	40.765	-73.915	3	NA
+7246	7246	40.761	-74.03	1	NA
+7247	7247	0.759	-73.989	1	NA
+7248	7248	40.74	-73.844	1	NA
+7249	7249	40.74	-73.932	2	NA
+7250	7250	40.658	-74	3	NA
+7251	7251	40.747	-73.803	2	NA
+7252	7252	40.801	-73.795	3	NA
+7253	7253	40.725	-73.934	4	NA
+7254	7254	40.711	-73.799	2	NA
+7255	7255	40.716	-73.824	1	NA
+7256	7256	40.772	-73.936	1	NA
+7257	7257	40.656	-73.889	1	NA
+7258	7258	40.78	-73.94	7	NA
+7259	7259	40.769	-73.923	2	NA
+7260	7260	40.909	-73.775	2	NA
+7261	7261	40.83	-73.918	5	NA
+7262	7262	40.801	-73.933	10	NA
+7263	7263	40.673	-73.98	8	NA
+7264	7264	40.753	-73.884	5	NA
+7265	7265	40.828	-73.92	1	NA
+7266	7266	40.752	-73.827	3	NA
+7267	7267	40.842	-73.898	5	NA
+7268	7268	40.675	-73.875	2	NA
+7269	7269	40.618	-73.964	3	NA
+7270	7270	40.835	-73.865	1	NA
+7271	7271	40.741	-73.882	4	NA
+7272	7272	40.838	-73.943	19	NA
+7273	7273	40.724	-74.039	2	NA
+7274	7274	40.671	-73.945	1	NA
+7275	7275	40.683	-73.987	1	NA
+7276	7276	40.852	-73.94	8	NA
+7277	7277	40.659	-73.983	2	NA
+7278	7278	40.862	-73.928	1	NA
+7279	7279	40.719	-73.792	3	NA
+7280	7280	40.873	-73.884	3	NA
+7281	7281	40.73	-73.967	3	NA
+7282	7282	40.709	-73.963	7	NA
+7283	7283	40.651	-74.01	2	NA
+7284	7284	40.742	-73.921	14	NA
+7285	7285	40.826	-73.919	1	NA
+7286	7286	40.693	-73.959	1	NA
+7287	7287	40.687	-73.973	12	NA
+7288	7288	40.805	-73.933	4	NA
+7289	7289	40.675	-73.804	5	NA
+7290	7290	40.668	-73.79	3	NA
+7291	7291	40.627	-73.995	2	NA
+7292	7292	40.761	-73.939	8	NA
+7293	7293	40.765	-73.891	3	NA
+7294	7294	40.765	-73.875	2	NA
+7295	7295	40.846	-73.843	1	NA
+7296	7296	40.724	-73.977	7	NA
+7297	7297	40.704	-73.961	6	NA
+7298	7298	40.664	-73.996	2	NA
+7299	7299	40.653	-74.003	6	NA
+7300	7300	40.707	-73.947	3	NA
+7301	7301	40.76	-73.907	3	NA
+7302	7302	40.756	-73.897	11	NA
+7303	7303	40.713	-73.985	2	NA
+7304	7304	40.718	-73.796	1	NA
+7305	7305	40.68	-73.91	1	NA
+7306	7306	40.742	-73.959	6	NA
+7307	7307	40.736	-73.714	1	NA
+7308	7308	40.594	-73.988	3	NA
+7309	7309	40.688	-74.019	1	NA
+7310	7310	40.75	-73.859	2	NA
+7311	7311	40.694	-73.831	4	NA
+7312	7312	40.704	-73.81	1	NA
+7313	7313	40.894	-74.076	3	NA
+7314	7314	40.754	0	4	NA
+7315	7315	40.622	-73.984	1	NA
+7316	7316	40.699	-73.905	1	NA
+7317	7317	40.632	-74.013	2	NA
+7318	7318	40.878	-73.905	1	NA
+7319	7319	40.729	-73.906	4	NA
+7320	7320	40.721	-74.019	1	NA
+7321	7321	40.617	-73.974	4	NA
+7322	7322	40.608	-74.003	2	NA
+7323	7323	40.779	-73.918	8	NA
+7324	7324	40.682	-73.975	9	NA
+7325	7325	40.74	-74.028	2	NA
+7326	7326	40.755	-74.011	1	NA
+7327	7327	40.781	-73.975	2	NA
+7328	7328	40.669	-73.938	1	NA
+7329	7329	40.782	-73.916	2	NA
+7330	7330	40.705	-73.911	2	NA
+7331	7331	40.665	-73.791	3	NA
+7332	7332	40.832	-73.936	6	NA
+7333	7333	40.83	-73.993	1	NA
+7334	7334	40.728	-73.977	5	NA
+7335	7335	40.654	-73.958	7	NA
+7336	7336	40.719	-73.887	1	NA
+7337	7337	40.828	-73.912	3	NA
+7338	7338	40.727	-73.833	3	NA
+7339	7339	40.701	-73.831	5	NA
+7340	7340	40.609	-74.082	6	NA
+7341	7341	40.675	-73.805	5	NA
+7342	7342	40.678	-73.966	2	NA
+7343	7343	40.708	-73.922	2	NA
+7344	7344	40.728	-73.888	4	NA
+7345	7345	40.781	-73.915	2	NA
+7346	7346	40.741	-73.965	1	NA
+7347	7347	40.83	-73.937	3	NA
+7348	7348	40.706	-73.803	5	NA
+7349	7349	40.628	-74.018	1	NA
+7350	7350	40.634	-73.969	1	NA
+7351	7351	40.737	-73.904	1	NA
+7352	7352	40.608	-74.034	5	NA
+7353	7353	40.706	-73.923	8	NA
+7354	7354	40.818	-73.966	1	NA
+7355	7355	40.697	-73.974	6	NA
+7356	7356	40.77	-73.835	2	NA
+7357	7357	40.705	-73.831	2	NA
+7358	7358	40.695	-73.945	1	NA
+7359	7359	40.74	-73.897	1	NA
+7360	7360	40.157	-73.741	1	NA
+7361	7361	40.695	-73.925	1	NA
+7362	7362	40.705	-74.045	1	NA
+7363	7363	40.767	-73.686	1	NA
+7364	7364	40.717	-73.953	4	NA
+7365	7365	40.673	-74.029	1	NA
+7366	7366	40.7	-73.981	2	NA
+7367	7367	40.642	-73.967	2	NA
+7368	7368	40.758	-73.881	1	NA
+7369	7369	40.745	-73.836	1	NA
+7370	7370	40.745	-73.842	3	NA
+7371	7371	40.7	-73.927	1	NA
+7372	7372	40.726	-73.849	3	NA
+7373	7373	40.756	-73.744	1	NA
+7374	7374	40.76	-73.891	7	NA
+7375	7375	40.656	-73.805	1	NA
+7376	7376	40.738	-73.718	1	NA
+7377	7377	40.639	-73.976	1	NA
+7378	7378	40.608	-73.961	1	NA
+7379	7379	40.707	-73.939	2	NA
+7380	7380	40.726	-73.896	1	NA
+7381	7381	40.606	-74.006	1	NA
+7382	7382	40.63	-74.014	1	NA
+7383	7383	40.92	-73.904	1	NA
+7384	7384	40.646	-73.995	1	NA
+7385	7385	40.638	-73.788	1	NA
+7386	7386	40.726	-73.871	1	NA
+7387	7387	40.745	-73.9	4	NA
+7388	7388	40.737	-74.062	1	NA
+7389	7389	40.69	-73.961	2	NA
+7390	7390	40.72	-73.968	1	NA
+7391	7391	40.704	-73.92	1	NA
+7392	7392	40.759	-73.861	1	NA
+7393	7393	40.71	-73.797	1	NA
+7394	7394	40.662	-73.799	1	NA
+7395	7395	40.666	-73.788	1	NA
+7396	7396	40.735	-73.723	2	NA
+7397	7397	40.763	-0.037	1	NA
+7398	7398	40.723	-73.82	1	NA
+7399	7399	40.684	-73.864	1	NA
+7400	7400	40.927	-73.924	1	NA
+7401	7401	40.785	-73.937	1	NA
+7402	7402	40.687	-73.954	3	NA
+7403	7403	40.686	-73.939	1	NA
+7404	7404	40.721	-73.84	1	NA
+7405	7405	40.75	-73.961	1	NA
+7406	7406	40.77	-73.936	1	NA
+7407	7407	40.602	-73.989	1	NA
+7408	7408	40.851	-73.943	1	NA
+7409	7409	40.759	-73.889	5	NA
+7410	7410	40.639	-73.98	2	NA
+7411	7411	40.814	-73.965	6	NA
+7412	7412	40.765	-73.819	3	NA
+7413	7413	40.872	-73.973	1	NA
+7414	7414	40.628	-73.971	2	NA
+7415	7415	40.652	-73.792	1	NA
+7416	7416	40.742	-73.947	1	NA
+7417	7417	40.835	-73.922	1	NA
+7418	7418	40.599	-73.948	4	NA
+7419	7419	40.622	-73.946	1	NA
+7420	7420	40.662	-73.954	3	NA
+7421	7421	40.741	-73.785	1	NA
+7422	7422	40.707	-73.99	1	NA
+7423	7423	40.692	-73.978	1	NA
+7424	7424	40.642	-73.807	1	NA
+7425	7425	40.73	-74.025	1	NA
+7426	7426	40.635	-74.02	1	NA
+7427	7427	40.659	-73.931	3	NA
+7428	7428	40.663	-73.926	1	NA
+7429	7429	40.753	-74.006	3	NA
+7430	7430	40.683	-73.929	7	NA
+7431	7431	40.676	-73.872	1	NA
+7432	7432	40.738	-73.878	1	NA
+7433	7433	40.629	-73.957	2	NA
+7434	7434	40.677	-74.041	4	NA
+7435	7435	41.205	-73.093	1	NA
+7436	7436	40.708	-73.838	1	NA
+7437	7437	40.643	-73.914	1	NA
+7438	7438	41.173	-73.158	1	NA
+7439	7439	40.73	-73.858	1	NA
+7440	7440	40.862	-73.867	2	NA
+7441	7441	40.862	-73.934	1	NA
+7442	7442	40.695	-74.03	3	NA
+7443	7443	40.636	-74.024	1	NA
+7444	7444	40.7	-73.909	1	NA
+7445	7445	40.687	-73.94	1	NA
+7446	7446	40.757	-73.823	1	NA
+7447	7447	40.675	-74.079	1	NA
+7448	7448	40.782	-73.837	2	NA
+7449	7449	40.865	-74.147	6	NA
+7450	7450	40.725	-73.831	2	NA
+7451	7451	40.732	-73.835	1	NA
+7452	7452	40.625	-74.042	1	NA
+7453	7453	40.698	-73.808	3	NA
+7454	7454	40.797	-73.981	5	NA
+7455	7455	40.657	-74.004	1	NA
+7456	7456	40.707	-73.968	3	NA
+7457	7457	40.688	-73.716	1	NA
+7458	7458	40.729	-74.015	2	NA
+7459	7459	40.699	-73.922	6	NA
+7460	7460	40.785	-73.795	1	NA
+7461	7461	40.881	-73.919	1	NA
+7462	7462	40.762	-73.88	1	NA
+7463	7463	40.732	-73.734	1	NA
+7464	7464	40.687	-73.909	1	NA
+7465	7465	40.679	-73.948	6	NA
+7466	7466	40.867	-73.92	2	NA
+7467	7467	40.872	-73.918	1	NA
+7468	7468	41.442	-74.422	1	NA
+7469	7469	40.76	-73.956	2	NA
+7470	7470	40.687	-73.812	1	NA
+7471	7471	40.843	-73.848	1	NA
+7472	7472	40.581	-73.964	2	NA
+7473	7473	40.713	-73.793	1	NA
+7474	7474	40.688	-73.952	1	NA
+7475	7475	40.726	-73.963	1	NA
+7476	7476	40.1	-73.979	1	NA
+7477	7477	40.629	-73.966	2	NA
+7478	7478	40.76	-73.897	1	NA
+7479	7479	40.723	-73.961	1	NA
+7480	7480	40.726	-73.837	1	NA
+7481	7481	40.577	-73.963	1	NA
+7482	7482	40.727	-73.9	1	NA
+7483	7483	40.76	-74.01	1	NA
+7484	7484	40.79	-73.885	1	NA
+7485	7485	40.742	-74.867	1	NA
+7486	7486	40.632	-73.892	1	NA
+7487	7487	40.843	-73.872	2	NA
+7488	7488	40.71	-73.789	2	NA
+7489	7489	40.815	-73.886	1	NA
+7490	7490	40.911	-73.849	1	NA
+7491	7491	40.78	-73.992	1	NA
+7492	7492	40.73	-73.816	1	NA
+7493	7493	40.753	-74.011	5	NA
+7494	7494	40.696	-73.839	1	NA
+7495	7495	40.704	-73.996	2	NA
+7496	7496	40.762	-73.881	1	NA
+7497	7497	40.672	-74.012	6	NA
+7498	7498	40.754	-73.971	1998	NA
+7499	7499	40.742	-74.003	1865	NA
+7500	7500	40.752	-73.985	3256	NA
+7501	7501	40.759	-73.968	2245	NA
+7502	7502	40.712	-74.009	1269	NA
+7503	7503	40.762	-73.979	51471	NA
+7504	7504	40.775	-73.977	1603	NA
+7505	7505	40.759	-74	633	NA
+7506	7506	40.759	-73.982	3743	NA
+7507	7507	40.764	-73.981	9944	NA
+7508	7508	40.753	-73.991	529	NA
+7509	7509	40.799	-73.959	812	NA
+7510	7510	40.746	-73.988	5753	NA
+7511	7511	40.801	-73.958	2214	NA
+7512	7512	40.748	-73.979	4442	NA
+7513	7513	40.758	-73.973	7194	NA
+7514	7514	40.763	-73.959	2394	NA
+7515	7515	40.753	-73.993	7087	NA
+7516	7516	40.77	-73.955	2384	NA
+7517	7517	40.708	-74.012	1790	NA
+7518	7518	40.71	-74.005	194	NA
+7519	7519	40.762	-73.976	2638	NA
+7520	7520	40.748	-74.005	1566	NA
+7521	7521	40.744	-73.983	2789	NA
+7522	7522	40.765	-73.976	4552	NA
+7523	7523	40.73	-73.982	252	NA
+7524	7524	40.759	-73.981	3956	NA
+7525	7525	40.733	-74.005	374	NA
+7526	7526	40.75	-73.982	2039	NA
+7527	7527	40.726	-73.989	1141	NA
+7528	7528	40.751	-73.994	12132	NA
+7529	7529	40.759	-73.984	6200	NA
+7530	7530	40.803	-73.968	1902	NA
+7531	7531	40.768	-73.911	97	NA
+7532	7532	40.772	-73.956	2816	NA
+7533	7533	40.748	-73.988	5122	NA
+7534	7534	40.773	-73.966	221	NA
+7535	7535	40.776	-73.952	391	NA
+7536	7536	40.735	-73.979	588	NA
+7537	7537	40.771	-73.96	2923	NA
+7538	7538	40.748	-73.995	335	NA
+7539	7539	40.789	-73.977	602	NA
+7540	7540	40.746	-73.989	2056	NA
+7541	7541	40.66	-73.792	30	NA
+7542	7542	40.791	-73.973	784	NA
+7543	7543	40.727	-73.999	488	NA
+7544	7544	40.751	-73.998	1317	NA
+7545	7545	40.76	-73.981	4961	NA
+7546	7546	40.723	-74.001	185	NA
+7547	7547	40.756	-73.977	2646	NA
+7548	7548	40.732	-73.952	32	NA
+7549	7549	40.773	-73.965	823	NA
+7550	7550	40.801	-73.969	1410	NA
+7551	7551	40.679	-73.996	235	NA
+7552	7552	40.75	-73.97	2185	NA
+7553	7553	40.712	-73.784	6	NA
+7554	7554	40.763	-73.976	2128	NA
+7555	7555	40.76	-73.978	2654	NA
+7556	7556	40.705	-74.018	176	NA
+7557	7557	40.647	-73.784	33	NA
+7558	7558	40.737	-73.996	610	NA
+7559	7559	40.714	-74.003	958	NA
+7560	7560	40.715	-74.014	1931	NA
+7561	7561	40.792	-73.974	2411	NA
+7562	7562	40.722	-73.986	1417	NA
+7563	7563	40.713	-74.006	71	NA
+7564	7564	40.794	-73.975	265	NA
+7565	7565	40.645	-73.788	1073	NA
+7566	7566	40.743	-73.995	338	NA
+7567	7567	40.763	-73.993	2518	NA
+7568	7568	40.644	-73.795	5	NA
+7569	7569	40.775	-73.91	117	NA
+7570	7570	40.739	-73.987	4611	NA
+7571	7571	40.783	-73.945	2357	NA
+7572	7572	40.768	-73.978	162	NA
+7573	7573	40.742	-73.949	142	NA
+7574	7574	40.79	-73.977	2266	NA
+7575	7575	40.718	-74.011	421	NA
+7576	7576	40.711	-74.014	422	NA
+7577	7577	40.807	-73.936	13	NA
+7578	7578	40.641	-73.969	4	NA
+7579	7579	40.718	-74.001	414	NA
+7580	7580	40.777	-73.96	1200	NA
+7581	7581	40.681	-73.999	1017	NA
+7582	7582	40.757	-73.978	2578	NA
+7583	7583	40.814	-73.96	1765	NA
+7584	7584	40.734	-73.871	72	NA
+7585	7585	40.703	-73.987	91	NA
+7586	7586	40.768	-73.987	1398	NA
+7587	7587	40.8	-73.968	2271	NA
+7588	7588	40.725	-73.997	1385	NA
+7589	7589	40.75	-73.995	3578	NA
+7590	7590	40.752	-73.995	1141	NA
+7591	7591	40.761	-73.988	3912	NA
+7592	7592	40.712	-73.999	83	NA
+7593	7593	40.708	-74.014	680	NA
+7594	7594	40.76	-73.977	2191	NA
+7595	7595	40.71	-74.016	2438	NA
+7596	7596	40.749	-73.947	63	NA
+7597	7597	40.765	-73.983	2385	NA
+7598	7598	40.748	-74.007	39	NA
+7599	7599	40.773	-73.926	139	NA
+7600	7600	40.793	-73.975	2596	NA
+7601	7601	40.768	-73.997	220	NA
+7602	7602	40.757	-73.969	2626	NA
+7603	7603	40.757	-73.962	489	NA
+7604	7604	40.776	-73.964	588	NA
+7605	7605	40.734	-73.977	905	NA
+7606	7606	40.713	-74.012	330	NA
+7607	7607	40.801	-73.968	2297	NA
+7608	7608	40.751	-73.941	300	NA
+7609	7609	40.718	-74.015	1024	NA
+7610	7610	40.748	-73.971	1025	NA
+7611	7611	40.752	-73.992	1257	NA
+7612	7612	40.798	-73.923	128	NA
+7613	7613	40.841	-73.943	377	NA
+7614	7614	40.747	-73.975	1054	NA
+7615	7615	40.715	-74.017	755	NA
+7616	7616	40.761	-73.917	226	NA
+7617	7617	40.748	-73.941	132	NA
+7618	7618	40.785	-73.947	341	NA
+7619	7619	40.709	-74.007	487	NA
+7620	7620	40.771	-73.969	76	NA
+7621	7621	40.713	-74.007	617	NA
+7622	7622	40.779	-73.984	266	NA
+7623	7623	40.687	-73.979	222	NA
+7624	7624	40.723	-73.944	1	NA
+7625	7625	40.754	-73.902	42	NA
+7626	7626	40.742	-73.979	245	NA
+7627	7627	40.742	-73.995	297	NA
+7628	7628	40.786	-73.98	1753	NA
+7629	7629	40.765	-73.989	167	NA
+7630	7630	40.766	-73.97	929	NA
+7631	7631	40.745	-74.002	869	NA
+7632	7632	40.772	-73.955	294	NA
+7633	7633	40.739	-73.848	22	NA
+7634	7634	40.775	-73.979	75	NA
+7635	7635	40.704	-73.932	3	NA
+7636	7636	40.742	-73.992	875	NA
+7637	7637	40.738	-73.938	124	NA
+7638	7638	40.667	-73.802	52	NA
+7639	7639	40.753	-73.984	2157	NA
+7640	7640	40.724	-74.006	391	NA
+7641	7641	40.716	-74.006	209	NA
+7642	7642	40.709	-73.959	258	NA
+7643	7643	40.709	-73.997	60	NA
+7644	7644	40.772	-73.957	327	NA
+7645	7645	40.714	-74.002	38	NA
+7646	7646	40.776	-73.957	246	NA
+7647	7647	40.78	-73.961	465	NA
+7648	7648	40.764	-73.994	538	NA
+7649	7649	40.733	-73.986	564	NA
+7650	7650	40.795	-73.942	250	NA
+7651	7651	40.802	-73.942	45	NA
+7652	7652	40.734	-74.008	267	NA
+7653	7653	40.798	-73.934	158	NA
+7654	7654	40.769	-73.866	425	NA
+7655	7655	40.699	-73.992	62	NA
+7656	7656	40.688	-73.996	351	NA
+7657	7657	40.792	-73.973	523	NA
+7658	7658	40.716	-73.828	41	NA
+7659	7659	40.746	-74.006	717	NA
+7660	7660	40.788	-73.941	202	NA
+7661	7661	40.737	-74.004	116	NA
+7662	7662	40.703	-73.99	179	NA
+7663	7663	40.763	-73.957	901	NA
+7664	7664	40.733	-73.974	132	NA
+7665	7665	40.713	-73.963	55	NA
+7666	7666	40.753	-72.183	1	NA
+7667	7667	40.69	-73.97	78	NA
+7668	7668	40.767	-73.985	1157	NA
+7669	7669	40.769	-73.973	50	NA
+7670	7670	40.79	-73.963	2	NA
+7671	7671	40.74	-73.974	484	NA
+7672	7672	40.689	-73.994	18	NA
+7673	7673	40.793	-73.945	78	NA
+7674	7674	40.764	-73.916	73	NA
+7675	7675	40.768	-73.908	52	NA
+7676	7676	40.691	-73.988	64	NA
+7677	7677	40.697	-73.983	79	NA
+7678	7678	40.767	-73.959	623	NA
+7679	7679	40.751	-73.943	130	NA
+7680	7680	40.739	-74.01	582	NA
+7681	7681	40.739	-74.002	422	NA
+7682	7682	40.645	-73.778	240	NA
+7683	7683	40.705	-74.005	363	NA
+7684	7684	40.719	-73.975	33	NA
+7685	7685	40.686	-73.98	36	NA
+7686	7686	40.737	-74.01	59	NA
+7687	7687	40.717	-74.011	504	NA
+7688	7688	40.736	-73.977	219	NA
+7689	7689	40.774	-73.925	81	NA
+7690	7690	40.721	-74.003	186	NA
+7691	7691	40.776	-73.908	6	NA
+7692	7692	40.821	-73.943	39	NA
+7693	7693	40.658	-73.795	87	NA
+7694	7694	40.74	-74.007	330	NA
+7695	7695	40.647	-73.961	2	NA
+7696	7696	40.701	-73.988	322	NA
+7697	7697	40.752	-73.961	2	NA
+7698	7698	40.772	-73.954	180	NA
+7699	7699	40.755	-73.961	36	NA
+7700	7700	40.709	-73.999	15	NA
+7701	7701	40.648	-73.786	376	NA
+7702	7702	40.67	-73.997	22	NA
+7703	7703	40.874	-73.909	1	NA
+7704	7704	40.692	-73.991	55	NA
+7705	7705	40.758	-73.93	9	NA
+7706	7706	40.745	-73.892	8	NA
+7707	7707	40.799	-73.937	136	NA
+7708	7708	40.684	-74.001	52	NA
+7709	7709	40.752	-73.924	45	NA
+7710	7710	40.69	-73.955	58	NA
+7711	7711	40.743	-73.914	58	NA
+7712	7712	40.732	-74.005	115	NA
+7713	7713	40.717	-74.007	256	NA
+7714	7714	40.789	-73.979	237	NA
+7715	7715	40.731	-73.984	205	NA
+7716	7716	40.741	-73.904	29	NA
+7717	7717	40.69	-73.81	70	NA
+7718	7718	40.76	-73.92	58	NA
+7719	7719	40.713	-73.957	63	NA
+7720	7720	40.707	-74.018	211	NA
+7721	7721	40.744	-73.971	38	NA
+7722	7722	40.711	-74	43	NA
+7723	7723	40.746	-73.93	5	NA
+7724	7724	40.782	-73.97	12	NA
+7725	7725	40.812	-73.95	61	NA
+7726	7726	40.644	-73.785	36	NA
+7727	7727	40.773	-73.868	189	NA
+7728	7728	40.763	-73.85	6	NA
+7729	7729	40.74	-74.01	65	NA
+7730	7730	40.801	-73.97	89	NA
+7731	7731	40.785	-73.971	69	NA
+7732	7732	40.796	-73.929	40	NA
+7733	7733	40.747	-73.948	119	NA
+7734	7734	40.666	-73.794	8	NA
+7735	7735	40.76	-73.933	11	NA
+7736	7736	40.767	-73.901	41	NA
+7737	7737	40.77	-73.986	224	NA
+7738	7738	40.761	-73.88	4	NA
+7739	7739	40.773	-73.871	433	NA
+7740	7740	40.799	-73.924	77	NA
+7741	7741	40.727	-73.982	53	NA
+7742	7742	40.734	-74.009	113	NA
+7743	7743	40.676	-73.999	15	NA
+7744	7744	40.729	-73.996	335	NA
+7745	7745	40.66	-73.8	2	NA
+7746	7746	40.756	-73.879	19	NA
+7747	7747	40.693	-73.967	60	NA
+7748	7748	40.661	-73.806	98	NA
+7749	7749	40.733	-73.952	88	NA
+7750	7750	40.663	-73.804	97	NA
+7751	7751	40.809	-73.941	75	NA
+7752	7752	40.705	-73.818	55	NA
+7753	7753	40.794	-73.964	33	NA
+7754	7754	40.787	-73.962	1	NA
+7755	7755	40.735	-73.874	95	NA
+7756	7756	40.767	-73.868	1	NA
+7757	7757	40.643	-73.783	20	NA
+7758	7758	40.723	-73.939	28	NA
+7759	7759	40.664	-73.991	4	NA
+7760	7760	40.622	-73.975	16	NA
+7761	7761	40.757	-73.915	108	NA
+7762	7762	40.771	-73.903	120	NA
+7763	7763	40.717	-73.994	71	NA
+7764	7764	40.801	-73.953	9	NA
+7765	7765	40.83	-73.928	10	NA
+7766	7766	40.673	-73.973	28	NA
+7767	7767	40.772	-73.962	145	NA
+7768	7768	40.703	-74.006	14	NA
+7769	7769	40.716	-73.958	76	NA
+7770	7770	40.688	-74.001	18	NA
+7771	7771	40.782	-73.826	12	NA
+7772	7772	40.807	-73.94	14	NA
+7773	7773	40.805	-73.923	2	NA
+7774	7774	40.773	-74.001	2	NA
+7775	7775	40.822	-73.939	37	NA
+7776	7776	40.767	-73.919	135	NA
+7777	7777	40.733	-73.877	5	NA
+7778	7778	40.753	-73.964	113	NA
+7779	7779	40.747	-73.999	20	NA
+7780	7780	40.722	-74.011	27	NA
+7781	7781	40.729	-73.859	16	NA
+7782	7782	40.76	-73.916	12	NA
+7783	7783	40.685	-74.001	62	NA
+7784	7784	40.749	-73.949	16	NA
+7785	7785	40.688	-73.833	2	NA
+7786	7786	40.764	-73.876	28	NA
+7787	7787	40.635	-73.992	2	NA
+7788	7788	40.709	-73.796	2	NA
+7789	7789	40.691	-73.979	2	NA
+7790	7790	40.712	-73.96	78	NA
+7791	7791	40.665	-73.808	1	NA
+7792	7792	40.75	-74.001	35	NA
+7793	7793	40.732	-73.726	10	NA
+7794	7794	40.676	-73.974	14	NA
+7795	7795	40.818	-73.938	75	NA
+7796	7796	40.679	-73.972	13	NA
+7797	7797	40.702	-73.983	46	NA
+7798	7798	40.707	-74.003	103	NA
+7799	7799	40.793	-73.95	139	NA
+7800	7800	40.665	-73.787	13	NA
+7801	7801	40.726	-73.897	2	NA
+7802	7802	40.721	-73.958	28	NA
+7803	7803	40.71	-73.951	39	NA
+7804	7804	40.637	-73.973	8	NA
+7805	7805	40.722	-73.95	58	NA
+7806	7806	40.747	-73.966	6	NA
+7807	7807	40.7	-73.941	31	NA
+7808	7808	40.665	-73.804	8	NA
+7809	7809	40.712	-73.952	20	NA
+7810	7810	40.789	-73.95	34	NA
+7811	7811	40.792	-73.921	1	NA
+7812	7812	40.768	-73.897	20	NA
+7813	7813	40.715	-73.939	26	NA
+7814	7814	40.756	-73.907	8	NA
+7815	7815	40.693	-73.765	1	NA
+7816	7816	40.76	-73.925	70	NA
+7817	7817	40.733	-73.967	1	NA
+7818	7818	40.825	-73.947	56	NA
+7819	7819	40.711	-73.934	5	NA
+7820	7820	40.731	-73.875	26	NA
+7821	7821	40.809	-73.953	36	NA
+7822	7822	40.741	-73.973	37	NA
+7823	7823	40.801	-73.971	46	NA
+7824	7824	40.703	-73.934	9	NA
+7825	7825	40.746	-73.926	28	NA
+7826	7826	40.741	-73.957	10	NA
+7827	7827	40.615	-74.024	1	NA
+7828	7828	40.839	-73.94	17	NA
+7829	7829	40.711	-73.952	46	NA
+7830	7830	40.82	-73.927	7	NA
+7831	7831	40.836	-73.948	21	NA
+7832	7832	40.734	-73.874	22	NA
+7833	7833	40.739	-73.902	15	NA
+7834	7834	40.78	-73.972	23	NA
+7835	7835	40.753	-73.936	26	NA
+7836	7836	40.678	-73.98	28	NA
+7837	7837	40.697	-73.958	2	NA
+7838	7838	40.785	-73.976	100	NA
+7839	7839	40.784	-73.941	6	NA
+7840	7840	40.746	-73.969	20	NA
+7841	7841	40.845	0	6	NA
+7842	7842	40.697	-73.831	2	NA
+7843	7843	40.666	-73.992	50	NA
+7844	7844	40.768	-73.866	108	NA
+7845	7845	40.809	-73.936	9	NA
+7846	7846	40.803	-73.96	1	NA
+7847	7847	40.812	-73.902	2	NA
+7848	7848	40.711	-73.966	54	NA
+7849	7849	40.776	-73.919	3	NA
+7850	7850	40.69	-73.972	64	NA
+7851	7851	40.824	-73.883	1	NA
+7852	7852	40.761	-73.861	3	NA
+7853	7853	40.66	-73.991	1	NA
+7854	7854	40.796	-73.946	17	NA
+7855	7855	40.758	-73.937	16	NA
+7856	7856	40.656	-73.839	5	NA
+7857	7857	40.766	-73.999	3	NA
+7858	7858	40.705	-73.919	1	NA
+7859	7859	40.721	-73.841	7	NA
+7860	7860	40.644	-73.971	10	NA
+7861	7861	40.674	-73.969	12	NA
+7862	7862	40.68	-73.996	2	NA
+7863	7863	40.796	-73.934	32	NA
+7864	7864	40.827	-73.943	18	NA
+7865	7865	40.69	-73.998	12	NA
+7866	7866	40.694	-73.927	3	NA
+7867	7867	40.732	-74.06	1	NA
+7868	7868	40.751	-73.952	8	NA
+7869	7869	40.762	-73.839	7	NA
+7870	7870	40.696	-73.966	8	NA
+7871	7871	40.667	-73.838	15	NA
+7872	7872	40.645	-73.958	7	NA
+7873	7873	40.82	-73.944	51	NA
+7874	7874	40.59	-73.716	6	NA
+7875	7875	40.737	-73.86	1	NA
+7876	7876	40.755	-73.895	11	NA
+7877	7877	40.717	-73.962	30	NA
+7878	7878	40.635	-73.968	8	NA
+7879	7879	40.7	-73.922	1	NA
+7880	7880	40.65	-73.961	9	NA
+7881	7881	40.803	-73.942	9	NA
+7882	7882	40.681	-73.956	35	NA
+7883	7883	40.724	-73.981	42	NA
+7884	7884	40.748	-73.882	11	NA
+7885	7885	40.744	-73.882	7	NA
+7886	7886	40.651	-74.011	3	NA
+7887	7887	40.68	-73.97	5	NA
+7888	7888	40.708	-73.942	23	NA
+7889	7889	40.839	-73.943	5	NA
+7890	7890	40.716	-73.961	33	NA
+7891	7891	40.762	-73.913	18	NA
+7892	7892	40.71	-73.794	4	NA
+7893	7893	40.728	-73.84	11	NA
+7894	7894	40.715	-73.94	5	NA
+7895	7895	40.68	-73.958	18	NA
+7896	7896	40.774	-73.901	1	NA
+7897	7897	40.848	-74.051	1	NA
+7898	7898	40.712	-73.806	5	NA
+7899	7899	40.679	-73.997	33	NA
+7900	7900	40.752	-73.957	1	NA
+7901	7901	40.829	-73.943	12	NA
+7902	7902	40.732	-73.953	4	NA
+7903	7903	40.771	-73.909	13	NA
+7904	7904	40.806	-73.92	1	NA
+7905	7905	40.719	-73.959	58	NA
+7906	7906	40.831	-73.943	19	NA
+7907	7907	40.796	-73.919	1	NA
+7908	7908	40.732	-73.921	7	NA
+7909	7909	40.71	-73.969	1	NA
+7910	7910	40.723	-73.821	6	NA
+7911	7911	40.74	-73.954	3	NA
+7912	7912	40.711	-73.944	19	NA
+7913	7913	40.66	-73.978	2	NA
+7914	7914	40.832	-74.039	1	NA
+7915	7915	40.65	-73.783	14	NA
+7916	7916	40.75	-73.965	6	NA
+7917	7917	40.873	-74.063	2	NA
+7918	7918	40.765	-73.921	62	NA
+7919	7919	40.805	-73.92	3	NA
+7920	7920	40.734	-73.921	19	NA
+7921	7921	40.823	-73.945	28	NA
+7922	7922	40.708	-73.802	5	NA
+7923	7923	40.701	-74.007	2	NA
+7924	7924	40.767	-73.904	1	NA
+7925	7925	40.861	-73.891	3	NA
+7926	7926	40.738	-73.919	1	NA
+7927	7927	40.773	-73.919	7	NA
+7928	7928	40.699	-73.983	8	NA
+7929	7929	40.745	-73.887	16	NA
+7930	7930	40.684	-73.973	9	NA
+7931	7931	40.845	-73.943	4	NA
+7932	7932	40.828	-73.947	10	NA
+7933	7933	40.743	-73.895	9	NA
+7934	7934	40.706	-73.937	19	NA
+7935	7935	40.772	-73.997	2	NA
+7936	7936	40.687	-73.836	1	NA
+7937	7937	40.859	-73.931	36	NA
+7938	7938	40.723	-73.884	2	NA
+7939	7939	40.742	-73.922	28	NA
+7940	7940	40.646	-73.997	1	NA
+7941	7941	40.795	-73.931	20	NA
+7942	7942	40.599	-74.004	5	NA
+7943	7943	40.763	-73.794	1	NA
+7944	7944	40.673	-73.87	1	NA
+7945	7945	40.762	-73.916	32	NA
+7946	7946	40.682	-73.969	10	NA
+7947	7947	40.717	-73.823	1	NA
+7948	7948	40.779	-73.907	11	NA
+7949	7949	40.774	-73.91	7	NA
+7950	7950	40.731	-73.955	12	NA
+7951	7951	40.77	-73.895	2	NA
+7952	7952	40.833	-73.942	5	NA
+7953	7953	40.677	-73.943	1	NA
+7954	7954	40.62	-74.036	1	NA
+7955	7955	40.703	-74.023	1	NA
+7956	7956	40.762	-73.943	9	NA
+7957	7957	40.687	-74.007	1	NA
+7958	7958	40.661	-73.96	7	NA
+7959	7959	40.749	-73.714	1	NA
+7960	7960	40.791	-73.981	3	NA
+7961	7961	40.789	-73.968	19	NA
+7962	7962	40.752	-73.825	4	NA
+7963	7963	40.689	-73.804	2	NA
+7964	7964	40.732	-73.954	17	NA
+7965	7965	40.676	-73.899	2	NA
+7966	7966	40.864	-73.908	2	NA
+7967	7967	40.773	-73.866	8	NA
+7968	7968	40.743	-73.938	28	NA
+7969	7969	40.733	-73.767	4	NA
+7970	7970	40.744	-73.899	10	NA
+7971	7971	40.743	-73.892	5	NA
+7972	7972	40.81	-73.949	10	NA
+7973	7973	40.82	-73.934	2	NA
+7974	7974	40.818	-73.964	1	NA
+7975	7975	40.653	-73.794	1	NA
+7976	7976	40.68	-73.941	2	NA
+7977	7977	40.697	-73.957	3	NA
+7978	7978	40.757	-73.941	5	NA
+7979	7979	40.737	-73.874	2	NA
+7980	7980	40.725	-73.955	2	NA
+7981	7981	40.606	-74.014	5	NA
+7982	7982	40.77	-73.901	8	NA
+7983	7983	40.784	-74.063	5	NA
+7984	7984	40.743	-73.901	6	NA
+7985	7985	40.676	-73.867	16	NA
+7986	7986	40.76	-73.923	17	NA
+7987	7987	40.659	-73.989	1	NA
+7988	7988	40.68	-73.944	4	NA
+7989	7989	40.684	-73.964	5	NA
+7990	7990	40.799	-73.949	2	NA
+7991	7991	40.733	-73.953	19	NA
+7992	7992	40.807	-73.948	8	NA
+7993	7993	40.729	-73.736	1	NA
+7994	7994	40.75	-0.105	1	NA
+7995	7995	40.706	-73.934	9	NA
+7996	7996	40.669	-73.799	2	NA
+7997	7997	40.815	-73.942	10	NA
+7998	7998	40.694	0	2	NA
+7999	7999	40.785	-73.96	1	NA
+8000	8000	40.741	-73.917	21	NA
+8001	8001	40.683	-73.867	1	NA
+8002	8002	40.829	-73.922	13	NA
+8003	8003	0	-3.017	1	NA
+8004	8004	40.848	-73.934	2	NA
+8005	8005	40.717	-74.018	2	NA
+8006	8006	40.716	-73.922	1	NA
+8007	8007	40.749	-73.888	17	NA
+8008	8008	40.755	-73.959	1	NA
+8009	8009	40.693	-73.866	1	NA
+8010	8010	40.683	-73.95	9	NA
+8011	8011	40.672	-73.973	3	NA
+8012	8012	40.667	-73.799	7	NA
+8013	8013	40.788	-73.836	2	NA
+8014	8014	40.72	-74.016	5	NA
+8015	8015	40.755	-73.912	4	NA
+8016	8016	40.694	-73.952	2	NA
+8017	8017	40.725	-73.837	18	NA
+8018	8018	40.752	-73.883	9	NA
+8019	8019	40.75	-73.966	8	NA
+8020	8020	40.832	-73.855	2	NA
+8021	8021	40.73	-73.794	2	NA
+8022	8022	40.839	-73.933	2	NA
+8023	8023	40.586	-73.932	6	NA
+8024	8024	40.731	-73.948	9	NA
+8025	8025	40.726	-73.925	3	NA
+8026	8026	40.755	-73.887	6	NA
+8027	8027	40.763	-74.006	2	NA
+8028	8028	40.743	-73.933	7	NA
+8029	8029	40.834	-73.885	1	NA
+8030	8030	40.73	-74.044	6	NA
+8031	8031	40.744	-74.038	1	NA
+8032	8032	40.841	-73.846	4	NA
+8033	8033	40.784	-73.968	1	NA
+8034	8034	40.758	-73.852	8	NA
+8035	8035	40.865	-73.926	1	NA
+8036	8036	47.933	-66.142	3	NA
+8037	8037	40.717	-73.819	4	NA
+8038	8038	40.758	-73.853	1	NA
+8039	8039	40.819	-73.954	9	NA
+8040	8040	40.865	-73.87	1	NA
+8041	8041	40.693	-73.949	3	NA
+8042	8042	40.832	-73.851	1	NA
+8043	8043	0	-0.055	1	NA
+8044	8044	40.749	-73.873	3	NA
+8045	8045	40.722	-73.84	3	NA
+8046	8046	40.698	-73.923	9	NA
+8047	8047	40.677	-74.002	16	NA
+8048	8048	40.74	-74.07	1	NA
+8049	8049	40.579	-73.984	1	NA
+8050	8050	40.689	-73.826	1	NA
+8051	8051	40.721	-73.979	4	NA
+8052	8052	40.743	-73.961	6	NA
+8053	8053	40.708	-73.962	2	NA
+8054	8054	40.771	-73.915	4	NA
+8055	8055	40.606	-73.967	2	NA
+8056	8056	40.676	-73.985	3	NA
+8057	8057	40.605	-73.967	1	NA
+8058	8058	40.867	-73.924	22	NA
+8059	8059	40.752	-73.959	1	NA
+8060	8060	40.697	-73.924	7	NA
+8061	8061	40.779	-73.909	4	NA
+8062	8062	40.711	-73.968	21	NA
+8063	8063	40.582	-73.968	1	NA
+8064	8064	40.731	-73.857	1	NA
+8065	8065	40.829	-73.844	1	NA
+8066	8066	40.727	-73.963	2	NA
+8067	8067	40.762	-85.75	1	NA
+8068	8068	41.355	-74.466	1	NA
+8069	8069	41.05	-74.016	6	NA
+8070	8070	40.62	-74.031	3	NA
+8071	8071	40.684	-73.823	3	NA
+8072	8072	40.836	-1152.193	6	NA
+8073	8073	40.658	-73.802	6	NA
+8074	8074	40.861	-73.866	2	NA
+8075	8075	40.802	-73.907	5	NA
+8076	8076	40.785	0	1	NA
+8077	8077	40.683	-73.98	13	NA
+8078	8078	40.759	-73.939	1	NA
+8079	8079	40.762	-73.83	5	NA
+8080	8080	40.57	-73.942	5	NA
+8081	8081	40.732	-73.948	1	NA
+8082	8082	40.764	-73.878	10	NA
+8083	8083	40.771	-73.974	6	NA
+8084	8084	40.747	-73.902	16	NA
+8085	8085	40.856	-74.121	1	NA
+8086	8086	40.666	-73.984	3	NA
+8087	8087	40.667	-73.993	7	NA
+8088	8088	40.827	-73.945	8	NA
+8089	8089	40.684	-73.937	1	NA
+8090	8090	40.694	-73.973	3	NA
+8091	8091	40.695	-73.978	1	NA
+8092	8092	40.726	-73.955	5	NA
+8093	8093	40.818	-74.079	4	NA
+8094	8094	40.713	-73.907	2	NA
+8095	8095	40.728	-73.83	2	NA
+8096	8096	40.989	-74.255	6	NA
+8097	8097	40.82	-73.95	2	NA
+8098	8098	40.687	-73.961	3	NA
+8099	8099	40.68	-73.844	4	NA
+8100	8100	40.683	-73.851	1	NA
+8101	8101	40.887	-73.865	2	NA
+8102	8102	40.716	-73.94	3	NA
+8103	8103	40.702	-74.006	6	NA
+8104	8104	40.713	-73.948	12	NA
+8105	8105	40.635	-73.951	1	NA
+8106	8106	40.677	-73.73	2	NA
+8107	8107	40.739	-73.806	6	NA
+8108	8108	40.718	-73.916	1	NA
+8109	8109	40.664	-73.877	1	NA
+8110	8110	40.589	-73.909	12	NA
+8111	8111	40.662	-73.771	1	NA
+8112	8112	40.784	-73.927	2	NA
+8113	8113	40.666	-73.959	1	NA
+8114	8114	40.836	-73.874	4	NA
+8115	8115	40.731	-73.819	4	NA
+8116	8116	40.729	-73.955	2	NA
+8117	8117	40.717	-73.769	1	NA
+8118	8118	40.73	-73.971	1	NA
+8119	8119	40.773	-73.825	1	NA
+8120	8120	40.692	-73.972	5	NA
+8121	8121	40.738	-73.886	1	NA
+8122	8122	40.656	-74.003	2	NA
+8123	8123	40.711	-73.794	1	NA
+8124	8124	39.838	-79.274	2	NA
+8125	8125	40.739	-73.931	6	NA
+8126	8126	40.772	-73.844	7	NA
+8127	8127	40.693	-73.979	7	NA
+8128	8128	40.75	-73.894	8	NA
+8129	8129	40.736	-73.922	6	NA
+8130	8130	40.765	-74.006	1	NA
+8131	8131	40.745	-73.913	1	NA
+8132	8132	40.642	-73.98	4	NA
+8133	8133	40.653	-73.767	6	NA
+8134	8134	40.715	-74.02	1	NA
+8135	8135	40.713	-73.784	17	NA
+8136	8136	40.679	-73.929	4	NA
+8137	8137	40.743	-73.775	2	NA
+8138	8138	40.826	-73.968	1	NA
+8139	8139	40.613	-73.942	1	NA
+8140	8140	40.76	-73.941	1	NA
+8141	8141	40.841	-73.865	1	NA
+8142	8142	40.786	-73.926	1	NA
+8143	8143	40.704	-73.7	1	NA
+8144	8144	46.332	-76.227	1	NA
+8145	8145	40.743	-73.829	1	NA
+8146	8146	40.806	-73.833	2	NA
+8147	8147	40.807	0	5	NA
+8148	8148	40.6	-74	7	NA
+8149	8149	40.73	-73.959	7	NA
+8150	8150	40.776	-73.867	3	NA
+8151	8151	40.699	-73.925	1	NA
+8152	8152	40.641	-74.03	1	NA
+8153	8153	40.797	-73.984	2	NA
+8154	8154	40.829	-73.864	1	NA
+8155	8155	40.6	-73.746	1	NA
+8156	8156	40.74	-73.951	3	NA
+8157	8157	40.778	-73.94	1	NA
+8158	8158	40.695	-73.971	3	NA
+8159	8159	40.767	-73.932	1	NA
+8160	8160	40.75	-74.049	2	NA
+8161	8161	40.778	-73.902	1	NA
+8162	8162	36.559	-75.576	1	NA
+8163	8163	40.904	-74.084	2	NA
+8164	8164	40.831	-73.935	1	NA
+8165	8165	40.698	-73.931	3	NA
+8166	8166	42.574	-70.637	3	NA
+8167	8167	40.686	-73.858	1	NA
+8168	8168	40.607	-73.964	1	NA
+8169	8169	40.666	-73.981	1	NA
+8170	8170	40.603	-74.018	2	NA
+8171	8171	40.762	-73.893	7	NA
+8172	8172	40.691	-73.862	2	NA
+8173	8173	40.654	-74.006	12	NA
+8174	8174	40.702	-74.015	5	NA
+8175	8175	40.769	-1.278	1	NA
+8176	8176	40.728	-73.89	1	NA
+8177	8177	40.65	-73.775	7	NA
+8178	8178	40.735	-73.912	1	NA
+8179	8179	40.761	-73.885	6	NA
+8180	8180	40.849	-73.869	2	NA
+8181	8181	40.651	-73.778	7	NA
+8182	8182	40.786	-73.959	1	NA
+8183	8183	40.682	-73.772	1	NA
+8184	8184	40.6	-74.008	1	NA
+8185	8185	40.664	-73.983	1	NA
+8186	8186	40.772	-73.998	5	NA
+8187	8187	40.801	-74.058	1	NA
+8188	8188	40.795	-73.977	3	NA
+8189	8189	40.726	-73.957	4	NA
+8190	8190	40.632	-73.945	1	NA
+8191	8191	40.774	-73.932	3	NA
+8192	8192	40.808	-73.905	2	NA
+8193	8193	47.396	-75.319	1	NA
+8194	8194	40.807	-73.968	2	NA
+8195	8195	40.784	-73.937	2	NA
+8196	8196	38.209	-78.159	2	NA
+8197	8197	40.737	-73.867	1	NA
+8198	8198	40.68	-73.831	1	NA
+8199	8199	40.714	-73.921	5	NA
+8200	8200	40.732	-73.859	2	NA
+8201	8201	40.849	-73.935	1	NA
+8202	8202	40.771	-74.02	1	NA
+8203	8203	40.743	-73.928	1	NA
+8204	8204	40.73	-73.867	1	NA
+8205	8205	40.774	-74.006	1	NA
+8206	8206	40.884	-73.925	1	NA
+8207	8207	40.643	-73.97	6	NA
+8208	8208	40.695	-74.002	1	NA
+8209	8209	40.829	-73.935	10	NA
+8210	8210	40.623	-74.025	1	NA
+8211	8211	40.804	-73.915	1	NA
+8212	8212	40.74	-73.92	2	NA
+8213	8213	40.773	-73.896	1	NA
+8214	8214	40.701	-74.005	2	NA
+8215	8215	40.727	-73.749	1	NA
+8216	8216	40.789	-73.982	2	NA
+8217	8217	40.633	-74.027	2	NA
+8218	8218	40.697	-73.854	1	NA
+8219	8219	40.726	-73.973	8	NA
+8220	8220	40.742	-73.885	8	NA
+8221	8221	40.716	-73.836	3	NA
+8222	8222	40.858	-73.901	5	NA
+8223	8223	40.668	-73.739	1	NA
+8224	8224	40.755	-74.164	1	NA
+8225	8225	40.846	-73.944	1	NA
+8226	8226	40.617	-73.947	1	NA
+8227	8227	40.693	-73.931	1	NA
+8228	8228	40.641	-73.967	1	NA
+8229	8229	40.74	-73.893	2	NA
+8230	8230	40.849	-73.891	6	NA
+8231	8231	40.814	-73.954	1	NA
+8232	8232	40.812	-73.917	1	NA
+8233	8233	40.624	-73.72	1	NA
+8234	8234	40.687	-73.953	1	NA
+8235	8235	40.669	-73.924	2	NA
+8236	8236	40.681	-73.904	2	NA
+8237	8237	40.765	-73.939	1	NA
+8238	8238	40.737	-73.9	2	NA
+8239	8239	40.838	-73.934	2	NA
+8240	8240	40.813	-74.075	1	NA
+8241	8241	40.805	-73.959	1	NA
+8242	8242	40.678	-74.11	2	NA
+8243	8243	40.701	-73.971	1	NA
+8244	8244	40.633	0	2	NA
+8245	8245	40.637	-73.784	1	NA
+8246	8246	40.76	-74.019	1	NA
+8247	8247	40.601	-73.971	6	NA
+8248	8248	40.68	-73.822	1	NA
+8249	8249	40.683	-73.912	1	NA
+8250	8250	40.762	-73.859	2	NA
+8251	8251	40.655	-73.825	6	NA
+8252	8252	40.76	-74.176	1	NA
+8253	8253	40.742	-73.869	7	NA
+8254	8254	40.877	-73.905	2	NA
+8255	8255	40.75	-73.89	2	NA
+8256	8256	40.736	-73.941	1	NA
+8257	8257	40.734	-73.954	4	NA
+8258	8258	40.641	-73.952	1	NA
+8259	8259	40.686	-73.821	3	NA
+8260	8260	40.601	-73.995	1	NA
+8261	8261	40.738	-73.963	3	NA
+8262	8262	40.812	-73.868	1	NA
+8263	8263	40.75	-73.905	1	NA
+8264	8264	40.744	-73.97	1	NA
+8265	8265	40.672	-73.863	1	NA
+8266	8266	0.67	0	1	NA
+8267	8267	40.717	-73.886	1	NA
+8268	8268	40.76	-73.859	2	NA
+8269	8269	40.791	-74.014	1	NA
+8270	8270	40.745	-73.89	1	NA
+8271	8271	40.646	-73.973	1	NA
+8272	8272	40.71	-73.816	5	NA
+8273	8273	40.758	-73.907	1	NA
+8274	8274	40.674	-73.96	1	NA
+8275	8275	40.755	-73.914	1	NA
+8276	8276	40.87	-73.904	1	NA
+8277	8277	40.599	-73.957	4	NA
+8278	8278	40.664	-73.721	1	NA
+8279	8279	40.639	-73.916	3	NA
+8280	8280	40.654	-73.939	1	NA
+8281	8281	40.771	-73.906	1	NA
+8282	8282	40.364	-73.898	1	NA
+8283	8283	40.865	-73.925	1	NA
+8284	8284	40.689	-73.876	1	NA
+8285	8285	40.865	-74.048	1	NA
+8286	8286	3.885	0	1	NA
+8287	8287	40.838	-73.882	2	NA
+8288	8288	40.74	-73.966	1	NA
+8289	8289	40.737	-73.955	1	NA
+8290	8290	40.69	-73.958	1	NA
+8291	8291	40.876	-73.932	6	NA
+8292	8292	40.634	-73.74	6	NA
+8293	8293	40.776	-74.03	1	NA
+8294	8294	40.758	-2033.624	6	NA
+8295	8295	40.74	-73.941	1	NA
+8296	8296	40.827	-73.837	2	NA
+8297	8297	40.728	-73.951	7	NA
+8298	8298	40.834	-73.827	4	NA
+8299	8299	40.835	-73.931	1	NA
+8300	8300	40.743	-73.947	1	NA
+8301	8301	40.71	-73.859	1	NA
+8302	8302	37.623	-79.198	1	NA
+8303	8303	40.661	-73.962	1	NA
+8304	8304	40.742	-73.889	3	NA
+8305	8305	40.659	-73.988	3	NA
+8306	8306	40.703	-73.95	6	NA
+8307	8307	40.817	-73.923	2	NA
+8308	8308	40.848	-73.871	1	NA
+8309	8309	40.862	-73.93	1	NA
+8310	8310	40.849	-73.932	1	NA
+8311	8311	40.771	-74.031	1	NA
+8312	8312	40.837	-73.937	6	NA
+8313	8313	40.653	-73.789	1	NA
+8314	8314	40.657	-73.89	1	NA
+8315	8315	40.708	-73.966	1	NA
+8316	8316	40.746	-73.88	4	NA
+8317	8317	40.756	-73.83	1	NA
+8318	8318	40.617	-73.968	2	NA
+8319	8319	40.878	-73.887	2	NA
+8320	8320	40.761	-73.943	1	NA
+8321	8321	40.666	-73.731	2	NA
+8322	8322	40.833	-73.86	1	NA
+8323	8323	40.745	-73.978	2436	NA
+8324	8324	40.766	-73.99	282	NA
+8325	8325	40.744	-73.985	6873	NA
+8326	8326	40.727	-74	2272	NA
+8327	8327	40.716	-74.015	2585	NA
+8328	8328	40.807	-73.964	1432	NA
+8329	8329	40.759	-73.983	4579	NA
+8330	8330	40.748	-73.983	2246	NA
+8331	8331	40.749	-73.992	10818	NA
+8332	8332	40.751	-73.977	6635	NA
+8333	8333	40.777	-73.979	3099	NA
+8334	8334	40.769	-73.983	4078	NA
+8335	8335	40.762	-73.986	7618	NA
+8336	8336	40.738	-73.981	2517	NA
+8337	8337	40.757	-73.977	1474	NA
+8338	8338	40.752	-73.993	6798	NA
+8339	8339	40.776	-73.951	411	NA
+8340	8340	40.736	-74.002	1140	NA
+8341	8341	40.713	-74.01	2022	NA
+8342	8342	40.8	-73.961	150	NA
+8343	8343	40.777	-73.961	533	NA
+8344	8344	40.801	-73.935	83	NA
+8345	8345	40.737	-74.007	316	NA
+8346	8346	40.645	-73.787	695	NA
+8347	8347	40.725	-73.992	2024	NA
+8348	8348	40.764	-73.979	14779	NA
+8349	8349	40.798	-73.971	2128	NA
+8350	8350	40.719	-74.002	892	NA
+8351	8351	40.842	-73.942	592	NA
+8352	8352	40.756	-73.989	4047	NA
+8353	8353	40.77	-73.969	582	NA
+8354	8354	40.762	-73.971	3487	NA
+8355	8355	40.78	-73.981	2731	NA
+8356	8356	40.782	-73.985	32	NA
+8357	8357	40.723	-73.952	56	NA
+8358	8358	40.724	-73.999	381	NA
+8359	8359	40.771	-73.98	1741	NA
+8360	8360	40.719	-73.985	741	NA
+8361	8361	40.788	-73.969	61	NA
+8362	8362	40.755	-73.995	3131	NA
+8363	8363	40.736	-73.993	2049	NA
+8364	8364	40.791	-73.975	1418	NA
+8365	8365	40.706	-74.009	3411	NA
+8366	8366	40.773	-73.962	912	NA
+8367	8367	40.773	-73.978	1092	NA
+8368	8368	40.768	-73.993	1236	NA
+8369	8369	40.767	-73.96	1480	NA
+8370	8370	40.794	-73.943	251	NA
+8371	8371	40.784	-73.98	2055	NA
+8372	8372	40.708	-74.009	1070	NA
+8373	8373	40.775	-73.95	1141	NA
+8374	8374	40.771	-73.965	305	NA
+8375	8375	40.744	-73.92	562	NA
+8376	8376	40.719	-74.01	1272	NA
+8377	8377	40.784	-73.957	791	NA
+8378	8378	40.803	-73.949	345	NA
+8379	8379	40.78	-73.958	827	NA
+8380	8380	40.734	-73.989	1226	NA
+8381	8381	40.747	-74.001	1994	NA
+8382	8382	40.728	-73.991	3541	NA
+8383	8383	40.783	-73.955	1962	NA
+8384	8384	40.758	-73.983	3007	NA
+8385	8385	40.714	-74.009	2299	NA
+8386	8386	40.783	-73.973	967	NA
+8387	8387	40.74	-73.982	5226	NA
+8388	8388	40.727	-73.986	2838	NA
+8389	8389	40.732	-73.991	1286	NA
+8390	8390	40.745	-74.003	684	NA
+8391	8391	40.786	-73.985	4	NA
+8392	8392	40.746	-73.976	769	NA
+8393	8393	40.76	-73.995	2958	NA
+8394	8394	40.731	-73.979	474	NA
+8395	8395	40.748	-73.994	583	NA
+8396	8396	40.772	-73.886	311	NA
+8397	8397	40.814	-73.956	142	NA
+8398	8398	40.744	-74.001	96	NA
+8399	8399	40.755	-73.982	4791	NA
+8400	8400	40.733	-73.985	815	NA
+8401	8401	40.683	-73.982	34	NA
+8402	8402	40.76	-73.994	393	NA
+8403	8403	40.773	-73.959	682	NA
+8404	8404	40.745	-74.008	213	NA
+8405	8405	40.736	-73.982	1182	NA
+8406	8406	40.699	-73.911	2	NA
+8407	8407	40.745	-73.98	986	NA
+8408	8408	40.758	-73.984	4127	NA
+8409	8409	40.758	-73.981	1469	NA
+8410	8410	40.743	-73.988	1339	NA
+8411	8411	40.76	-73.989	1821	NA
+8412	8412	40.702	-74.013	2750	NA
+8413	8413	40.742	-73.994	2296	NA
+8414	8414	40.803	-73.937	88	NA
+8415	8415	40.735	-73.983	1651	NA
+8416	8416	40.718	-73.991	993	NA
+8417	8417	40.72	-73.989	612	NA
+8418	8418	40.713	-73.962	182	NA
+8419	8419	40.741	-73.984	769	NA
+8420	8420	40.773	-73.921	368	NA
+8421	8421	40.738	-73.931	11	NA
+8422	8422	40.682	-73.998	917	NA
+8423	8423	40.721	-74.001	833	NA
+8424	8424	40.716	-73.986	81	NA
+8425	8425	40.765	-73.996	1287	NA
+8426	8426	40.717	-74.017	109	NA
+8427	8427	40.639	-73.787	345	NA
+8428	8428	40.772	-73.968	145	NA
+8429	8429	40.722	-73.992	248	NA
+8430	8430	40.715	-74.006	703	NA
+8431	8431	40.714	-74.01	816	NA
+8432	8432	40.767	-73.917	37	NA
+8433	8433	40.705	-74.015	633	NA
+8434	8434	40.719	-74.009	1106	NA
+8435	8435	40.762	-73.942	27	NA
+8436	8436	40.776	-73.962	1201	NA
+8437	8437	40.786	-73.957	462	NA
+8438	8438	40.764	-73.933	123	NA
+8439	8439	40.77	-73.912	21	NA
+8440	8440	40.69	-73.974	46	NA
+8441	8441	40.767	-73.886	79	NA
+8442	8442	40.786	-73.979	638	NA
+8443	8443	40.762	-73.99	2542	NA
+8444	8444	40.71	-74.013	1296	NA
+8445	8445	40.776	-73.949	214	NA
+8446	8446	40.79	-73.976	733	NA
+8447	8447	40.768	-73.957	1646	NA
+8448	8448	40.747	-73.893	315	NA
+8449	8449	40.69	-73.995	797	NA
+8450	8450	40.775	-73.976	136	NA
+8451	8451	40.698	-73.991	249	NA
+8452	8452	40.773	-73.985	110	NA
+8453	8453	40.727	-73.906	45	NA
+8454	8454	40.744	-73.993	2807	NA
+8455	8455	40.713	-74.014	358	NA
+8456	8456	40.731	-73.999	577	NA
+8457	8457	40.724	-73.979	956	NA
+8458	8458	40.737	-73.999	188	NA
+8459	8459	40.752	-73.997	220	NA
+8460	8460	40.74	-73.994	478	NA
+8461	8461	40.737	-73.987	732	NA
+8462	8462	40.692	-73.811	63	NA
+8463	8463	40.769	-73.925	851	NA
+8464	8464	40.646	-73.784	657	NA
+8465	8465	40.755	-73.845	115	NA
+8466	8466	40.747	-73.913	12	NA
+8467	8467	40.774	-73.945	687	NA
+8468	8468	40.764	-73.975	1644	NA
+8469	8469	0	-2112.031	2	NA
+8470	8470	40.683	-73.964	45	NA
+8471	8471	40.722	-73.998	521	NA
+8472	8472	40.769	-73.996	220	NA
+8473	8473	40.796	-73.949	105	NA
+8474	8474	40.721	-73.987	965	NA
+8475	8475	40.768	-73.887	61	NA
+8476	8476	40.801	-73.948	111	NA
+8477	8477	40.746	-73.956	64	NA
+8478	8478	40.772	-73.98	337	NA
+8479	8479	40.733	-73.92	52	NA
+8480	8480	40.801	-73.965	480	NA
+8481	8481	40.779	-73.968	23	NA
+8482	8482	40.782	-73.971	264	NA
+8483	8483	40.744	-74.004	120	NA
+8484	8484	40.759	-73.831	23	NA
+8485	8485	40.643	-73.788	117	NA
+8486	8486	40.799	-73.926	48	NA
+8487	8487	40.716	-73.834	62	NA
+8488	8488	40.732	-73.955	50	NA
+8489	8489	40.726	-73.994	466	NA
+8490	8490	40.77	-73.987	285	NA
+8491	8491	40.752	-73.998	135	NA
+8492	8492	40.821	-73.952	6	NA
+8493	8493	40.736	-73.915	16	NA
+8494	8494	40.769	-73.901	27	NA
+8495	8495	40.72	-73.987	914	NA
+8496	8496	40.741	-73.999	215	NA
+8497	8497	40.768	-73.95	56	NA
+8498	8498	40.727	-74.002	401	NA
+8499	8499	40.652	-73.961	17	NA
+8500	8500	40.68	-73.995	160	NA
+8501	8501	40.718	-73.984	19	NA
+8502	8502	40.752	-73.928	34	NA
+8503	8503	40.794	-73.941	31	NA
+8504	8504	40.758	-74.004	23	NA
+8505	8505	40.772	-73.984	80	NA
+8506	8506	40.765	-73.959	290	NA
+8507	8507	40.833	-73.981	2	NA
+8508	8508	40.765	-73.923	197	NA
+8509	8509	40.791	-73.948	67	NA
+8510	8510	40.676	-74.004	7	NA
+8511	8511	40.764	-73.914	40	NA
+8512	8512	40.667	-73.991	18	NA
+8513	8513	40.722	-73.941	105	NA
+8514	8514	40.636	-73.972	10	NA
+8515	8515	40.785	-73.968	157	NA
+8516	8516	40.789	-73.941	163	NA
+8517	8517	40.747	-73.918	110	NA
+8518	8518	40.753	-73.899	1	NA
+8519	8519	40.663	-73.767	1	NA
+8520	8520	40.737	-73.931	134	NA
+8521	8521	40.762	-73.992	213	NA
+8522	8522	40.754	-73.947	39	NA
+8523	8523	40.717	-74.003	101	NA
+8524	8524	40.728	-73.839	32	NA
+8525	8525	40.72	-73.957	18	NA
+8526	8526	40.711	-73.956	49	NA
+8527	8527	40.764	-73.948	97	NA
+8528	8528	40.724	-73.987	108	NA
+8529	8529	40.644	-73.958	19	NA
+8530	8530	40.792	-73.939	79	NA
+8531	8531	40.808	-73.963	70	NA
+8532	8532	40.772	-73.964	286	NA
+8533	8533	40.645	-73.794	289	NA
+8534	8534	40.668	-73.795	16	NA
+8535	8535	40.69	-73.986	29	NA
+8536	8536	40.746	-73.923	17	NA
+8537	8537	40.745	-73.971	155	NA
+8538	8538	40.771	-73.886	80	NA
+8539	8539	40.648	-73.79	283	NA
+8540	8540	40.77	-73.915	80	NA
+8541	8541	40.841	-73.841	2	NA
+8542	8542	40.761	-73.993	187	NA
+8543	8543	46.215	-74.054	2	NA
+8544	8544	40.815	-73.957	28	NA
+8545	8545	40.77	-73.862	94	NA
+8546	8546	40.732	-73.987	288	NA
+8547	8547	40.718	-73.836	27	NA
+8548	8548	40.843	-73.942	143	NA
+8549	8549	40.728	-73.998	272	NA
+8550	8550	40.782	-73.961	37	NA
+8551	8551	40.698	-73.983	20	NA
+8552	8552	40.716	-74.002	241	NA
+8553	8553	40.728	-73.996	413	NA
+8554	8554	40.675	-73.985	105	NA
+8555	8555	40.718	-73.948	9	NA
+8556	8556	40.649	-73.79	57	NA
+8557	8557	40.72	-73.983	122	NA
+8558	8558	40.721	-73.866	20	NA
+8559	8559	40.735	-73.832	2	NA
+8560	8560	40.731	-73.873	41	NA
+8561	8561	40.782	-73.978	49	NA
+8562	8562	40.69	-73.966	73	NA
+8563	8563	40.664	-73.99	3	NA
+8564	8564	40.716	-73.964	16	NA
+8565	8565	40.685	-73.976	19	NA
+8566	8566	40.703	-73.988	81	NA
+8567	8567	40.764	-73.91	16	NA
+8568	8568	40.754	-73.914	80	NA
+8569	8569	40.822	-73.906	1	NA
+8570	8570	40.747	-73.908	6	NA
+8571	8571	40.661	-73.908	2	NA
+8572	8572	40.821	-73.946	43	NA
+8573	8573	40.805	-73.957	108	NA
+8574	8574	40.792	-73.978	39	NA
+8575	8575	40.746	-73.908	8	NA
+8576	8576	40.767	-73.865	35	NA
+8577	8577	40.711	-73.959	79	NA
+8578	8578	40.758	-73.995	74	NA
+8579	8579	40.737	-74.168	1	NA
+8580	8580	40.726	-73.988	174	NA
+8581	8581	40.682	-73.956	3	NA
+8582	8582	40.723	-73.979	129	NA
+8583	8583	40.734	-73.869	9	NA
+8584	8584	40.663	-73.963	15	NA
+8585	8585	40.741	-73.905	46	NA
+8586	8586	40.645	-73.974	17	NA
+8587	8587	40.744	-73.955	41	NA
+8588	8588	40.752	-74.003	34	NA
+8589	8589	40.715	-73.769	4	NA
+8590	8590	40.683	-73.945	1	NA
+8591	8591	40.778	-73.976	172	NA
+8592	8592	40.723	-73.947	108	NA
+8593	8593	40.783	-73.943	95	NA
+8594	8594	40.656	-73.792	48	NA
+8595	8595	40.769	-73.935	4	NA
+8596	8596	40.714	-73.975	20	NA
+8597	8597	40.76	-73.918	87	NA
+8598	8598	40.677	-73.971	18	NA
+8599	8599	40.656	-73.78	1	NA
+8600	8600	40.797	-73.973	65	NA
+8601	8601	40.703	-73.96	8	NA
+8602	8602	40.758	-73.957	103	NA
+8603	8603	40.752	-73.816	2	NA
+8604	8604	40.716	-74.017	195	NA
+8605	8605	40.771	-73.952	145	NA
+8606	8606	40.734	-73.815	6	NA
+8607	8607	40.746	-73.905	40	NA
+8608	8608	40.663	-73.722	1	NA
+8609	8609	40.811	-73.937	8	NA
+8610	8610	40.762	-73.927	38	NA
+8611	8611	40.745	-73.918	134	NA
+8612	8612	40.746	-73.941	38	NA
+8613	8613	40.681	-73.971	9	NA
+8614	8614	40.722	-74.012	38	NA
+8615	8615	40.718	-73.95	14	NA
+8616	8616	40.74	-73.927	2	NA
+8617	8617	40.854	-73.884	3	NA
+8618	8618	40.703	-73.816	34	NA
+8619	8619	40.75	-73.884	33	NA
+8620	8620	40.755	-73.998	130	NA
+8621	8621	40.616	-73.975	14	NA
+8622	8622	40.717	-73.946	5	NA
+8623	8623	40.7	-73.988	39	NA
+8624	8624	40.779	-73.976	135	NA
+8625	8625	40.72	-73.986	65	NA
+8626	8626	40.754	-73.898	184	NA
+8627	8627	40.661	-73.804	5	NA
+8628	8628	40.685	-73.954	30	NA
+8629	8629	40.672	-73.843	13	NA
+8630	8630	40.651	-73.781	10	NA
+8631	8631	40.752	-73.896	3	NA
+8632	8632	40.72	-74.013	8	NA
+8633	8633	40.773	-73.944	8	NA
+8634	8634	40.743	-74.013	5	NA
+8635	8635	40.795	-73.929	1	NA
+8636	8636	40.811	-73.927	8	NA
+8637	8637	40.701	-73.941	17	NA
+8638	8638	40.748	-73.946	30	NA
+8639	8639	40.761	-73.95	39	NA
+8640	8640	40.688	-73.968	10	NA
+8641	8641	47.973	-71.609	2	NA
+8642	8642	40.699	-73.988	9	NA
+8643	8643	40.726	-73.905	45	NA
+8644	8644	40.822	-73.95	90	NA
+8645	8645	40.771	-73.872	161	NA
+8646	8646	40.677	-73.986	5	NA
+8647	8647	40.682	-73.845	5	NA
+8648	8648	40.813	-73.954	30	NA
+8649	8649	40.643	-73.967	1	NA
+8650	8650	40.717	-73.983	62	NA
+8651	8651	40.715	-73.995	68	NA
+8652	8652	40.797	-73.926	2	NA
+8653	8653	40.687	-73.995	20	NA
+8654	8654	40.682	-73.958	10	NA
+8655	8655	40.735	-73.859	11	NA
+8656	8656	40.746	-73.899	70	NA
+8657	8657	40.769	0	11	NA
+8658	8658	40.663	-73.79	31	NA
+8659	8659	40.676	-73.895	13	NA
+8660	8660	40.77	-73.996	107	NA
+8661	8661	40.728	-74.022	1	NA
+8662	8662	40.79	-73.968	79	NA
+8663	8663	40.759	-73.834	3	NA
+8664	8664	40.678	-73.941	12	NA
+8665	8665	40.827	-73.923	42	NA
+8666	8666	40.727	-73.839	21	NA
+8667	8667	40.75	-74.008	24	NA
+8668	8668	40.759	-74.004	12	NA
+8669	8669	40.659	-73.808	10	NA
+8670	8670	40.726	-73.95	13	NA
+8671	8671	40.726	-73.942	8	NA
+8672	8672	40.794	0	5	NA
+8673	8673	40.745	-73.914	11	NA
+8674	8674	40.826	-73.924	2	NA
+8675	8675	40.646	-73.778	5	NA
+8676	8676	40.742	-73.909	20	NA
+8677	8677	40.699	-73.961	7	NA
+8678	8678	40.655	-73.959	1	NA
+8679	8679	40.74	-73.895	27	NA
+8680	8680	40.674	-73.966	9	NA
+8681	8681	40.679	-73.975	9	NA
+8682	8682	40.739	-73.975	6	NA
+8683	8683	40.848	-73.941	4	NA
+8684	8684	40.721	-73.878	1	NA
+8685	8685	40.725	-73.954	15	NA
+8686	8686	40.674	-73.97	26	NA
+8687	8687	40.656	-73.953	1	NA
+8688	8688	40.748	-73.892	51	NA
+8689	8689	40.913	-74.092	1	NA
+8690	8690	40.755	-73.932	15	NA
+8691	8691	40.775	-73.876	5	NA
+8692	8692	40.789	-73.951	24	NA
+8693	8693	40.725	-73.935	16	NA
+8694	8694	40.677	-73.926	1	NA
+8695	8695	40.735	-73.92	42	NA
+8696	8696	40.75	-73.897	70	NA
+8697	8697	40.811	-73.942	18	NA
+8698	8698	40.711	-73.823	12	NA
+8699	8699	40.818	-73.948	5	NA
+8700	8700	40.714	-73.995	50	NA
+8701	8701	40.719	-74.012	46	NA
+8702	8702	40.703	-73.869	1	NA
+8703	8703	40.611	-73.877	2	NA
+8704	8704	40.69	-73.941	5	NA
+8705	8705	40.751	-73.89	2	NA
+8706	8706	40.725	-73.753	2	NA
+8707	8707	40.819	-73.952	33	NA
+8708	8708	40.689	-73.957	8	NA
+8709	8709	40.685	-73.935	1	NA
+8710	8710	40.646	-73.978	1	NA
+8711	8711	40.672	-73.926	1	NA
+8712	8712	40.826	-73.944	35	NA
+8713	8713	40.712	-73.945	37	NA
+8714	8714	40.705	-73.925	2	NA
+8715	8715	40.776	-73.902	10	NA
+8716	8716	40.718	-73.838	5	NA
+8717	8717	40.682	-73.965	2	NA
+8718	8718	40.685	-73.97	6	NA
+8719	8719	40.712	-73.943	45	NA
+8720	8720	40.726	-73.9	37	NA
+8721	8721	40.618	-73.943	2	NA
+8722	8722	40.689	-73.963	8	NA
+8723	8723	40.751	-73.92	3	NA
+8724	8724	40.731	-73.834	3	NA
+8725	8725	40.764	-73.941	2	NA
+8726	8726	40.817	-73.948	24	NA
+8727	8727	40.769	-73.902	2	NA
+8728	8728	40.709	-73.933	2	NA
+8729	8729	40.75	-74.014	1	NA
+8730	8730	40.685	-74.005	6	NA
+8731	8731	40.812	-73.946	34	NA
+8732	8732	40.681	-73.932	1	NA
+8733	8733	40.609	-73.999	1	NA
+8734	8734	40.677	-73.998	4	NA
+8735	8735	40.73	-73.973	21	NA
+8736	8736	40.675	-73.973	2	NA
+8737	8737	40.743	-73.962	13	NA
+8738	8738	40.756	-73.938	8	NA
+8739	8739	40.685	-73.99	2	NA
+8740	8740	40.882	-73.902	1	NA
+8741	8741	40.676	-73.843	1	NA
+8742	8742	40.765	-73.866	1	NA
+8743	8743	40.749	-73.963	1	NA
+8744	8744	40.77	-73.972	23	NA
+8745	8745	40.728	-73.884	49	NA
+8746	8746	40.722	-73.956	4	NA
+8747	8747	40.719	-73.842	6	NA
+8748	8748	40.825	-73.867	1	NA
+8749	8749	40.761	-73.909	9	NA
+8750	8750	40.687	-73.972	13	NA
+8751	8751	40.75	-73.886	14	NA
+8752	8752	40.747	-74.031	1	NA
+8753	8753	40.654	-73.792	12	NA
+8754	8754	40.783	-73.831	1	NA
+8755	8755	0	-0.058	1	NA
+8756	8756	40.701	-74.048	6	NA
+8757	8757	40.679	-73.964	9	NA
+8758	8758	40.677	-73.844	7	NA
+8759	8759	40.726	-73.945	6	NA
+8760	8760	40.753	-73.833	2	NA
+8761	8761	40.752	-73.901	8	NA
+8762	8762	40.702	-74.007	9	NA
+8763	8763	40.806	-73.933	16	NA
+8764	8764	40.752	-73.882	1	NA
+8765	8765	40.667	-73.975	1	NA
+8766	8766	40.7	-73.906	3	NA
+8767	8767	40.799	-73.956	27	NA
+8768	8768	40.754	-73.895	10	NA
+8769	8769	40.74	-73.93	3	NA
+8770	8770	40.748	-73.916	1	NA
+8771	8771	40.8	-73.929	27	NA
+8772	8772	40.824	-73.876	1	NA
+8773	8773	40.709	-73.957	17	NA
+8774	8774	40.669	-73.956	1	NA
+8775	8775	40.891	-73.948	2	NA
+8776	8776	40.816	-73.948	8	NA
+8777	8777	40.678	-73.874	1	NA
+8778	8778	40.712	-73.995	24	NA
+8779	8779	40.666	-73.951	13	NA
+8780	8780	40.847	-73.921	1	NA
+8781	8781	40.749	-74.023	1	NA
+8782	8782	40.663	-73.792	3	NA
+8783	8783	40.703	-73.984	10	NA
+8784	8784	40.707	-73.952	8	NA
+8785	8785	40.693	-73.952	3	NA
+8786	8786	40.811	-73.938	7	NA
+8787	8787	40.845	-73.936	1	NA
+8788	8788	40.682	-74.003	3	NA
+8789	8789	40.665	-73.957	1	NA
+8790	8790	40.676	-73.948	3	NA
+8791	8791	40.874	-73.889	1	NA
+8792	8792	40.643	-73.778	7	NA
+8793	8793	40.761	-73.875	20	NA
+8794	8794	40.699	-73.953	1	NA
+8795	8795	40.646	-74.013	2	NA
+8796	8796	40.746	-73.95	23	NA
+8797	8797	40.76	-73.829	4	NA
+8798	8798	40.68	-74.078	1	NA
+8799	8799	40.74	-73.946	6	NA
+8800	8800	40.744	-73.948	7	NA
+8801	8801	40.691	-73.973	6	NA
+8802	8802	40.614	-74	2	NA
+8803	8803	40.773	-73.879	3	NA
+8804	8804	40.783	-73.93	3	NA
+8805	8805	40.769	-73.941	4	NA
+8806	8806	40.556	-73.979	5	NA
+8807	8807	40.635	-73.958	1	NA
+8808	8808	40.66	-73.92	3	NA
+8809	8809	40.743	-73.89	25	NA
+8810	8810	40.621	-73.975	17	NA
+8811	8811	40.69	-73.826	7	NA
+8812	8812	40.705	-73.896	1	NA
+8813	8813	40.645	-1313.944	2	NA
+8814	8814	40.682	-73.97	3	NA
+8815	8815	40.765	-73.912	19	NA
+8816	8816	40.681	-73.967	4	NA
+8817	8817	40.758	-73.91	14	NA
+8818	8818	40.639	-73.886	1	NA
+8819	8819	41.061	-73.854	1	NA
+8820	8820	40.727	-73.93	14	NA
+8821	8821	40.751	-74.025	7	NA
+8822	8822	40.815	-73.939	2	NA
+8823	8823	40.761	-73.91	5	NA
+8824	8824	40.64	-73.968	6	NA
+8825	8825	40.799	-73.99	2	NA
+8826	8826	40.645	-73.971	8	NA
+8827	8827	40.663	-73.958	6	NA
+8828	8828	40.773	-73.929	1	NA
+8829	8829	40.612	-74.029	1	NA
+8830	8830	40.808	-73.936	2	NA
+8831	8831	40.741	-73.881	9	NA
+8832	8832	40.742	-73.963	3	NA
+8833	8833	40.575	-73.969	2	NA
+8834	8834	40.866	-73.929	8	NA
+8835	8835	40.716	-73.81	2	NA
+8836	8836	40.765	-73.854	4	NA
+8837	8837	40.712	-73.802	2	NA
+8838	8838	40.722	-73.975	5	NA
+8839	8839	40.771	-73.914	5	NA
+8840	8840	40.758	-73.893	2	NA
+8841	8841	40.748	-74.018	1	NA
+8842	8842	0.067	-73.873	6	NA
+8843	8843	40.714	-73.819	1	NA
+8844	8844	40.743	-73.955	13	NA
+8845	8845	40.737	-73.909	3	NA
+8846	8846	40.877	-74.076	1	NA
+8847	8847	40.739	-73.922	4	NA
+8848	8848	40.818	-73.923	2	NA
+8849	8849	41.017	-73.986	2	NA
+8850	8850	40.636	-73.973	17	NA
+8851	8851	40.74	-73.923	9	NA
+8852	8852	40.814	-73.958	1	NA
+8853	8853	40.709	-73.962	6	NA
+8854	8854	40.832	-73.852	5	NA
+8855	8855	40.623	-73.974	9	NA
+8856	8856	40.787	-73.946	11	NA
+8857	8857	40.672	-73.991	7	NA
+8858	8858	40.712	-73.889	2	NA
+8859	8859	40.709	-73.967	2	NA
+8860	8860	40.677	-73.941	2	NA
+8861	8861	40.723	-73.828	2	NA
+8862	8862	40.809	-73.955	17	NA
+8863	8863	40.761	-73.857	1	NA
+8864	8864	40.735	-73.918	15	NA
+8865	8865	40.722	-73.96	2	NA
+8866	8866	40.696	-73.821	5	NA
+8867	8867	40.678	-73.955	4	NA
+8868	8868	40.802	-73.955	15	NA
+8869	8869	40.713	-73.981	1	NA
+8870	8870	40.622	-73.963	2	NA
+8871	8871	40.6	-74.002	2	NA
+8872	8872	40.76	-73.944	1	NA
+8873	8873	40.629	-73.944	1	NA
+8874	8874	40.635	-73.963	1	NA
+8875	8875	40.671	-73.942	4	NA
+8876	8876	40.823	-73.883	1	NA
+8877	8877	40.769	-73.904	1	NA
+8878	8878	40.752	-73.859	7	NA
+8879	8879	40.633	-73.89	1	NA
+8880	8880	40.638	-73.969	1	NA
+8881	8881	40.766	-73.835	3	NA
+8882	8882	40.683	-73.916	1	NA
+8883	8883	40.735	-73.91	1	NA
+8884	8884	40.693	-73.962	4	NA
+8885	8885	40.642	-73.963	15	NA
+8886	8886	40.698	-73.976	1	NA
+8887	8887	40.678	-73.934	3	NA
+8888	8888	40.705	-73.944	1	NA
+8889	8889	40.76	-73.94	3	NA
+8890	8890	40.754	-73.884	22	NA
+8891	8891	40.639	-73.784	1	NA
+8892	8892	40.675	-73.947	5	NA
+8893	8893	40.784	-73.969	3	NA
+8894	8894	40.768	-73.94	1	NA
+8895	8895	40.584	-73.939	1	NA
+8896	8896	40.771	-73.86	2	NA
+8897	8897	40.783	0	1	NA
+8898	8898	40.844	-74.042	1	NA
+8899	8899	40.65	-73.962	1	NA
+8900	8900	40.598	-73.996	5	NA
+8901	8901	40.608	-74.096	1	NA
+8902	8902	40.702	-73.958	5	NA
+8903	8903	40.631	-73.967	6	NA
+8904	8904	40.68	-73.991	5	NA
+8905	8905	40.781	-73.909	6	NA
+8906	8906	40.684	-73.922	2	NA
+8907	8907	40.671	-73.993	3	NA
+8908	8908	40.74	-74.043	2	NA
+8909	8909	40.798	-73.944	4	NA
+8910	8910	40.706	-73.809	18	NA
+8911	8911	40.767	-73.833	5	NA
+8912	8912	40.758	-73.872	1	NA
+8913	8913	40.731	-73.876	6	NA
+8914	8914	40.783	-73.992	1	NA
+8915	8915	40.634	-73.951	1	NA
+8916	8916	40.787	-73.941	5	NA
+8917	8917	40.783	-74.014	1	NA
+8918	8918	40.783	-73.99	2	NA
+8919	8919	40.707	-74.021	1	NA
+8920	8920	40.735	-73.882	3	NA
+8921	8921	40.765	-73.91	10	NA
+8922	8922	40.648	-73.947	1	NA
+8923	8923	40.658	-74.002	5	NA
+8924	8924	40.708	-73.859	2	NA
+8925	8925	40.857	-73.847	1	NA
+8926	8926	40.703	-74.018	4	NA
+8927	8927	40.711	-73.792	17	NA
+8928	8928	40.61	-73.988	3	NA
+8929	8929	40.693	-73.851	1	NA
+8930	8930	40.78	-73.768	1	NA
+8931	8931	40.658	-73.976	4	NA
+8932	8932	40.778	-73.969	6	NA
+8933	8933	40.699	-73.92	3	NA
+8934	8934	40.691	-73.969	5	NA
+8935	8935	40.805	-73.902	3	NA
+8936	8936	40.812	-73.885	1	NA
+8937	8937	40.824	-73.956	1	NA
+8938	8938	40.631	-73.929	1	NA
+8939	8939	41.45	-73.964	5	NA
+8940	8940	40.817	-73.837	1	NA
+8941	8941	42.447	-63.782	4	NA
+8942	8942	40.714	-73.901	3	NA
+8943	8943	40.681	-73.993	6	NA
+8944	8944	40.672	-73.983	2	NA
+8945	8945	40.682	-73.982	10	NA
+8946	8946	40.734	-73.959	2	NA
+8947	8947	40.591	-73.672	1	NA
+8948	8948	40.856	-73.907	2	NA
+8949	8949	40.691	-73.98	2	NA
+8950	8950	40.71	-73.98	2	NA
+8951	8951	40.748	-74.016	1	NA
+8952	8952	40.69	-73.729	2	NA
+8953	8953	40.675	-73.769	1	NA
+8954	8954	40.64	-74.007	2	NA
+8955	8955	40.839	-73.937	1	NA
+8956	8956	40.692	-73.939	5	NA
+8957	8957	40.731	-74.038	1	NA
+8958	8958	40.735	-73.721	1	NA
+8959	8959	40.758	-73.894	7	NA
+8960	8960	40.833	-73.94	2	NA
+8961	8961	40.684	-73.861	1	NA
+8962	8962	40.781	-73.963	8	NA
+8963	8963	40.677	-73.987	3	NA
+8964	8964	40.839	-73.938	6	NA
+8965	8965	40.686	-73.971	6	NA
+8966	8966	40.755	-73.948	6	NA
+8967	8967	40.74	-74.025	1	NA
+8968	8968	40.725	-73.795	2	NA
+8969	8969	40.663	-73.777	1	NA
+8970	8970	40.695	-73.83	3	NA
+8971	8971	40.711	-73.806	10	NA
+8972	8972	40.698	-73.811	1	NA
+8973	8973	43.35	-73.982	5	NA
+8974	8974	40.774	-73.903	7	NA
+8975	8975	40.659	-73.991	1	NA
+8976	8976	40.679	-74.005	7	NA
+8977	8977	40.617	-73.973	2	NA
+8978	8978	29.401	-74.837	1	NA
+8979	8979	30.644	-74.767	3	NA
+8980	8980	-3481.141	-73.97	1	NA
+8981	8981	40.667	-73.842	5	NA
+8982	8982	40.659	-73.792	5	NA
+8983	8983	40.583	-73.96	4	NA
+8984	8984	40.775	-73.973	1	NA
+8985	8985	40.718	-73.818	2	NA
+8986	8986	40.665	-73.785	1	NA
+8987	8987	40.673	-73.95	3	NA
+8988	8988	40.663	-73.801	1	NA
+8989	8989	40.741	-73.96	1	NA
+8990	8990	40.737	-73.875	1	NA
+8991	8991	40.688	-73.958	1	NA
+8992	8992	40.603	-73.899	1	NA
+8993	8993	40.745	-73.94	2	NA
+8994	8994	40.71	-73.785	1	NA
+8995	8995	40.677	-73.975	2	NA
+8996	8996	40.722	-73.807	3	NA
+8997	8997	40.674	-73.834	1	NA
+8998	8998	40.74	-73.929	3	NA
+8999	8999	40.698	-73.813	1	NA
+9000	9000	40.763	-73.841	5	NA
+9001	9001	40.649	-74.015	2	NA
+9002	9002	40.715	-73.966	2	NA
+9003	9003	40.776	-73.971	5	NA
+9004	9004	40.639	-74.041	1	NA
+9005	9005	40.827	-73.954	1	NA
+9006	9006	40.738	-73.88	4	NA
+9007	9007	40.666	-73.739	1	NA
+9008	9008	40.692	-73.943	1	NA
+9009	9009	40.686	-73.829	3	NA
+9010	9010	40.668	-74.017	1	NA
+9011	9011	40.653	-73.981	1	NA
+9012	9012	40.761	-0.117	1	NA
+9013	9013	40.739	-73.93	1	NA
+9014	9014	40.721	-73.832	1	NA
+9015	9015	40.648	-73.969	6	NA
+9016	9016	40.652	-73.963	2	NA
+9017	9017	40.753	-73.958	2	NA
+9018	9018	40.677	-73.966	1	NA
+9019	9019	40.636	-73.976	1	NA
+9020	9020	40.764	-74.005	1	NA
+9021	9021	40.733	-73.818	1	NA
+9022	9022	40.869	-73.843	1	NA
+9023	9023	40.726	-73.822	1	NA
+9024	9024	40.712	-73.878	1	NA
+9025	9025	40.702	-73.931	3	NA
+9026	9026	40.81	-73.907	1	NA
+9027	9027	40.66	-74.002	2	NA
+9028	9028	40.763	-74.048	5	NA
+9029	9029	40.7	-73.944	1	NA
+9030	9030	40.747	-73.927	6	NA
+9031	9031	40.584	-73.916	2	NA
+9032	9032	40.71	-73.921	1	NA
+9033	9033	40.638	-73.968	4	NA
+9034	9034	40.719	-73.789	1	NA
+9035	9035	40.719	-73.799	1	NA
+9036	9036	40.862	-73.912	4	NA
+9037	9037	40.708	-73.813	1	NA
+9038	9038	40.854	-73.901	1	NA
+9039	9039	40.733	-73.96	2	NA
+9040	9040	40.755	-73.827	3	NA
+9041	9041	40.864	-73.928	2	NA
+9042	9042	40.653	-73.965	3	NA
+9043	9043	40.696	-73.942	3	NA
+9044	9044	40.684	-73.94	5	NA
+9045	9045	40.745	-73.843	20	NA
+9046	9046	40.719	-73.965	2	NA
+9047	9047	40.67	-73.934	1	NA
+9048	9048	40.857	-73.923	4	NA
+9049	9049	40.76	-73.911	3	NA
+9050	9050	40.829	-73.953	1	NA
+9051	9051	40.789	-73.998	1	NA
+9052	9052	40.694	-73.972	5	NA
+9053	9053	40.752	-73.857	2	NA
+9054	9054	40.832	-73.92	2	NA
+9055	9055	40.748	-73.917	3	NA
+9056	9056	40.772	-73.913	1	NA
+9057	9057	40.695	-73.959	1	NA
+9058	9058	40.625	-73.94	1	NA
+9059	9059	45.032	-67.467	1	NA
+9060	9060	40.724	-73.794	1	NA
+9061	9061	40.677	-73.946	1	NA
+9062	9062	40.682	-73.928	2	NA
+9063	9063	40.726	-73.766	1	NA
+9064	9064	40.707	-73.8	1	NA
+9065	9065	40.783	-73.962	3	NA
+9066	9066	40.692	-73.944	3	NA
+9067	9067	40.651	-73.965	1	NA
+9068	9068	40.659	-73.978	6	NA
+9069	9069	40.732	-73.972	1	NA
+9070	9070	40.655	-73.939	1	NA
+9071	9071	40.743	-73.837	3	NA
+9072	9072	40.818	-73.915	1	NA
+9073	9073	40.787	-73.825	1	NA
+9074	9074	40.809	-73.931	2	NA
+9075	9075	40.635	-73.953	1	NA
+9076	9076	40.762	-74.013	1	NA
+9077	9077	40.756	-73.82	2	NA
+9078	9078	40.653	-73.906	1	NA
+9079	9079	40.763	-73.932	3	NA
+9080	9080	40.665	-73.934	5	NA
+9081	9081	40.776	-73.907	1	NA
+9082	9082	40.711	-73.752	2	NA
+9083	9083	40.695	-74.01	1	NA
+9084	9084	40.817	-73.922	1	NA
+9085	9085	40.679	-73.86	1	NA
+9086	9086	40.652	-73.976	2	NA
+9087	9087	40.759	-73.898	2	NA
+9088	9088	40.594	-73.961	2	NA
+9089	9089	40.731	-74.037	1	NA
+9090	9090	40.673	-73.883	1	NA
+9091	9091	40.663	-73.959	1	NA
+9092	9092	40.763	-73.79	2	NA
+9093	9093	40.782	-73.433	3	NA
+9094	9094	40.735	-78.383	2	NA
+9095	9095	40.584	-73.963	1	NA
+9096	9096	40.681	-73.84	1	NA
+9097	9097	41.1	-73.63	1	NA
+9098	9098	40.67	-74.001	1	NA
+9099	9099	44.355	-63.281	1	NA
+9100	9100	40.716	-73.729	2	NA
+9101	9101	40.712	-73.729	2	NA
+9102	9102	40.781	-73.933	2	NA
+9103	9103	40.698	-73.99	1	NA
+9104	9104	40.669	-74.216	1	NA
+9105	9105	40.685	-73.956	5	NA
+9106	9106	40.893	-73.854	1	NA
+9107	9107	40.647	-73.981	2	NA
+9108	9108	40.582	-73.962	1	NA
+9109	9109	40.665	-73.96	1	NA
+9110	9110	40.773	-73.932	1	NA
+9111	9111	40.702	-73.754	1	NA
+9112	9112	40.733	-73.808	1	NA
+9113	9113	40.868	-73.961	1	NA
+9114	9114	40.766	-73.904	1	NA
+9115	9115	40.734	-73.852	1	NA
+9116	9116	40.718	-74.021	1	NA
+9117	9117	40.666	-73.961	1	NA
+9118	9118	40.678	-74.006	1	NA
+9119	9119	40.648	0	1	NA
+9120	9120	40.649	-73.775	2	NA
+9121	9121	40.653	-73.783	1	NA
+9122	9122	40.692	-74.093	1	NA
+9123	9123	40.729	-73.958	1	NA
+9124	9124	40.678	-73.862	1	NA
+9125	9125	40.683	-73.928	1	NA
+9126	9126	40.698	-74.007	1	NA
+9127	9127	40.709	-73.938	2	NA
+9128	9128	40.785	-73.926	1	NA
+9129	9129	40.782	-73.836	2	NA
+9130	9130	40.671	-73.881	1	NA
+9131	9131	40.819	-73.916	5	NA
+9132	9132	40.737	-73.805	4	NA
+9133	9133	40.662	-73.801	1	NA
+9134	9134	40.707	-73.956	1	NA
+9135	9135	40.73	-73.815	4	NA
+9136	9136	40.654	-73.767	1	NA
+9137	9137	40.659	-73.824	1	NA
+9138	9138	40.605	-73.987	1	NA
+9139	9139	40.655	-73.765	1	NA
+9140	9140	40.653	-73.946	1	NA
+9141	9141	40.681	-73.811	1	NA
+9142	9142	41.283	-73.97	1	NA
+9143	9143	40.728	-74.075	1	NA
+9144	9144	40.768	-73.998	3	NA
+9145	9145	40.783	-73.963	1	NA
+9146	9146	40.741	-74.035	2	NA
+9147	9147	40.733	-74.033	1	NA
+9148	9148	40.874	-73.993	1	NA
+9149	9149	37.399	-72.826	1	NA
+9150	9150	40.725	-73.878	1	NA
+9151	9151	40.767	-73.782	1	NA
+9152	9152	40.641	-74.023	1	NA
+9153	9153	40.841	-73.862	1	NA
+9154	9154	40.824	-73.86	1	NA
+9155	9155	40.732	-74.028	1	NA
+9156	9156	40.791	-74.002	2	NA
+9157	9157	40.658	-73.962	1	NA
+9158	9158	40.731	-73.937	1	NA
+9159	9159	40.717	-73.808	3	NA
+9160	9160	40.863	-73.852	5	NA
+9161	9161	40.663	-73.93	2	NA
+9162	9162	40.653	-73.781	1	NA
+9163	9163	73.99	0	3	NA
+9164	9164	40.76	-73.869	5	NA
+9165	9165	40.721	-73.79	2	NA
+9166	9166	40.777	-73.914	1	NA
+9167	9167	40.758	-73.822	1	NA
+9168	9168	40.618	-73.796	1	NA
+9169	9169	40.698	-73.957	1	NA
+9170	9170	40.84	-73.87	3	NA
+9171	9171	40.624	-73.971	1	NA
+9172	9172	40.713	-73.795	1	NA
+9173	9173	40.816	-73.883	2	NA
+9174	9174	40.646	-74.536	1	NA
+9175	9175	40.594	-73.908	1	NA
+9176	9176	40.637	-73.965	5	NA
+9177	9177	40.69	-73.839	3	NA
+9178	9178	40.754	-73.963	220	NA
+9179	9179	40.748	-73.978	6075	NA
+9180	9180	40.755	-73.973	18815	NA
+9181	9181	40.728	-73.986	424	NA
+9182	9182	40.747	-73.974	4456	NA
+9183	9183	40.776	-73.947	3594	NA
+9184	9184	40.763	-73.971	2768	NA
+9185	9185	40.747	-74.005	679	NA
+9186	9186	40.645	-73.776	4069	NA
+9187	9187	40.731	-73.988	848	NA
+9188	9188	40.645	-73.777	16161	NA
+9189	9189	40.766	-73.955	3195	NA
+9190	9190	40.78	-73.98	999	NA
+9191	9191	40.791	-73.954	659	NA
+9192	9192	40.745	-73.998	1274	NA
+9193	9193	40.771	-73.983	2697	NA
+9194	9194	40.726	-73.983	803	NA
+9195	9195	40.759	-73.988	12660	NA
+9196	9196	40.75	-74.002	440	NA
+9197	9197	40.767	-73.963	1856	NA
+9198	9198	40.77	-73.962	796	NA
+9199	9199	40.711	-74.016	5926	NA
+9200	9200	40.77	-73.864	6446	NA
+9201	9201	40.76	-73.972	5012	NA
+9202	9202	40.735	-74	795	NA
+9203	9203	40.804	-73.966	1071	NA
+9204	9204	40.715	-74.016	13324	NA
+9205	9205	40.755	-73.984	6626	NA
+9206	9206	40.811	-73.962	1944	NA
+9207	9207	40.748	-73.99	1888	NA
+9208	9208	40.731	-73.996	345	NA
+9209	9209	40.774	-73.978	1227	NA
+9210	9210	40.776	-73.99	1082	NA
+9211	9211	40.767	-73.979	5384	NA
+9212	9212	40.772	-73.87	1466	NA
+9213	9213	40.577	-74.003	2	NA
+9214	9214	40.784	-73.971	429	NA
+9215	9215	40.777	-73.98	173	NA
+9216	9216	40.724	-73.993	2147	NA
+9217	9217	40.747	-73.991	4711	NA
+9218	9218	40.774	-73.962	1812	NA
+9219	9219	40.707	-74.012	2122	NA
+9220	9220	40.759	-73.995	1516	NA
+9221	9221	40.771	-73.873	129	NA
+9222	9222	40.773	-73.914	30	NA
+9223	9223	40.757	-73.963	1149	NA
+9224	9224	40.786	-73.978	1336	NA
+9225	9225	40.744	-73.999	3092	NA
+9226	9226	40.763	-73.929	770	NA
+9227	9227	40.713	-73.965	28	NA
+9228	9228	40.733	-73.975	1955	NA
+9229	9229	40.808	-73.949	150	NA
+9230	9230	40.787	-73.979	1588	NA
+9231	9231	40.81	-73.952	480	NA
+9232	9232	40.731	-73.974	1018	NA
+9233	9233	40.757	-73.964	3433	NA
+9234	9234	40.77	-73.876	325	NA
+9235	9235	40.759	-73.964	763	NA
+9236	9236	40.748	-73.972	380	NA
+9237	9237	40.825	-73.952	564	NA
+9238	9238	40.705	-74.009	1713	NA
+9239	9239	40.722	-73.984	1751	NA
+9240	9240	40.712	-74.004	106	NA
+9241	9241	40.673	-73.987	114	NA
+9242	9242	40.77	-73.992	553	NA
+9243	9243	40.729	-73.989	434	NA
+9244	9244	40.754	-73.974	5374	NA
+9245	9245	40.778	-73.986	933	NA
+9246	9246	40.743	-73.951	112	NA
+9247	9247	40.71	-74.011	1345	NA
+9248	9248	40.761	-73.962	421	NA
+9249	9249	40.789	-73.975	439	NA
+9250	9250	40.779	-73.978	2593	NA
+9251	9251	40.739	-74.001	613	NA
+9252	9252	40.747	-73.853	11	NA
+9253	9253	40.746	-73.995	1368	NA
+9254	9254	40.77	-73.963	564	NA
+9255	9255	40.74	-73.943	139	NA
+9256	9256	40.773	-73.869	1150	NA
+9257	9257	40.743	-73.996	1576	NA
+9258	9258	40.743	-74.008	738	NA
+9259	9259	40.761	-73.958	2991	NA
+9260	9260	40.778	-73.985	784	NA
+9261	9261	40.77	-73.866	1278	NA
+9262	9262	40.825	-73.941	29	NA
+9263	9263	40.72	-74.001	391	NA
+9264	9264	40.765	-73.988	2769	NA
+9265	9265	40.752	-73.972	846	NA
+9266	9266	40.779	-73.987	443	NA
+9267	9267	40.762	-73.997	259	NA
+9268	9268	40.778	-73.961	1206	NA
+9269	9269	40.792	-73.965	1565	NA
+9270	9270	40.801	-73.966	414	NA
+9271	9271	40.708	-73.94	149	NA
+9272	9272	40.742	-73.987	876	NA
+9273	9273	40.695	-73.993	83	NA
+9274	9274	40.784	-73.982	546	NA
+9275	9275	40.735	-73.987	243	NA
+9276	9276	40.727	-73.99	158	NA
+9277	9277	40.752	-73.983	664	NA
+9278	9278	40.483	-73.97	1	NA
+9279	9279	40.753	-73.966	1283	NA
+9280	9280	40.617	-73.978	2	NA
+9281	9281	40.777	-73.986	619	NA
+9282	9282	40.728	-73.857	13	NA
+9283	9283	40.781	-73.973	727	NA
+9284	9284	40.835	-73.944	353	NA
+9285	9285	40.75	-73.978	4324	NA
+9286	9286	40.763	-73.987	993	NA
+9287	9287	40.716	-74.016	2271	NA
+9288	9288	40.789	-73.971	723	NA
+9289	9289	40.772	-73.96	222	NA
+9290	9290	40.747	-73.978	2097	NA
+9291	9291	40.732	-73.868	23	NA
+9292	9292	40.772	-73.961	1164	NA
+9293	9293	40.697	-73.814	86	NA
+9294	9294	40.742	-73.984	964	NA
+9295	9295	40.841	-73.941	37	NA
+9296	9296	40.752	-73.942	102	NA
+9297	9297	40.711	-74.007	198	NA
+9298	9298	40.743	-73.912	244	NA
+9299	9299	40.636	-73.971	9	NA
+9300	9300	40.7	-73.986	41	NA
+9301	9301	40.747	-73.943	362	NA
+9302	9302	40.771	-73.968	570	NA
+9303	9303	40.766	-73.989	236	NA
+9304	9304	40.68	-73.999	718	NA
+9305	9305	40.682	-73.991	19	NA
+9306	9306	40.798	-73.933	11	NA
+9307	9307	40.777	-73.956	998	NA
+9308	9308	40.743	-73.986	2274	NA
+9309	9309	40.76	-73.915	32	NA
+9310	9310	40.766	-73.931	493	NA
+9311	9311	40.681	-74.003	12	NA
+9312	9312	40.811	-73.952	715	NA
+9313	9313	40.724	-73.983	138	NA
+9314	9314	40.778	-73.965	23	NA
+9315	9315	40.711	-74.005	203	NA
+9316	9316	40.849	-73.939	83	NA
+9317	9317	40.738	-73.982	412	NA
+9318	9318	40.741	-74.003	974	NA
+9319	9319	40.664	-73.723	9	NA
+9320	9320	40.73	-73.995	125	NA
+9321	9321	40.73	-74.009	162	NA
+9322	9322	40.758	-73.926	10	NA
+9323	9323	40.78	-73.954	1139	NA
+9324	9324	40.77	-73.95	184	NA
+9325	9325	40.711	-74.017	313	NA
+9326	9326	40.773	-73.907	124	NA
+9327	9327	40.715	-73.996	33	NA
+9328	9328	40.736	-73.925	84	NA
+9329	9329	40.728	-73.979	707	NA
+9330	9330	40.836	-73.943	160	NA
+9331	9331	40.719	-74.007	278	NA
+9332	9332	40.781	-73.951	401	NA
+9333	9333	40.747	-73.996	343	NA
+9334	9334	40.802	-73.965	355	NA
+9335	9335	40.809	-73.964	298	NA
+9336	9336	40.781	-73.928	42	NA
+9337	9337	40.7	-73.991	377	NA
+9338	9338	40.778	-73.95	135	NA
+9339	9339	40.745	-73.904	122	NA
+9340	9340	40.689	-73.921	6	NA
+9341	9341	40.72	-74.012	196	NA
+9342	9342	40.702	-73.817	46	NA
+9343	9343	40.721	-73.986	107	NA
+9344	9344	40.748	-73.813	2	NA
+9345	9345	40.748	-73.849	2	NA
+9346	9346	40.771	-73.993	31	NA
+9347	9347	40.725	-73.896	48	NA
+9348	9348	40.802	-73.96	17	NA
+9349	9349	40.811	-73.881	1	NA
+9350	9350	40.807	-73.947	21	NA
+9351	9351	40.783	-73.946	113	NA
+9352	9352	40.721	-73.946	34	NA
+9353	9353	40.766	-73.927	174	NA
+9354	9354	40.705	-73.95	34	NA
+9355	9355	40.715	-73.982	59	NA
+9356	9356	40.727	-73.907	79	NA
+9357	9357	40.683	-73.974	49	NA
+9358	9358	40.77	-73.989	198	NA
+9359	9359	40.72	-73.84	88	NA
+9360	9360	40.781	-73.962	47	NA
+9361	9361	40.818	-73.957	291	NA
+9362	9362	40.738	-73.935	221	NA
+9363	9363	40.79	-73.958	95	NA
+9364	9364	40.768	-73.979	123	NA
+9365	9365	40.696	-73.995	102	NA
+9366	9366	40.726	-73.902	42	NA
+9367	9367	40.728	-73.983	345	NA
+9368	9368	40.81	-73.929	55	NA
+9369	9369	40.68	-73.981	258	NA
+9370	9370	40.748	-73.94	99	NA
+9371	9371	40.713	-73.992	101	NA
+9372	9372	40.756	-73.844	32	NA
+9373	9373	40.792	-73.938	173	NA
+9374	9374	40.753	-73.998	47	NA
+9375	9375	40.706	-73.818	60	NA
+9376	9376	40.747	-73.887	9	NA
+9377	9377	40.782	-73.944	178	NA
+9378	9378	40.714	-73.999	249	NA
+9379	9379	40.757	-73.995	82	NA
+9380	9380	40.806	-73.941	245	NA
+9381	9381	40.821	-73.951	42	NA
+9382	9382	40.654	-74.004	16	NA
+9383	9383	40.745	-74	164	NA
+9384	9384	40.834	-73.861	10	NA
+9385	9385	40.756	-73.936	127	NA
+9386	9386	40.691	-73.967	7	NA
+9387	9387	40.643	-73.779	10	NA
+9388	9388	40.766	-73.921	36	NA
+9389	9389	40.711	-74.019	4	NA
+9390	9390	40.673	-73.96	1	NA
+9391	9391	40.722	-73.994	372	NA
+9392	9392	40.781	-73.944	168	NA
+9393	9393	40.655	-73.944	1	NA
+9394	9394	40.71	-73.795	9	NA
+9395	9395	40.762	-73.95	78	NA
+9396	9396	40.753	-73.92	33	NA
+9397	9397	40.755	-73.893	23	NA
+9398	9398	40.755	-73.95	39	NA
+9399	9399	40.76	-73.856	7	NA
+9400	9400	0	-0.002	2	NA
+9401	9401	40.689	-73.985	74	NA
+9402	9402	40.776	-73.91	258	NA
+9403	9403	40.681	-73.994	130	NA
+9404	9404	40.852	-73.933	4	NA
+9405	9405	40.786	-73.942	238	NA
+9406	9406	40.717	-73.831	49	NA
+9407	9407	40.807	-73.939	2	NA
+9408	9408	40.739	-73.979	118	NA
+9409	9409	40.738	-73.976	23	NA
+9410	9410	40.777	-73.945	178	NA
+9411	9411	40.643	-73.784	133	NA
+9412	9412	40.792	-73.977	34	NA
+9413	9413	40.775	-73.872	256	NA
+9414	9414	40.795	-73.933	62	NA
+9415	9415	40.663	-73.943	1	NA
+9416	9416	40.711	-73.951	299	NA
+9417	9417	40.757	-73.928	23	NA
+9418	9418	40.804	-73.946	253	NA
+9419	9419	40.788	-73.952	127	NA
+9420	9420	42.955	-78.791	1	NA
+9421	9421	40.713	-73.936	2	NA
+9422	9422	40.756	-73.953	61	NA
+9423	9423	40.715	-73.984	75	NA
+9424	9424	40.692	-73.96	9	NA
+9425	9425	40.677	-73.953	7	NA
+9426	9426	40.75	-74	57	NA
+9427	9427	40.746	-73.942	31	NA
+9428	9428	40.675	-73.971	102	NA
+9429	9429	40.699	-73.984	23	NA
+9430	9430	38.856	-69.512	1	NA
+9431	9431	40.696	-73.996	169	NA
+9432	9432	40.774	-73.986	55	NA
+9433	9433	40.725	-73.975	13	NA
+9434	9434	40.758	-73.861	19	NA
+9435	9435	40.672	-73.788	2	NA
+9436	9436	40.82	-73.906	7	NA
+9437	9437	40.732	-74.035	2	NA
+9438	9438	40.669	-73.934	3	NA
+9439	9439	40.683	-74	32	NA
+9440	9440	40.641	-73.973	16	NA
+9441	9441	40.673	-73.957	14	NA
+9442	9442	40.727	-73.822	4	NA
+9443	9443	40.797	-73.96	145	NA
+9444	9444	40.801	-73.928	19	NA
+9445	9445	40.738	-73.975	9	NA
+9446	9446	40.701	-74.009	15	NA
+9447	9447	40.851	-73.941	51	NA
+9448	9448	40.689	-73.844	1	NA
+9449	9449	40.727	-73.949	15	NA
+9450	9450	40.868	-73.924	6	NA
+9451	9451	40.638	-73.785	7	NA
+9452	9452	40.765	-73.96	171	NA
+9453	9453	40.808	-73.939	16	NA
+9454	9454	40.753	-73.914	14	NA
+9455	9455	40.773	-73.968	27	NA
+9456	9456	40.716	-73.991	29	NA
+9457	9457	40.704	-73.991	16	NA
+9458	9458	40.746	-73.943	12	NA
+9459	9459	40.709	-73.79	1	NA
+9460	9460	40.752	-73.885	4	NA
+9461	9461	40.738	-73.85	46	NA
+9462	9462	40.638	-73.959	3	NA
+9463	9463	40.729	-73.911	29	NA
+9464	9464	40.727	-74.009	12	NA
+9465	9465	40.844	-73.895	1	NA
+9466	9466	40.637	-73.789	5	NA
+9467	9467	40.641	-73.797	5	NA
+9468	9468	40.693	-73.811	81	NA
+9469	9469	40.677	-73.979	10	NA
+9470	9470	40.779	-73.969	21	NA
+9471	9471	40.707	-74.002	99	NA
+9472	9472	40.686	-73.954	23	NA
+9473	9473	40.682	-73.977	84	NA
+9474	9474	40.88	-73.88	3	NA
+9475	9475	40.833	-73.919	6	NA
+9476	9476	40.702	-74.009	111	NA
+9477	9477	40.674	-73.975	25	NA
+9478	9478	40.662	-74	1	NA
+9479	9479	40.766	-73.891	105	NA
+9480	9480	40.807	-73.983	1	NA
+9481	9481	40.755	-73.956	3	NA
+9482	9482	40.763	-73.861	12	NA
+9483	9483	40.657	-73.839	6	NA
+9484	9484	40.835	-73.918	3	NA
+9485	9485	40.849	-73.89	1	NA
+9486	9486	43.267	-73.871	1	NA
+9487	9487	40.855	-73.938	14	NA
+9488	9488	40.718	-73.817	17	NA
+9489	9489	40.758	-73.953	29	NA
+9490	9490	40.855	-73.944	1	NA
+9491	9491	40.582	-73.96	3	NA
+9492	9492	40.686	-73.912	3	NA
+9493	9493	40.668	-73.814	5	NA
+9494	9494	40.804	-73.957	59	NA
+9495	9495	40.808	-73.94	26	NA
+9496	9496	40.677	-73.985	2	NA
+9497	9497	40.733	-73.983	54	NA
+9498	9498	40.683	-73.981	26	NA
+9499	9499	40.728	-73.873	2	NA
+9500	9500	40.855	-73.937	30	NA
+9501	9501	40.772	-74.003	1	NA
+9502	9502	40.746	-73.925	49	NA
+9503	9503	40.652	-73.783	7	NA
+9504	9504	40.744	-73.914	64	NA
+9505	9505	40.758	-73.863	2	NA
+9506	9506	40.788	-73.928	24	NA
+9507	9507	40.682	-73.946	4	NA
+9508	9508	40.751	-73.85	4	NA
+9509	9509	40.809	-73.942	12	NA
+9510	9510	40.715	-73.948	10	NA
+9511	9511	0.005	-0.002	1	NA
+9512	9512	40.718	-73.975	16	NA
+9513	9513	40.711	-73.941	6	NA
+9514	9514	40.754	-73.935	35	NA
+9515	9515	40.714	-73.987	24	NA
+9516	9516	40.725	-73.952	59	NA
+9517	9517	40.656	-73.785	1	NA
+9518	9518	40.735	-73.925	48	NA
+9519	9519	40.804	-73.942	23	NA
+9520	9520	40.736	-73.855	2	NA
+9521	9521	40.658	-73.793	42	NA
+9522	9522	40.808	-73.95	3	NA
+9523	9523	40.704	-73.697	1	NA
+9524	9524	40.739	-73.929	5	NA
+9525	9525	37.262	-82.409	1	NA
+9526	9526	40.745	-73.968	5	NA
+9527	9527	40.733	-73.973	1	NA
+9528	9528	40.797	-73.94	35	NA
+9529	9529	40.778	-73.914	33	NA
+9530	9530	40.74	-73.945	9	NA
+9531	9531	40.756	-73.853	20	NA
+9532	9532	40.757	-73.892	3	NA
+9533	9533	40.765	-73.888	4	NA
+9534	9534	40.743	-73.894	1	NA
+9535	9535	40.684	-73.981	15	NA
+9536	9536	40.653	-73.806	4	NA
+9537	9537	40.805	-73.95	25	NA
+9538	9538	40.768	-73.977	39	NA
+9539	9539	40.771	-73.924	28	NA
+9540	9540	40.738	-73.815	4	NA
+9541	9541	40.669	-73.942	21	NA
+9542	9542	40.682	-73.963	13	NA
+9543	9543	40.767	-73.936	25	NA
+9544	9544	40.699	-73.939	14	NA
+9545	9545	40.685	-73.96	4	NA
+9546	9546	40.723	-73.945	3	NA
+9547	9547	40.85	-73.939	66	NA
+9548	9548	40.738	-73.884	38	NA
+9549	9549	40.68	-73.949	19	NA
+9550	9550	40.861	-73.931	9	NA
+9551	9551	40.678	-73.971	9	NA
+9552	9552	40.765	-73.938	10	NA
+9553	9553	40.702	-73.936	2	NA
+9554	9554	40.698	-73.93	2	NA
+9555	9555	40.69	-73.948	3	NA
+9556	9556	40.745	-73.885	3	NA
+9557	9557	40.81	-73.92	1	NA
+9558	9558	40.79	-73.981	16	NA
+9559	9559	40.665	-73.961	4	NA
+9560	9560	40.678	-73.804	24	NA
+9561	9561	40.701	-73.984	6	NA
+9562	9562	40.751	-73.909	10	NA
+9563	9563	40.723	-73.845	6	NA
+9564	9564	40.747	-73.898	6	NA
+9565	9565	40.742	-73.97	1	NA
+9566	9566	40.764	-73.932	22	NA
+9567	9567	40.766	-73.907	5	NA
+9568	9568	40.774	-73.944	13	NA
+9569	9569	40.683	-73.957	4	NA
+9570	9570	40.666	-73.937	4	NA
+9571	9571	40.749	-73.957	15	NA
+9572	9572	40.714	-73.984	1	NA
+9573	9573	40.768	-73.877	10	NA
+9574	9574	40.805	-73.968	45	NA
+9575	9575	40.774	-73.898	1	NA
+9576	9576	40.772	-73.928	3	NA
+9577	9577	40.645	-73.962	5	NA
+9578	9578	40.733	-73.73	4	NA
+9579	9579	40.726	-73.948	6	NA
+9580	9580	40.714	-74.022	6	NA
+9581	9581	40.675	-73.988	15	NA
+9582	9582	40.817	-73.803	1	NA
+9583	9583	40.787	-73.947	4	NA
+9584	9584	40.784	-73.932	2	NA
+9585	9585	40.766	-73.924	32	NA
+9586	9586	40.823	-73.938	55	NA
+9587	9587	40.76	-73.93	9	NA
+9588	9588	40.703	-73.992	27	NA
+9589	9589	40.886	-73.913	3	NA
+9590	9590	40.776	-73.909	8	NA
+9591	9591	40.745	-73.969	7	NA
+9592	9592	40.89	-73.859	1	NA
+9593	9593	40.796	-73.955	2	NA
+9594	9594	40.831	-73.862	2	NA
+9595	9595	40.737	-73.977	22	NA
+9596	9596	40.749	-73.941	38	NA
+9597	9597	40.778	-73.993	1	NA
+9598	9598	40.762	-73.883	6	NA
+9599	9599	40.676	-73.977	9	NA
+9600	9600	40.79	-73.944	7	NA
+9601	9601	40.737	-73.923	2	NA
+9602	9602	40.745	-71.3	1	NA
+9603	9603	40.73	-73.871	2	NA
+9604	9604	40.688	-73.994	6	NA
+9605	9605	40.705	-73.931	1	NA
+9606	9606	40.81	-73.941	7	NA
+9607	9607	40.717	-73.862	10	NA
+9608	9608	40.798	-73.951	42	NA
+9609	9609	40.742	-73.878	1	NA
+9610	9610	40.663	-73.818	3	NA
+9611	9611	40.665	-73.806	12	NA
+9612	9612	40.718	-73.889	2	NA
+9613	9613	40.747	-73.867	5	NA
+9614	9614	40.823	-73.95	18	NA
+9615	9615	40.639	-73.998	1	NA
+9616	9616	40.714	-73.991	38	NA
+9617	9617	40.678	-73.92	3	NA
+9618	9618	40.731	-73.862	5	NA
+9619	9619	40.679	-73.865	3	NA
+9620	9620	40.818	-74.028	1	NA
+9621	9621	40.748	-73.886	3	NA
+9622	9622	40.579	-73.982	1	NA
+9623	9623	40.77	-73.86	7	NA
+9624	9624	40.688	-74.18	1	NA
+9625	9625	40.674	-73.953	8	NA
+9626	9626	40.827	-73.924	7	NA
+9627	9627	40.742	-73.92	16	NA
+9628	9628	40.761	-73.951	53	NA
+9629	9629	40.769	-73.934	2	NA
+9630	9630	40.695	-73.92	1	NA
+9631	9631	40.791	-73.96	9	NA
+9632	9632	40.71	-73.952	11	NA
+9633	9633	40.759	-73.921	3	NA
+9634	9634	40.757	-74.027	1	NA
+9635	9635	40.828	-73.862	6	NA
+9636	9636	40.766	-73.932	7	NA
+9637	9637	40.726	-73.932	5	NA
+9638	9638	40.756	-73.882	22	NA
+9639	9639	43.257	-81.07	2	NA
+9640	9640	40.657	-73.772	8	NA
+9641	9641	40.668	-73.923	2	NA
+9642	9642	40.738	-73.918	7	NA
+9643	9643	40.84	-73.845	3	NA
+9644	9644	40.695	-73.982	5	NA
+9645	9645	40.758	-73.834	9	NA
+9646	9646	40.766	-73.911	1	NA
+9647	9647	40.663	-73.94	2	NA
+9648	9648	40.774	-73.943	3	NA
+9649	9649	40.621	-74.085	1	NA
+9650	9650	40.788	-73.939	1	NA
+9651	9651	40.886	-73.911	2	NA
+9652	9652	40.803	-73.93	4	NA
+9653	9653	40.67	-73.992	6	NA
+9654	9654	40.693	-73.924	2	NA
+9655	9655	40.823	-73.909	3	NA
+9656	9656	40.664	-73.963	7	NA
+9657	9657	40.799	-73.965	16	NA
+9658	9658	40.678	-73.78	6	NA
+9659	9659	40.782	-73.896	2	NA
+9660	9660	40.769	-73.903	1	NA
+9661	9661	40.691	-73.841	1	NA
+9662	9662	40.829	-73.919	5	NA
+9663	9663	40.699	-73.814	16	NA
+9664	9664	40.658	-73.898	1	NA
+9665	9665	40.652	-73.95	1	NA
+9666	9666	40.735	-73.85	1	NA
+9667	9667	40.719	0	9	NA
+9668	9668	40.821	-73.975	1	NA
+9669	9669	40.852	-73.807	1	NA
+9670	9670	40.808	-73.968	2	NA
+9671	9671	40.823	-73.939	1	NA
+9672	9672	40.837	-73.922	2	NA
+9673	9673	40.686	-73.857	2	NA
+9674	9674	40.766	-73.879	2	NA
+9675	9675	40.835	-73.896	1	NA
+9676	9676	40.661	-73.795	5	NA
+9677	9677	40.764	-73.912	4	NA
+9678	9678	41.162	-73.854	5	NA
+9679	9679	40.685	-73.847	5	NA
+9680	9680	40.76	-73.894	1	NA
+9681	9681	40.823	-73.941	11	NA
+9682	9682	40.707	-73.818	15	NA
+9683	9683	40.709	-73.906	4	NA
+9684	9684	40.741	-73.936	15	NA
+9685	9685	40.723	-74.017	2	NA
+9686	9686	40.692	-74	11	NA
+9687	9687	40.754	-73.823	2	NA
+9688	9688	40.692	-73.955	2	NA
+9689	9689	40.744	-73.947	3	NA
+9690	9690	40.644	-73.977	2	NA
+9691	9691	40.764	-73.906	10	NA
+9692	9692	40.674	-73.88	1	NA
+9693	9693	40.741	-74.01	3	NA
+9694	9694	40.724	-73.796	1	NA
+9695	9695	40.686	-73.808	4	NA
+9696	9696	40.771	-73.836	4	NA
+9697	9697	40.716	-73.936	6	NA
+9698	9698	40.713	-74	2	NA
+9699	9699	40.666	-73.801	6	NA
+9700	9700	40.777	-73.918	11	NA
+9701	9701	40.769	-73.871	7	NA
+9702	9702	40.76	-73.835	3	NA
+9703	9703	40.759	-73.848	5	NA
+9704	9704	40.673	-73.772	1	NA
+9705	9705	40.601	-74.005	2	NA
+9706	9706	40.709	-73.812	1	NA
+9707	9707	40.691	-73.851	12	NA
+9708	9708	40.714	-73.937	7	NA
+9709	9709	40.74	-73.972	5	NA
+9710	9710	40.733	-73.95	7	NA
+9711	9711	40.718	-74.097	1	NA
+9712	9712	40.659	-73.982	1	NA
+9713	9713	40.693	-73.831	1	NA
+9714	9714	40.801	-73.975	1	NA
+9715	9715	40.675	-73.865	14	NA
+9716	9716	40.731	-73.866	1	NA
+9717	9717	40.683	-73.968	6	NA
+9718	9718	40.753	-73.905	9	NA
+9719	9719	40.787	-74.002	4	NA
+9720	9720	40.609	-73.987	2	NA
+9721	9721	40.669	-73.822	3	NA
+9722	9722	40.731	-73.848	1	NA
+9723	9723	40.705	-74.001	3	NA
+9724	9724	40.877	-73.919	1	NA
+9725	9725	40.738	-73.954	1	NA
+9726	9726	40.761	-73.92	14	NA
+9727	9727	40.684	-73.913	1	NA
+9728	9728	40.764	-200.426	1	NA
+9729	9729	40.702	-73.928	4	NA
+9730	9730	40.753	-73.961	2	NA
+9731	9731	40.824	-73.955	3	NA
+9732	9732	40.759	-73.833	3	NA
+9733	9733	40.725	-73.943	1	NA
+9734	9734	40.708	-73.964	3	NA
+9735	9735	40.732	-74.042	1	NA
+9736	9736	40.678	-73.898	1	NA
+9737	9737	0	-73.986	1	NA
+9738	9738	40.716	-73.814	6	NA
+9739	9739	40.723	-73.974	25	NA
+9740	9740	40.702	-73.808	4	NA
+9741	9741	40.862	-73.901	1	NA
+9742	9742	40.642	-73.792	13	NA
+9743	9743	40.887	-73.913	1	NA
+9744	9744	40.744	-74.019	3	NA
+9745	9745	40.851	-73.845	1	NA
+9746	9746	40.629	-73.91	1	NA
+9747	9747	40.841	-73.842	1	NA
+9748	9748	40.84	-73.934	1	NA
+9749	9749	40.671	-73.95	4	NA
+9750	9750	40.682	-73.992	7	NA
+9751	9751	40.68	-73.938	1	NA
+9752	9752	40.714	-73.729	1	NA
+9753	9753	40.819	-73.942	5	NA
+9754	9754	40.808	-73.92	1	NA
+9755	9755	40.633	-73.882	1	NA
+9756	9756	40.835	-73.852	1	NA
+9757	9757	40.676	-73.908	7	NA
+9758	9758	40.723	-73.851	1	NA
+9759	9759	40.748	-73.92	1	NA
+9760	9760	40.768	-73.873	2	NA
+9761	9761	40.701	-73.913	6	NA
+9762	9762	40.89	-73.999	3	NA
+9763	9763	40.877	-73.868	3	NA
+9764	9764	40.68	-73.86	4	NA
+9765	9765	40.742	-73.729	2	NA
+9766	9766	40.747	-73.854	4	NA
+9767	9767	40.754	-73.924	12	NA
+9768	9768	40.764	-73.938	1	NA
+9769	9769	40.585	-73.968	1	NA
+9770	9770	40.608	-73.96	1	NA
+9771	9771	40.891	-73.836	1	NA
+9772	9772	40.793	-74.04	1	NA
+9773	9773	40.68	-73.858	1	NA
+9774	9774	40.827	-73.857	3	NA
+9775	9775	40.84	-73.846	3	NA
+9776	9776	40.695	-73.967	10	NA
+9777	9777	40.689	-73.977	3	NA
+9778	9778	40.869	-73.921	5	NA
+9779	9779	40.764	-73.831	4	NA
+9780	9780	40.75	-73.949	12	NA
+9781	9781	40.82	-73.923	2	NA
+9782	9782	40.722	-73.839	5	NA
+9783	9783	40.664	-73.826	2	NA
+9784	9784	40.718	-73.815	2	NA
+9785	9785	40.703	-73.809	1	NA
+9786	9786	40.772	-74.037	4	NA
+9787	9787	40.657	-74.003	2	NA
+9788	9788	40.745	-73.878	3	NA
+9789	9789	40.676	-73.87	6	NA
+9790	9790	40.681	-73.951	8	NA
+9791	9791	40.64	-73.906	3	NA
+9792	9792	40.6	-74.315	1	NA
+9793	9793	40.776	-73.869	1	NA
+9794	9794	40.739	-73.853	1	NA
+9795	9795	40.585	-73.988	1	NA
+9796	9796	40.684	-73.929	2	NA
+9797	9797	40.758	-73.909	6	NA
+9798	9798	40.641	-73.793	1	NA
+9799	9799	40.765	-73.815	2	NA
+9800	9800	40.656	-73.979	1	NA
+9801	9801	40.838	-73.881	3	NA
+9802	9802	40.787	-73.967	2	NA
+9803	9803	40.767	-73.903	7	NA
+9804	9804	40.718	-73.941	4	NA
+9805	9805	40.838	-73.938	5	NA
+9806	9806	40.797	-73.958	2	NA
+9807	9807	40.851	-73.867	2	NA
+9808	9808	40.62	-73.96	2	NA
+9809	9809	40.815	-73.952	6	NA
+9810	9810	40.625	-74.031	1	NA
+9811	9811	40.858	-73.883	6	NA
+9812	9812	40.651	-73.777	1	NA
+9813	9813	40.61	-73.956	1	NA
+9814	9814	40.644	-73.667	1	NA
+9815	9815	40.688	-74.182	2	NA
+9816	9816	40.774	-74.029	1	NA
+9817	9817	40.73	-73.966	1	NA
+9818	9818	40.718	-73.978	5	NA
+9819	9819	40.822	-73.926	2	NA
+9820	9820	40.669	-73.943	1	NA
+9821	9821	40.744	-73.887	11	NA
+9822	9822	40.694	-73.955	4	NA
+9823	9823	40.717	-74.053	1	NA
+9824	9824	40.635	-73.972	1	NA
+9825	9825	40.712	-73.947	6	NA
+9826	9826	40.844	-73.857	4	NA
+9827	9827	40.686	-73.969	2	NA
+9828	9828	40.597	-74.012	6	NA
+9829	9829	40.775	0	1	NA
+9830	9830	40.72	-73.891	1	NA
+9831	9831	40.746	-73.857	1	NA
+9832	9832	40.719	-73.979	5	NA
+9833	9833	40.645	-73.963	1	NA
+9834	9834	40.716	-73.912	1	NA
+9835	9835	40.689	-73.976	1	NA
+9836	9836	40.834	-73.928	4	NA
+9837	9837	40.739	-73.932	2	NA
+9838	9838	40.709	-73.922	1	NA
+9839	9839	40.829	-73.861	6	NA
+9840	9840	40.756	-74.005	2	NA
+9841	9841	46.661	-69.986	1	NA
+9842	9842	40.698	-73.924	5	NA
+9843	9843	40.828	-73.884	1	NA
+9844	9844	40.691	-73.92	2	NA
+9845	9845	40.668	-73.804	4	NA
+9846	9846	40.623	-74.054	1	NA
+9847	9847	40.698	-73.949	2	NA
+9848	9848	40.819	-73.922	2	NA
+9849	9849	40.686	-73.736	1	NA
+9850	9850	40.616	-74.031	5	NA
+9851	9851	40.741	-73.787	2	NA
+9852	9852	40.751	-74.037	1	NA
+9853	9853	40.762	-73.914	8	NA
+9854	9854	40.841	-73.932	1	NA
+9855	9855	40.734	-73.854	5	NA
+9856	9856	40.715	-73.857	1	NA
+9857	9857	40.715	-74.028	5	NA
+9858	9858	40.786	-74.008	1	NA
+9859	9859	40.756	-73.823	2	NA
+9860	9860	40.681	-73.837	2	NA
+9861	9861	40.684	-73.838	5	NA
+9862	9862	40.681	-73.633	2	NA
+9863	9863	40.857	-73.868	1	NA
+9864	9864	40.67	-73.79	2	NA
+9865	9865	40.736	-73.972	1	NA
+9866	9866	40.714	-73.777	1	NA
+9867	9867	40.749	-73.868	2	NA
+9868	9868	40.654	-73.976	2	NA
+9869	9869	40.71	-73.948	8	NA
+9870	9870	40.783	-73.919	1	NA
+9871	9871	40.662	-73.984	1	NA
+9872	9872	40.662	-73.985	1	NA
+9873	9873	40.684	-73.991	5	NA
+9874	9874	40.634	-73.948	4	NA
+9875	9875	40.756	-73.889	1	NA
+9876	9876	40.699	-73.968	1	NA
+9877	9877	40.757	-73.898	3	NA
+9878	9878	40.689	-73.959	1	NA
+9879	9879	40.702	-73.93	10	NA
+9880	9880	40.826	-73.941	7	NA
+9881	9881	40.762	-73.891	7	NA
+9882	9882	40.707	-73.957	1	NA
+9883	9883	40.732	-73.77	1	NA
+9884	9884	40.71	-73.79	6	NA
+9885	9885	40.692	-74.002	2	NA
+9886	9886	40.7	-73.952	1	NA
+9887	9887	40.693	-73.828	1	NA
+9888	9888	41.044	-73.742	5	NA
+9889	9889	40.724	-73.775	1	NA
+9890	9890	40.772	-73.935	1	NA
+9891	9891	40.768	-74.022	1	NA
+9892	9892	40.874	-73.858	1	NA
+9893	9893	40.678	-73.952	2	NA
+9894	9894	40.672	-73.957	3	NA
+9895	9895	40.642	-74.013	1	NA
+9896	9896	40.68	-73.777	1	NA
+9897	9897	40.741	-73.892	2	NA
+9898	9898	40.7	-73.828	1	NA
+9899	9899	40.686	-73.934	5	NA
+9900	9900	40.704	-73.905	3	NA
+9901	9901	40.694	-73.907	1	NA
+9902	9902	40.725	-73.752	1	NA
+9903	9903	40.738	-73.853	2	NA
+9904	9904	40.72	-73.804	1	NA
+9905	9905	40.714	-73.844	1	NA
+9906	9906	40.638	-73.894	2	NA
+9907	9907	40.613	-73.982	1	NA
+9908	9908	40.756	-736.333	1	NA
+9909	9909	40.854	-73.965	1	NA
+9910	9910	40.711	-73.786	1	NA
+9911	9911	43.72	-76.917	4	NA
+9912	9912	40.802	-73.915	1	NA
+9913	9913	52.035	-85.04	1	NA
+9914	9914	40.728	-73.969	1	NA
+9915	9915	40.651	-73.78	1	NA
+9916	9916	40.744	-73.836	1	NA
+9917	9917	40.596	-73.961	1	NA
+9918	9918	40.691	-73.945	1	NA
+9919	9919	40.756	-73.85	1	NA
+9920	9920	40.653	-73.942	1	NA
+9921	9921	40.707	-73.924	1	NA
+9922	9922	40.775	-73.829	2	NA
+9923	9923	40.774	-73.67	1	NA
+9924	9924	40.798	-73.928	1	NA
+9925	9925	40.889	-74.157	1	NA
+9926	9926	40.819	-73.936	1	NA
+9927	9927	40.873	-73.835	1	NA
+9928	9928	40.745	-73.945	1	NA
+9929	9929	40.678	-73.991	1	NA
+9930	9930	40.676	-73.967	1	NA
+9931	9931	40.652	-73.977	1	NA
+9932	9932	40.712	-73.695	1	NA
+9933	9933	40.68	-73.935	1	NA
+9934	9934	40.679	-74.013	1	NA
+9935	9935	40.784	-73.961	1	NA
+9936	9936	40.712	-73.858	6	NA
+9937	9937	40.733	-73.938	1	NA
+9938	9938	40.749	-74.028	1	NA
+9939	9939	40.713	-73.781	1	NA
+9940	9940	40.811	-73.956	5	NA
+9941	9941	40.705	-73.962	3	NA
+9942	9942	40.623	-73.964	1	NA
+9943	9943	40.713	-73.868	2	NA
+9944	9944	40.658	-73.774	6	NA
+9945	9945	40.735	-74.012	1	NA
+9946	9946	40.769	-74.009	2	NA
+9947	9947	40.656	-73.912	1	NA
+9948	9948	40.668	-73.928	3	NA
+9949	9949	40.82	-73.907	1	NA
+9950	9950	40.699	-74.014	1	NA
+9951	9951	40.706	-73.792	4	NA
+9952	9952	40.835	-73.845	1	NA
+9953	9953	40.852	-73.929	1	NA
+9954	9954	40.703	-73.811	1	NA
+9955	9955	40.769	-73.879	1	NA
+9956	9956	40.798	-74.001	6	NA
+9957	9957	40.713	-74.021	1	NA
+9958	9958	40.753	-73.832	6	NA
+9959	9959	40.677	-73.897	1	NA
+9960	9960	40.7	-73.928	1	NA
+9961	9961	40.67	-73.86	2	NA
+9962	9962	40.68	-73.851	1	NA
+9963	9963	40.736	-0.117	1	NA
+9964	9964	40.623	-73.938	2	NA
+9965	9965	40.582	-74.163	2	NA
+9966	9966	40.585	-74.061	2	NA
+9967	9967	40.802	-73.067	1	NA
+9968	9968	40.683	-73.969	1	NA
+9969	9969	40.743	-73.831	1	NA
+9970	9970	40.643	-74.01	1	NA
+9971	9971	40.758	-73.993	2655	NA
+9972	9972	40.758	-73.982	5666	NA
+9973	9973	40.781	-73.841	3	NA
+9974	9974	40.758	-73.986	12122	NA
+9975	9975	40.777	-73.975	1045	NA
+9976	9976	40.642	-73.789	6827	NA
+9977	9977	40.751	-73.978	5790	NA
+9978	9978	40.709	-74.015	7057	NA
+9979	9979	40.783	-73.981	2557	NA
+9980	9980	40.763	-73.984	4232	NA
+9981	9981	40.774	-73.873	22875	NA
+9982	9982	40.709	-74.009	790	NA
+9983	9983	40.774	-73.963	4116	NA
+9984	9984	40.788	-73.968	815	NA
+9985	9985	40.748	-73.973	4557	NA
+9986	9986	40.756	-73.992	6494	NA
+9987	9987	40.746	-73.98	2456	NA
+9988	9988	40.647	-73.788	1751	NA
+9989	9989	40.741	-73.997	426	NA
+9990	9990	40.743	-73.992	3059	NA
+9991	9991	40.754	-73.97	2143	NA
+9992	9992	40.726	-73.959	1	NA
+9993	9993	40.646	-73.777	2843	NA
+9994	9994	40.747	-73.992	4230	NA
+9995	9995	40.761	-73.963	365	NA
+9996	9996	40.778	-73.982	4664	NA
+9997	9997	40.687	-73.985	391	NA
+9998	9998	40.716	-74.013	803	NA
+9999	9999	40.721	-73.989	1069	NA
+10000	10000	40.789	-73.97	1441	NA
+10001	10001	40.746	-73.994	6927	NA
+10002	10002	40.75	-73.992	16083	NA
+10003	10003	40.73	-73.986	999	NA
+10004	10004	40.745	-74.001	96	NA
+10005	10005	40.754	-73.991	627	NA
+10006	10006	40.684	-73.978	349	NA
+10007	10007	40.782	-73.946	2199	NA
+10008	10008	40.751	-73.979	4063	NA
+10009	10009	40.76	-73.974	3201	NA
+10010	10010	40.766	-73.977	3923	NA
+10011	10011	40.703	-74.01	1285	NA
+10012	10012	40.761	-73.916	37	NA
+10013	10013	40.748	-74.002	422	NA
+10014	10014	40.74	-73.995	3371	NA
+10015	10015	40.711	-74.015	1107	NA
+10016	10016	40.764	-73.977	4477	NA
+10017	10017	40.754	-73.98	3001	NA
+10018	10018	40.776	-73.988	434	NA
+10019	10019	40.761	-74.003	779	NA
+10020	10020	40.729	-73.988	1456	NA
+10021	10021	40.765	-73.981	9103	NA
+10022	10022	40.756	-73.942	32	NA
+10023	10023	40.767	-73.978	4939	NA
+10024	10024	40.766	-73.991	2513	NA
+10025	10025	40.74	-73.987	3318	NA
+10026	10026	40.687	-73.958	7	NA
+10027	10027	40.767	-73.986	1856	NA
+10028	10028	40.771	-73.867	3109	NA
+10029	10029	40.746	-73.981	484	NA
+10030	10030	40.774	-73.87	831	NA
+10031	10031	40.766	-73.998	2579	NA
+10032	10032	40.774	-73.914	69	NA
+10033	10033	40.695	-73.987	58	NA
+10034	10034	40.775	-73.982	2880	NA
+10035	10035	40.755	-73.977	4481	NA
+10036	10036	40.78	-73.973	510	NA
+10037	10037	40.753	-73.979	5725	NA
+10038	10038	40.733	-73.987	3210	NA
+10039	10039	40.726	-74.004	2676	NA
+10040	10040	40.774	-73.948	1780	NA
+10041	10041	40.797	-73.962	42	NA
+10042	10042	40.731	-74.004	1163	NA
+10043	10043	40.78	-73.953	3851	NA
+10044	10044	40.752	-73.99	2483	NA
+10045	10045	40.729	-74.002	1093	NA
+10046	10046	40.794	-73.973	1469	NA
+10047	10047	40.69	-73.952	12	NA
+10048	10048	40.745	-73.977	2133	NA
+10049	10049	40.769	-73.968	549	NA
+10050	10050	40.715	-74.005	375	NA
+10051	10051	40.745	-73.981	1846	NA
+10052	10052	40.742	-73.904	58	NA
+10053	10053	40.707	-74.008	1557	NA
+10054	10054	40.742	-73.997	3230	NA
+10055	10055	40.689	-73.953	10	NA
+10056	10056	40.716	-74.011	859	NA
+10057	10057	40.689	-73.995	894	NA
+10058	10058	40.718	-74.014	568	NA
+10059	10059	40.716	-73.992	538	NA
+10060	10060	40.693	-74	28	NA
+10061	10061	40.756	-73.964	2187	NA
+10062	10062	40.767	-73.962	1204	NA
+10063	10063	40.778	-73.96	175	NA
+10064	10064	40.667	-73.79	63	NA
+10065	10065	40.753	-73.972	2019	NA
+10066	10066	40.716	-73.942	12	NA
+10067	10067	40.749	-73.985	1202	NA
+10068	10068	40.752	-73.939	1395	NA
+10069	10069	40.75	-73.976	2720	NA
+10070	10070	40.809	-73.951	94	NA
+10071	10071	40.793	-73.969	245	NA
+10072	10072	40.714	-73.949	116	NA
+10073	10073	40.72	-73.998	860	NA
+10074	10074	40.765	-73.97	1371	NA
+10075	10075	40.766	-73.994	316	NA
+10076	10076	40.733	-73.98	882	NA
+10077	10077	40.689	-73.991	146	NA
+10078	10078	40.694	-73.992	950	NA
+10079	10079	40.726	-73.99	1572	NA
+10080	10080	40.744	-73.99	1059	NA
+10081	10081	40.691	-73.958	12	NA
+10082	10082	40.77	-73.966	318	NA
+10083	10083	40.708	-74	109	NA
+10084	10084	40.767	-73.982	3091	NA
+10085	10085	40.782	-73.945	680	NA
+10086	10086	40.773	-73.984	45	NA
+10087	10087	40.76	-73.928	52	NA
+10088	10088	40.726	-74.008	713	NA
+10089	10089	40.769	-73.91	137	NA
+10090	10090	40.764	-73.924	157	NA
+10091	10091	40.772	-73.923	135	NA
+10092	10092	40.751	-73.983	2738	NA
+10093	10093	40.724	-73.995	217	NA
+10094	10094	40.755	-73.965	3628	NA
+10095	10095	40.677	-74.001	317	NA
+10096	10096	40.788	-73.949	420	NA
+10097	10097	40.691	-73.998	210	NA
+10098	10098	40.691	-73.994	1117	NA
+10099	10099	40.743	-73.826	76	NA
+10100	10100	40.727	-73.984	309	NA
+10101	10101	40.828	-73.95	332	NA
+10102	10102	40.747	-74.004	472	NA
+10103	10103	40.773	-73.95	1142	NA
+10104	10104	40.74	-73.996	501	NA
+10105	10105	40.761	-73.981	2040	NA
+10106	10106	40.714	-73.829	42	NA
+10107	10107	40.738	-73.985	1699	NA
+10108	10108	40.752	-73.932	149	NA
+10109	10109	40.703	-74.008	309	NA
+10110	10110	40.807	-73.944	216	NA
+10111	10111	40.766	-73.967	843	NA
+10112	10112	40.8	-73.957	188	NA
+10113	10113	40.745	-73.986	1813	NA
+10114	10114	40.8	-73.958	815	NA
+10115	10115	40.775	-73.959	1242	NA
+10116	10116	40.768	-73.864	225	NA
+10117	10117	40.844	-73.943	16	NA
+10118	10118	40.685	-73.998	7	NA
+10119	10119	40.773	-73.989	800	NA
+10120	10120	40.764	-73.963	918	NA
+10121	10121	40.734	-73.986	975	NA
+10122	10122	40.672	-73.992	14	NA
+10123	10123	40.775	-73.965	862	NA
+10124	10124	40.78	-73.927	38	NA
+10125	10125	40.78	-73.988	549	NA
+10126	10126	40.658	-73.794	216	NA
+10127	10127	40.755	-73.846	551	NA
+10128	10128	40.729	-74	1155	NA
+10129	10129	40.766	-73.925	26	NA
+10130	10130	40.744	-73.997	346	NA
+10131	10131	40.784	-73.949	300	NA
+10132	10132	40.79	-73.97	360	NA
+10133	10133	40.803	-73.965	278	NA
+10134	10134	40.767	-73.955	1017	NA
+10135	10135	40.798	-73.924	206	NA
+10136	10136	40.692	-73.982	479	NA
+10137	10137	40.716	-73.982	19	NA
+10138	10138	40.778	-73.953	739	NA
+10139	10139	40.768	-73.906	92	NA
+10140	10140	40.732	-73.989	753	NA
+10141	10141	40.646	-73.78	438	NA
+10142	10142	40.692	-73.987	169	NA
+10143	10143	40.824	-73.953	257	NA
+10144	10144	40.834	-73.852	3	NA
+10145	10145	40.706	-74.011	151	NA
+10146	10146	40.765	-73.963	723	NA
+10147	10147	40.812	-73.952	124	NA
+10148	10148	40.721	-73.992	257	NA
+10149	10149	40.774	-73.876	329	NA
+10150	10150	40.769	-73.919	84	NA
+10151	10151	40.803	-73.964	1214	NA
+10152	10152	40.766	-73.922	136	NA
+10153	10153	40.704	-74.006	197	NA
+10154	10154	40.714	-74	202	NA
+10155	10155	40.77	-73.956	335	NA
+10156	10156	40.756	-73.96	13	NA
+10157	10157	40.664	-73.821	8	NA
+10158	10158	40.809	-73.947	84	NA
+10159	10159	40.787	-73.945	474	NA
+10160	10160	40.799	-73.936	344	NA
+10161	10161	40.659	-73.807	124	NA
+10162	10162	40.765	-73.986	251	NA
+10163	10163	40.645	-73.795	183	NA
+10164	10164	40.784	-73.973	147	NA
+10165	10165	40.741	-73.991	418	NA
+10166	10166	40.681	-73.805	53	NA
+10167	10167	40.773	-73.986	223	NA
+10168	10168	40.784	-73.984	47	NA
+10169	10169	40.743	-73.999	304	NA
+10170	10170	40.8	-73.946	92	NA
+10171	10171	40.748	-73.895	49	NA
+10172	10172	40.793	-73.924	59	NA
+10173	10173	40.709	-74.004	45	NA
+10174	10174	40.772	-73.865	78	NA
+10175	10175	40.771	-73.919	78	NA
+10176	10176	40.742	-73.953	136	NA
+10177	10177	40.739	-73.845	15	NA
+10178	10178	40.804	-73.953	35	NA
+10179	10179	40.767	-73.95	37	NA
+10180	10180	40.726	-73.978	488	NA
+10181	10181	40.694	-74	7	NA
+10182	10182	40.684	-73.998	519	NA
+10183	10183	40.771	-73.985	56	NA
+10184	10184	40.749	-74.002	102	NA
+10185	10185	40.724	-73.99	121	NA
+10186	10186	40.843	-73.943	34	NA
+10187	10187	40.716	-73.976	13	NA
+10188	10188	40.765	-73.93	16	NA
+10189	10189	40.786	-73.954	226	NA
+10190	10190	40.809	-73.943	32	NA
+10191	10191	40.729	-73.861	8	NA
+10192	10192	40.71	-73.99	35	NA
+10193	10193	40.618	-74.029	2	NA
+10194	10194	40.739	-73.887	15	NA
+10195	10195	40.7	-73.916	3	NA
+10196	10196	40.685	-73.962	6	NA
+10197	10197	40.796	-73.936	208	NA
+10198	10198	40.748	-73.915	3	NA
+10199	10199	40.694	-73.906	11	NA
+10200	10200	40.694	-73.811	3	NA
+10201	10201	40.8	-73.944	50	NA
+10202	10202	40.779	-73.99	8	NA
+10203	10203	40.749	-74.005	123	NA
+10204	10204	40.716	-73.95	64	NA
+10205	10205	40.807	-73.945	249	NA
+10206	10206	40.713	-73.828	32	NA
+10207	10207	40.722	-73.951	4	NA
+10208	10208	40.762	-73.841	5	NA
+10209	10209	40.79	-73.946	177	NA
+10210	10210	40.805	-73.958	12	NA
+10211	10211	40.845	-73.941	47	NA
+10212	10212	40.653	-73.792	10	NA
+10213	10213	40.646	-73.783	153	NA
+10214	10214	40.71	-73.959	197	NA
+10215	10215	40.725	-73.979	156	NA
+10216	10216	40.74	-74	378	NA
+10217	10217	40.726	-73.903	41	NA
+10218	10218	40.71	-73.988	10	NA
+10219	10219	40.778	-73.926	17	NA
+10220	10220	40.806	-73.938	26	NA
+10221	10221	40.81	-73.939	46	NA
+10222	10222	40.814	-73.949	13	NA
+10223	10223	40.716	-73.981	38	NA
+10224	10224	40.706	-73.81	32	NA
+10225	10225	40.816	-73.954	35	NA
+10226	10226	40.69	-73.969	55	NA
+10227	10227	40.817	-73.952	5	NA
+10228	10228	40.761	-73.831	26	NA
+10229	10229	40.782	-73.959	156	NA
+10230	10230	40.697	-73.965	3	NA
+10231	10231	40.775	-73.949	135	NA
+10232	10232	40.688	-73.978	37	NA
+10233	10233	40.737	-73.845	60	NA
+10234	10234	40.806	-73.952	26	NA
+10235	10235	40.8	-73.937	1	NA
+10236	10236	40.792	-73.963	122	NA
+10237	10237	40.736	-73.958	2	NA
+10238	10238	40.643	-73.98	11	NA
+10239	10239	40.667	-73.982	33	NA
+10240	10240	40.669	-73.997	26	NA
+10241	10241	40.746	-74.01	19	NA
+10242	10242	40.69	-73.988	71	NA
+10243	10243	40.722	-73.991	12	NA
+10244	10244	40.774	-73.88	2	NA
+10245	10245	40.716	-73.817	4	NA
+10246	10246	40.756	-74	21	NA
+10247	10247	40.759	-73.917	8	NA
+10248	10248	40.757	-74	149	NA
+10249	10249	40.716	-73.946	13	NA
+10250	10250	40.737	-73.907	16	NA
+10251	10251	40.714	-73.977	19	NA
+10252	10252	40.738	-73.852	21	NA
+10253	10253	40.691	-73.996	262	NA
+10254	10254	40.749	-73.896	82	NA
+10255	10255	40.791	-73.961	86	NA
+10256	10256	40.652	-73.806	63	NA
+10257	10257	40.65	-73.786	167	NA
+10258	10258	40.726	-73.851	48	NA
+10259	10259	40.77	-73.87	83	NA
+10260	10260	40.77	-73.911	61	NA
+10261	10261	40.754	-73.958	1	NA
+10262	10262	40.606	-73.978	1	NA
+10263	10263	40.699	-73.987	8	NA
+10264	10264	40.684	-73.967	29	NA
+10265	10265	40.489	-74.437	1	NA
+10266	10266	40.752	-74.007	44	NA
+10267	10267	40.818	-73.945	72	NA
+10268	10268	40.805	-73.945	64	NA
+10269	10269	40.79	-73.95	68	NA
+10270	10270	40.764	-73.931	12	NA
+10271	10271	40.663	-73.931	6	NA
+10272	10272	40.689	-73.999	91	NA
+10273	10273	40.831	-73.895	2	NA
+10274	10274	40.771	-73.989	137	NA
+10275	10275	40.727	-73.853	108	NA
+10276	10276	40.755	-73.896	18	NA
+10277	10277	40.725	-73.87	6	NA
+10278	10278	40.762	-73.924	173	NA
+10279	10279	40.385	-73.712	1	NA
+10280	10280	40.785	-73.975	55	NA
+10281	10281	40.69	-73.968	14	NA
+10282	10282	40.755	-74.003	51	NA
+10283	10283	40.749	-73.943	22	NA
+10284	10284	40.691	-73.814	3	NA
+10285	10285	40.741	-73.896	41	NA
+10286	10286	40.714	-73.953	145	NA
+10287	10287	40.72	-73.842	10	NA
+10288	10288	40.755	-73.888	27	NA
+10289	10289	40.761	-74.002	49	NA
+10290	10290	40.85	-73.89	1	NA
+10291	10291	40.787	-73.929	35	NA
+10292	10292	40.708	-74.001	36	NA
+10293	10293	40.811	-73.931	3	NA
+10294	10294	40.719	-73.958	30	NA
+10295	10295	40.708	-73.955	29	NA
+10296	10296	40.754	-73.901	28	NA
+10297	10297	40.747	-73.97	54	NA
+10298	10298	40.672	-73.978	4	NA
+10299	10299	40.687	-73.963	5	NA
+10300	10300	40.718	-73.959	49	NA
+10301	10301	40.757	-73.907	11	NA
+10302	10302	40.533	-73.964	1	NA
+10303	10303	40.676	-73.9	1	NA
+10304	10304	40.725	-73.869	1	NA
+10305	10305	40.793	-73.963	57	NA
+10306	10306	40.715	-73.827	5	NA
+10307	10307	40.711	-73.948	48	NA
+10308	10308	40.739	-73.935	71	NA
+10309	10309	40.667	-73.835	3	NA
+10310	10310	40.766	-73.908	7	NA
+10311	10311	40.673	-73.788	1	NA
+10312	10312	40.754	-73.913	12	NA
+10313	10313	40.794	-73.923	68	NA
+10314	10314	40.765	-73.918	129	NA
+10315	10315	40.769	-73.951	93	NA
+10316	10316	40.757	-73.939	46	NA
+10317	10317	40.818	-73.937	4	NA
+10318	10318	40.805	-73.951	118	NA
+10319	10319	40.797	-73.999	1	NA
+10320	10320	40.724	-73.953	6	NA
+10321	10321	40.754	-73.916	36	NA
+10322	10322	40.659	-73.976	1	NA
+10323	10323	40.754	-73.827	2	NA
+10324	10324	40.823	-73.956	5	NA
+10325	10325	40.639	-73.969	19	NA
+10326	10326	40.791	-73.943	77	NA
+10327	10327	40.837	-73.936	1	NA
+10328	10328	40.718	-73.96	33	NA
+10329	10329	40.683	-73.973	27	NA
+10330	10330	40.687	-73.977	57	NA
+10331	10331	40.766	-73.876	88	NA
+10332	10332	40.808	-73.938	7	NA
+10333	10333	40.788	-73.957	2	NA
+10334	10334	40.743	-73.954	154	NA
+10335	10335	40.788	-73.97	96	NA
+10336	10336	40.729	-74.128	2	NA
+10337	10337	40.744	-73.877	2	NA
+10338	10338	40.72	-73.843	2	NA
+10339	10339	40.759	-73.998	50	NA
+10340	10340	40.819	-73.931	2	NA
+10341	10341	40.679	-74.003	5	NA
+10342	10342	40.77	-73.979	24	NA
+10343	10343	40.719	-73.947	14	NA
+10344	10344	40.717	-73.95	63	NA
+10345	10345	49.583	-73.998	1	NA
+10346	10346	40.768	-73.878	14	NA
+10347	10347	40.756	-73.918	2	NA
+10348	10348	40.823	-73.955	15	NA
+10349	10349	40.764	-73.895	4	NA
+10350	10350	40.712	-73.79	5	NA
+10351	10351	40.686	-73.995	16	NA
+10352	10352	40.743	-73.906	7	NA
+10353	10353	40.715	-73.825	48	NA
+10354	10354	40.762	-73.948	1	NA
+10355	10355	40.821	-73.937	46	NA
+10356	10356	40.753	-73.928	5	NA
+10357	10357	40.612	-73.972	1	NA
+10358	10358	40.798	-73.936	24	NA
+10359	10359	40.729	-73.883	14	NA
+10360	10360	40.768	-73.972	4	NA
+10361	10361	40.777	-73.915	10	NA
+10362	10362	40.663	-73.992	12	NA
+10363	10363	40.762	-73.906	2	NA
+10364	10364	40.843	-73.941	5	NA
+10365	10365	40.664	-73.825	1	NA
+10366	10366	40.676	-73.982	8	NA
+10367	10367	40.754	-74.004	7	NA
+10368	10368	40.72	-73.963	44	NA
+10369	10369	40.716	-73.945	19	NA
+10370	10370	40.741	-73.924	26	NA
+10371	10371	40.763	-73.93	10	NA
+10372	10372	40.742	-73.927	26	NA
+10373	10373	40.65	-74.009	4	NA
+10374	10374	40.649	-73.961	9	NA
+10375	10375	40.8	-73.954	90	NA
+10376	10376	40.688	-73.975	7	NA
+10377	10377	40.681	-73.843	8	NA
+10378	10378	40.619	-74.036	2	NA
+10379	10379	40.725	-73.898	8	NA
+10380	10380	40.777	-73.732	1	NA
+10381	10381	40.681	-73.962	6	NA
+10382	10382	40.691	-73.992	56	NA
+10383	10383	40.83	-73.851	6	NA
+10384	10384	40.857	-73.872	1	NA
+10385	10385	40.771	-74.021	1	NA
+10386	10386	40.842	-73.944	5	NA
+10387	10387	40.678	-73.975	4	NA
+10388	10388	40.693	-73.984	40	NA
+10389	10389	30.484	-74.845	1	NA
+10390	10390	40.82	-73.936	18	NA
+10391	10391	40.828	-73.85	1	NA
+10392	10392	40.852	-73.829	2	NA
+10393	10393	40.713	-73.901	2	NA
+10394	10394	40.744	-73.879	5	NA
+10395	10395	40.763	-73.914	22	NA
+10396	10396	40.766	-73.867	2	NA
+10397	10397	40.645	-73.98	4	NA
+10398	10398	40.7	-73.816	23	NA
+10399	10399	40.736	-74.009	25	NA
+10400	10400	40.721	-73.991	23	NA
+10401	10401	40.777	-73.916	3	NA
+10402	10402	40.773	-73.918	18	NA
+10403	10403	40.735	-73.922	13	NA
+10404	10404	40.693	-73.971	34	NA
+10405	10405	40.813	-73.916	2	NA
+10406	10406	40.868	-73.933	2	NA
+10407	10407	40.829	-73.928	6	NA
+10408	10408	40.698	-74.01	1	NA
+10409	10409	40.678	-73.771	2	NA
+10410	10410	40.679	-73.968	24	NA
+10411	10411	40.857	-73.937	1	NA
+10412	10412	40.738	-73.799	1	NA
+10413	10413	40.738	-73.899	16	NA
+10414	10414	40.79	-73.971	15	NA
+10415	10415	40.756	-73.921	31	NA
+10416	10416	40.775	-73.944	32	NA
+10417	10417	40.708	-73.997	4	NA
+10418	10418	40.659	-73.977	2	NA
+10419	10419	40.74	-73.961	3	NA
+10420	10420	40.757	-73.932	5	NA
+10421	10421	40.767	-73.882	14	NA
+10422	10422	40.772	-73.909	11	NA
+10423	10423	40.677	-73.888	3	NA
+10424	10424	40.669	-73.985	7	NA
+10425	10425	40.697	-73.802	6	NA
+10426	10426	40.766	-73.888	11	NA
+10427	10427	40.675	-74	54	NA
+10428	10428	40.678	-74.001	6	NA
+10429	10429	40.753	-73.919	1	NA
+10430	10430	40.772	-73.827	5	NA
+10431	10431	40.746	-73.885	11	NA
+10432	10432	40.741	-74.011	1	NA
+10433	10433	40.773	-73.887	9	NA
+10434	10434	40.762	-73.922	16	NA
+10435	10435	40.703	-74.017	2	NA
+10436	10436	40.663	-73.823	6	NA
+10437	10437	40.683	-73.986	12	NA
+10438	10438	40.751	-73.956	2	NA
+10439	10439	40.765	-74.045	1	NA
+10440	10440	40.808	-73.937	16	NA
+10441	10441	40.716	-74	22	NA
+10442	10442	40.671	-73.98	4	NA
+10443	10443	40.691	-73.726	2	NA
+10444	10444	40.877	-73.851	1	NA
+10445	10445	40.724	-73.947	4	NA
+10446	10446	40.772	-73.908	9	NA
+10447	10447	40.599	-73.955	1	NA
+10448	10448	34.863	-78.189	2	NA
+10449	10449	40.793	-73.912	2	NA
+10450	10450	40.665	-73.796	5	NA
+10451	10451	40.788	-73.943	45	NA
+10452	10452	40.798	0	1	NA
+10453	10453	40.734	-73.91	6	NA
+10454	10454	40.664	-73.954	3	NA
+10455	10455	40.675	-73.983	7	NA
+10456	10456	0	-73.985	1	NA
+10457	10457	40.646	-73.769	1	NA
+10458	10458	40.848	-73.942	11	NA
+10459	10459	40.729	-73.928	9	NA
+10460	10460	40.859	-73.897	3	NA
+10461	10461	40.976	-73.832	1	NA
+10462	10462	40.717	-73.952	17	NA
+10463	10463	40.673	-73.791	3	NA
+10464	10464	40.821	-73.936	10	NA
+10465	10465	40.762	-73.951	7	NA
+10466	10466	40.762	-73.907	6	NA
+10467	10467	40.959	-74.103	1	NA
+10468	10468	40.843	-73.932	3	NA
+10469	10469	40.694	-73.965	15	NA
+10470	10470	40.693	-73.977	2	NA
+10471	10471	40.828	-73.94	1	NA
+10472	10472	40.644	-73.964	1	NA
+10473	10473	40.734	-73.866	9	NA
+10474	10474	40.774	-73.911	8	NA
+10475	10475	40.642	-73.969	7	NA
+10476	10476	40.669	-73.93	7	NA
+10477	10477	40.705	-73.798	6	NA
+10478	10478	40.679	-73.976	7	NA
+10479	10479	40.704	-73.82	1	NA
+10480	10480	40.655	-73.981	5	NA
+10481	10481	40.745	-73.928	4	NA
+10482	10482	40.763	-74.023	2	NA
+10483	10483	40.739	-73.882	2	NA
+10484	10484	40.758	-74.005	2	NA
+10485	10485	40.804	-73.934	1	NA
+10486	10486	40.661	-73.719	1	NA
+10487	10487	40.833	-73.848	2	NA
+10488	10488	50.218	-72.116	1	NA
+10489	10489	40.829	-73.858	3	NA
+10490	10490	40.729	-74.072	2	NA
+10491	10491	40.834	-73.89	1	NA
+10492	10492	40.797	-73.923	6	NA
+10493	10493	40.638	-73.797	5	NA
+10494	10494	40.841	-73.945	3	NA
+10495	10495	40.773	-73.994	7	NA
+10496	10496	40.765	-73.873	1	NA
+10497	10497	40.711	-73.98	6	NA
+10498	10498	40.743	-73.948	3	NA
+10499	10499	40.82	-73.89	1	NA
+10500	10500	73.979	0	1	NA
+10501	10501	40.731	-73.835	1	NA
+10502	10502	40.709	-73.786	5	NA
+10503	10503	40.81	-73.935	4	NA
+10504	10504	40.79	-73.951	8	NA
+10505	10505	40.658	-73.806	2	NA
+10506	10506	40.771	-73.929	1	NA
+10507	10507	40.676	-73.949	6	NA
+10508	10508	30.893	-77.1	3	NA
+10509	10509	40.757	-74.008	2	NA
+10510	10510	40.671	-73.975	8	NA
+10511	10511	40.673	-73.984	2	NA
+10512	10512	40.709	-74.02	4	NA
+10513	10513	40.77	-73.946	1	NA
+10514	10514	40.826	-73.994	5	NA
+10515	10515	40.795	-73.961	3	NA
+10516	10516	40.725	-73.94	8	NA
+10517	10517	40.683	-74.004	14	NA
+10518	10518	40.762	-73.832	10	NA
+10519	10519	40.664	-73.992	1	NA
+10520	10520	40.681	-73.957	9	NA
+10521	10521	40.652	-73.973	8	NA
+10522	10522	40.676	-73.961	4	NA
+10523	10523	40.701	-73.995	14	NA
+10524	10524	40.598	-73.961	4	NA
+10525	10525	40.733	-73.956	15	NA
+10526	10526	40.861	-73.83	1	NA
+10527	10527	40.72	-73.958	26	NA
+10528	10528	40.723	-73.758	1	NA
+10529	10529	40.772	-73.973	6	NA
+10530	10530	40.692	-73.959	3	NA
+10531	10531	40.652	-73.952	1	NA
+10532	10532	40.827	-73.949	3	NA
+10533	10533	40.654	-73.934	2	NA
+10534	10534	40.832	-73.926	6	NA
+10535	10535	40.663	-73.788	8	NA
+10536	10536	40.685	-73.829	1	NA
+10537	10537	40.705	-73.898	1	NA
+10538	10538	40.71	-74.178	1	NA
+10539	10539	40.728	-73.86	2	NA
+10540	10540	40.683	-73.796	2	NA
+10541	10541	40.753	-73.951	1	NA
+10542	10542	40.763	-73.805	10	NA
+10543	10543	40.753	-73.894	10	NA
+10544	10544	40.783	-73.704	2	NA
+10545	10545	40.696	-73.968	19	NA
+10546	10546	40.644	-73.973	8	NA
+10547	10547	40.756	-73.925	2	NA
+10548	10548	40.783	-73.846	6	NA
+10549	10549	40.647	-73.974	4	NA
+10550	10550	40.742	-73.968	3	NA
+10551	10551	40.873	-73.912	1	NA
+10552	10552	40.763	-73.877	10	NA
+10553	10553	40.758	-73.866	3	NA
+10554	10554	40.659	-73.899	2	NA
+10555	10555	40.709	-73.914	1	NA
+10556	10556	40.605	-74.023	2	NA
+10557	10557	40.779	-73.971	7	NA
+10558	10558	40.752	-74.022	1	NA
+10559	10559	40.75	-73.901	1	NA
+10560	10560	40.629	-73.886	1	NA
+10561	10561	40.77	-73.931	6	NA
+10562	10562	40.84	-73.937	6	NA
+10563	10563	40.754	-74.022	1	NA
+10564	10564	40.765	-73.951	2	NA
+10565	10565	40.675	-73.801	3	NA
+10566	10566	40.749	-73.875	6	NA
+10567	10567	40.745	-73.837	1	NA
+10568	10568	40.676	-73.959	10	NA
+10569	10569	40.744	-73.933	2	NA
+10570	10570	40.681	-73.844	2	NA
+10571	10571	40.673	-73.978	5	NA
+10572	10572	0.07	0	1	NA
+10573	10573	0.075	0	1	NA
+10574	10574	40.702	-73.967	1	NA
+10575	10575	40.709	-73.765	2	NA
+10576	10576	40.78	-73.897	1	NA
+10577	10577	40.637	-73.879	2	NA
+10578	10578	0	-0.028	1	NA
+10579	10579	40.63	-73.886	2	NA
+10580	10580	40.758	-73.941	5	NA
+10581	10581	40.787	-73.986	1	NA
+10582	10582	40.75	-73.958	2	NA
+10583	10583	40.849	-73.943	6	NA
+10584	10584	40.654	-73.795	1	NA
+10585	10585	40.682	-74.007	5	NA
+10586	10586	40.799	-73.976	7	NA
+10587	10587	40.854	-73.937	4	NA
+10588	10588	40.694	-73.945	4	NA
+10589	10589	40.782	-73.918	1	NA
+10590	10590	40.679	-73.98	2	NA
+10591	10591	40.72	-74.02	1	NA
+10592	10592	40.654	-74.363	1	NA
+10593	10593	40.742	-73.867	10	NA
+10594	10594	40.764	-73.913	8	NA
+10595	10595	40.608	-73.999	2	NA
+10596	10596	64.445	-11.044	1	NA
+10597	10597	40.742	-74.035	2	NA
+10598	10598	40.698	-73.932	6	NA
+10599	10599	40.711	-73.828	1	NA
+10600	10600	40.702	-73.955	1	NA
+10601	10601	40.717	-73.94	2	NA
+10602	10602	40.728	-73.928	1	NA
+10603	10603	40.635	-74.038	1	NA
+10604	10604	40.733	-73.849	7	NA
+10605	10605	40.777	-73.903	5	NA
+10606	10606	40.82	-73.953	12	NA
+10607	10607	40.736	-74.087	2	NA
+10608	10608	40.661	-73.949	2	NA
+10609	10609	40.834	-73.949	3	NA
+10610	10610	40.762	-73.953	2	NA
+10611	10611	40.666	-73.753	1	NA
+10612	10612	40.732	-73.866	4	NA
+10613	10613	40.602	-73.994	2	NA
+10614	10614	40.716	-73.853	6	NA
+10615	10615	40.658	-73.897	1	NA
+10616	10616	40.838	-73.941	7	NA
+10617	10617	40.736	-73.878	8	NA
+10618	10618	40.835	-73.854	2	NA
+10619	10619	0.003	0	5	NA
+10620	10620	40.655	-73.925	2	NA
+10621	10621	40.68	-73.979	2	NA
+10622	10622	40.794	-73.921	1	NA
+10623	10623	40.647	-73.97	1	NA
+10624	10624	40.742	-73.845	8	NA
+10625	10625	40.705	-74.037	1	NA
+10626	10626	40.688	-73.916	3	NA
+10627	10627	40.638	-73.908	6	NA
+10628	10628	40.735	-73.933	2	NA
+10629	10629	40.681	-73.833	1	NA
+10630	10630	40.827	-73.886	2	NA
+10631	10631	40.749	-74.02	1	NA
+10632	10632	40.72	-73.948	4	NA
+10633	10633	40.676	-73.669	1	NA
+10634	10634	41.666	-73.808	2	NA
+10635	10635	40.74	-73.847	1	NA
+10636	10636	40.717	-73.979	1	NA
+10637	10637	40.66	-73.759	1	NA
+10638	10638	40.75	-74.011	1	NA
+10639	10639	40.757	-73.937	2	NA
+10640	10640	40.77	-73.929	7	NA
+10641	10641	40.706	-74	3	NA
+10642	10642	40.726	-73.726	1	NA
+10643	10643	40.799	-73.572	1	NA
+10644	10644	40.701	-73.815	9	NA
+10645	10645	40.821	-73.927	6	NA
+10646	10646	40.677	-73.925	1	NA
+10647	10647	40.672	-74.001	6	NA
+10648	10648	40.697	-73.98	2	NA
+10649	10649	40.768	-73.837	3	NA
+10650	10650	4.072	0	1	NA
+10651	10651	40.664	-73.941	1	NA
+10652	10652	40.765	-74.002	1	NA
+10653	10653	40.723	-74.014	1	NA
+10654	10654	40.763	-73.837	2	NA
+10655	10655	40.855	-73.911	1	NA
+10656	10656	40.767	-73.837	1	NA
+10657	10657	40.772	-73.896	3	NA
+10658	10658	40.633	-74.021	1	NA
+10659	10659	40.682	-73.99	3	NA
+10660	10660	40.871	-73.915	4	NA
+10661	10661	40.764	-7.587	2	NA
+10662	10662	40.791	-73.985	1	NA
+10663	10663	40.778	-73.91	2	NA
+10664	10664	40.77	-74.026	2	NA
+10665	10665	40.728	-73.861	2	NA
+10666	10666	40.638	-74.021	1	NA
+10667	10667	40.707	-73.984	2	NA
+10668	10668	40.665	-73.991	8	NA
+10669	10669	40.824	-73.871	1	NA
+10670	10670	40.642	-73.775	4	NA
+10671	10671	40.835	-73.849	2	NA
+10672	10672	40.666	-73.789	5	NA
+10673	10673	40.65	-73.892	1	NA
+10674	10674	40.681	-73.698	1	NA
+10675	10675	40.945	-73.912	1	NA
+10676	10676	40.65	-73.964	2	NA
+10677	10677	40.752	-73.881	1	NA
+10678	10678	40.666	-73.99	5	NA
+10679	10679	40.656	-73.962	5	NA
+10680	10680	40.795	-74.02	1	NA
+10681	10681	40.674	-73.964	3	NA
+10682	10682	40.879	-73.905	3	NA
+10683	10683	40.706	-73.819	2	NA
+10684	10684	40.765	-73.825	7	NA
+10685	10685	40.841	-73.838	6	NA
+10686	10686	40.762	-73.939	1	NA
+10687	10687	40.736	-73.957	2	NA
+10688	10688	40.895	-73.897	1	NA
+10689	10689	40.683	-73.985	7	NA
+10690	10690	40.665	0	1	NA
+10691	10691	40.716	-73.861	1	NA
+10692	10692	40.76	-73.849	2	NA
+10693	10693	40.621	-73.949	4	NA
+10694	10694	40.702	-73.804	1	NA
+10695	10695	40.842	-73.857	1	NA
+10696	10696	40.749	-73.916	5	NA
+10697	10697	40.793	-74.004	5	NA
+10698	10698	40.892	-73.885	1	NA
+10699	10699	40.816	-73.969	1	NA
+10700	10700	40.607	-74.004	5	NA
+10701	10701	40.64	-73.963	5	NA
+10702	10702	40.68	-74.004	2	NA
+10703	10703	40.593	-73.506	2	NA
+10704	10704	40.703	-73.926	7	NA
+10705	10705	40.715	-74.03	1	NA
+10706	10706	40.641	-74.018	6	NA
+10707	10707	40.776	-73.917	3	NA
+10708	10708	40.708	-73.784	1	NA
+10709	10709	40.744	-73.94	4	NA
+10710	10710	40.667	-73.806	1	NA
+10711	10711	40.637	-73.995	1	NA
+10712	10712	40.728	-73.847	2	NA
+10713	10713	40.824	-73.901	1	NA
+10714	10714	40.701	-73.933	1	NA
+10715	10715	40.77	-73.908	1	NA
+10716	10716	40.85	-73.929	6	NA
+10717	10717	40.826	-73.948	3	NA
+10718	10718	40.773	-73.975	14	NA
+10719	10719	40.735	-73.958	2	NA
+10720	10720	40.79	-74.023	1	NA
+10721	10721	40.743	-73.84	5	NA
+10722	10722	40.737	-73.922	1	NA
+10723	10723	40.706	-74.037	1	NA
+10724	10724	40.608	-73.932	3	NA
+10725	10725	40.745	-74.02	1	NA
+10726	10726	40.78	-73.908	7	NA
+10727	10727	40.767	-73.875	2	NA
+10728	10728	40.751	-73.924	1	NA
+10729	10729	40.724	-74.013	1	NA
+10730	10730	40.699	-73.912	1	NA
+10731	10731	40.702	-73.812	1	NA
+10732	10732	40.704	-73.896	2	NA
+10733	10733	40.742	-73.854	1	NA
+10734	10734	40.845	-73.944	1	NA
+10735	10735	40.615	-73.963	1	NA
+10736	10736	40.786	-73.962	6	NA
+10737	10737	40.773	-73.734	1	NA
+10738	10738	40.758	-73.905	1	NA
+10739	10739	40.754	-73.83	3	NA
+10740	10740	40.677	-73.993	1	NA
+10741	10741	40.813	-73.965	3	NA
+10742	10742	40.744	-74.063	1	NA
+10743	10743	40.667	-73.936	1	NA
+10744	10744	40.7	-73.953	1	NA
+10745	10745	40.624	-73.937	1	NA
+10746	10746	40.664	-73.841	1	NA
+10747	10747	40.589	-73.839	1	NA
+10748	10748	40.691	0	1	NA
+10749	10749	40.725	-73.885	3	NA
+10750	10750	40.74	-73.79	1	NA
+10751	10751	42.874	-78.758	1	NA
+10752	10752	40.703	-73.791	1	NA
+10753	10753	40.622	-74.023	4	NA
+10754	10754	40.621	-73.918	1	NA
+10755	10755	40.721	-73.796	1	NA
+10756	10756	40.818	-73.899	2	NA
+10757	10757	40.829	-73.903	6	NA
+10758	10758	40.769	-74.041	1	NA
+10759	10759	40.764	-73.823	1	NA
+10760	10760	40.736	-73.715	5	NA
+10761	10761	40.695	-73.946	1	NA
+10762	10762	40.859	-73.917	1	NA
+10763	10763	40.646	-74.009	3	NA
+10764	10764	40.698	-73.963	2	NA
+10765	10765	40.853	-73.892	2	NA
+10766	10766	40.845	-73.927	6	NA
+10767	10767	40.607	-73.98	1	NA
+10768	10768	40.624	-73.956	1	NA
+10769	10769	40.665	-73.799	1	NA
+10770	10770	40.694	-73.832	1	NA
+10771	10771	40.752	-73.854	4	NA
+10772	10772	40.734	-73.967	1	NA
+10773	10773	40.763	-73.951	1	NA
+10774	10774	40.682	-73.841	1	NA
+10775	10775	40.585	-73.943	1	NA
+10776	10776	40.775	-74.075	1	NA
+10777	10777	40.677	-73.92	5	NA
+10778	10778	40.767	-73.894	2	NA
+10779	10779	40.806	-73.908	2	NA
+10780	10780	40.666	-73.931	1	NA
+10781	10781	43.184	-60.882	1	NA
+10782	10782	40.746	-73.936	1	NA
+10783	10783	40.867	-73.905	1	NA
+10784	10784	40.788	-73.993	1	NA
+10785	10785	40.622	-74.026	3	NA
+10786	10786	40.686	-73.916	5	NA
+10787	10787	40.675	-73.964	2	NA
+10788	10788	40.698	-74.256	1	NA
+10789	10789	40.678	-73.883	2	NA
+10790	10790	40.822	-73.936	1	NA
+10791	10791	40.594	-74.034	1	NA
+10792	10792	40.764	-74.006	3	NA
+10793	10793	40.713	-73.808	2	NA
+10794	10794	40.663	-73.946	1	NA
+10795	10795	40.691	-73.928	1	NA
+10796	10796	40.753	-73.902	2	NA
+10797	10797	40.674	-73.918	1	NA
+10798	10798	40.815	-73.915	1	NA
+10799	10799	40.697	-73.901	5	NA
+10800	10800	40.624	-73.939	1	NA
+10801	10801	40.65	-73.965	1	NA
+10802	10802	40.584	-73.962	1	NA
+10803	10803	40.741	-74.015	1	NA
+10804	10804	40.762	-87.65	1	NA
+10805	10805	40.741	-73.887	1	NA
+10806	10806	40.699	-74.013	2	NA
+10807	10807	40.749	-74.013	4	NA
+10808	10808	40.665	-73.932	3	NA
+10809	10809	40.676	-73.741	1	NA
+10810	10810	40.72	-74.027	1	NA
+10811	10811	40.749	-73.961	6	NA
+10812	10812	40.814	-73.935	1	NA
+10813	10813	37.376	-73.456	1	NA
+10814	10814	40.751	-73.884	2	NA
+10815	10815	40.699	-73.908	1	NA
+10816	10816	40.809	-73.968	1	NA
+10817	10817	40.693	-73.911	1	NA
+10818	10818	40.664	-73.809	1	NA
+10819	10819	40.723	-73.984	194	NA
+10820	10820	40.748	-73.949	48	NA
+10821	10821	40.743	-73.919	1119	NA
+10822	10822	40.767	-73.897	159	NA
+10823	10823	40.747	-73.985	3794	NA
+10824	10824	40.744	-73.984	9590	NA
+10825	10825	40.782	-73.983	2188	NA
+10826	10826	40.77	-73.984	3228	NA
+10827	10827	40.761	-73.973	2870	NA
+10828	10828	40.753	-73.911	29	NA
+10829	10829	40.77	-73.863	4898	NA
+10830	10830	40.743	-73.997	1301	NA
+10831	10831	40.782	-73.976	2336	NA
+10832	10832	40.704	-74.011	870	NA
+10833	10833	40.749	-73.976	5980	NA
+10834	10834	40.73	-73.984	1539	NA
+10835	10835	40.732	-74.001	4423	NA
+10836	10836	40.732	-73.993	587	NA
+10837	10837	40.715	-74.015	1872	NA
+10838	10838	40.77	-73.983	998	NA
+10839	10839	40.805	-73.947	70	NA
+10840	10840	40.76	-73.965	3021	NA
+10841	10841	40.717	-74.009	511	NA
+10842	10842	40.756	-73.983	7568	NA
+10843	10843	40.731	-73.995	577	NA
+10844	10844	40.787	-73.978	1386	NA
+10845	10845	40.749	-73.989	4691	NA
+10846	10846	40.748	-73.974	5372	NA
+10847	10847	40.736	-73.985	3497	NA
+10848	10848	40.738	-74	1667	NA
+10849	10849	40.751	-73.969	3531	NA
+10850	10850	40.764	-73.969	1713	NA
+10851	10851	40.788	-73.977	2227	NA
+10852	10852	40.772	-73.951	1204	NA
+10853	10853	40.756	-73.981	4258	NA
+10854	10854	40.737	-73.929	35	NA
+10855	10855	40.761	-73.982	3544	NA
+10856	10856	40.769	-73.876	471	NA
+10857	10857	40.763	-73.962	2617	NA
+10858	10858	40.786	-73.95	1383	NA
+10859	10859	40.642	-73.787	1370	NA
+10860	10860	40.711	-74.009	2443	NA
+10861	10861	40.773	-73.956	967	NA
+10862	10862	40.783	-73.947	520	NA
+10863	10863	40.77	-73.957	1806	NA
+10864	10864	40.714	-73.956	299	NA
+10865	10865	40.778	-73.956	879	NA
+10866	10866	40.738	-73.999	324	NA
+10867	10867	40.648	-73.788	479	NA
+10868	10868	40.76	-73.966	1240	NA
+10869	10869	40.761	-73.968	1874	NA
+10870	10870	40.781	-73.956	1108	NA
+10871	10871	40.703	-74.014	629	NA
+10872	10872	40.751	-73.995	1341	NA
+10873	10873	40.752	-73.981	2721	NA
+10874	10874	40.639	-74.016	1	NA
+10875	10875	40.762	-73.963	1868	NA
+10876	10876	40.782	-73.98	2871	NA
+10877	10877	40.747	-73.979	1683	NA
+10878	10878	40.745	-74.009	74	NA
+10879	10879	40.69	-73.981	756	NA
+10880	10880	40.724	-73.985	2582	NA
+10881	10881	40.776	-73.965	371	NA
+10882	10882	40.784	-73.95	4160	NA
+10883	10883	40.72	-73.98	119	NA
+10884	10884	40.791	-73.94	37	NA
+10885	10885	40.724	-74.004	1836	NA
+10886	10886	40.765	-73.998	4084	NA
+10887	10887	40.759	-73.963	1682	NA
+10888	10888	40.797	-73.948	13	NA
+10889	10889	40.744	-73.921	479	NA
+10890	10890	40.754	-73.942	274	NA
+10891	10891	40.74	-73.98	816	NA
+10892	10892	40.729	-73.99	1622	NA
+10893	10893	40.724	-73.849	143	NA
+10894	10894	40.724	-74.003	2043	NA
+10895	10895	40.735	-73.998	1503	NA
+10896	10896	40.749	-73.991	2116	NA
+10897	10897	40.743	-73.934	40	NA
+10898	10898	40.735	-74.008	515	NA
+10899	10899	40.718	-74	1591	NA
+10900	10900	40.755	-73.97	1129	NA
+10901	10901	40.794	-73.939	60	NA
+10902	10902	40.777	-73.957	1196	NA
+10903	10903	40.761	-73.994	1364	NA
+10904	10904	40.747	-73.911	3	NA
+10905	10905	40.717	-74.014	1389	NA
+10906	10906	40.657	-73.793	166	NA
+10907	10907	40.749	-74.004	312	NA
+10908	10908	40.764	-73.984	1154	NA
+10909	10909	40.702	-73.99	529	NA
+10910	10910	40.77	-73.965	991	NA
+10911	10911	40.77	-73.867	714	NA
+10912	10912	40.763	-73.964	298	NA
+10913	10913	40.785	-73.97	1517	NA
+10914	10914	40.817	-73.934	4	NA
+10915	10915	40.73	-73.99	1642	NA
+10916	10916	40.724	-73.986	132	NA
+10917	10917	40.733	-73.999	637	NA
+10918	10918	40.719	-73.995	574	NA
+10919	10919	40.749	-73.994	650	NA
+10920	10920	40.723	-74.003	871	NA
+10921	10921	40.758	-73.969	3182	NA
+10922	10922	40.729	-74.005	819	NA
+10923	10923	40.748	-74.001	444	NA
+10924	10924	40.811	-73.959	102	NA
+10925	10925	40.753	-73.996	1098	NA
+10926	10926	40.763	-73.997	419	NA
+10927	10927	40.754	-73.999	696	NA
+10928	10928	40.754	-74	413	NA
+10929	10929	40.687	-73.996	1315	NA
+10930	10930	40.765	-73.962	1171	NA
+10931	10931	40.742	-73.976	190	NA
+10932	10932	40.775	-73.989	1259	NA
+10933	10933	40.71	-73.96	32	NA
+10934	10934	40.841	-73.94	1426	NA
+10935	10935	40.795	-73.973	1252	NA
+10936	10936	40.645	-73.78	352	NA
+10937	10937	40.764	-73.983	2990	NA
+10938	10938	40.725	-73.948	173	NA
+10939	10939	40.787	-73.976	889	NA
+10940	10940	40.771	-73.963	811	NA
+10941	10941	40.768	-73.885	56	NA
+10942	10942	40.727	-73.994	919	NA
+10943	10943	40.745	-73.891	3	NA
+10944	10944	40.766	-73.984	2219	NA
+10945	10945	40.755	-73.997	521	NA
+10946	10946	40.749	-73.938	387	NA
+10947	10947	40.771	-73.977	88	NA
+10948	10948	40.761	-73.997	291	NA
+10949	10949	40.649	-73.968	11	NA
+10950	10950	40.721	-74.008	545	NA
+10951	10951	40.769	-73.992	185	NA
+10952	10952	40.634	-73.965	6	NA
+10953	10953	40.797	-73.938	349	NA
+10954	10954	40.686	-73.997	250	NA
+10955	10955	40.783	-73.959	855	NA
+10956	10956	40.686	-73.974	36	NA
+10957	10957	40.701	-74.012	279	NA
+10958	10958	40.802	-73.943	152	NA
+10959	10959	40.748	-73.893	98	NA
+10960	10960	40.835	-73.946	51	NA
+10961	10961	40.764	-73.991	253	NA
+10962	10962	40.744	-73.919	137	NA
+10963	10963	40.685	-73.807	72	NA
+10964	10964	40.75	-74.006	271	NA
+10965	10965	40.802	-73.937	124	NA
+10966	10966	40.724	-73.996	1582	NA
+10967	10967	40.805	-73.954	74	NA
+10968	10968	40.759	-73.933	198	NA
+10969	10969	40.711	-73.96	620	NA
+10970	10970	40.724	-74.011	313	NA
+10971	10971	40.728	-73.984	240	NA
+10972	10972	40.735	-73.978	63	NA
+10973	10973	40.746	-73.945	162	NA
+10974	10974	40.804	-73.949	82	NA
+10975	10975	40.736	-73.987	825	NA
+10976	10976	40.774	-73.955	1590	NA
+10977	10977	40.727	-73.977	370	NA
+10978	10978	40.804	-73.965	271	NA
+10979	10979	40.696	-73.99	176	NA
+10980	10980	40.767	-73.93	257	NA
+10981	10981	40.804	-73.948	276	NA
+10982	10982	40.737	-74.006	1230	NA
+10983	10983	40.644	-73.968	1	NA
+10984	10984	40.67	-73.986	17	NA
+10985	10985	40.758	-73.938	59	NA
+10986	10986	40.736	-73.936	58	NA
+10987	10987	40.748	-73.947	296	NA
+10988	10988	40.743	-73.953	29	NA
+10989	10989	40.798	-73.972	238	NA
+10990	10990	40.764	-73.922	186	NA
+10991	10991	40.763	-73.925	144	NA
+10992	10992	40.762	-73.962	458	NA
+10993	10993	40.742	-74.008	257	NA
+10994	10994	40.764	-73.999	241	NA
+10995	10995	40.804	-73.963	392	NA
+10996	10996	40.78	-73.987	266	NA
+10997	10997	40.683	-73.993	125	NA
+10998	10998	40.669	-73.845	2	NA
+10999	10999	40.69	-73.994	1033	NA
+11000	11000	40.713	-73.998	172	NA
+11001	11001	40.778	-73.989	1705	NA
+11002	11002	40.683	-73.829	1	NA
+11003	11003	40.759	-73.997	96	NA
+11004	11004	40.825	-73.944	28	NA
+11005	11005	40.749	-73.898	69	NA
+11006	11006	40.741	-73.927	6	NA
+11007	11007	40.762	-73.93	363	NA
+11008	11008	40.741	-73.934	45	NA
+11009	11009	40.763	-73.996	270	NA
+11010	11010	40.741	-73.945	153	NA
+11011	11011	40.734	-73.87	92	NA
+11012	11012	40.791	-73.952	372	NA
+11013	11013	40.801	-73.959	483	NA
+11014	11014	40.721	-73.983	698	NA
+11015	11015	40.701	-73.993	58	NA
+11016	11016	40.719	-74.008	132	NA
+11017	11017	40.73	-73.877	23	NA
+11018	11018	40.748	-73.957	132	NA
+11019	11019	40.761	-73.898	14	NA
+11020	11020	40.808	-73.952	61	NA
+11021	11021	40.716	-73.987	113	NA
+11022	11022	40.768	-73.868	93	NA
+11023	11023	40.632	-73.964	1	NA
+11024	11024	40.775	-73.909	248	NA
+11025	11025	40.778	-73.958	326	NA
+11026	11026	40.674	-73.958	5	NA
+11027	11027	40.738	-73.998	350	NA
+11028	11028	40.719	-74.016	7	NA
+11029	11029	40.693	-73.995	102	NA
+11030	11030	40.8	-73.941	204	NA
+11031	11031	40.644	-73.797	70	NA
+11032	11032	40.868	-73.921	35	NA
+11033	11033	40.742	-74	313	NA
+11034	11034	40.78	-73.941	3	NA
+11035	11035	40.703	-73.964	2	NA
+11036	11036	40.678	-73.945	8	NA
+11037	11037	40.584	-73.931	1	NA
+11038	11038	40.738	-74.001	94	NA
+11039	11039	40.751	-73.997	198	NA
+11040	11040	40.735	-73.921	39	NA
+11041	11041	40.767	-74.023	1	NA
+11042	11042	40.68	-73.997	40	NA
+11043	11043	40.785	-73.941	118	NA
+11044	11044	40.745	-73.936	80	NA
+11045	11045	40.72	-73.96	148	NA
+11046	11046	40.719	-73.992	73	NA
+11047	11047	40.754	-73.849	12	NA
+11048	11048	40.713	-73.94	10	NA
+11049	11049	40.831	-73.941	25	NA
+11050	11050	40.646	-73.975	2	NA
+11051	11051	40.706	-73.938	6	NA
+11052	11052	40.648	-73.791	38	NA
+11053	11053	40.816	-73.961	56	NA
+11054	11054	40.793	-73.94	203	NA
+11055	11055	40.798	-73.952	300	NA
+11056	11056	40.792	-73.975	605	NA
+11057	11057	40.789	-73.944	182	NA
+11058	11058	40.738	-73.974	516	NA
+11059	11059	40.708	-73.958	47	NA
+11060	11060	40.799	-73.972	57	NA
+11061	11061	40.724	-73.948	114	NA
+11062	11062	40.738	-73.846	35	NA
+11063	11063	40.763	-73.833	32	NA
+11064	11064	40.825	-73.937	18	NA
+11065	11065	40.601	-74.001	2	NA
+11066	11066	40.721	-73.955	73	NA
+11067	11067	40.711	-74.018	7	NA
+11068	11068	40.737	-73.723	4	NA
+11069	11069	40.711	-73.949	159	NA
+11070	11070	40.789	-73.946	99	NA
+11071	11071	40.784	-73.959	134	NA
+11072	11072	40.882	-73.904	1	NA
+11073	11073	40.729	-74.01	31	NA
+11074	11074	40.799	-73.964	77	NA
+11075	11075	40.708	-73.817	4	NA
+11076	11076	40.819	-73.927	10	NA
+11077	11077	40.673	-73.983	39	NA
+11078	11078	40.764	-73.903	2	NA
+11079	11079	40.714	-73.992	229	NA
+11080	11080	40.663	-73.995	17	NA
+11081	11081	40.694	-73.812	63	NA
+11082	11082	40.643	-73.792	28	NA
+11083	11083	40.729	-73.952	4	NA
+11084	11084	40.713	-73.95	6	NA
+11085	11085	40.755	-73.925	5	NA
+11086	11086	40.657	-73.952	4	NA
+11087	11087	40.701	-73.961	7	NA
+11088	11088	40.727	-73.854	55	NA
+11089	11089	40.798	-73.967	170	NA
+11090	11090	40.714	-73.945	23	NA
+11091	11091	40.703	-73.986	17	NA
+11092	11092	40.736	-73.935	14	NA
+11093	11093	40.712	-73.827	28	NA
+11094	11094	40.721	-73.842	40	NA
+11095	11095	40.7	-73.989	20	NA
+11096	11096	40.778	-0.027	2	NA
+11097	11097	40.764	-73.99	125	NA
+11098	11098	40.674	-73.801	35	NA
+11099	11099	40.794	-73.946	3	NA
+11100	11100	40.767	-73.852	1	NA
+11101	11101	40.74	-73.944	113	NA
+11102	11102	40.753	-73.943	50	NA
+11103	11103	40.771	-73.97	20	NA
+11104	11104	40.716	-73.775	3	NA
+11105	11105	40.639	-73.788	2	NA
+11106	11106	40.719	-73.96	46	NA
+11107	11107	40.616	-74.067	5	NA
+11108	11108	40.692	-73.81	16	NA
+11109	11109	40.758	-73.858	25	NA
+11110	11110	40.69	-73.803	2	NA
+11111	11111	40.767	-73.92	35	NA
+11112	11112	40.686	-73.99	33	NA
+11113	11113	40.857	-73.846	6	NA
+11114	11114	40.61	-73.911	1	NA
+11115	11115	40.769	-73.945	1	NA
+11116	11116	40.827	-73.951	65	NA
+11117	11117	40.651	-73.784	5	NA
+11118	11118	40.767	-73.974	39	NA
+11119	11119	40.727	-73.95	26	NA
+11120	11120	40.712	-73.955	44	NA
+11121	11121	40.638	-73.979	7	NA
+11122	11122	40.752	-73.931	109	NA
+11123	11123	40.769	-73.922	10	NA
+11124	11124	40.751	-73.863	2	NA
+11125	11125	40.674	-73.872	1	NA
+11126	11126	40.762	-73.918	34	NA
+11127	11127	40.728	-73.955	14	NA
+11128	11128	40.751	-73.931	2	NA
+11129	11129	40.761	-73.918	35	NA
+11130	11130	40.682	-73.953	1	NA
+11131	11131	40.809	-73.95	48	NA
+11132	11132	40.811	-73.946	25	NA
+11133	11133	40.72	-73.942	5	NA
+11134	11134	40.68	-73.974	185	NA
+11135	11135	40.758	-73.854	10	NA
+11136	11136	40.687	-73.987	4	NA
+11137	11137	40.837	-73.861	2	NA
+11138	11138	40.763	-73.998	36	NA
+11139	11139	40.73	-73.996	162	NA
+11140	11140	40.765	-73.895	28	NA
+11141	11141	40.723	-73.977	47	NA
+11142	11142	40.836	-73.849	1	NA
+11143	11143	40.743	-73.925	6	NA
+11144	11144	40.782	-73.927	1	NA
+11145	11145	40.78	-73.913	6	NA
+11146	11146	40.769	-73.894	16	NA
+11147	11147	40.638	-74.016	1	NA
+11148	11148	40.801	-73.934	5	NA
+11149	11149	40.649	-73.776	14	NA
+11150	11150	40.768	-74.023	2	NA
+11151	11151	40.768	-73.973	24	NA
+11152	11152	40.808	-73.93	15	NA
+11153	11153	40.69	-73.996	20	NA
+11154	11154	40.68	-73.933	4	NA
+11155	11155	40.755	-73.926	3	NA
+11156	11156	40.816	-73.94	140	NA
+11157	11157	40.774	-73.991	45	NA
+11158	11158	40.738	-73.851	13	NA
+11159	11159	40.816	-73.939	67	NA
+11160	11160	40.756	-73.881	25	NA
+11161	11161	40.677	-73.999	23	NA
+11162	11162	40.685	-73.86	7	NA
+11163	11163	40.719	-73.944	10	NA
+11164	11164	40.736	-74.01	34	NA
+11165	11165	40.715	-73.967	1	NA
+11166	11166	40.81	-73.957	18	NA
+11167	11167	40.658	-73.953	3	NA
+11168	11168	40.827	-73.926	2	NA
+11169	11169	40.704	-73.943	10	NA
+11170	11170	40.742	-73.972	36	NA
+11171	11171	40.704	-74.016	22	NA
+11172	11172	40.743	-74.005	51	NA
+11173	11173	40.707	-73.94	29	NA
+11174	11174	40.848	-73.931	14	NA
+11175	11175	40.753	-73.96	1	NA
+11176	11176	40.751	-73.897	42	NA
+11177	11177	40.674	-73.798	6	NA
+11178	11178	41.185	-73.143	2	NA
+11179	11179	40.752	-73.899	13	NA
+11180	11180	40.678	-73.994	7	NA
+11181	11181	40.711	-73.988	1	NA
+11182	11182	40.645	-73.8	43	NA
+11183	11183	40.693	-73.968	12	NA
+11184	11184	40.845	-73.912	1	NA
+11185	11185	40.702	-73.944	29	NA
+11186	11186	40.787	-74.025	1	NA
+11187	11187	40.712	-74.001	3	NA
+11188	11188	40.655	-73.788	10	NA
+11189	11189	40.744	-73.96	12	NA
+11190	11190	40.726	-73.898	32	NA
+11191	11191	40.722	-73.942	12	NA
+11192	11192	40.69	-73.919	1	NA
+11193	11193	40.687	-73.982	11	NA
+11194	11194	40.77	-73.872	3	NA
+11195	11195	40.747	-73.912	15	NA
+11196	11196	40.802	-73.941	31	NA
+11197	11197	40.708	-73.951	26	NA
+11198	11198	40.667	-73.956	4	NA
+11199	11199	40.747	-73.904	6	NA
+11200	11200	40.651	-74.008	4	NA
+11201	11201	40.792	-73.962	25	NA
+11202	11202	40.779	-73.943	29	NA
+11203	11203	40.673	-73.97	7	NA
+11204	11204	40.641	-73.993	1	NA
+11205	11205	40.693	-73.833	7	NA
+11206	11206	40.763	-73.919	20	NA
+11207	11207	40.653	-73.956	5	NA
+11208	11208	40.726	-73.956	17	NA
+11209	11209	40.843	-73.898	4	NA
+11210	11210	40.785	-73.946	41	NA
+11211	11211	40.82	-73.946	17	NA
+11212	11212	40.771	-73.904	36	NA
+11213	11213	40.686	-73.931	1	NA
+11214	11214	40.686	-73.958	1	NA
+11215	11215	40.687	-73.945	3	NA
+11216	11216	40.706	-73.832	28	NA
+11217	11217	40.789	-73.98	66	NA
+11218	11218	40.678	-73.995	13	NA
+11219	11219	40.765	-73.889	7	NA
+11220	11220	40.694	-73.969	15	NA
+11221	11221	40.742	-73.898	17	NA
+11222	11222	40.698	-73.987	7	NA
+11223	11223	40.61	-73.987	11	NA
+11224	11224	40.66	-73.802	6	NA
+11225	11225	40.68	-73.971	6	NA
+11226	11226	40.768	-73.914	9	NA
+11227	11227	40.764	-73.83	5	NA
+11228	11228	40.686	-73.992	10	NA
+11229	11229	40.669	-73.952	5	NA
+11230	11230	40.669	-73.951	4	NA
+11231	11231	40.672	-73.944	1	NA
+11232	11232	40.758	-73.922	7	NA
+11233	11233	40.716	-73.772	2	NA
+11234	11234	40.748	-73.903	6	NA
+11235	11235	40.66	-73.988	5	NA
+11236	11236	40.713	-73.816	1	NA
+11237	11237	40.777	-73.921	11	NA
+11238	11238	40.813	-73.94	3	NA
+11239	11239	40.69	-73.984	36	NA
+11240	11240	40.644	-73.794	14	NA
+11241	11241	40.855	-73.942	2	NA
+11242	11242	40.806	-73.934	4	NA
+11243	11243	40.774	-73.895	1	NA
+11244	11244	40.688	-73.983	12	NA
+11245	11245	40.71	-73.967	4	NA
+11246	11246	40.714	-73.825	32	NA
+11247	11247	40.794	-73.922	6	NA
+11248	11248	45.081	-76.805	3	NA
+11249	11249	40.818	-73.917	1	NA
+11250	11250	40.816	-73.945	15	NA
+11251	11251	40.751	-73.898	19	NA
+11252	11252	40.805	-73.932	16	NA
+11253	11253	40.841	-73.937	5	NA
+11254	11254	40.668	-73.953	3	NA
+11255	11255	40.613	-73.972	3	NA
+11256	11256	40.686	-73.955	16	NA
+11257	11257	40.685	-73.822	1	NA
+11258	11258	40.764	-73.893	4	NA
+11259	11259	40.652	-73.953	2	NA
+11260	11260	40.772	-73.917	18	NA
+11261	11261	40.733	-73.731	14	NA
+11262	11262	40.767	-0.017	4	NA
+11263	11263	40.682	-73.954	13	NA
+11264	11264	40.749	-73.953	5	NA
+11265	11265	40.683	-73.978	10	NA
+11266	11266	40.666	-73.983	5	NA
+11267	11267	40.819	-73.953	26	NA
+11268	11268	40.648	-73.774	1	NA
+11269	11269	40.703	-73.938	8	NA
+11270	11270	40.768	-73.913	9	NA
+11271	11271	40.68	-73.99	9	NA
+11272	11272	40.696	-73.819	2	NA
+11273	11273	40.779	-73.846	1	NA
+11274	11274	40.638	-73.973	17	NA
+11275	11275	40.687	-73.968	9	NA
+11276	11276	40.766	-73.877	17	NA
+11277	11277	40.68	-73.753	2	NA
+11278	11278	40.774	-73.864	1	NA
+11279	11279	40.696	-73.949	9	NA
+11280	11280	40.624	-73.962	1	NA
+11281	11281	40.664	-73.932	5	NA
+11282	11282	40.644	-74.019	3	NA
+11283	11283	40.741	-73.918	11	NA
+11284	11284	40.732	-73.872	28	NA
+11285	11285	40.763	-73.878	6	NA
+11286	11286	40.688	-73.924	1	NA
+11287	11287	40.673	-73.995	2	NA
+11288	11288	40.872	-73.916	1	NA
+11289	11289	40.739	-73.921	13	NA
+11290	11290	40.684	-73.966	2	NA
+11291	11291	40.759	-73.912	10	NA
+11292	11292	40.758	-73.923	25	NA
+11293	11293	40.871	-73.914	13	NA
+11294	11294	40.808	-73.948	11	NA
+11295	11295	40.643	-73.78	8	NA
+11296	11296	40.642	-73.779	6	NA
+11297	11297	40.806	-73.936	18	NA
+11298	11298	40.679	-73.936	1	NA
+11299	11299	40.673	-73.956	3	NA
+11300	11300	40.836	-74.016	1	NA
+11301	11301	40.797	-73.925	1	NA
+11302	11302	40.704	-74.002	1	NA
+11303	11303	40.694	-73.967	20	NA
+11304	11304	40.809	-73.946	12	NA
+11305	11305	40.763	-73.903	1	NA
+11306	11306	40.741	-73.88	37	NA
+11307	11307	40.663	-73.944	1	NA
+11308	11308	40.836	-73.856	3	NA
+11309	11309	41.009	-73.694	1	NA
+11310	11310	40.863	-73.932	1	NA
+11311	11311	40.763	-73.941	1	NA
+11312	11312	40.739	-73.971	2	NA
+11313	11313	40.652	-73.962	7	NA
+11314	11314	40.774	-73.869	22	NA
+11315	11315	40.864	-73.927	1	NA
+11316	11316	40.772	-73.906	7	NA
+11317	11317	40.751	-73.957	1	NA
+11318	11318	40.747	-73.899	18	NA
+11319	11319	40.687	-73.962	6	NA
+11320	11320	40.77	-73.85	7	NA
+11321	11321	40.747	-73.864	1	NA
+11322	11322	40.664	-73.808	1	NA
+11323	11323	40.649	-73.871	2	NA
+11324	11324	40.776	-73.926	4	NA
+11325	11325	40.637	-73.952	1	NA
+11326	11326	40.767	-74.025	1	NA
+11327	11327	40.674	-74.006	1	NA
+11328	11328	40.869	-73.989	2	NA
+11329	11329	40.749	-73.93	1	NA
+11330	11330	40.681	-73.963	38	NA
+11331	11331	40.758	0	15	NA
+11332	11332	40.712	-73.985	5	NA
+11333	11333	40.894	-73.974	1	NA
+11334	11334	40.677	-73.989	2	NA
+11335	11335	40.692	-73.936	3	NA
+11336	11336	40.611	-73.921	1	NA
+11337	11337	40.626	-73.954	10	NA
+11338	11338	40.721	-73.819	1	NA
+11339	11339	40.863	-73.916	6	NA
+11340	11340	40.776	-73.938	2	NA
+11341	11341	40.68	-73.948	5	NA
+11342	11342	40.879	-73.915	1	NA
+11343	11343	40.71	-73.994	4	NA
+11344	11344	40.806	-73.957	3	NA
+11345	11345	40.641	-74.029	1	NA
+11346	11346	40.775	-73.866	1	NA
+11347	11347	40.639	-73.972	2	NA
+11348	11348	40.738	-73.928	1	NA
+11349	11349	40.73	-74.063	3	NA
+11350	11350	40.802	0	5	NA
+11351	11351	40.749	-73.826	2	NA
+11352	11352	40.705	-73.832	8	NA
+11353	11353	40.713	-73.967	17	NA
+11354	11354	40.641	-73.79	12	NA
+11355	11355	40.723	-73.844	6	NA
+11356	11356	40.794	-73.962	7	NA
+11357	11357	40.696	-73.965	1	NA
+11358	11358	40.718	-74.019	1	NA
+11359	11359	40.692	-74.177	5	NA
+11360	11360	40.721	-73.975	8	NA
+11361	11361	40.875	-73.91	6	NA
+11362	11362	40.745	-73.826	1	NA
+11363	11363	40.72	-73.856	1	NA
+11364	11364	40.733	-73.943	1	NA
+11365	11365	40.695	-73.928	2	NA
+11366	11366	40.752	-73.856	21	NA
+11367	11367	40.778	-73.916	1	NA
+11368	11368	40.719	-73.803	2	NA
+11369	11369	40.749	-73.881	7	NA
+11370	11370	40.831	-73.926	2	NA
+11371	11371	40.711	0	5	NA
+11372	11372	40.577	-73.962	1	NA
+11373	11373	40.645	-73.97	3	NA
+11374	11374	40.707	-73.976	1	NA
+11375	11375	40.653	-73.977	1	NA
+11376	11376	40.704	-74.018	5	NA
+11377	11377	40.738	-73.906	3	NA
+11378	11378	40.67	-73.982	3	NA
+11379	11379	40.748	-73.902	12	NA
+11380	11380	40.794	-73.992	5	NA
+11381	11381	40.805	-73.89	1	NA
+11382	11382	46.017	-74.007	5	NA
+11383	11383	40.832	-73.949	2	NA
+11384	11384	40.79	-74.013	1	NA
+11385	11385	40.69	-73.835	4	NA
+11386	11386	40.771	-73.833	2	NA
+11387	11387	40.716	-73.943	3	NA
+11388	11388	40.738	-73.956	5	NA
+11389	11389	40.827	-73.925	3	NA
+11390	11390	40.701	-73.923	3	NA
+11391	11391	40.774	-73.865	1	NA
+11392	11392	40.691	-74.177	4	NA
+11393	11393	40.651	-73.977	1	NA
+11394	11394	40.75	-73.891	4	NA
+11395	11395	40.896	-74.081	1	NA
+11396	11396	40.7	-73.98	5	NA
+11397	11397	40.767	-73.866	10	NA
+11398	11398	40.644	-73.972	12	NA
+11399	11399	40.781	-73.995	1	NA
+11400	11400	40.721	-74.013	2	NA
+11401	11401	40.725	-73.901	2	NA
+11402	11402	40.609	-73.974	4	NA
+11403	11403	40.674	-74.115	2	NA
+11404	11404	40.75	-73.887	8	NA
+11405	11405	40.678	-73.936	3	NA
+11406	11406	40.839	-73.878	6	NA
+11407	11407	40.751	-73.908	4	NA
+11408	11408	40.714	-73.966	8	NA
+11409	11409	40.642	-73.794	1	NA
+11410	11410	40.512	-73.766	5	NA
+11411	11411	40.773	-73.992	6	NA
+11412	11412	40.653	-73.949	13	NA
+11413	11413	40.663	-73.982	6	NA
+11414	11414	40.769	-73.895	2	NA
+11415	11415	40.869	-73.92	3	NA
+11416	11416	40.648	-73.98	11	NA
+11417	11417	40.773	-73.862	5	NA
+11418	11418	40.753	-74.005	2	NA
+11419	11419	40.759	-74.006	1	NA
+11420	11420	40.641	-73.994	4	NA
+11421	11421	40.717	-73.766	2	NA
+11422	11422	48.833	-73.974	2	NA
+11423	11423	40.665	-73.811	3	NA
+11424	11424	40.675	-73.948	2	NA
+11425	11425	40.759	-73.857	1	NA
+11426	11426	40.794	-73.933	12	NA
+11427	11427	40.665	-73.793	10	NA
+11428	11428	40.713	-73.937	1	NA
+11429	11429	40.786	-73.945	12	NA
+11430	11430	40.794	-73.929	2	NA
+11431	11431	40.718	0	1	NA
+11432	11432	40.619	-73.969	6	NA
+11433	11433	40.781	0	5	NA
+11434	11434	40.725	-73.811	1	NA
+11435	11435	40.799	-73.93	5	NA
+11436	11436	40.701	-73.927	1	NA
+11437	11437	40.661	-73.955	1	NA
+11438	11438	40.72	-73.941	23	NA
+11439	11439	40.675	-73.978	11	NA
+11440	11440	40.64	-73.956	1	NA
+11441	11441	40.714	-73.933	2	NA
+11442	11442	40.59	-73.952	1	NA
+11443	11443	40.694	-73.94	9	NA
+11444	11444	40.767	-73.933	5	NA
+11445	11445	40.72	-73.803	1	NA
+11446	11446	40.752	-73.832	2	NA
+11447	11447	40.642	-73.993	1	NA
+11448	11448	40.737	-73.967	1	NA
+11449	11449	40.823	-73.937	3	NA
+11450	11450	40.681	-73.753	1	NA
+11451	11451	40.702	-74.029	1	NA
+11452	11452	40.706	-73.806	2	NA
+11453	11453	40.728	-73.748	1	NA
+11454	11454	40.743	-73.908	4	NA
+11455	11455	40.648	-74.01	1	NA
+11456	11456	40.65	-73.972	1	NA
+11457	11457	40.721	-73.847	5	NA
+11458	11458	40.755	-73.872	4	NA
+11459	11459	40.713	-73.831	1	NA
+11460	11460	40.81	-73.967	2	NA
+11461	11461	40.476	-73.546	3	NA
+11462	11462	40.742	-73.969	1	NA
+11463	11463	40.652	-73.886	1	NA
+11464	11464	40.759	-73.774	1	NA
+11465	11465	40.863	-73.926	3	NA
+11466	11466	40.599	-73.998	3	NA
+11467	11467	40.776	-73.916	7	NA
+11468	11468	40.776	-73.901	5	NA
+11469	11469	40.684	-73.994	2	NA
+11470	11470	40.679	-73.96	1	NA
+11471	11471	40.713	-73.926	1	NA
+11472	11472	40.678	-73.937	4	NA
+11473	11473	40.83	-73.943	2	NA
+11474	11474	40.825	-73.871	1	NA
+11475	11475	40.75	-73.955	3	NA
+11476	11476	40.84	-73.946	1	NA
+11477	11477	40.677	-73.869	2	NA
+11478	11478	40.662	-73.986	3	NA
+11479	11479	40.578	-73.961	2	NA
+11480	11480	40.712	-73.73	3	NA
+11481	11481	40.774	-73.926	1	NA
+11482	11482	36.666	-70.936	2	NA
+11483	11483	40.725	-73.844	1	NA
+11484	11484	40.865	-73.909	1	NA
+11485	11485	40.681	-74.01	7	NA
+11486	11486	40.691	-73.971	2	NA
+11487	11487	40.631	-74.01	6	NA
+11488	11488	40.722	-73.936	2	NA
+11489	11489	40.653	-73.964	3	NA
+11490	11490	-3111.709	0	1	NA
+11491	11491	40.726	-73.938	2	NA
+11492	11492	40.669	-73.933	15	NA
+11493	11493	40.749	-73.926	1	NA
+11494	11494	40.66	-73.986	1	NA
+11495	11495	40.59	-73.975	3	NA
+11496	11496	41.489	-71.154	2	NA
+11497	11497	40.718	-73.803	6	NA
+11498	11498	40.837	-73.857	2	NA
+11499	11499	40.721	-73.953	6	NA
+11500	11500	40.684	-73.863	4	NA
+11501	11501	40.652	-73.804	2	NA
+11502	11502	40.692	-73.892	1	NA
+11503	11503	40.609	-74.025	1	NA
+11504	11504	40.88	-73.885	1	NA
+11505	11505	40.794	-73.936	3	NA
+11506	11506	40.758	-73.954	2	NA
+11507	11507	40.663	-73.981	4	NA
+11508	11508	40.802	-74.095	3	NA
+11509	11509	40.715	-73.859	2	NA
+11510	11510	40.78	-73.996	1	NA
+11511	11511	40.847	-73.899	1	NA
+11512	11512	40.621	-74.025	3	NA
+11513	11513	40.671	-73.786	1	NA
+11514	11514	40.643	-73.977	1	NA
+11515	11515	40.816	-73.896	1	NA
+11516	11516	40.76	-73.953	5	NA
+11517	11517	40.829	-73.93	1	NA
+11518	11518	40.769	-73.872	8	NA
+11519	11519	40.754	-73.831	1	NA
+11520	11520	40.849	-73.94	8	NA
+11521	11521	40.77	-73.892	1	NA
+11522	11522	40.672	-73.761	1	NA
+11523	11523	40.79	-73.907	1	NA
+11524	11524	40.751	-73.819	7	NA
+11525	11525	40.707	-74.02	1	NA
+11526	11526	40.811	-73.989	3	NA
+11527	11527	40.706	-73.931	3	NA
+11528	11528	40.714	-73.805	1	NA
+11529	11529	40.669	-73.988	1	NA
+11530	11530	40.815	-73.916	5	NA
+11531	11531	40.75	-73.903	6	NA
+11532	11532	40.659	-73.957	2	NA
+11533	11533	40.667	-73.611	5	NA
+11534	11534	40.807	-73.92	1	NA
+11535	11535	40.717	-74.056	2	NA
+11536	11536	40.908	-73.508	1	NA
+11537	11537	40.788	-74.01	1	NA
+11538	11538	40.634	-74.027	1	NA
+11539	11539	40.71	-73.827	1	NA
+11540	11540	40.791	-73.941	7	NA
+11541	11541	40.695	-74.181	3	NA
+11542	11542	40.701	-73.926	2	NA
+11543	11543	40.965	-73.725	1	NA
+11544	11544	40.645	-73.954	1	NA
+11545	11545	40.699	-73.95	1	NA
+11546	11546	40.73	-73.747	6	NA
+11547	11547	40.81	-73.925	4	NA
+11548	11548	40.749	-73.954	3	NA
+11549	11549	55.929	-68.701	1	NA
+11550	11550	40.604	-74.006	1	NA
+11551	11551	40.661	-74.001	3	NA
+11552	11552	40.595	-73.157	1	NA
+11553	11553	40.67	-73.979	3	NA
+11554	11554	40.711	-73.819	1	NA
+11555	11555	40.763	-73.839	7	NA
+11556	11556	40.772	-73.883	1	NA
+11557	11557	10.812	-73.961	1	NA
+11558	11558	40.668	-73.819	1	NA
+11559	11559	40.702	-73.831	1	NA
+11560	11560	40.669	-73.961	1	NA
+11561	11561	40.797	-74.021	5	NA
+11562	11562	40.673	-73.944	1	NA
+11563	11563	40.743	-73.779	1	NA
+11564	11564	40.64	-74.013	1	NA
+11565	11565	40.659	-73.993	1	NA
+11566	11566	40.749	-73.917	1	NA
+11567	11567	40.644	-73.939	1	NA
+11568	11568	40.694	-73.91	1	NA
+11569	11569	40.825	-73.949	3	NA
+11570	11570	40.698	-73.87	1	NA
+11571	11571	40.626	-73.94	1	NA
+11572	11572	40.754	-73.926	1	NA
+11573	11573	40.641	-74.016	1	NA
+11574	11574	40.833	-73.932	1	NA
+11575	11575	40.811	-73.969	2	NA
+11576	11576	40.672	-73.951	1	NA
+11577	11577	40.61	-73.963	7	NA
+11578	11578	40.844	-73.923	5	NA
+11579	11579	40.819	-73.967	2	NA
+11580	11580	40.766	-65.217	1	NA
+11581	11581	40.648	-74.014	1	NA
+11582	11582	40.764	-74.011	1	NA
+11583	11583	40.712	-73.83	1	NA
+11584	11584	40.594	-73.888	1	NA
+11585	11585	40.598	-73.998	3	NA
+11586	11586	40.701	-73.958	1	NA
+11587	11587	40.668	-73.975	1	NA
+11588	11588	40.729	-73.857	1	NA
+11589	11589	40.728	-73.959	2	NA
+11590	11590	40.716	-73.904	4	NA
+11591	11591	40.782	-73.931	1	NA
+11592	11592	29.247	-69.693	1	NA
+11593	11593	40.781	-74.002	1	NA
+11594	11594	40.718	-73.979	5	NA
+11595	11595	40.659	-73.987	2	NA
+11596	11596	40.763	-73.797	2	NA
+11597	11597	54.955	-99.57	2	NA
+11598	11598	40.67	-73.858	3	NA
+11599	11599	40.715	-73.988	1	NA
+11600	11600	40.785	-73.987	1	NA
+11601	11601	40.625	-73.806	5	NA
+11602	11602	40.646	-73.802	1	NA
+11603	11603	40.725	-73.822	2	NA
+11604	11604	40.638	-73.978	1	NA
+11605	11605	40.706	-73.915	1	NA
+11606	11606	40.751	-73.673	1	NA
+11607	11607	40.696	-73.948	1	NA
+11608	11608	40.719	-73.863	2	NA
+11609	11609	40.675	-73.951	3	NA
+11610	11610	40.683	-73.937	2	NA
+11611	11611	43.25	-73.969	1	NA
+11612	11612	40.709	-73.925	1	NA
+11613	11613	40.667	-73.803	1	NA
+11614	11614	40.647	-73.775	1	NA
+11615	11615	40.741	-73.828	1	NA
+11616	11616	40.688	-73.748	2	NA
+11617	11617	40.837	-73.946	4	NA
+11618	11618	40.609	-73.962	3	NA
+11619	11619	40.623	-73.936	3	NA
+11620	11620	40.592	-73.78	1	NA
+11621	11621	40.736	-74.058	1	NA
+11622	11622	40.58	-73.96	2	NA
+11623	11623	40.78	-73.803	3	NA
+11624	11624	40.667	-73.834	3	NA
+11625	11625	40.654	-73.796	1	NA
+11626	11626	40.659	-74.059	1	NA
+11627	11627	40.742	-73.891	1	NA
+11628	11628	40.834	-73.87	2	NA
+11629	11629	40.826	-73.813	1	NA
+11630	11630	40.778	-74.002	2	NA
+11631	11631	40.638	-73.967	1	NA
+11632	11632	40.721	-73.836	2	NA
+11633	11633	40.699	-73.938	1	NA
+11634	11634	40.784	-73.848	1	NA
+11635	11635	40.689	-73.831	1	NA
+11636	11636	40.648	-73.979	1	NA
+11637	11637	40.643	-73.772	2	NA
+11638	11638	40.896	-73.863	1	NA
+11639	11639	40.659	-73.774	7	NA
+11640	11640	40.723	-74.044	1	NA
+11641	11641	40.651	-73.968	1	NA
+11642	11642	40.78	-73.902	1	NA
+11643	11643	39.764	-74.481	5	NA
+11644	11644	40.61	-74.069	2	NA
+11645	11645	40.769	-73.931	1	NA
+11646	11646	40.757	-73.828	2	NA
+11647	11647	40.729	-74.025	1	NA
+11648	11648	40.659	-73.771	1	NA
+11649	11649	40.726	-74.021	1	NA
+11650	11650	40.69	-73.845	2	NA
+11651	11651	40.659	-73.891	5	NA
+11652	11652	40.696	-74.026	1	NA
+11653	11653	40.706	-74.024	1	NA
+11654	11654	43.597	-69.72	2	NA
+11655	11655	40.657	-74.002	2	NA
+11656	11656	40.694	-73.762	1	NA
+11657	11657	40.663	-73.807	1	NA
+11658	11658	40.7	-73.929	1	NA
+11659	11659	40.644	-74.015	1	NA
+11660	11660	20.777	-72.141	2	NA
+11661	11661	40.72	-73.846	1	NA
+11662	11662	40.762	-73.878	1	NA
+11663	11663	40.665	-73.933	1	NA
+11664	11664	40.787	-73.892	1	NA
+11665	11665	40.76	-73.86	1	NA
+11666	11666	40.655	-73.977	2	NA
+11667	11667	40.773	-73.903	1	NA
+11668	11668	40.685	-73.943	2	NA
+11669	11669	40.832	-73.953	1	NA
+11670	11670	73.978	-0.002	1	NA
+11671	11671	40.69	-74	1	NA
+11672	11672	40.765	-73.763	1	NA
+11673	11673	40.685	-73.932	5	NA
+11674	11674	40.666	-73.956	5	NA
+11675	11675	40.741	-73.971	1	NA
+11676	11676	40.861	-73.926	1	NA
+11677	11677	40.67	-73.928	1	NA
+11678	11678	40.806	-73.923	3	NA
+11679	11679	40.76	-73.847	2	NA
+11680	11680	42.051	-84.003	2	NA
+11681	11681	40.787	-73.961	1	NA
+11682	11682	40.741	-736.5	1	NA
+11683	11683	40.777	-73.701	1	NA
+11684	11684	40.732	-73.911	1	NA
+11685	11685	40.812	-73.931	1	NA
+11686	11686	40.712	-73.987	3	NA
+11687	11687	40.778	-73.888	1	NA
+11688	11688	40.736	-73.947	1	NA
+11689	11689	40.681	-73.804	5	NA
+11690	11690	40.816	-73.942	1	NA
+11691	11691	40.672	-73.786	2	NA
+11692	11692	40.835	-73.848	1	NA
+11693	11693	40.644	-73.79	12545	NA
+11694	11694	40.755	-73.972	8464	NA
+11695	11695	40.77	-73.954	2830	NA
+11696	11696	40.757	-73.972	16715	NA
+11697	11697	40.771	-73.866	10620	NA
+11698	11698	40.756	-73.973	32341	NA
+11699	11699	40.756	-73.984	3857	NA
+11700	11700	40.75	-73.993	1397	NA
+11701	11701	40.775	-73.948	3130	NA
+11702	11702	40.744	-73.992	7084	NA
+11703	11703	40.756	-73.974	19439	NA
+11704	11704	40.751	-73.973	3491	NA
+11705	11705	40.757	-73.973	10017	NA
+11706	11706	40.732	-74.007	1666	NA
+11707	11707	40.709	-74.014	3026	NA
+11708	11708	40.725	-73.983	153	NA
+11709	11709	40.735	-73.995	782	NA
+11710	11710	40.727	-73.992	1731	NA
+11711	11711	40.772	-73.873	201	NA
+11712	11712	40.774	-73.874	5559	NA
+11713	11713	40.762	-73.977	3433	NA
+11714	11714	40.786	-73.97	669	NA
+11715	11715	40.764	-73.928	823	NA
+11716	11716	40.751	-73.984	1775	NA
+11717	11717	40.766	-73.979	1900	NA
+11718	11718	40.737	-73.982	1352	NA
+11719	11719	40.756	-73.979	3838	NA
+11720	11720	40.779	-73.982	2876	NA
+11721	11721	40.739	-73.986	1634	NA
+11722	11722	40.782	-73.949	2805	NA
+11723	11723	40.757	-73.982	7855	NA
+11724	11724	40.74	-73.989	861	NA
+11725	11725	40.726	-74.001	1135	NA
+11726	11726	40.737	-73.99	672	NA
+11727	11727	40.706	-74.014	181	NA
+11728	11728	40.705	-74.016	1322	NA
+11729	11729	40.781	-73.952	3460	NA
+11730	11730	40.716	-74.005	723	NA
+11731	11731	40.711	-74.006	392	NA
+11732	11732	40.773	-73.952	3981	NA
+11733	11733	40.744	-73.982	1267	NA
+11734	11734	40.747	-73.972	1100	NA
+11735	11735	40.76	-73.986	24794	NA
+11736	11736	40.729	-74.007	878	NA
+11737	11737	40.762	-73.968	3286	NA
+11738	11738	40.748	-74.006	916	NA
+11739	11739	40.741	-74.002	6094	NA
+11740	11740	40.732	-73.988	3856	NA
+11741	11741	40.752	-73.986	6617	NA
+11742	11742	40.754	-73.975	2958	NA
+11743	11743	40.746	-73.972	3891	NA
+11744	11744	40.783	-73.951	3344	NA
+11745	11745	40.649	-73.786	211	NA
+11746	11746	40.77	-73.981	1525	NA
+11747	11747	40.759	-73.976	3491	NA
+11748	11748	40.779	-73.944	302	NA
+11749	11749	40.718	-73.986	1980	NA
+11750	11750	40.757	-73.986	5219	NA
+11751	11751	40.637	-73.986	1	NA
+11752	11752	40.774	-73.983	1032	NA
+11753	11753	40.765	-73.955	2451	NA
+11754	11754	40.755	-73.978	4341	NA
+11755	11755	40.729	-73.977	436	NA
+11756	11756	40.722	-73.985	980	NA
+11757	11757	40.731	-73.865	57	NA
+11758	11758	40.75	-73.979	5960	NA
+11759	11759	40.755	-73.993	1921	NA
+11760	11760	40.753	-73.982	1734	NA
+11761	11761	40.808	-73.946	592	NA
+11762	11762	40.768	-73.96	326	NA
+11763	11763	40.79	-73.973	1592	NA
+11764	11764	40.72	-73.981	32	NA
+11765	11765	40.725	-74.004	1469	NA
+11766	11766	40.779	-73.951	2429	NA
+11767	11767	40.735	-74.002	1638	NA
+11768	11768	40.815	-73.944	134	NA
+11769	11769	40.782	-73.979	1760	NA
+11770	11770	40.758	-73.961	665	NA
+11771	11771	40.69	-73.991	49	NA
+11772	11772	40.783	-73.982	1861	NA
+11773	11773	40.777	-73.948	288	NA
+11774	11774	40.768	-73.99	714	NA
+11775	11775	40.764	-73.882	11	NA
+11776	11776	40.704	-74.009	3781	NA
+11777	11777	40.72	-73.988	1920	NA
+11778	11778	40.718	-73.955	196	NA
+11779	11779	40.8	-73.945	186	NA
+11780	11780	40.771	-73.954	3284	NA
+11781	11781	40.72	-73.978	64	NA
+11782	11782	40.718	-73.987	1537	NA
+11783	11783	40.781	-73.96	337	NA
+11784	11784	40.728	-73.999	1224	NA
+11785	11785	40.675	-73.941	2	NA
+11786	11786	40.738	-73.978	1178	NA
+11787	11787	40.753	-73.974	2677	NA
+11788	11788	40.739	-73.98	1881	NA
+11789	11789	40.755	-73.999	751	NA
+11790	11790	40.783	-73.98	860	NA
+11791	11791	40.716	-74.001	103	NA
+11792	11792	40.761	-73.922	164	NA
+11793	11793	40.711	-74.013	469	NA
+11794	11794	40.736	-73.911	20	NA
+11795	11795	40.806	-73.954	1242	NA
+11796	11796	40.778	-73.975	1426	NA
+11797	11797	40.743	-73.993	3435	NA
+11798	11798	40.783	-73.95	211	NA
+11799	11799	40.72	-73.944	122	NA
+11800	11800	40.764	-73.993	745	NA
+11801	11801	40.825	-73.924	49	NA
+11802	11802	40.796	-73.961	530	NA
+11803	11803	40.797	-73.965	37	NA
+11804	11804	40.779	-73.962	2144	NA
+11805	11805	40.743	-73.915	168	NA
+11806	11806	40.729	-74.001	1412	NA
+11807	11807	40.823	-73.942	281	NA
+11808	11808	40.683	-73.979	275	NA
+11809	11809	40.726	-73.997	942	NA
+11810	11810	40.777	-73.962	1068	NA
+11811	11811	40.743	-73.994	639	NA
+11812	11812	40.714	-73.993	463	NA
+11813	11813	40.776	-73.979	330	NA
+11814	11814	40.772	-73.905	73	NA
+11815	11815	40.742	-73.989	1823	NA
+11816	11816	40.792	-73.941	451	NA
+11817	11817	40.681	-73.981	105	NA
+11818	11818	40.717	-74.008	487	NA
+11819	11819	40.702	-73.988	189	NA
+11820	11820	40.737	-73.991	664	NA
+11821	11821	40.772	-73.867	458	NA
+11822	11822	40.75	-73.902	3	NA
+11823	11823	40.726	-73.993	173	NA
+11824	11824	40.698	-73.993	312	NA
+11825	11825	40.74	-73.976	987	NA
+11826	11826	40.726	-73.98	401	NA
+11827	11827	40.743	-73.981	913	NA
+11828	11828	40.703	-73.991	146	NA
+11829	11829	40.801	-73.962	331	NA
+11830	11830	40.772	-73.903	6	NA
+11831	11831	40.741	-73.948	193	NA
+11832	11832	40.85	-73.936	224	NA
+11833	11833	40.745	-73.896	14	NA
+11834	11834	40.732	-73.98	429	NA
+11835	11835	40.696	-73.983	273	NA
+11836	11836	40.798	-73.937	330	NA
+11837	11837	40.702	-74.014	277	NA
+11838	11838	40.745	-73.925	40	NA
+11839	11839	40.78	-73.975	403	NA
+11840	11840	40.777	-73.987	482	NA
+11841	11841	40.735	-74.009	64	NA
+11842	11842	40.801	-73.937	20	NA
+11843	11843	40.708	-73.957	52	NA
+11844	11844	40.787	-73.98	268	NA
+11845	11845	40.711	-73.95	58	NA
+11846	11846	40.736	-73.992	475	NA
+11847	11847	40.824	-73.914	3	NA
+11848	11848	40.8	-73.966	480	NA
+11849	11849	40.791	-73.976	1226	NA
+11850	11850	40.738	-73.98	537	NA
+11851	11851	40.688	-73.974	14	NA
+11852	11852	40.751	-73.992	1666	NA
+11853	11853	40.771	-73.921	69	NA
+11854	11854	40.717	-73.999	400	NA
+11855	11855	40.721	-73.844	545	NA
+11856	11856	40.737	-73.93	154	NA
+11857	11857	40.828	-73.941	2	NA
+11858	11858	40.756	-73.996	163	NA
+11859	11859	40.798	-73.938	20	NA
+11860	11860	40.713	-73.959	294	NA
+11861	11861	40.736	-73.984	259	NA
+11862	11862	40.738	-74.002	491	NA
+11863	11863	40.737	-73.975	109	NA
+11864	11864	40.721	-73.996	531	NA
+11865	11865	40.829	-73.948	131	NA
+11866	11866	40.721	-74.011	251	NA
+11867	11867	40.827	-73.939	8	NA
+11868	11868	40.725	-73.991	361	NA
+11869	11869	40.7	-73.994	111	NA
+11870	11870	40.725	-73.977	12	NA
+11871	11871	40.741	-73.995	866	NA
+11872	11872	40.774	-73.908	141	NA
+11873	11873	40.745	-73.974	379	NA
+11874	11874	40.73	-73.913	50	NA
+11875	11875	40.79	-73.967	45	NA
+11876	11876	40.709	-74.001	137	NA
+11877	11877	40.846	-73.932	8	NA
+11878	11878	40.712	-73.94	38	NA
+11879	11879	40.72	-73.962	114	NA
+11880	11880	40.85	-73.935	10	NA
+11881	11881	40.672	-73.987	83	NA
+11882	11882	40.767	-73.888	107	NA
+11883	11883	40.782	-73.915	5	NA
+11884	11884	40.775	-73.987	203	NA
+11885	11885	40.764	-74.035	1	NA
+11886	11886	40.803	-73.936	270	NA
+11887	11887	40.79	-73.955	132	NA
+11888	11888	40.693	-73.991	103	NA
+11889	11889	40.733	-73.923	100	NA
+11890	11890	40.727	-74.035	1	NA
+11891	11891	40.726	-73.979	97	NA
+11892	11892	40.795	-73.944	403	NA
+11893	11893	40.72	-73.954	42	NA
+11894	11894	40.645	-73.798	152	NA
+11895	11895	40.665	-73.807	5	NA
+11896	11896	40.689	-73.993	32	NA
+11897	11897	40.768	-73.867	122	NA
+11898	11898	40.715	-73.951	22	NA
+11899	11899	40.723	-73.868	15	NA
+11900	11900	40.7	-73.808	54	NA
+11901	11901	40.691	-73.99	170	NA
+11902	11902	40.731	-73.976	63	NA
+11903	11903	40.765	-73.914	189	NA
+11904	11904	40.731	-74.006	114	NA
+11905	11905	40.826	-73.94	34	NA
+11906	11906	40.774	-73.912	33	NA
+11907	11907	40.672	-73.977	18	NA
+11908	11908	40.76	-73.899	20	NA
+11909	11909	40.739	-73.973	206	NA
+11910	11910	40.723	-73.95	34	NA
+11911	11911	40.783	-73.949	404	NA
+11912	11912	40.767	-73.91	11	NA
+11913	11913	40.77	-73.869	111	NA
+11914	11914	40.778	-73.973	3	NA
+11915	11915	40.844	-73.939	172	NA
+11916	11916	40.64	-73.789	36	NA
+11917	11917	40.644	-73.786	364	NA
+11918	11918	40.653	-73.795	13	NA
+11919	11919	40.737	-73.866	11	NA
+11920	11920	40.647	-73.786	299	NA
+11921	11921	40.721	-73.859	1	NA
+11922	11922	40.666	-73.833	5	NA
+11923	11923	40.727	-73.978	81	NA
+11924	11924	40.661	-73.825	1	NA
+11925	11925	40.813	-73.942	147	NA
+11926	11926	40.734	-73.855	1	NA
+11927	11927	40.678	-73.944	24	NA
+11928	11928	40.746	-73.913	210	NA
+11929	11929	40.79	-73.94	163	NA
+11930	11930	40.776	-73.975	10	NA
+11931	11931	40.772	-73.988	41	NA
+11932	11932	40.745	-73.931	51	NA
+11933	11933	40.753	-73.968	621	NA
+11934	11934	40.717	-73.961	16	NA
+11935	11935	40.756	-73.926	1	NA
+11936	11936	40.714	-73.988	30	NA
+11937	11937	40.757	-74.005	41	NA
+11938	11938	40.817	-73.939	131	NA
+11939	11939	40.767	-73.889	36	NA
+11940	11940	40.745	-73.949	136	NA
+11941	11941	40.783	-73.929	19	NA
+11942	11942	40.768	-73.88	8	NA
+11943	11943	40.715	-74.003	307	NA
+11944	11944	40.768	-73.976	61	NA
+11945	11945	40.845	-73.939	107	NA
+11946	11946	40.718	-74.008	104	NA
+11947	11947	40.681	-73.998	39	NA
+11948	11948	40.802	-73.948	9	NA
+11949	11949	40.787	-73.971	111	NA
+11950	11950	40.78	-73.933	1	NA
+11951	11951	40.771	-73.868	468	NA
+11952	11952	40.685	-73.981	117	NA
+11953	11953	40.675	-73.982	30	NA
+11954	11954	40.747	-73.965	2	NA
+11955	11955	40.67	-73.985	3	NA
+11956	11956	40.669	-73.976	8	NA
+11957	11957	40.794	-73.937	27	NA
+11958	11958	40.831	-73.851	8	NA
+11959	11959	40.789	-73.969	58	NA
+11960	11960	40.741	-73.949	96	NA
+11961	11961	40.798	-73.929	80	NA
+11962	11962	40.742	-73.956	21	NA
+11963	11963	40.775	-73.911	14	NA
+11964	11964	40.734	-73.979	130	NA
+11965	11965	40.767	-73.891	17	NA
+11966	11966	40.626	-73.893	3	NA
+11967	11967	40.662	-73.996	12	NA
+11968	11968	40.649	-73.803	29	NA
+11969	11969	40.798	-73.935	30	NA
+11970	11970	40.81	-73.95	151	NA
+11971	11971	40.756	-73.93	119	NA
+11972	11972	40.691	-73.81	70	NA
+11973	11973	40.612	-74.011	1	NA
+11974	11974	40.757	-73.96	55	NA
+11975	11975	40.647	-73.776	7	NA
+11976	11976	40.679	-73.804	73	NA
+11977	11977	40.806	-73.951	71	NA
+11978	11978	40.683	-73.907	11	NA
+11979	11979	40.671	-73.984	14	NA
+11980	11980	40.763	0	17	NA
+11981	11981	40.749	-73.945	26	NA
+11982	11982	40.792	-73.936	13	NA
+11983	11983	40.804	-73.969	17	NA
+11984	11984	40.67	-73.927	1	NA
+11985	11985	40.814	-73.931	22	NA
+11986	11986	40.743	-73.883	32	NA
+11987	11987	40.758	-73.918	37	NA
+11988	11988	40.808	-73.951	27	NA
+11989	11989	40.729	-73.971	2	NA
+11990	11990	40.703	-73.815	40	NA
+11991	11991	40.769	-73.972	72	NA
+11992	11992	40.717	-73.838	3	NA
+11993	11993	40.701	-73.898	5	NA
+11994	11994	40.681	-74.006	21	NA
+11995	11995	40.742	-73.96	11	NA
+11996	11996	40.615	-73.982	1	NA
+11997	11997	40.747	-73.874	2	NA
+11998	11998	40.811	-73.957	9	NA
+11999	11999	40.715	-73.831	45	NA
+12000	12000	40.763	-73.994	163	NA
+12001	12001	40.653	-74.006	11	NA
+12002	12002	40.728	-73.883	18	NA
+12003	12003	40.759	-73.934	10	NA
+12004	12004	40.683	-73.963	26	NA
+12005	12005	40.739	-73.886	17	NA
+12006	12006	40.796	-73.948	131	NA
+12007	12007	40.713	-73.966	30	NA
+12008	12008	40.736	-73.845	49	NA
+12009	12009	40.728	-73.957	6	NA
+12010	12010	40.731	-73.841	9	NA
+12011	12011	40.688	-73.965	7	NA
+12012	12012	40.754	-73.964	75	NA
+12013	12013	40.815	-73.938	7	NA
+12014	12014	40.789	-73.981	41	NA
+12015	12015	40.772	-73.977	29	NA
+12016	12016	40.795	-73.93	69	NA
+12017	12017	40.797	-73.974	12	NA
+12018	12018	40.601	-74.002	5	NA
+12019	12019	40.64	-73.953	1	NA
+12020	12020	40.679	-73.953	52	NA
+12021	12021	40.678	-73.976	8	NA
+12022	12022	40.727	-74.011	24	NA
+12023	12023	40.816	-73.944	27	NA
+12024	12024	40.678	-73.996	26	NA
+12025	12025	40.746	-73.951	14	NA
+12026	12026	40.742	-73.913	29	NA
+12027	12027	40.711	-73.955	48	NA
+12028	12028	40.735	-73.917	16	NA
+12029	12029	40.67	-73.955	36	NA
+12030	12030	40.71	-73.999	7	NA
+12031	12031	40.816	-73.937	20	NA
+12032	12032	40.798	-73.939	27	NA
+12033	12033	40.73	-73.86	31	NA
+12034	12034	40.674	-73.957	7	NA
+12035	12035	40.648	-73.792	11	NA
+12036	12036	40.831	-73.854	3	NA
+12037	12037	40.69	-73.997	28	NA
+12038	12038	40.796	-73.941	68	NA
+12039	12039	40.82	-73.947	11	NA
+12040	12040	40.721	-73.837	2	NA
+12041	12041	40.839	-73.944	16	NA
+12042	12042	40.817	-73.953	42	NA
+12043	12043	40.74	-73.921	28	NA
+12044	12044	40.713	-73.807	10	NA
+12045	12045	40.697	-73.997	26	NA
+12046	12046	40.753	-73.924	31	NA
+12047	12047	40.723	-73.85	22	NA
+12048	12048	0	-0.035	1	NA
+12049	12049	40.712	-73.969	7	NA
+12050	12050	40.7	-73.96	1	NA
+12051	12051	40.686	-73.942	1	NA
+12052	12052	40.753	-73.888	4	NA
+12053	12053	40.715	-73.826	61	NA
+12054	12054	40.673	-73.986	57	NA
+12055	12055	40.682	-73.961	22	NA
+12056	12056	40.64	-73.982	2	NA
+12057	12057	40.736	-73.856	15	NA
+12058	12058	40.753	-73.909	11	NA
+12059	12059	40.67	-73.99	3	NA
+12060	12060	40.805	-73.934	6	NA
+12061	12061	40.752	-73.887	4	NA
+12062	12062	40.747	-73.884	12	NA
+12063	12063	40.756	-73.931	14	NA
+12064	12064	-0.563	0	11	NA
+12065	12065	40.725	-73.942	6	NA
+12066	12066	40.743	-73.902	4	NA
+12067	12067	40.675	-73.802	57	NA
+12068	12068	40.763	-73.923	62	NA
+12069	12069	40.716	-73.993	11	NA
+12070	12070	40.804	-73.958	44	NA
+12071	12071	40.836	-73.947	7	NA
+12072	12072	40.672	-73.965	11	NA
+12073	12073	40.739	-74.011	1	NA
+12074	12074	40.694	-73.853	7	NA
+12075	12075	40.746	-73.894	11	NA
+12076	12076	40.683	-73.947	5	NA
+12077	12077	40.731	-73.918	22	NA
+12078	12078	40.672	-73.96	2	NA
+12079	12079	40.735	-73.871	5	NA
+12080	12080	40.762	-73.921	13	NA
+12081	12081	40.805	-73.946	83	NA
+12082	12082	40.717	-73.824	4	NA
+12083	12083	40.64	-73.743	2	NA
+12084	12084	40.748	-73.938	3	NA
+12085	12085	40.713	-73.947	1	NA
+12086	12086	40.83	-73.935	3	NA
+12087	12087	40.734	-73.836	2	NA
+12088	12088	40.792	-73.94	20	NA
+12089	12089	40.669	-73.977	8	NA
+12090	12090	40.683	-73.991	8	NA
+12091	12091	40.767	-73.895	9	NA
+12092	12092	40.689	-73.997	17	NA
+12093	12093	40.681	-73.972	7	NA
+12094	12094	40.664	-73.995	9	NA
+12095	12095	40.68	-73.973	6	NA
+12096	12096	40.752	-73.884	24	NA
+12097	12097	40.744	-73.895	18	NA
+12098	12098	40.693	-73.856	1	NA
+12099	12099	40.743	-73.936	27	NA
+12100	12100	40.689	-73.736	1	NA
+12101	12101	40.77	-73.861	24	NA
+12102	12102	40.647	-73.978	1	NA
+12103	12103	40.676	-73.841	1	NA
+12104	12104	40.664	-73.985	7	NA
+12105	12105	40.83	-74.013	1	NA
+12106	12106	40.792	-73.935	86	NA
+12107	12107	40.821	-73.953	1	NA
+12108	12108	40.677	-74.012	1	NA
+12109	12109	40.744	-73.962	9	NA
+12110	12110	40.745	-73.955	5	NA
+12111	12111	40.71	-73.997	7	NA
+12112	12112	40.807	-73.923	11	NA
+12113	12113	40.691	-73.809	4	NA
+12114	12114	40.768	-73.902	38	NA
+12115	12115	40.716	-73.949	4	NA
+12116	12116	40.747	-74.041	5	NA
+12117	12117	40.749	-73.902	9	NA
+12118	12118	40.67	-73.988	12	NA
+12119	12119	40.693	-73.928	13	NA
+12120	12120	40.688	-73.985	10	NA
+12121	12121	40.723	-74.012	25	NA
+12122	12122	40.779	-73.97	13	NA
+12123	12123	40.757	-73.946	4	NA
+12124	12124	40.697	-73.853	6	NA
+12125	12125	40.741	-73.922	9	NA
+12126	12126	40.676	-73.958	4	NA
+12127	12127	40.846	-73.902	1	NA
+12128	12128	40.77	-73.97	16	NA
+12129	12129	40.738	-73.953	13	NA
+12130	12130	40.76	-73.929	11	NA
+12131	12131	40.737	-73.908	27	NA
+12132	12132	40.809	-73.957	45	NA
+12133	12133	40.728	-73.907	9	NA
+12134	12134	40.703	-74	2	NA
+12135	12135	40.747	-74.006	4	NA
+12136	12136	40.702	-73.961	8	NA
+12137	12137	40.673	-73.966	14	NA
+12138	12138	40.769	-73.881	34	NA
+12139	12139	40.803	-73.95	12	NA
+12140	12140	40.681	-73.953	23	NA
+12141	12141	40.858	-73.933	3	NA
+12142	12142	40.765	-73.908	8	NA
+12143	12143	40.718	-73.947	46	NA
+12144	12144	40.713	-73.944	7	NA
+12145	12145	40.733	-73.843	5	NA
+12146	12146	40.765	-74.003	1	NA
+12147	12147	40.678	-73.974	12	NA
+12148	12148	40.748	-73.93	2	NA
+12149	12149	40.708	-73.944	5	NA
+12150	12150	40.73	-74.034	1	NA
+12151	12151	40.717	-73.843	1	NA
+12152	12152	40.699	-73.959	12	NA
+12153	12153	40.791	-73.984	1	NA
+12154	12154	40.641	-73.966	10	NA
+12155	12155	40.672	-73.985	4	NA
+12156	12156	40.767	-73.838	1	NA
+12157	12157	40.719	-73.845	2	NA
+12158	12158	40.767	-73.934	17	NA
+12159	12159	40.816	-73.946	23	NA
+12160	12160	40.685	-73.961	3	NA
+12161	12161	40.693	-73.986	35	NA
+12162	12162	40.713	-73.83	7	NA
+12163	12163	40.64	-73.969	10	NA
+12164	12164	40.715	-73.947	2	NA
+12165	12165	40.734	-73.953	12	NA
+12166	12166	40.755	-73.873	9	NA
+12167	12167	40.764	-73.863	1	NA
+12168	12168	40.907	-74.091	1	NA
+12169	12169	40.769	-73.933	2	NA
+12170	12170	40.735	-73.974	4	NA
+12171	12171	40.72	-73.947	9	NA
+12172	12172	40.763	-73.896	7	NA
+12173	12173	40.618	-73.975	6	NA
+12174	12174	40.84	-73.91	4	NA
+12175	12175	40.697	-73.982	4	NA
+12176	12176	40.747	-74.01	12	NA
+12177	12177	40.883	-73.893	2	NA
+12178	12178	40.751	-73.887	3	NA
+12179	12179	40.768	-73.936	6	NA
+12180	12180	40.728	-73.851	2	NA
+12181	12181	40.663	-73.817	7	NA
+12182	12182	40.693	-73.982	15	NA
+12183	12183	40.74	-73.969	2	NA
+12184	12184	40.783	-73.986	6	NA
+12185	12185	40.849	-73.936	7	NA
+12186	12186	40.819	-73.908	5	NA
+12187	12187	40.644	-74.001	1	NA
+12188	12188	40.761	-73.925	15	NA
+12189	12189	40.685	-73.977	31	NA
+12190	12190	40.76	-73.833	2	NA
+12191	12191	40.792	-73.954	4	NA
+12192	12192	40.609	-73.986	6	NA
+12193	12193	40.674	-73.971	5	NA
+12194	12194	40.681	-73.949	2	NA
+12195	12195	40.674	-73.959	6	NA
+12196	12196	40.728	-73.972	15	NA
+12197	12197	40.645	-73.994	1	NA
+12198	12198	40.711	-73.992	16	NA
+12199	12199	40.691	-73.957	6	NA
+12200	12200	40.761	0	27	NA
+12201	12201	40.839	-73.946	6	NA
+12202	12202	40.674	-73.996	10	NA
+12203	12203	40.695	-73.972	6	NA
+12204	12204	40.711	-73.994	1	NA
+12205	12205	40.776	-73.967	5	NA
+12206	12206	40.649	-74.017	1	NA
+12207	12207	40.687	-73.738	40	NA
+12208	12208	40.759	-73.885	2	NA
+12209	12209	40.704	-73.935	2	NA
+12210	12210	40.705	-73.782	4	NA
+12211	12211	40.846	-73.941	3	NA
+12212	12212	40.586	-73.952	1	NA
+12213	12213	40.804	0	1	NA
+12214	12214	40.754	-73.896	18	NA
+12215	12215	40.77	-7.583	1	NA
+12216	12216	40.657	-73.784	1	NA
+12217	12217	40.771	-73.932	3	NA
+12218	12218	40.817	-73.886	2	NA
+12219	12219	40.757	-73.829	2	NA
+12220	12220	40.72	-73.865	7	NA
+12221	12221	40.84	-73.938	9	NA
+12222	12222	40.737	-73.925	2	NA
+12223	12223	40.851	-73.942	15	NA
+12224	12224	40.698	-73.972	5	NA
+12225	12225	40.683	-73.946	7	NA
+12226	12226	40.71	-73.796	14	NA
+12227	12227	40.683	-74.005	5	NA
+12228	12228	40.755	-73.92	15	NA
+12229	12229	40.742	-73.967	6	NA
+12230	12230	40.676	-73.804	1	NA
+12231	12231	40.664	-73.961	1	NA
+12232	12232	40.748	-74.01	6	NA
+12233	12233	40.976	-73.827	1	NA
+12234	12234	40.879	-73.885	3	NA
+12235	12235	40.758	-73.879	5	NA
+12236	12236	40.676	-73.819	9	NA
+12237	12237	40.775	-73.803	1	NA
+12238	12238	44.214	-75.544	1	NA
+12239	12239	40.758	-73.862	4	NA
+12240	12240	40.714	-73.978	5	NA
+12241	12241	40.672	-73.972	9	NA
+12242	12242	40.774	-73.878	5	NA
+12243	12243	40.345	-74.099	1	NA
+12244	12244	40.804	-73.981	1	NA
+12245	12245	40.616	-73.897	1	NA
+12246	12246	40.722	-73.731	1	NA
+12247	12247	40.828	-73.934	3	NA
+12248	12248	40.631	-73.972	13	NA
+12249	12249	40.819	-73.93	8	NA
+12250	12250	40.883	-74.022	1	NA
+12251	12251	40.743	-73.927	8	NA
+12252	12252	40.709	-73.964	11	NA
+12253	12253	40.668	-73.977	10	NA
+12254	12254	40.665	-73.994	20	NA
+12255	12255	40.767	-73.835	2	NA
+12256	12256	40.585	-73.944	1	NA
+12257	12257	40.754	-73.813	1	NA
+12258	12258	40.659	-74	2	NA
+12259	12259	40.674	-73.869	1	NA
+12260	12260	40.809	-73.974	1	NA
+12261	12261	40.698	-73.929	2	NA
+12262	12262	40.796	-73.963	5	NA
+12263	12263	40.777	-73.965	6	NA
+12264	12264	40.671	-73.979	2	NA
+12265	12265	40.661	-73.991	3	NA
+12266	12266	40.745	-73.95	9	NA
+12267	12267	40.678	-73.942	9	NA
+12268	12268	40.768	-73.915	6	NA
+12269	12269	40.852	-73.928	7	NA
+12270	12270	40.716	-73.994	30	NA
+12271	12271	40.718	-73.953	21	NA
+12272	12272	0	-73.974	3	NA
+12273	12273	40.661	-73.957	8	NA
+12274	12274	40.708	-73.946	19	NA
+12275	12275	40.824	-73.935	6	NA
+12276	12276	40.613	-73.948	3	NA
+12277	12277	40.762	-73.844	2	NA
+12278	12278	40.686	-73.943	7	NA
+12279	12279	40.842	-73.946	6	NA
+12280	12280	40.882	-73.848	6	NA
+12281	12281	40.745	-77.617	1	NA
+12282	12282	40.668	-73.996	9	NA
+12283	12283	40.701	-73.983	4	NA
+12284	12284	40.699	-73.997	6	NA
+12285	12285	40.654	-73.839	1	NA
+12286	12286	40.725	-73.946	16	NA
+12287	12287	40.58	-73.968	2	NA
+12288	12288	40.748	-74.011	7	NA
+12289	12289	40.686	-73.827	9	NA
+12290	12290	40.677	-73.962	5	NA
+12291	12291	40.665	-73.951	7	NA
+12292	12292	40.676	-73.957	2	NA
+12293	12293	40.774	-73.937	1	NA
+12294	12294	40.64	-74.026	3	NA
+12295	12295	40.741	-73.85	2	NA
+12296	12296	40.739	-73.969	1	NA
+12297	12297	40.806	-73.935	1	NA
+12298	12298	40.678	-73.978	6	NA
+12299	12299	40.679	-73.978	9	NA
+12300	12300	40.777	-73.917	4	NA
+12301	12301	40.698	-73.807	1	NA
+12302	12302	40.744	-73.847	6	NA
+12303	12303	40.662	-73.898	1	NA
+12304	12304	40.607	-74	1	NA
+12305	12305	40.684	-73.959	1	NA
+12306	12306	40.732	-74.025	1	NA
+12307	12307	40.662	-73.802	3	NA
+12308	12308	40.72	-74.014	5	NA
+12309	12309	40.66	-73.987	3	NA
+12310	12310	40.749	-73.92	1	NA
+12311	12311	40.731	-73.927	1	NA
+12312	12312	40.774	-73.971	1	NA
+12313	12313	40.657	-73.983	1	NA
+12314	12314	40.682	-73.934	1	NA
+12315	12315	40.716	-73.978	7	NA
+12316	12316	40.803	-73.954	16	NA
+12317	12317	40.726	-73.846	3	NA
+12318	12318	40.82	-73.935	4	NA
+12319	12319	40.692	-73.962	3	NA
+12320	12320	40.827	-73.915	1	NA
+12321	12321	40.854	-73.932	1	NA
+12322	12322	40.695	-74.001	1	NA
+12323	12323	40.716	-74.022	1	NA
+12324	12324	40.782	-73.998	1	NA
+12325	12325	40.74	-73.885	8	NA
+12326	12326	40.79	-74.146	1	NA
+12327	12327	40.73	-73.723	2	NA
+12328	12328	40.643	-73.634	1	NA
+12329	12329	40.724	-73.872	3	NA
+12330	12330	40.777	-74.002	2	NA
+12331	12331	40.764	-73.887	4	NA
+12332	12332	40.616	-73.977	3	NA
+12333	12333	40.843	-73.914	1	NA
+12334	12334	40.785	-73.794	6	NA
+12335	12335	40.836	-73.949	1	NA
+12336	12336	40.851	-73.846	1	NA
+12337	12337	40.683	-73.836	1	NA
+12338	12338	40.631	-74.009	3	NA
+12339	12339	40.757	-73.872	4	NA
+12340	12340	40.675	-73.968	1	NA
+12341	12341	40.843	-73.856	14	NA
+12342	12342	40.671	-73.994	5	NA
+12343	12343	40.586	-73.912	1	NA
+12344	12344	40.717	-73.817	2	NA
+12345	12345	40.685	-73.951	1	NA
+12346	12346	40.744	-73.904	1	NA
+12347	12347	40.758	-73.952	1	NA
+12348	12348	40.693	-73.985	12	NA
+12349	12349	40.852	-73.941	1	NA
+12350	12350	40.727	0	3	NA
+12351	12351	40.738	-73.943	1	NA
+12352	12352	40.79	-73.996	1	NA
+12353	12353	40.844	-73.898	2	NA
+12354	12354	40.872	-73.915	2	NA
+12355	12355	40.797	-73.976	6	NA
+12356	12356	40.68	-73.987	1	NA
+12357	12357	40.603	-73.996	4	NA
+12358	12358	40.799	-73.957	2	NA
+12359	12359	40.659	-74.003	2	NA
+12360	12360	40.639	-73.956	4	NA
+12361	12361	40.687	-73.997	5	NA
+12362	12362	40.728	-74.071	2	NA
+12363	12363	40.732	-73.917	2	NA
+12364	12364	40.791	-73.996	7	NA
+12365	12365	40.751	-73.874	1	NA
+12366	12366	40.729	-73.949	5	NA
+12367	12367	40.805	-73.977	2	NA
+12368	12368	40.758	-73.873	1	NA
+12369	12369	40.826	-73.918	4	NA
+12370	12370	40.7	-73.951	3	NA
+12371	12371	40.69	-73.959	8	NA
+12372	12372	40.744	-73.856	2	NA
+12373	12373	40.665	-73.768	1	NA
+12374	12374	40.761	-73.886	3	NA
+12375	12375	40.848	-73.92	1	NA
+12376	12376	40.68	-73.939	8	NA
+12377	12377	40.763	-73.307	5	NA
+12378	12378	40.754	-73.91	7	NA
+12379	12379	40.807	-73.958	7	NA
+12380	12380	40.668	-73.984	2	NA
+12381	12381	40.831	-73.857	1	NA
+12382	12382	40.747	-73.828	1	NA
+12383	12383	40.829	-73.94	3	NA
+12384	12384	40.718	-73.802	10	NA
+12385	12385	40.592	-73.995	1	NA
+12386	12386	40.677	-73.958	1	NA
+12387	12387	40.581	-73.838	1	NA
+12388	12388	40.797	-73.827	1	NA
+12389	12389	40.65	-73.796	1	NA
+12390	12390	40.643	-73.888	1	NA
+12391	12391	40.634	-73.967	1	NA
+12392	12392	40.666	-73.759	5	NA
+12393	12393	40.681	-73.761	1	NA
+12394	12394	40.691	-73.931	2	NA
+12395	12395	40.754	-73.845	3	NA
+12396	12396	40.83	-73.936	3	NA
+12397	12397	40.662	-73.775	1	NA
+12398	12398	40.643	-73.963	2	NA
+12399	12399	40.724	-73.957	3	NA
+12400	12400	40.652	-73.955	1	NA
+12401	12401	40.659	-73.962	1	NA
+12402	12402	40.891	-74.086	5	NA
+12403	12403	40.755	-73.897	3	NA
+12404	12404	40.833	-73.927	1	NA
+12405	12405	40.705	-73.858	2	NA
+12406	12406	40.831	-73.946	2	NA
+12407	12407	40.746	-73.949	1	NA
+12408	12408	40.623	-73.97	6	NA
+12409	12409	40.708	-73.92	2	NA
+12410	12410	40.668	-73.937	1	NA
+12411	12411	40.801	-73.987	1	NA
+12412	12412	40.581	-73.962	1	NA
+12413	12413	40.641	-74.022	2	NA
+12414	12414	40.741	-73.907	3	NA
+12415	12415	40.835	-73.937	1	NA
+12416	12416	40.635	-74.016	2	NA
+12417	12417	40.587	-74.234	1	NA
+12418	12418	40.657	-73.981	1	NA
+12419	12419	40.864	-73.925	7	NA
+12420	12420	40.834	-73.863	3	NA
+12421	12421	40.73	-73.864	3	NA
+12422	12422	40.682	-73.852	1	NA
+12423	12423	40.689	-73.833	1	NA
+12424	12424	40.712	-73.792	1	NA
+12425	12425	40.82	-73.943	1	NA
+12426	12426	40.691	-73.83	2	NA
+12427	12427	40.692	-73.965	9	NA
+12428	12428	40.8	-73.991	1	NA
+12429	12429	40.456	-73.923	2	NA
+12430	12430	40.641	-73.778	5	NA
+12431	12431	40.845	-73.899	5	NA
+12432	12432	40.666	-73.758	7	NA
+12433	12433	40.662	-73.792	2	NA
+12434	12434	40.909	-74.092	1	NA
+12435	12435	40.768	-73.872	1	NA
+12436	12436	40.705	-73.945	2	NA
+12437	12437	40.663	-73.949	1	NA
+12438	12438	40.673	-74.018	1	NA
+12439	12439	40.852	-73.942	3	NA
+12440	12440	40.754	-73.84	2	NA
+12441	12441	40.688	-73.948	5	NA
+12442	12442	40.638	-73.999	1	NA
+12443	12443	40.773	-73.93	3	NA
+12444	12444	40.836	-73.91	1	NA
+12445	12445	32.549	-80.846	4	NA
+12446	12446	40.775	-73.906	1	NA
+12447	12447	40.64	-73.973	6	NA
+12448	12448	40.684	-73.805	2	NA
+12449	12449	40.725	-73.848	1	NA
+12450	12450	40.775	-73.907	1	NA
+12451	12451	40.658	-73.773	5	NA
+12452	12452	40.675	-73.938	5	NA
+12453	12453	40.787	-73.608	5	NA
+12454	12454	40.868	-73.835	1	NA
+12455	12455	40.641	-73.955	2	NA
+12456	12456	40.644	-73.984	2	NA
+12457	12457	40.702	-74.022	2	NA
+12458	12458	40.827	-73.856	2	NA
+12459	12459	40.704	-73.933	4	NA
+12460	12460	40.636	-73.951	4	NA
+12461	12461	40.65	-73.794	3	NA
+12462	12462	40.813	-73.934	1	NA
+12463	12463	40.667	-73.785	3	NA
+12464	12464	40.625	-73.936	1	NA
+12465	12465	40.815	-73.964	1	NA
+12466	12466	40.691	-73.837	1	NA
+12467	12467	40.69	-73.842	3	NA
+12468	12468	40.101	-74.276	1	NA
+12469	12469	40.764	-74.025	3	NA
+12470	12470	40.654	-73.945	3	NA
+12471	12471	40.671	-73.987	3	NA
+12472	12472	40.768	-73.836	2	NA
+12473	12473	40.642	-73.997	1	NA
+12474	12474	40.725	-73.749	1	NA
+12475	12475	40.614	-73.963	1	NA
+12476	12476	40.676	-73.914	1	NA
+12477	12477	40.77	-73.997	1	NA
+12478	12478	40.696	-73.812	4	NA
+12479	12479	40.816	-73.97	1	NA
+12480	12480	49.183	-73.951	1	NA
+12481	12481	40.998	-74.036	1	NA
+12482	12482	43.481	-70.468	1	NA
+12483	12483	40.689	-73.942	1	NA
+12484	12484	40.739	-73.892	1	NA
+12485	12485	40.737	-73.898	1	NA
+12486	12486	40.739	-73.964	1	NA
+12487	12487	40.637	-73.781	3	NA
+12488	12488	40.712	-73.859	1	NA
+12489	12489	40.698	-73.815	1	NA
+12490	12490	40.667	-73.791	2	NA
+12491	12491	40.734	-73.899	1	NA
+12492	12492	48.275	-71.51	1	NA
+12493	12493	40.693	-73.923	2	NA
+12494	12494	40.795	-73.954	2	NA
+12495	12495	40.651	-73.957	1	NA
+12496	12496	40.61	-73.98	1	NA
+12497	12497	40.661	-73.994	1	NA
+12498	12498	40.816	-73.925	6	NA
+12499	12499	40.685	-73.938	5	NA
+12500	12500	40.777	-73.969	2	NA
+12501	12501	40.846	-73.917	1	NA
+12502	12502	40.697	-74.006	2	NA
+12503	12503	40.789	-73.935	1	NA
+12504	12504	40.655	-73.955	1	NA
+12505	12505	41.103	-74.433	1	NA
+12506	12506	40.829	-73.848	1	NA
+12507	12507	40.812	-73.964	1	NA
+12508	12508	40.765	-0.117	1	NA
+12509	12509	40.846	-73.935	1	NA
+12510	12510	40.817	-73.962	1	NA
+12511	12511	40.733	-73.862	1	NA
+12512	12512	40.607	-74.002	1	NA
+12513	12513	40.644	-73.933	5	NA
+12514	12514	40.668	-73.87	1	NA
+12515	12515	40.667	-73.95	1	NA
+12516	12516	40.847	-73.944	1	NA
+12517	12517	40.725	-73.959	1	NA
+12518	12518	40.845	-73.9	2	NA
+12519	12519	40.723	-73.815	2	NA
+12520	12520	40.68	-73.897	1	NA
+12521	12521	40.751	-73.925	2	NA
+12522	12522	40.765	-73.814	7	NA
+12523	12523	40.643	-74.019	3	NA
+12524	12524	40.696	-73.908	4	NA
+12525	12525	40.862	-73.926	1	NA
+12526	12526	40.707	-73.806	1	NA
+12527	12527	40.747	-73.905	6	NA
+12528	12528	40.68	-73.937	6	NA
+12529	12529	40.74	-73.908	2	NA
+12530	12530	40.792	-73.839	1	NA
+12531	12531	40.643	0	6	NA
+12532	12532	40.685	-73.993	1	NA
+12533	12533	40.703	-73.814	1	NA
+12534	12534	40.628	-73.966	2	NA
+12535	12535	40.813	-73.936	1	NA
+12536	12536	40.737	-79.533	1	NA
+12537	12537	40.773	-73.923	1	NA
+12538	12538	40.852	-73.843	6	NA
+12539	12539	40.748	-73.88	1	NA
+12540	12540	40.874	-73.905	3	NA
+12541	12541	40.868	-73.919	1	NA
+12542	12542	40.705	-73.948	1	NA
+12543	12543	40.621	-74.024	3	NA
+12544	12544	40.705	-74.01	2304	NA
+12545	12545	40.765	-73.966	2002	NA
+12546	12546	40.773	-73.877	259	NA
+12547	12547	40.762	-73.987	4594	NA
+12548	12548	40.738	-74.004	2219	NA
+12549	12549	40.73	-73.983	1650	NA
+12550	12550	40.755	-73.971	4955	NA
+12551	12551	40.76	-73.983	3032	NA
+12552	12552	40.765	-73.992	1826	NA
+12553	12553	40.744	-73.987	1530	NA
+12554	12554	40.752	-73.971	4372	NA
+12555	12555	40.751	-73.976	6456	NA
+12556	12556	40.719	-74.005	3925	NA
+12557	12557	40.706	-74.01	3040	NA
+12558	12558	40.772	-73.876	367	NA
+12559	12559	40.735	-73.99	3121	NA
+12560	12560	40.768	-73.93	64	NA
+12561	12561	40.783	-73.975	1787	NA
+12562	12562	40.756	-73.969	1455	NA
+12563	12563	40.75	-73.985	1366	NA
+12564	12564	40.728	-74.005	1116	NA
+12565	12565	40.727	-74.001	1398	NA
+12566	12566	40.753	-73.987	2020	NA
+12567	12567	40.747	-74.003	668	NA
+12568	12568	40.752	-73.988	717	NA
+12569	12569	40.777	-73.953	1280	NA
+12570	12570	40.794	-73.972	3339	NA
+12571	12571	40.805	-73.948	178	NA
+12572	12572	40.752	-73.975	5348	NA
+12573	12573	40.795	-73.97	584	NA
+12574	12574	40.747	-73.977	4737	NA
+12575	12575	40.779	-73.956	1805	NA
+12576	12576	40.743	-73.973	702	NA
+12577	12577	40.754	-73.985	5019	NA
+12578	12578	40.739	-74.008	1801	NA
+12579	12579	40.74	-73.979	2167	NA
+12580	12580	40.735	-73.991	1394	NA
+12581	12581	40.774	-73.872	2497	NA
+12582	12582	40.778	-73.977	208	NA
+12583	12583	40.744	-73.988	2979	NA
+12584	12584	40.765	-73.968	1963	NA
+12585	12585	40.733	-73.977	197	NA
+12586	12586	40.703	-74.011	2219	NA
+12587	12587	40.743	-73.92	544	NA
+12588	12588	40.771	-73.948	1220	NA
+12589	12589	40.771	-73.966	779	NA
+12590	12590	40.797	-73.949	917	NA
+12591	12591	40.768	-73.969	458	NA
+12592	12592	40.762	-73.965	516	NA
+12593	12593	40.797	-73.922	96	NA
+12594	12594	40.778	-73.949	2454	NA
+12595	12595	40.781	-73.961	703	NA
+12596	12596	40.744	-73.996	3126	NA
+12597	12597	40.767	-73.957	3602	NA
+12598	12598	40.775	-73.966	115	NA
+12599	12599	40.75	-73.996	385	NA
+12600	12600	40.69	-73.992	377	NA
+12601	12601	40.834	-73.945	895	NA
+12602	12602	40.784	-73.948	1264	NA
+12603	12603	40.798	-73.97	901	NA
+12604	12604	40.687	-73.99	326	NA
+12605	12605	40.785	-73.951	366	NA
+12606	12606	40.748	-73.989	8290	NA
+12607	12607	40.778	-73.974	454	NA
+12608	12608	40.762	-73.967	956	NA
+12609	12609	40.776	-73.946	526	NA
+12610	12610	40.73	-73.979	892	NA
+12611	12611	40.745	-73.999	3737	NA
+12612	12612	40.729	-73.987	1847	NA
+12613	12613	40.714	-73.83	244	NA
+12614	12614	40.774	-73.96	1007	NA
+12615	12615	40.787	-73.968	1291	NA
+12616	12616	40.773	-73.963	1042	NA
+12617	12617	40.784	-73.97	1441	NA
+12618	12618	40.676	-73.98	20	NA
+12619	12619	40.693	-73.992	37	NA
+12620	12620	40.742	-74.005	2726	NA
+12621	12621	40.782	-73.913	3	NA
+12622	12622	40.685	-73.978	912	NA
+12623	12623	40.768	-73.954	243	NA
+12624	12624	40.73	-73.987	1897	NA
+12625	12625	40.643	-73.958	2	NA
+12626	12626	40.81	-73.961	188	NA
+12627	12627	40.755	-73.966	1760	NA
+12628	12628	40.777	-73.958	595	NA
+12629	12629	40.75	-73.941	25	NA
+12630	12630	40.725	-73.985	552	NA
+12631	12631	40.78	-73.956	1266	NA
+12632	12632	40.716	-74.003	382	NA
+12633	12633	40.786	-73.973	1258	NA
+12634	12634	40.746	-73.983	1372	NA
+12635	12635	40.748	-73.982	1034	NA
+12636	12636	40.769	-73.88	36	NA
+12637	12637	40.761	-73.96	488	NA
+12638	12638	40.767	-73.921	918	NA
+12639	12639	40.647	-73.779	531	NA
+12640	12640	40.703	-74.015	115	NA
+12641	12641	40.749	-74.003	1097	NA
+12642	12642	40.779	-73.986	583	NA
+12643	12643	40.729	-73.91	46	NA
+12644	12644	40.782	-73.957	382	NA
+12645	12645	40.768	-73.963	516	NA
+12646	12646	40.756	-73.962	1515	NA
+12647	12647	40.653	-73.959	11	NA
+12648	12648	40.69	-73.993	172	NA
+12649	12649	40.646	-73.785	231	NA
+12650	12650	40.747	-73.986	3938	NA
+12651	12651	40.755	-73.899	37	NA
+12652	12652	40.777	-73.963	389	NA
+12653	12653	40.811	-73.939	182	NA
+12654	12654	40.764	-73.986	1580	NA
+12655	12655	40.75	-73.989	634	NA
+12656	12656	40.718	-73.832	46	NA
+12657	12657	40.803	-73.963	161	NA
+12658	12658	40.771	-73.956	969	NA
+12659	12659	40.782	-73.982	986	NA
+12660	12660	40.709	-73.94	79	NA
+12661	12661	40.699	-73.991	217	NA
+12662	12662	40.822	-73.954	921	NA
+12663	12663	40.765	-73.92	34	NA
+12664	12664	40.796	-73.966	212	NA
+12665	12665	40.767	-73.975	69	NA
+12666	12666	40.675	-73.998	63	NA
+12667	12667	40.742	-73.951	155	NA
+12668	12668	40.72	-74.005	1781	NA
+12669	12669	40.766	-73.965	540	NA
+12670	12670	40.773	-73.983	660	NA
+12671	12671	40.717	-74.004	767	NA
+12672	12672	40.688	-73.989	266	NA
+12673	12673	40.765	-73.862	33	NA
+12674	12674	40.772	-73.958	160	NA
+12675	12675	40.729	-73.991	419	NA
+12676	12676	40.662	-73.805	122	NA
+12677	12677	40.717	-74.016	448	NA
+12678	12678	40.799	-73.968	877	NA
+12679	12679	40.806	-73.962	664	NA
+12680	12680	40.764	-73.966	541	NA
+12681	12681	40.772	-73.967	591	NA
+12682	12682	40.787	-73.957	256	NA
+12683	12683	40.686	-73.978	45	NA
+12684	12684	40.749	-73.891	68	NA
+12685	12685	40.821	-73.912	8	NA
+12686	12686	40.723	-73.982	145	NA
+12687	12687	40.684	-73.983	15	NA
+12688	12688	40.773	-73.967	592	NA
+12689	12689	40.647	-73.787	479	NA
+12690	12690	40.799	-73.967	935	NA
+12691	12691	40.66	-73.957	4	NA
+12692	12692	40.682	-74.015	1870	NA
+12693	12693	40.752	-73.991	633	NA
+12694	12694	40.72	-73.996	239	NA
+12695	12695	40.721	-73.99	398	NA
+12696	12696	40.753	-73.963	32	NA
+12697	12697	40.766	-73.953	616	NA
+12698	12698	40.793	-73.965	203	NA
+12699	12699	40.73	-73.994	239	NA
+12700	12700	40.793	-73.933	106	NA
+12701	12701	40.735	-73.984	188	NA
+12702	12702	40.709	-74	106	NA
+12703	12703	40.846	-73.92	2	NA
+12704	12704	40.807	-73.966	41	NA
+12705	12705	40.69	-73.98	159	NA
+12706	12706	40.708	-74.018	179	NA
+12707	12707	40.721	-74.002	330	NA
+12708	12708	40.757	-73.98	784	NA
+12709	12709	40.712	-73.942	51	NA
+12710	12710	40.752	-73.944	156	NA
+12711	12711	40.782	-73.973	369	NA
+12712	12712	40.735	-73.981	115	NA
+12713	12713	40.785	-73.974	396	NA
+12714	12714	40.796	-73.974	100	NA
+12715	12715	40.795	-73.945	79	NA
+12716	12716	40.742	-74.006	109	NA
+12717	12717	40.766	-73.913	107	NA
+12718	12718	40.742	-74.002	372	NA
+12719	12719	40.71	-73.958	110	NA
+12720	12720	40.705	-73.935	17	NA
+12721	12721	40.689	-73.987	21	NA
+12722	12722	40.787	-73.97	145	NA
+12723	12723	40.754	-73.967	575	NA
+12724	12724	40.791	-73.936	110	NA
+12725	12725	40.801	-73.955	127	NA
+12726	12726	40.781	-73.978	82	NA
+12727	12727	40.742	-73.907	120	NA
+12728	12728	40.747	0	9	NA
+12729	12729	40.799	-73.948	22	NA
+12730	12730	40.665	-73.83	2	NA
+12731	12731	40.801	-73.947	273	NA
+12732	12732	40.783	-73.976	91	NA
+12733	12733	40.772	-73.922	175	NA
+12734	12734	40.822	-73.956	10	NA
+12735	12735	40.735	-73.937	9	NA
+12736	12736	40.772	-73.875	232	NA
+12737	12737	40.688	-73.98	163	NA
+12738	12738	40.715	-74.004	51	NA
+12739	12739	40.786	-73.968	130	NA
+12740	12740	40.743	-73.921	343	NA
+12741	12741	40.761	-73.923	499	NA
+12742	12742	40.784	-73.976	122	NA
+12743	12743	40.742	-73.999	276	NA
+12744	12744	40.785	-73.978	77	NA
+12745	12745	40.842	-73.941	84	NA
+12746	12746	40.844	-73.941	69	NA
+12747	12747	40.787	-73.949	93	NA
+12748	12748	40.735	-73.875	80	NA
+12749	12749	40.65	-73.79	15	NA
+12750	12750	40.81	-73.955	13	NA
+12751	12751	40.721	-73.985	126	NA
+12752	12752	40.7	-73.815	63	NA
+12753	12753	40.679	-73.974	174	NA
+12754	12754	40.646	-73.788	109	NA
+12755	12755	40.76	-73.963	454	NA
+12756	12756	40.806	-73.963	90	NA
+12757	12757	40.754	-73.885	3	NA
+12758	12758	40.8	-73.967	35	NA
+12759	12759	40.763	-73.831	68	NA
+12760	12760	40.654	-73.953	4	NA
+12761	12761	40.731	-73.864	30	NA
+12762	12762	40.767	-73.885	26	NA
+12763	12763	40.77	-73.887	188	NA
+12764	12764	40.728	-73.95	66	NA
+12765	12765	40.746	-73.97	86	NA
+12766	12766	40.759	-73.938	65	NA
+12767	12767	40.645	-73.972	7	NA
+12768	12768	40.68	-73.95	37	NA
+12769	12769	40.789	-73.952	93	NA
+12770	12770	40.834	-73.92	2	NA
+12771	12771	40.767	-73.998	44	NA
+12772	12772	40.714	-73.947	29	NA
+12773	12773	40.643	-73.781	5	NA
+12774	12774	40.744	-73.888	15	NA
+12775	12775	40.752	-73.966	160	NA
+12776	12776	40.749	-73.876	19	NA
+12777	12777	40.757	-73.94	40	NA
+12778	12778	40.768	-73.854	1	NA
+12779	12779	40.668	-73.772	2	NA
+12780	12780	40.829	-73.942	12	NA
+12781	12781	40.71	-74.004	74	NA
+12782	12782	40.734	-73.976	129	NA
+12783	12783	40.715	-73.983	46	NA
+12784	12784	40.829	-73.859	13	NA
+12785	12785	40.796	-73.97	257	NA
+12786	12786	40.664	-73.803	93	NA
+12787	12787	40.744	-74.002	161	NA
+12788	12788	40.68	-73.989	2	NA
+12789	12789	40.767	-73.887	78	NA
+12790	12790	40.77	-73.877	32	NA
+12791	12791	40.661	-73.931	8	NA
+12792	12792	40.7	-74.01	6	NA
+12793	12793	40.763	-73.893	3	NA
+12794	12794	40.667	-73.934	1	NA
+12795	12795	40.672	-73.948	3	NA
+12796	12796	40.754	-74.006	4	NA
+12797	12797	40.751	-73.967	38	NA
+12798	12798	40.76	-73.96	279	NA
+12799	12799	40.75	-73.945	28	NA
+12800	12800	40.713	-74.005	115	NA
+12801	12801	40.773	-73.872	17	NA
+12802	12802	40.769	-73.892	49	NA
+12803	12803	40.809	-73.956	14	NA
+12804	12804	40.718	-74.013	95	NA
+12805	12805	40.71	-73.947	7	NA
+12806	12806	40.755	-73.877	2	NA
+12807	12807	40.822	-73.953	41	NA
+12808	12808	40.791	-73.967	90	NA
+12809	12809	40.566	-73.043	2	NA
+12810	12810	40.773	-73.925	96	NA
+12811	12811	40.769	-73.906	21	NA
+12812	12812	40.649	-73.787	10	NA
+12813	12813	40.744	-73.93	30	NA
+12814	12814	40.713	-73.978	52	NA
+12815	12815	40.759	-73.875	42	NA
+12816	12816	40.724	-73.845	11	NA
+12817	12817	40.764	-73.862	14	NA
+12818	12818	40.654	-73.787	37	NA
+12819	12819	40.754	-73.851	7	NA
+12820	12820	40.655	-73.791	44	NA
+12821	12821	40.726	-73.991	108	NA
+12822	12822	40.755	-73.889	36	NA
+12823	12823	40.811	-73.951	61	NA
+12824	12824	40.753	-73.937	51	NA
+12825	12825	40.743	-73.873	1	NA
+12826	12826	40.724	-74.012	14	NA
+12827	12827	40.799	-73.938	7	NA
+12828	12828	40.732	-73.843	37	NA
+12829	12829	40.824	-73.948	22	NA
+12830	12830	40.735	-73.862	22	NA
+12831	12831	40.746	-73.895	19	NA
+12832	12832	40.784	-73.958	63	NA
+12833	12833	40.757	-73.89	4	NA
+12834	12834	40.76	-0.973	1	NA
+12835	12835	40.676	-73.981	28	NA
+12836	12836	40.651	-73.783	1	NA
+12837	12837	40.646	-73.779	13	NA
+12838	12838	40.657	-73.95	5	NA
+12839	12839	40.804	-73.954	117	NA
+12840	12840	40.709	-73.952	11	NA
+12841	12841	40.823	-73.951	12	NA
+12842	12842	40.748	-73.912	6	NA
+12843	12843	40.734	-73.952	87	NA
+12844	12844	40.768	-73.951	4	NA
+12845	12845	40.681	-74.005	61	NA
+12846	12846	40.663	-73.881	1	NA
+12847	12847	40.678	-73.947	20	NA
+12848	12848	40.81	-73.182	1	NA
+12849	12849	40.749	-73.874	5	NA
+12850	12850	40.717	-73.829	23	NA
+12851	12851	40.75	-74.007	27	NA
+12852	12852	40.773	-73.945	35	NA
+12853	12853	40.684	-73.993	50	NA
+12854	12854	40.739	-73.879	4	NA
+12855	12855	40.719	-73.984	35	NA
+12856	12856	40.679	-73.986	7	NA
+12857	12857	40.664	-73.798	9	NA
+12858	12858	40.817	-73.976	1	NA
+12859	12859	40.757	-73.934	36	NA
+12860	12860	40.647	0	21	NA
+12861	12861	40.618	-73.966	1	NA
+12862	12862	40.768	-73.894	11	NA
+12863	12863	40.772	-73.861	9	NA
+12864	12864	40.767	-73.867	76	NA
+12865	12865	40.739	-73.888	31	NA
+12866	12866	40.75	-73.951	15	NA
+12867	12867	40.775	-73.926	17	NA
+12868	12868	0	-73.994	5	NA
+12869	12869	40.805	-73.991	1	NA
+12870	12870	40.671	-73.961	17	NA
+12871	12871	40.766	-73.935	2	NA
+12872	12872	40.766	-73.993	27	NA
+12873	12873	40.77	-73.88	95	NA
+12874	12874	40.661	-73.793	42	NA
+12875	12875	40.766	-74.01	1	NA
+12876	12876	40.769	-73.888	59	NA
+12877	12877	40.777	-73.922	18	NA
+12878	12878	40.679	-73.9	2	NA
+12879	12879	40.867	-73.885	3	NA
+12880	12880	40.712	-73.961	36	NA
+12881	12881	40.759	-74.003	26	NA
+12882	12882	40.716	-74.018	16	NA
+12883	12883	40.704	-73.815	11	NA
+12884	12884	40.701	-73.899	2	NA
+12885	12885	40.755	-73.952	5	NA
+12886	12886	40.746	0	10	NA
+12887	12887	40.726	-73.901	33	NA
+12888	12888	40.761	-73.938	2	NA
+12889	12889	40.757	-73.912	4	NA
+12890	12890	40.788	-73.983	2	NA
+12891	12891	40.721	-73.978	41	NA
+12892	12892	40.674	-73.967	6	NA
+12893	12893	40.644	-73.974	15	NA
+12894	12894	40.724	-73.829	10	NA
+12895	12895	40.755	-73.93	5	NA
+12896	12896	40.742	-73.882	33	NA
+12897	12897	40.752	-74.002	31	NA
+12898	12898	40.715	-73.954	19	NA
+12899	12899	40.654	-73.978	1	NA
+12900	12900	40.758	-73.897	8	NA
+12901	12901	40.73	-74.043	12	NA
+12902	12902	40.777	-73.876	1	NA
+12903	12903	40.749	-73.91	8	NA
+12904	12904	40.825	-73.861	1	NA
+12905	12905	40.86	-73.928	5	NA
+12906	12906	40.649	-73.971	1	NA
+12907	12907	40.678	-73.953	16	NA
+12908	12908	40.658	-73.984	3	NA
+12909	12909	40.836	-73.946	8	NA
+12910	12910	40.704	-74.005	22	NA
+12911	12911	40.866	-73.92	4	NA
+12912	12912	40.707	-73.945	7	NA
+12913	12913	40.693	-73.933	3	NA
+12914	12914	40.685	-73.95	1	NA
+12915	12915	40.75	-73.964	4	NA
+12916	12916	40.741	-73.925	1	NA
+12917	12917	40.814	-73.945	68	NA
+12918	12918	40.767	-73.881	2	NA
+12919	12919	40.711	-73.981	13	NA
+12920	12920	40.719	-73.812	1	NA
+12921	12921	40.764	-73.943	1	NA
+12922	12922	40.722	-73.957	16	NA
+12923	12923	40.774	-73.917	12	NA
+12924	12924	40.752	-74	17	NA
+12925	12925	40.795	-73.946	8	NA
+12926	12926	40.688	-73.966	15	NA
+12927	12927	40.714	-73.948	30	NA
+12928	12928	40.661	-73.781	4	NA
+12929	12929	40.702	-74.032	1	NA
+12930	12930	40.792	-73.924	7	NA
+12931	12931	40.751	-73.859	4	NA
+12932	12932	40.721	-73.797	1	NA
+12933	12933	40.687	-73.913	1	NA
+12934	12934	40.755	-73.884	6	NA
+12935	12935	40.811	-73.947	32	NA
+12936	12936	40.68	-73.977	8	NA
+12937	12937	40.705	-73.942	1	NA
+12938	12938	40.674	-73.947	10	NA
+12939	12939	40.667	-73.994	10	NA
+12940	12940	40.732	-73.958	12	NA
+12941	12941	40.728	-73.949	3	NA
+12942	12942	40.698	-73.933	25	NA
+12943	12943	40.665	-73.756	1	NA
+12944	12944	40.716	-73.829	21	NA
+12945	12945	40.721	-74.014	1	NA
+12946	12946	40.736	-73.956	3	NA
+12947	12947	40.681	-73.978	29	NA
+12948	12948	40.639	-73.97	10	NA
+12949	12949	40.76	-73.936	26	NA
+12950	12950	40.735	-73.898	1	NA
+12951	12951	40.669	-73.973	2	NA
+12952	12952	40.729	-73.905	8	NA
+12953	12953	40.69	-73.963	10	NA
+12954	12954	40.736	-73.914	14	NA
+12955	12955	40.751	-73.915	4	NA
+12956	12956	40.674	-73.764	2	NA
+12957	12957	40.782	-73.917	2	NA
+12958	12958	40.671	-73.96	15	NA
+12959	12959	40.694	-73.979	17	NA
+12960	12960	40.758	-73.835	1	NA
+12961	12961	40.685	-73.973	14	NA
+12962	12962	40.746	-73.91	22	NA
+12963	12963	40.66	-73.999	16	NA
+12964	12964	40.725	-73.849	1	NA
+12965	12965	40.662	-73.993	1	NA
+12966	12966	40.725	-73.962	1	NA
+12967	12967	40.75	-73.95	2	NA
+12968	12968	40.708	-74.021	2	NA
+12969	12969	40.709	-73.831	1	NA
+12970	12970	40.67	-73.987	1	NA
+12971	12971	40.658	-73.985	1	NA
+12972	12972	40.708	-73.954	18	NA
+12973	12973	40.517	-73.967	2	NA
+12974	12974	40.748	-73.878	3	NA
+12975	12975	40.721	-73.962	18	NA
+12976	12976	40.761	-73.833	6	NA
+12977	12977	40.866	-73.928	21	NA
+12978	12978	40.748	-73.885	18	NA
+12979	12979	40.881	-73.903	1	NA
+12980	12980	40.654	-73.948	3	NA
+12981	12981	40.654	-73.794	12	NA
+12982	12982	40.682	-74.006	29	NA
+12983	12983	40.679	-73.995	21	NA
+12984	12984	40.721	-74.041	2	NA
+12985	12985	40.724	-74.02	1	NA
+12986	12986	40.642	-74.017	2	NA
+12987	12987	40.722	-73.979	10	NA
+12988	12988	40.745	-73.954	13	NA
+12989	12989	40.69	-73.977	36	NA
+12990	12990	40.686	-73.984	8	NA
+12991	12991	40.623	-74.029	3	NA
+12992	12992	40.707	-73.966	2	NA
+12993	12993	40.818	-73.944	9	NA
+12994	12994	40.73	-73.876	19	NA
+12995	12995	40.76	-73.924	22	NA
+12996	12996	40.733	-73.864	9	NA
+12997	12997	40.759	-73.854	2	NA
+12998	12998	40.748	-73.887	6	NA
+12999	12999	40.727	-74.348	1	NA
+13000	13000	40.745	-73.965	21	NA
+13001	13001	40.823	-73.88	1	NA
+13002	13002	40.707	-73.991	4	NA
+13003	13003	40.814	-73.932	12	NA
+13004	13004	40.737	-73.918	1	NA
+13005	13005	40.667	-73.978	3	NA
+13006	13006	40.667	-73.955	5	NA
+13007	13007	40.699	-73.837	1	NA
+13008	13008	40.851	-73.934	1	NA
+13009	13009	40.663	-73.991	4	NA
+13010	13010	40.756	-73.854	1	NA
+13011	13011	40.652	-73.808	12	NA
+13012	13012	40.654	-73.912	2	NA
+13013	13013	40.768	-74.003	5	NA
+13014	13014	40.733	-73.958	17	NA
+13015	13015	40.672	-73.99	9	NA
+13016	13016	40.828	-73.931	4	NA
+13017	13017	40.7	-73.933	1	NA
+13018	13018	40.806	-73.926	12	NA
+13019	13019	40.659	-73.802	9	NA
+13020	13020	40.794	-73.979	7	NA
+13021	13021	40.755	-73.91	2	NA
+13022	13022	40.741	-73.923	3	NA
+13023	13023	40.77	-73.89	1	NA
+13024	13024	40.716	-73.983	12	NA
+13025	13025	40.719	-74.015	12	NA
+13026	13026	40.846	-73.926	1	NA
+13027	13027	40.921	-73.858	1	NA
+13028	13028	40.684	-73.872	1	NA
+13029	13029	40.809	-73.928	3	NA
+13030	13030	40.737	0	3	NA
+13031	13031	40.631	-73.969	2	NA
+13032	13032	40.715	-73.965	14	NA
+13033	13033	40.698	-74.026	1	NA
+13034	13034	40.718	-73.816	10	NA
+13035	13035	40.727	-73.931	1	NA
+13036	13036	40.758	-73.899	13	NA
+13037	13037	40.731	-73.856	2	NA
+13038	13038	40.74	-73.886	5	NA
+13039	13039	40.629	-73.95	1	NA
+13040	13040	40.688	-73.941	1	NA
+13041	13041	40.707	-73.832	6	NA
+13042	13042	40.698	-73.82	2	NA
+13043	13043	40.658	-73.979	1	NA
+13044	13044	40.773	-73.889	1	NA
+13045	13045	40.727	-73.857	1	NA
+13046	13046	40.646	-73.771	1	NA
+13047	13047	40.763	-0.015	1	NA
+13048	13048	40.703	-73.915	1	NA
+13049	13049	40.767	-73.9	22	NA
+13050	13050	40.812	-73.956	8	NA
+13051	13051	40.753	-73.817	1	NA
+13052	13052	40.726	-73.725	3	NA
+13053	13053	40.695	-73.964	2	NA
+13054	13054	40.845	-73.903	6	NA
+13055	13055	40.768	-73.916	5	NA
+13056	13056	40.762	-73.89	6	NA
+13057	13057	40.679	-73.993	15	NA
+13058	13058	40.712	-73.95	4	NA
+13059	13059	40.828	-73.938	7	NA
+13060	13060	40.699	-73.934	1	NA
+13061	13061	40.717	-73.936	3	NA
+13062	13062	40.656	-73.936	1	NA
+13063	13063	40.707	-74.178	1	NA
+13064	13064	40.74	-73.959	3	NA
+13065	13065	40.707	-73.948	2	NA
+13066	13066	40.736	-73.934	17	NA
+13067	13067	40.645	-74.017	1	NA
+13068	13068	40.698	-73.974	4	NA
+13069	13069	40.676	-74	9	NA
+13070	13070	40.737	-73.883	1	NA
+13071	13071	40.786	-73.966	1	NA
+13072	13072	40.671	-73.963	1	NA
+13073	13073	40.744	0	2	NA
+13074	13074	40.67	-73.923	1	NA
+13075	13075	40.72	-74.029	1	NA
+13076	13076	40.848	-73.943	1	NA
+13077	13077	40.771	-73.916	6	NA
+13078	13078	40.743	-73.931	7	NA
+13079	13079	40.678	-73.943	2	NA
+13080	13080	40.713	-74.019	2	NA
+13081	13081	40.753	-73.948	2	NA
+13082	13082	40.813	-73.947	5	NA
+13083	13083	40.7	-73.921	7	NA
+13084	13084	40.767	-73.925	4	NA
+13085	13085	40.656	-73.958	1	NA
+13086	13086	40.66	-73.928	1	NA
+13087	13087	40.77	-74.001	6	NA
+13088	13088	40.606	-73.979	1	NA
+13089	13089	40.891	-73.951	2	NA
+13090	13090	40.692	-73.956	17	NA
+13091	13091	40.74	-73.917	6	NA
+13092	13092	40.741	-73.959	5	NA
+13093	13093	40.709	-73.8	9	NA
+13094	13094	40.71	0	1	NA
+13095	13095	40.664	-73.945	5	NA
+13096	13096	40.754	-73.959	1	NA
+13097	13097	40.641	-73.968	1	NA
+13098	13098	40.725	-73.899	6	NA
+13099	13099	40.605	-73.953	4	NA
+13100	13100	40.626	-74.021	1	NA
+13101	13101	40.842	-73.937	8	NA
+13102	13102	40.755	-73.838	3	NA
+13103	13103	40.662	-73.987	4	NA
+13104	13104	40.728	-73.954	4	NA
+13105	13105	40.779	-73.908	1	NA
+13106	13106	40.687	-73.813	1	NA
+13107	13107	40.697	-73.742	1	NA
+13108	13108	40.722	-73.976	3	NA
+13109	13109	40.739	-7.535	1	NA
+13110	13110	40.825	-73.936	1	NA
+13111	13111	40.751	-73.858	1	NA
+13112	13112	40.659	-73.985	7	NA
+13113	13113	40.732	-73.967	2	NA
+13114	13114	40.674	-74	37	NA
+13115	13115	40.742	-74.014	1	NA
+13116	13116	40.815	-73.827	1	NA
+13117	13117	40.983	-73.992	1	NA
+13118	13118	40.757	-73.883	2	NA
+13119	13119	40.788	-74.014	1	NA
+13120	13120	40.834	-73.948	1	NA
+13121	13121	40.754	-73.953	1	NA
+13122	13122	40.708	-73.884	2	NA
+13123	13123	40.653	-73.808	3	NA
+13124	13124	40.824	-73.856	5	NA
+13125	13125	40.744	-74.02	1	NA
+13126	13126	40.732	-74.039	2	NA
+13127	13127	40.632	-73.918	1	NA
+13128	13128	40.708	0	1	NA
+13129	13129	40.772	-73.894	3	NA
+13130	13130	40.808	-73.932	2	NA
+13131	13131	40.742	-73.923	10	NA
+13132	13132	40.696	-73.938	5	NA
+13133	13133	40.698	-74.186	1	NA
+13134	13134	40.647	-73.795	6	NA
+13135	13135	40.824	-73.905	1	NA
+13136	13136	40.688	-73.97	6	NA
+13137	13137	40.662	-73.943	4	NA
+13138	13138	40.713	-73.833	1	NA
+13139	13139	40.682	-73.942	1	NA
+13140	13140	40.771	-73.898	1	NA
+13141	13141	40.708	-73.952	3	NA
+13142	13142	40.834	-73.946	6	NA
+13143	13143	40.619	-73.975	3	NA
+13144	13144	40.675	-73.884	2	NA
+13145	13145	40.772	-73.428	1	NA
+13146	13146	40.729	-73.848	6	NA
+13147	13147	40.665	-73.959	4	NA
+13148	13148	40.772	-73.9	1	NA
+13149	13149	40.657	-73.811	1	NA
+13150	13150	40.788	-73.934	2	NA
+13151	13151	40.636	-74.018	2	NA
+13152	13152	40.772	-73.975	11	NA
+13153	13153	46.25	-74.008	1	NA
+13154	13154	40.691	-73.953	5	NA
+13155	13155	40.709	-73.783	1	NA
+13156	13156	40.715	-73.937	3	NA
+13157	13157	40.928	-74.127	9	NA
+13158	13158	28.95	-67.335	1	NA
+13159	13159	40.661	-73.985	1	NA
+13160	13160	40.81	-73.897	1	NA
+13161	13161	40.597	-73.799	1	NA
+13162	13162	40.733	-74.024	1	NA
+13163	13163	40.824	-73.931	1	NA
+13164	13164	40.762	-73.937	3	NA
+13165	13165	40.768	-73.944	3	NA
+13166	13166	40.872	-73.888	2	NA
+13167	13167	40.752	-73.85	7	NA
+13168	13168	40.764	-73.902	2	NA
+13169	13169	40.862	-73.924	1	NA
+13170	13170	40.775	-74.007	5	NA
+13171	13171	40.677	-73.932	5	NA
+13172	13172	40.676	-73.906	1	NA
+13173	13173	40.745	-73.847	1	NA
+13174	13174	40.628	-73.967	5	NA
+13175	13175	40.754	-73.931	4	NA
+13176	13176	53.767	-96.598	2	NA
+13177	13177	40.668	-73.959	9	NA
+13178	13178	40.78	-89.283	2	NA
+13179	13179	40.763	-73.945	1	NA
+13180	13180	40.667	-73.984	6	NA
+13181	13181	40.696	-73.83	2	NA
+13182	13182	40.758	-73.884	3	NA
+13183	13183	40.762	-73.825	9	NA
+13184	13184	40.717	-73.792	8	NA
+13185	13185	40.67	-73.976	8	NA
+13186	13186	40.626	-73.977	1	NA
+13187	13187	40.654	-73.938	5	NA
+13188	13188	40.757	-74.003	10	NA
+13189	13189	40.734	-73.974	14	NA
+13190	13190	40.708	-73.949	9	NA
+13191	13191	40.673	-73.99	9	NA
+13192	13192	40.795	-73.696	1	NA
+13193	13193	40.926	-75.683	5	NA
+13194	13194	40.678	-73.922	6	NA
+13195	13195	40.682	-74.01	7	NA
+13196	13196	40.692	-73.817	1	NA
+13197	13197	40.702	-73.964	1	NA
+13198	13198	40.602	-73.993	1	NA
+13199	13199	40.829	-73.91	1	NA
+13200	13200	40.684	-73.948	1	NA
+13201	13201	40.802	-73.952	1	NA
+13202	13202	40.708	-74.03	1	NA
+13203	13203	40.771	-73.995	6	NA
+13204	13204	40.657	-73.804	1	NA
+13205	13205	40.774	-73.992	5	NA
+13206	13206	40.739	-73.924	7	NA
+13207	13207	40.881	-73.905	2	NA
+13208	13208	40.763	-73.888	2	NA
+13209	13209	41.004	-73.93	1	NA
+13210	13210	40.794	-73.965	1	NA
+13211	13211	40.672	-73.955	2	NA
+13212	13212	40.76	-73.862	12	NA
+13213	13213	40.737	-73.858	1	NA
+13214	13214	40.659	-73.963	4	NA
+13215	13215	40.687	-73.727	4	NA
+13216	13216	40.706	-74.02	1	NA
+13217	13217	40.849	-73.912	1	NA
+13218	13218	40.712	-73.848	1	NA
+13219	13219	40.732	-73.949	2	NA
+13220	13220	40.722	-74.027	1	NA
+13221	13221	40.703	-74.061	1	NA
+13222	13222	40.741	-74.014	1	NA
+13223	13223	40.783	-73.923	1	NA
+13224	13224	40.779	-73.992	2	NA
+13225	13225	40.8	-73.833	1	NA
+13226	13226	40.714	-73.816	2	NA
+13227	13227	40.748	-74.009	1	NA
+13228	13228	40.753	-73.89	9	NA
+13229	13229	40.775	-73.935	1	NA
+13230	13230	40.683	0	1	NA
+13231	13231	40.758	-79.317	1	NA
+13232	13232	40.642	-74.031	2	NA
+13233	13233	40.737	-74.06	1	NA
+13234	13234	40.708	-73.987	1	NA
+13235	13235	40.597	-74.105	6	NA
+13236	13236	40.585	-73.93	1	NA
+13237	13237	40.741	-73.969	3	NA
+13238	13238	40.738	-73.925	19	NA
+13239	13239	40.659	-73.801	1	NA
+13240	13240	40.659	-73.825	1	NA
+13241	13241	40.757	-73.826	2	NA
+13242	13242	41.029	-73.719	1	NA
+13243	13243	40.699	-73.853	2	NA
+13244	13244	40.679	-73.952	9	NA
+13245	13245	40.648	-73.966	1	NA
+13246	13246	40.714	-73.81	6	NA
+13247	13247	40.843	-73.934	1	NA
+13248	13248	40.901	-74.076	6	NA
+13249	13249	40.67	-74.27	1	NA
+13250	13250	39.956	-73.557	1	NA
+13251	13251	40.759	-73.856	1	NA
+13252	13252	40.643	-73.928	1	NA
+13253	13253	40.604	-74.01	1	NA
+13254	13254	40.739	-73.712	1	NA
+13255	13255	40.879	-73.871	2	NA
+13256	13256	40.677	-73.823	1	NA
+13257	13257	40.699	-73.935	5	NA
+13258	13258	40.688	-73.954	1	NA
+13259	13259	40.635	-74.007	2	NA
+13260	13260	40.693	-73.83	1	NA
+13261	13261	40.694	-73.949	1	NA
+13262	13262	40.617	-73.969	2	NA
+13263	13263	40.735	-73.896	2	NA
+13264	13264	40.613	-73.963	7	NA
+13265	13265	40.759	-73.869	6	NA
+13266	13266	40.648	-73.97	1	NA
+13267	13267	40.859	-73.929	2	NA
+13268	13268	40.749	-73.958	1	NA
+13269	13269	40.836	-73.921	1	NA
+13270	13270	40.659	-73.91	1	NA
+13271	13271	40.733	-73.85	2	NA
+13272	13272	40.81	-73.942	6	NA
+13273	13273	40.706	-73.921	5	NA
+13274	13274	40.868	-73.894	1	NA
+13275	13275	40.672	-73.95	4	NA
+13276	13276	40.664	-73.797	3	NA
+13277	13277	40.881	-74.055	1	NA
+13278	13278	40.71	-74.021	2	NA
+13279	13279	40.656	-73.782	1	NA
+13280	13280	40.635	-74.039	1	NA
+13281	13281	40.744	-74.017	2	NA
+13282	13282	40.844	-73.9	1	NA
+13283	13283	40.835	-73.87	1	NA
+13284	13284	41.126	-73.835	6	NA
+13285	13285	40.786	-74.026	1	NA
+13286	13286	40.718	-74.018	1	NA
+13287	13287	40.707	-73.961	6	NA
+13288	13288	40.779	-73.92	2	NA
+13289	13289	40.78	-73.841	1	NA
+13290	13290	40.648	-73.962	5	NA
+13291	13291	40.623	-73.743	1	NA
+13292	13292	40.736	-73.694	1	NA
+13293	13293	40.645	-73.985	1	NA
+13294	13294	40.609	-74.074	2	NA
+13295	13295	40.676	-73.989	1	NA
+13296	13296	40.817	-73.963	2	NA
+13297	13297	40.834	-73.85	2	NA
+13298	13298	40.735	-74.044	1	NA
+13299	13299	40.781	-73.867	6	NA
+13300	13300	40.681	-73.96	8	NA
+13301	13301	40.634	-73.958	1	NA
+13302	13302	40.798	-73.931	6	NA
+13303	13303	40.577	-73.953	1	NA
+13304	13304	40.695	-73.827	5	NA
+13305	13305	40.688	-73.834	5	NA
+13306	13306	40.712	-73.89	2	NA
+13307	13307	40.807	-73.919	4	NA
+13308	13308	40.705	-74.032	6	NA
+13309	13309	40.776	-73.87	1	NA
+13310	13310	40.846	-73.97	1	NA
+13311	13311	40.763	-73.882	2	NA
+13312	13312	40.688	-73.969	3	NA
+13313	13313	40.833	-73.855	2	NA
+13314	13314	40.624	-74.112	5	NA
+13315	13315	40.727	-73.837	2	NA
+13316	13316	40.825	-73.975	1	NA
+13317	13317	40.779	-73.917	5	NA
+13318	13318	40.773	-73.894	6	NA
+13319	13319	40.664	-73.823	3	NA
+13320	13320	40.629	-73.897	2	NA
+13321	13321	40.719	-74.018	1	NA
+13322	13322	40.665	-73.798	1	NA
+13323	13323	40.78	-73.998	1	NA
+13324	13324	40.86	-73.881	1	NA
+13325	13325	40.698	-73.944	1	NA
+13326	13326	40.645	-74.014	1	NA
+13327	13327	40.702	-73.935	2	NA
+13328	13328	40.618	-74.031	2	NA
+13329	13329	40.829	-73.854	1	NA
+13330	13330	40.666	-73.734	1	NA
+13331	13331	40.716	-73.966	5	NA
+13332	13332	40.765	-73.937	6	NA
+13333	13333	40.711	-74.169	1	NA
+13334	13334	40.69	-74.024	1	NA
+13335	13335	40.676	-73.975	1	NA
+13336	13336	40.843	-73.857	2	NA
+13337	13337	40.696	-74.179	6	NA
+13338	13338	40.708	-73.904	1	NA
+13339	13339	40.781	-74.055	2	NA
+13340	13340	40.735	-73.884	1	NA
+13341	13341	40.697	-74.012	1	NA
+13342	13342	40.576	-73.981	3	NA
+13343	13343	40.736	-73.883	1	NA
+13344	13344	40.697	-73.99	1	NA
+13345	13345	40.765	-73.82	1	NA
+13346	13346	40.724	-73.778	1	NA
+13347	13347	40.728	-73.91	1	NA
+13348	13348	40.707	-73.835	1	NA
+13349	13349	40.805	-73.914	1	NA
+13350	13350	40.824	-73.894	5	NA
+13351	13351	40.669	-73.974	2	NA
+13352	13352	40.815	-74.046	1	NA
+13353	13353	40.641	-73.776	2	NA
+13354	13354	40.625	-73.999	1	NA
+13355	13355	40.694	-74.015	1	NA
+13356	13356	40.654	-73.808	1	NA
+13357	13357	40.643	-73.96	1	NA
+13358	13358	40.845	-73.906	2	NA
+13359	13359	40.767	-73.999	1	NA
+13360	13360	40.701	-74.019	3	NA
+13361	13361	40.856	-73.901	1	NA
+13362	13362	40.773	-74.035	1	NA
+13363	13363	40.675	-73.766	2	NA
+13364	13364	40.79	-73.938	1	NA
+13365	13365	40.732	-73.687	5	NA
+13366	13366	40.599	-73.997	1	NA
+13367	13367	40.617	-74.034	5	NA
+13368	13368	40.643	-73.981	1	NA
+13369	13369	40.767	-73.943	4	NA
+13370	13370	40.754	-74.009	1	NA
+13371	13371	40.739	-73.859	1	NA
+13372	13372	40.726	-73.789	2	NA
+13373	13373	40.837	-73.844	1	NA
+13374	13374	40.746	-73.877	1	NA
+13375	13375	40.738	-73.923	2	NA
+13376	13376	40.843	-73.933	2	NA
+13377	13377	40.73	-73.887	2	NA
+13378	13378	40.699	-73.916	1	NA
+13379	13379	40.654	-73.928	1	NA
+13380	13380	40.949	-74.027	1	NA
+13381	13381	40.647	-74.215	1	NA
+13382	13382	46.733	-74.016	1	NA
+13383	13383	40.761	-74.017	2	NA
+13384	13384	40.675	-73.799	5	NA
+13385	13385	40.719	-73.836	1	NA
+13386	13386	40.706	-73.824	1	NA
+13387	13387	40.537	-73.542	1	NA
+13388	13388	40.856	-74.136	1	NA
+13389	13389	40.677	-73.915	1	NA
+13390	13390	40.777	-73.931	1	NA
+13391	13391	40.757	-73.852	1	NA
+13392	13392	39.771	-83.672	1	NA
+13393	13393	40.729	-73.58	1	NA
+13394	13394	40.69	-73.924	6	NA
+13395	13395	40.632	-74.016	1	NA
+13396	13396	40.719	-73.785	2	NA
+13397	13397	40.713	-73.797	1	NA
+13398	13398	40.748	-73.703	4	NA
+13399	13399	40.726	-73.753	1	NA
+13400	13400	40.759	-73.985	14782	NA
+13401	13401	40.753	-73.967	2627	NA
+13402	13402	40.761	-73.975	4386	NA
+13403	13403	40.751	-73.985	5761	NA
+13404	13404	40.731	-73.982	1386	NA
+13405	13405	40.766	-73.969	1836	NA
+13406	13406	40.762	-73.961	988	NA
+13407	13407	40.783	-73.971	2121	NA
+13408	13408	40.785	-73.981	1374	NA
+13409	13409	40.756	-73.987	4342	NA
+13410	13410	40.644	-73.784	1670	NA
+13411	13411	40.72	-74.011	841	NA
+13412	13412	40.772	-73.926	502	NA
+13413	13413	40.769	-73.863	16970	NA
+13414	13414	40.649	-73.784	7413	NA
+13415	13415	40.771	-73.99	181	NA
+13416	13416	40.764	-73.978	9202	NA
+13417	13417	40.757	-73.988	1957	NA
+13418	13418	40.762	-73.983	11222	NA
+13419	13419	40.754	-73.986	4703	NA
+13420	13420	40.783	-73.957	2355	NA
+13421	13421	40.763	-73.967	1204	NA
+13422	13422	40.644	-73.783	10332	NA
+13423	13423	40.744	-73.925	681	NA
+13424	13424	40.741	-74.006	1960	NA
+13425	13425	40.714	-74.015	4405	NA
+13426	13426	40.731	-73.989	2541	NA
+13427	13427	40.686	-73.994	39	NA
+13428	13428	40.774	-73.871	16816	NA
+13429	13429	40.731	-73.993	1459	NA
+13430	13430	40.734	-73.99	4217	NA
+13431	13431	40.736	-73.979	3662	NA
+13432	13432	40.761	-73.977	1917	NA
+13433	13433	40.785	-73.95	3890	NA
+13434	13434	40.761	-73.999	5066	NA
+13435	13435	40.757	-74.002	269	NA
+13436	13436	40.741	-74.005	2648	NA
+13437	13437	40.754	-73.933	19	NA
+13438	13438	40.76	-73.98	3601	NA
+13439	13439	40.712	-74.007	1554	NA
+13440	13440	40.757	-73.968	664	NA
+13441	13441	40.787	-73.952	858	NA
+13442	13442	40.752	-73.977	14903	NA
+13443	13443	40.787	-73.975	968	NA
+13444	13444	40.76	-73.993	297	NA
+13445	13445	40.713	-74.009	2165	NA
+13446	13446	40.644	-73.787	504	NA
+13447	13447	40.734	-74.006	2396	NA
+13448	13448	40.752	-73.98	4774	NA
+13449	13449	40.752	-73.889	7	NA
+13450	13450	40.722	-74	884	NA
+13451	13451	40.764	-73.996	5554	NA
+13452	13452	40.753	-73.981	4961	NA
+13453	13453	40.655	-74.004	18	NA
+13454	13454	40.756	-73.99	9130	NA
+13455	13455	40.77	-73.952	2060	NA
+13456	13456	40.69	-73.982	349	NA
+13457	13457	40.765	-73.958	2841	NA
+13458	13458	40.783	-73.974	5273	NA
+13459	13459	40.733	-73.994	1242	NA
+13460	13460	40.743	-73.987	2429	NA
+13461	13461	40.781	-73.946	4045	NA
+13462	13462	40.761	-73.935	49	NA
+13463	13463	40.726	-74.005	5516	NA
+13464	13464	0	0	10731	NA
+13465	13465	40.72	-74	2818	NA
+13466	13466	40.751	-73.98	1681	NA
+13467	13467	40.745	-73.997	618	NA
+13468	13468	40.694	-73.993	1565	NA
+13469	13469	40.758	-74	1372	NA
+13470	13470	40.758	-73.972	3829	NA
+13471	13471	40.754	-73.987	1971	NA
+13472	13472	40.76	-73.991	1941	NA
+13473	13473	40.724	-73.991	1896	NA
+13474	13474	40.706	-74.016	735	NA
+13475	13475	40.755	-73.987	2613	NA
+13476	13476	40.729	-73.976	591	NA
+13477	13477	40.794	-73.94	613	NA
+13478	13478	40.765	-73.964	2561	NA
+13479	13479	40.763	-73.985	6529	NA
+13480	13480	40.707	-74.009	2194	NA
+13481	13481	40.745	-73.973	929	NA
+13482	13482	40.737	-73.979	3070	NA
+13483	13483	40.762	-73.981	3258	NA
+13484	13484	40.81	-73.944	334	NA
+13485	13485	40.76	-73.932	362	NA
+13486	13486	40.763	-73.961	264	NA
+13487	13487	40.693	-73.983	615	NA
+13488	13488	40.815	-73.959	2435	NA
+13489	13489	40.74	-73.985	1303	NA
+13490	13490	40.721	-74.004	3023	NA
+13491	13491	40.788	-73.979	1147	NA
+13492	13492	40.744	-73.975	652	NA
+13493	13493	40.802	-73.95	435	NA
+13494	13494	40.777	-73.976	561	NA
+13495	13495	40.783	-73.944	872	NA
+13496	13496	40.769	-73.911	859	NA
+13497	13497	40.725	-73.995	2518	NA
+13498	13498	40.761	-73.995	1305	NA
+13499	13499	40.715	-74.008	1585	NA
+13500	13500	40.747	-73.973	917	NA
+13501	13501	40.741	-73.985	867	NA
+13502	13502	40.76	-73.976	3629	NA
+13503	13503	40.761	-73.965	717	NA
+13504	13504	40.731	-74.009	418	NA
+13505	13505	40.707	-74.006	2352	NA
+13506	13506	40.773	-73.958	3236	NA
+13507	13507	40.646	-73.791	2344	NA
+13508	13508	40.744	-73.934	95	NA
+13509	13509	40.746	-73.94	210	NA
+13510	13510	40.8	-73.969	838	NA
+13511	13511	40.781	-73.949	1076	NA
+13512	13512	40.706	-74.013	1297	NA
+13513	13513	40.779	-73.974	1196	NA
+13514	13514	40.647	-73.778	772	NA
+13515	13515	40.749	-73.981	1246	NA
+13516	13516	40.724	-74	538	NA
+13517	13517	40.767	-73.98	1103	NA
+13518	13518	40.717	-73.996	955	NA
+13519	13519	40.758	-73.978	2586	NA
+13520	13520	40.749	-73.894	36	NA
+13521	13521	40.765	-73.985	1034	NA
+13522	13522	40.799	-73.963	1424	NA
+13523	13523	40.708	-74.005	1785	NA
+13524	13524	40.733	-73.976	1296	NA
+13525	13525	40.776	-73.968	9	NA
+13526	13526	40.751	-74.006	1197	NA
+13527	13527	40.763	-73.966	1739	NA
+13528	13528	40.774	-73.977	839	NA
+13529	13529	40.746	-73.987	989	NA
+13530	13530	40.719	-74.003	209	NA
+13531	13531	40.648	-73.784	132	NA
+13532	13532	40.687	-73.998	58	NA
+13533	13533	40.726	-73.89	52	NA
+13534	13534	40.782	-73.953	629	NA
+13535	13535	40.767	-73.987	1249	NA
+13536	13536	40.708	-73.831	4	NA
+13537	13537	40.746	-73.99	2281	NA
+13538	13538	40.721	-74	531	NA
+13539	13539	40.744	-73.981	2087	NA
+13540	13540	40.747	-74.002	1538	NA
+13541	13541	40.751	-73.968	1742	NA
+13542	13542	40.758	-73.998	174	NA
+13543	13543	40.779	-73.96	1271	NA
+13544	13544	40.708	-74.011	848	NA
+13545	13545	40.768	-73.905	57	NA
+13546	13546	40.748	-73.991	920	NA
+13547	13547	40.716	-73.99	86	NA
+13548	13548	40.738	-73.993	659	NA
+13549	13549	40.756	-73.952	38	NA
+13550	13550	40.645	-73.79	772	NA
+13551	13551	40.72	-74.008	380	NA
+13552	13552	40.748	-74	866	NA
+13553	13553	40.742	-73.977	277	NA
+13554	13554	40.792	-73.944	156	NA
+13555	13555	40.659	-73.961	34	NA
+13556	13556	40.766	-73.962	308	NA
+13557	13557	40.776	-73.959	158	NA
+13558	13558	40.742	-73.846	25	NA
+13559	13559	40.769	-73.864	1228	NA
+13560	13560	40.723	-74	293	NA
+13561	13561	40.726	-73.838	53	NA
+13562	13562	40.72	-74.002	628	NA
+13563	13563	40.74	-73.997	155	NA
+13564	13564	40.762	-73.998	299	NA
+13565	13565	40.785	-73.948	1681	NA
+13566	13566	40.741	-74.044	1	NA
+13567	13567	40.752	-73.965	188	NA
+13568	13568	40.729	-73.882	31	NA
+13569	13569	40.795	-73.963	337	NA
+13570	13570	40.794	-73.952	50	NA
+13571	13571	40.689	-73.978	5	NA
+13572	13572	40.705	-74.012	421	NA
+13573	13573	40.776	-73.944	515	NA
+13574	13574	40.744	-73.917	53	NA
+13575	13575	40.715	-73.952	292	NA
+13576	13576	40.688	-74	14	NA
+13577	13577	40.716	-73.957	93	NA
+13578	13578	40.682	-73.976	222	NA
+13579	13579	40.705	-73.94	6	NA
+13580	13580	40.767	-73.971	516	NA
+13581	13581	40.739	-73.889	8	NA
+13582	13582	40.749	-73.952	85	NA
+13583	13583	40.794	-73.931	59	NA
+13584	13584	40.831	-73.94	18	NA
+13585	13585	40.647	-73.781	250	NA
+13586	13586	40.752	-73.94	678	NA
+13587	13587	40.641	-73.786	770	NA
+13588	13588	40.749	-73.883	6	NA
+13589	13589	40.745	-73.933	169	NA
+13590	13590	40.76	-73.957	194	NA
+13591	13591	40.712	-73.826	92	NA
+13592	13592	40.746	-73.996	98	NA
+13593	13593	40.809	-73.948	407	NA
+13594	13594	40.733	-73.921	54	NA
+13595	13595	40.681	-74.001	14	NA
+13596	13596	40.737	-73.854	26	NA
+13597	13597	40.653	-73.807	102	NA
+13598	13598	40.773	-73.957	219	NA
+13599	13599	40.744	-74.006	526	NA
+13600	13600	40.806	-73.96	102	NA
+13601	13601	40.608	-73.93	1	NA
+13602	13602	40.722	-73.845	141	NA
+13603	13603	40.768	-73.967	176	NA
+13604	13604	40.745	-74.007	126	NA
+13605	13605	40.783	-73.96	114	NA
+13606	13606	40.725	-73.988	632	NA
+13607	13607	40.818	-73.961	23	NA
+13608	13608	40.767	-73.913	44	NA
+13609	13609	40.759	-73.899	13	NA
+13610	13610	40.634	-74.014	5	NA
+13611	13611	40.748	-73.921	6	NA
+13612	13612	40.755	-73.89	70	NA
+13613	13613	40.725	-73.986	84	NA
+13614	13614	40.768	-73.931	26	NA
+13615	13615	40.742	-73.952	32	NA
+13616	13616	40.785	-73.983	43	NA
+13617	13617	40.746	-73.918	24	NA
+13618	13618	40.696	-73.985	152	NA
+13619	13619	40.75	-73.939	436	NA
+13620	13620	40.831	-73.947	270	NA
+13621	13621	40.68	-73.845	65	NA
+13622	13622	40.86	-73.931	10	NA
+13623	13623	40.738	-74.007	224	NA
+13624	13624	40.754	-73.937	76	NA
+13625	13625	40.7	-73.993	74	NA
+13626	13626	40.766	-73.892	132	NA
+13627	13627	40.848	-73.938	245	NA
+13628	13628	40.766	-73.923	24	NA
+13629	13629	40.723	-74.011	32	NA
+13630	13630	40.739	-73.847	39	NA
+13631	13631	40.648	-73.793	6	NA
+13632	13632	40.73	-74.006	63	NA
+13633	13633	40.921	-73.863	2	NA
+13634	13634	40.745	-73.923	71	NA
+13635	13635	40.684	-73.962	9	NA
+13636	13636	40.804	-73.945	69	NA
+13637	13637	40.772	-73.945	9	NA
+13638	13638	40.759	-73.93	41	NA
+13639	13639	40.824	-73.938	27	NA
+13640	13640	40.845	-73.942	9	NA
+13641	13641	40.73	-73.848	7	NA
+13642	13642	40.792	-73.945	125	NA
+13643	13643	40.697	-73.987	19	NA
+13644	13644	40.765	-73.887	35	NA
+13645	13645	40.769	-73.869	28	NA
+13646	13646	40.727	-73.988	354	NA
+13647	13647	40.758	-73.996	93	NA
+13648	13648	40.808	-73.942	36	NA
+13649	13649	40.686	-73.985	19	NA
+13650	13650	40.735	-73.976	37	NA
+13651	13651	40.85	-73.938	28	NA
+13652	13652	40.776	-73.94	2	NA
+13653	13653	40.644	-73.78	6	NA
+13654	13654	40.744	-73.95	74	NA
+13655	13655	40.722	-74.009	73	NA
+13656	13656	40.644	-73.793	43	NA
+13657	13657	40.787	-74	1	NA
+13658	13658	40.845	-73.937	3	NA
+13659	13659	40.8	-73.939	134	NA
+13660	13660	40.776	-73.873	2	NA
+13661	13661	40.788	-73.946	1	NA
+13662	13662	40.69	-73.976	15	NA
+13663	13663	40.729	-73.954	32	NA
+13664	13664	40.796	-73.939	56	NA
+13665	13665	40.681	-73.983	44	NA
+13666	13666	40.774	-73.947	89	NA
+13667	13667	40.8	-73.96	84	NA
+13668	13668	40.754	-73.872	18	NA
+13669	13669	40.678	-73.948	15	NA
+13670	13670	40.74	-73.942	91	NA
+13671	13671	40.682	-73.993	49	NA
+13672	13672	40.792	-73.97	65	NA
+13673	13673	40.693	-73.942	1	NA
+13674	13674	40.734	-73.711	1	NA
+13675	13675	40.735	-73.869	5	NA
+13676	13676	40.75	-74.01	1	NA
+13677	13677	40.77	-73.875	24	NA
+13678	13678	40.714	-73.974	23	NA
+13679	13679	40.742	-73.958	7	NA
+13680	13680	40.806	-73.967	17	NA
+13681	13681	40.744	-73.963	27	NA
+13682	13682	40.712	-74	74	NA
+13683	13683	40.747	-73.998	228	NA
+13684	13684	40.701	-73.942	47	NA
+13685	13685	40.689	-73.986	24	NA
+13686	13686	40.756	-73.912	24	NA
+13687	13687	40.747	-73.945	56	NA
+13688	13688	40.718	-73.994	222	NA
+13689	13689	40.656	-73.791	26	NA
+13690	13690	40.764	-73.997	117	NA
+13691	13691	40.749	-73.939	26	NA
+13692	13692	40.689	-73.983	13	NA
+13693	13693	40.79	-73.978	104	NA
+13694	13694	40.714	-73.964	17	NA
+13695	13695	40.679	-74.002	23	NA
+13696	13696	40.689	-73.996	7	NA
+13697	13697	40.674	-73.802	82	NA
+13698	13698	40.772	-73.915	46	NA
+13699	13699	40.805	-73.936	5	NA
+13700	13700	40.851	-73.94	64	NA
+13701	13701	40.756	-73.9	14	NA
+13702	13702	40.859	-73.837	1	NA
+13703	13703	40.67	-73.975	6	NA
+13704	13704	40.645	-73.785	76	NA
+13705	13705	40.846	-73.962	2	NA
+13706	13706	40.764	-73.947	33	NA
+13707	13707	40.681	-73.964	71	NA
+13708	13708	40.656	-73.807	22	NA
+13709	13709	40.767	-73.923	44	NA
+13710	13710	40.795	-73.922	61	NA
+13711	13711	40.666	-73.77	2	NA
+13712	13712	40.791	-73.999	1	NA
+13713	13713	40.729	-74.008	59	NA
+13714	13714	40.712	-74.018	9	NA
+13715	13715	40.715	-73.938	23	NA
+13716	13716	40.671	-73.958	87	NA
+13717	13717	40.761	-73.864	5	NA
+13718	13718	40.815	-73.948	42	NA
+13719	13719	40.752	-73.9	7	NA
+13720	13720	40.668	-73.978	6	NA
+13721	13721	40.717	-73.993	16	NA
+13722	13722	40.771	-73.911	8	NA
+13723	13723	40.837	-73.947	2	NA
+13724	13724	40.68	-73.998	35	NA
+13725	13725	40.678	-73.96	11	NA
+13726	13726	40.711	-73.984	45	NA
+13727	13727	40.7	-73.985	20	NA
+13728	13728	40.689	-73.849	8	NA
+13729	13729	40.759	-73.85	5	NA
+13730	13730	40.711	-73.962	87	NA
+13731	13731	40.683	-74.002	22	NA
+13732	13732	40.726	-73.899	24	NA
+13733	13733	40.773	-73.905	7	NA
+13734	13734	40.763	-73.926	44	NA
+13735	13735	40.744	-73.952	11	NA
+13736	13736	40.674	-73.981	2	NA
+13737	13737	40.635	-74.023	7	NA
+13738	13738	40.716	-73.962	49	NA
+13739	13739	40.816	-73.943	86	NA
+13740	13740	40.789	-73.992	8	NA
+13741	13741	40.725	-73.949	24	NA
+13742	13742	40.693	-73.999	40	NA
+13743	13743	40.783	-73.964	18	NA
+13744	13744	40.712	-73.939	10	NA
+13745	13745	40.754	-73.939	32	NA
+13746	13746	40.746	-73.897	57	NA
+13747	13747	40.703	-73.945	7	NA
+13748	13748	40.711	-73.954	68	NA
+13749	13749	40.782	-73.974	24	NA
+13750	13750	40.749	-73.893	90	NA
+13751	13751	40.715	-73.981	11	NA
+13752	13752	40.665	-73.805	6	NA
+13753	13753	40.732	-73.723	1	NA
+13754	13754	40.735	-73.952	18	NA
+13755	13755	40.709	-73.961	53	NA
+13756	13756	40.755	-73.801	3	NA
+13757	13757	40.744	-73.959	22	NA
+13758	13758	40.759	-74.002	1	NA
+13759	13759	40.797	-73.943	61	NA
+13760	13760	40.861	-73.927	1	NA
+13761	13761	40.67	-73.846	6	NA
+13762	13762	40.712	-73.964	20	NA
+13763	13763	40.676	-73.963	5	NA
+13764	13764	40.771	-74.022	1	NA
+13765	13765	40.783	-74.007	1	NA
+13766	13766	40.684	-73.965	22	NA
+13767	13767	40.816	-73.917	5	NA
+13768	13768	40.696	-73.994	88	NA
+13769	13769	40.696	-73.978	16	NA
+13770	13770	40.756	-73.919	27	NA
+13771	13771	40.746	-73.955	9	NA
+13772	13772	40.703	-73.985	22	NA
+13773	13773	40.717	-73.818	8	NA
+13774	13774	40.719	-73.94	7	NA
+13775	13775	40.818	-73.954	13	NA
+13776	13776	40.732	-73.863	1	NA
+13777	13777	40.736	-74.004	83	NA
+13778	13778	40.751	-73.892	12	NA
+13779	13779	40.848	-73.932	9	NA
+13780	13780	40.74	-73.919	2	NA
+13781	13781	40.727	-73.864	6	NA
+13782	13782	40.725	-73.932	6	NA
+13783	13783	40.684	-73.972	14	NA
+13784	13784	40.698	-73.989	13	NA
+13785	13785	40.723	-73.976	8	NA
+13786	13786	40.77	-73.923	48	NA
+13787	13787	40.773	-0.002	1	NA
+13788	13788	40.736	-73.847	5	NA
+13789	13789	40.713	-73.951	40	NA
+13790	13790	40.767	-73.929	29	NA
+13791	13791	40.771	-73.905	16	NA
+13792	13792	40.768	-73.886	24	NA
+13793	13793	40.679	-73.844	16	NA
+13794	13794	40.682	-73.979	20	NA
+13795	13795	40.698	-73.912	1	NA
+13796	13796	40.716	-73.965	9	NA
+13797	13797	40.662	-73.995	2	NA
+13798	13798	40.708	-73.95	6	NA
+13799	13799	40.836	-73.922	10	NA
+13800	13800	40.77	-73.902	39	NA
+13801	13801	40.681	-73.954	13	NA
+13802	13802	40.83	-73.939	3	NA
+13803	13803	40.709	-73.954	8	NA
+13804	13804	40.675	-73.952	5	NA
+13805	13805	40.653	-73.96	4	NA
+13806	13806	40.581	-73.961	1	NA
+13807	13807	40.727	-73.888	34	NA
+13808	13808	40.748	-73.998	17	NA
+13809	13809	40.644	-73.781	27	NA
+13810	13810	40.694	-73.828	22	NA
+13811	13811	40.819	-73.939	7	NA
+13812	13812	40.818	-73.956	29	NA
+13813	13813	40.75	-73.91	4	NA
+13814	13814	40.641	-73.791	5	NA
+13815	13815	40.759	-73.909	1	NA
+13816	13816	40.726	-74.011	65	NA
+13817	13817	40.668	-73.983	6	NA
+13818	13818	40.782	-73.914	7	NA
+13819	13819	40.686	-73.952	1	NA
+13820	13820	40.679	-73.954	20	NA
+13821	13821	40.663	-73.984	12	NA
+13822	13822	40.697	-73.937	2	NA
+13823	13823	40.788	-73.942	69	NA
+13824	13824	40.701	-73.897	7	NA
+13825	13825	40.758	-73.851	3	NA
+13826	13826	40.753	-74.002	9	NA
+13827	13827	40.697	-73.931	10	NA
+13828	13828	40.657	-73.767	12	NA
+13829	13829	40.73	-73.972	5	NA
+13830	13830	40.654	-74.005	7	NA
+13831	13831	40.715	-73.946	19	NA
+13832	13832	40.711	-73.983	19	NA
+13833	13833	40.73	-73.875	9	NA
+13834	13834	40.756	0	14	NA
+13835	13835	40.762	-73.954	3	NA
+13836	13836	40.76	-73.832	30	NA
+13837	13837	40.744	-73.916	33	NA
+13838	13838	40.672	-73.958	7	NA
+13839	13839	40.801	-73.978	6	NA
+13840	13840	40.634	-73.916	1	NA
+13841	13841	40.705	0	5	NA
+13842	13842	40.758	-73.844	4	NA
+13843	13843	40.652	-73.788	1	NA
+13844	13844	40.767	-73.893	15	NA
+13845	13845	40.657	-73.796	1	NA
+13846	13846	40.731	-73.956	3	NA
+13847	13847	40.775	-73.884	22	NA
+13848	13848	40.709	-73.994	28	NA
+13849	13849	40.677	-74.013	2	NA
+13850	13850	40.671	-73.955	24	NA
+13851	13851	40.728	-73.885	23	NA
+13852	13852	40.602	-73.952	1	NA
+13853	13853	40.757	-73.834	7	NA
+13854	13854	40.83	-73.944	23	NA
+13855	13855	40.768	-73.871	5	NA
+13856	13856	40.712	-73.967	9	NA
+13857	13857	40.713	-73.785	5	NA
+13858	13858	40.819	-73.934	7	NA
+13859	13859	40.807	-73.951	19	NA
+13860	13860	40.818	-73.951	2	NA
+13861	13861	40.793	-73.937	24	NA
+13862	13862	40.749	-73.895	35	NA
+13863	13863	40.751	-74.008	20	NA
+13864	13864	40.704	-73.823	3	NA
+13865	13865	40.842	-73.912	1	NA
+13866	13866	40.695	-73.97	7	NA
+13867	13867	41.056	-73.832	1	NA
+13868	13868	40.742	-73.876	2	NA
+13869	13869	40.743	-73.965	5	NA
+13870	13870	40.695	-73.99	5	NA
+13871	13871	40.799	-73.95	30	NA
+13872	13872	40.764	-73.919	10	NA
+13873	13873	40.76	-73.854	2	NA
+13874	13874	40.755	-73.916	6	NA
+13875	13875	40.704	-73.812	7	NA
+13876	13876	40.75	-73.88	2	NA
+13877	13877	40.839	-73.845	12	NA
+13878	13878	40.756	-73.924	10	NA
+13879	13879	40.655	-73.96	31	NA
+13880	13880	40.652	-73.787	8	NA
+13881	13881	40.701	-73.922	11	NA
+13882	13882	40.751	-73.871	4	NA
+13883	13883	40.76	-73.952	6	NA
+13884	13884	40.746	-73.884	11	NA
+13885	13885	40.702	-73.893	2	NA
+13886	13886	40.662	-73.776	6	NA
+13887	13887	40.781	-73.917	6	NA
+13888	13888	40.713	-73.935	10	NA
+13889	13889	40.682	-73.964	12	NA
+13890	13890	40.639	-73.785	16	NA
+13891	13891	40.741	-73.931	1	NA
+13892	13892	40.687	-73.951	1	NA
+13893	13893	40.707	-73.943	5	NA
+13894	13894	40.642	-73.971	3	NA
+13895	13895	40.819	-74.027	1	NA
+13896	13896	40.679	-73.963	2	NA
+13897	13897	40.637	-73.934	1	NA
+13898	13898	40.743	-73.935	4	NA
+13899	13899	40.824	-73.946	18	NA
+13900	13900	40.682	-73.951	5	NA
+13901	13901	40.763	-73.862	12	NA
+13902	13902	40.644	-74.078	2	NA
+13903	13903	40.71	-73.986	14	NA
+13904	13904	40.637	-73.785	2	NA
+13905	13905	40.662	-73.997	11	NA
+13906	13906	40.664	-73.981	7	NA
+13907	13907	40.813	-73.946	16	NA
+13908	13908	40.794	-73.938	2	NA
+13909	13909	40.642	-73.95	1	NA
+13910	13910	40.824	-73.925	1	NA
+13911	13911	40.742	-73.896	2	NA
+13912	13912	40.719	-73.826	5	NA
+13913	13913	40.643	-73.973	15	NA
+13914	13914	0	-0.02	2	NA
+13915	13915	40.703	-73.965	1	NA
+13916	13916	40.664	-73.736	1	NA
+13917	13917	40.694	-73.954	4	NA
+13918	13918	40.817	-73.959	23	NA
+13919	13919	40.742	-73.917	13	NA
+13920	13920	40.644	-73.875	1	NA
+13921	13921	40.675	-73.962	7	NA
+13922	13922	40.597	-73.908	2	NA
+13923	13923	40.772	-73.833	2	NA
+13924	13924	40.831	-73.949	5	NA
+13925	13925	40.64	-73.791	12	NA
+13926	13926	40.675	-73.872	4	NA
+13927	13927	40.648	-74.006	1	NA
+13928	13928	40.677	-73.89	4	NA
+13929	13929	40.76	-73.906	9	NA
+13930	13930	40.718	-73.767	2	NA
+13931	13931	40.664	-73.812	6	NA
+13932	13932	40.723	0	5	NA
+13933	13933	40.666	-73.81	12	NA
+13934	13934	40.813	-73.958	34	NA
+13935	13935	40.728	-73.833	10	NA
+13936	13936	40.657	-73.922	3	NA
+13937	13937	40.639	-73.955	1	NA
+13938	13938	40.706	-73.9	4	NA
+13939	13939	40.755	-73.886	4	NA
+13940	13940	40.78	-73.87	3	NA
+13941	13941	40.864	-73.909	2	NA
+13942	13942	40.744	-73.91	6	NA
+13943	13943	40.822	-73.945	8	NA
+13944	13944	40.64	-73.788	24	NA
+13945	13945	40.672	-73.981	5	NA
+13946	13946	40.64	-74.023	4	NA
+13947	13947	40.919	-73.882	1	NA
+13948	13948	40.719	-73.978	6	NA
+13949	13949	40.684	-73.908	5	NA
+13950	13950	40.649	-73.978	1	NA
+13951	13951	40.729	-73.944	1	NA
+13952	13952	40.826	-73.952	7	NA
+13953	13953	40.668	-73.992	5	NA
+13954	13954	40.756	-73.793	1	NA
+13955	13955	40.791	-73.938	3	NA
+13956	13956	40.692	-73.99	14	NA
+13957	13957	40.782	-73.942	1	NA
+13958	13958	40.758	-73.912	21	NA
+13959	13959	40.681	-74.015	48	NA
+13960	13960	40.724	-73.945	4	NA
+13961	13961	40.718	-74.027	2	NA
+13962	13962	40.69	-73.814	5	NA
+13963	13963	40.784	-73.545	2	NA
+13964	13964	40.766	-73.834	19	NA
+13965	13965	40.68	-73.963	6	NA
+13966	13966	40.748	-73.875	6	NA
+13967	13967	40.772	-73.888	2	NA
+13968	13968	40.755	-73.875	1	NA
+13969	13969	40.747	-73.931	3	NA
+13970	13970	40.774	-73.906	4	NA
+13971	13971	40.771	-73.971	13	NA
+13972	13972	40.851	-73.928	1	NA
+13973	13973	40.717	-73.951	2	NA
+13974	13974	40.844	-73.937	2	NA
+13975	13975	40.725	-73.891	2	NA
+13976	13976	40.681	-73.903	1	NA
+13977	13977	40.719	-73.835	1	NA
+13978	13978	40.78	-74.015	1	NA
+13979	13979	40.767	-73.931	3	NA
+13980	13980	40.806	-74.001	2	NA
+13981	13981	40.77	-73.907	11	NA
+13982	13982	40.688	-73.824	2	NA
+13983	13983	40.677	-73.982	14	NA
+13984	13984	40.823	-73.892	3	NA
+13985	13985	40.833	-73.83	2	NA
+13986	13986	40.751	-74.009	1	NA
+13987	13987	40.703	-73.933	9	NA
+13988	13988	40.702	-73.853	1	NA
+13989	13989	40.755	-73.947	2	NA
+13990	13990	40.766	-73.94	6	NA
+13991	13991	40.659	-74.002	6	NA
+13992	13992	40.713	-73.996	5	NA
+13993	13993	40.705	-73.923	1	NA
+13994	13994	40.717	-73.804	5	NA
+13995	13995	40.742	-73.948	14	NA
+13996	13996	41.994	-70.977	1	NA
+13997	13997	40.881	-73.951	1	NA
+13998	13998	40.666	-73.735	2	NA
+13999	13999	40.756	-74.007	4	NA
+14000	14000	40.73	-73.825	2	NA
+14001	14001	40.676	-73.968	6	NA
+14002	14002	40.771	0	2	NA
+14003	14003	40.777	-73.927	1	NA
+14004	14004	40.774	-73.858	5	NA
+14005	14005	40.713	-73.782	1	NA
+14006	14006	40.771	-74.001	1	NA
+14007	14007	40.678	-73.933	3	NA
+14008	14008	40.681	-73.915	3	NA
+14009	14009	40.672	-73.953	9	NA
+14010	14010	40.678	-73.992	8	NA
+14011	14011	40.743	-73.91	19	NA
+14012	14012	40.774	-73.916	13	NA
+14013	14013	40.678	-73.939	4	NA
+14014	14014	40.828	-73.917	1	NA
+14015	14015	40.665	-73.79	5	NA
+14016	14016	40.725	-74.041	1	NA
+14017	14017	40.699	-73.986	5	NA
+14018	14018	40.517	-73.708	1	NA
+14019	14019	40.649	-73.972	7	NA
+14020	14020	40.754	-73.878	1	NA
+14021	14021	40.762	-74.027	2	NA
+14022	14022	40.754	-73.951	2	NA
+14023	14023	40.657	-73.9	6	NA
+14024	14024	40.815	-73.962	5	NA
+14025	14025	40.643	-73.793	7	NA
+14026	14026	40.74	-73.786	1	NA
+14027	14027	40.844	-73.928	1	NA
+14028	14028	40.732	-74.067	1	NA
+14029	14029	40.68	-73.98	2	NA
+14030	14030	40.695	-73.95	3	NA
+14031	14031	40.745	-73.924	5	NA
+14032	14032	40.765	-73.861	2	NA
+14033	14033	40.677	-73.945	2	NA
+14034	14034	40.675	-73.807	6	NA
+14035	14035	40.768	-73.928	9	NA
+14036	14036	40.822	-74.03	2	NA
+14037	14037	40.726	-73.829	7	NA
+14038	14038	40.864	-73.843	5	NA
+14039	14039	40.723	-73.822	2	NA
+14040	14040	40.834	-73.943	8	NA
+14041	14041	40.841	-73.912	3	NA
+14042	14042	40.723	-74.013	3	NA
+14043	14043	40.96	-74.156	2	NA
+14044	14044	40.688	-73.971	3	NA
+14045	14045	40.728	-73.881	4	NA
+14046	14046	40.683	-73.861	1	NA
+14047	14047	44.773	-85.604	4	NA
+14048	14048	40.795	-74.01	1	NA
+14049	14049	40.833	-73.845	3	NA
+14050	14050	40.665	-73.984	7	NA
+14051	14051	40.674	-73.901	1	NA
+14052	14052	40.766	-74	3	NA
+14053	14053	40.741	-73.842	5	NA
+14054	14054	40.73	-73.944	4	NA
+14055	14055	40.681	-73.973	2	NA
+14056	14056	40.672	-73.949	1	NA
+14057	14057	40.658	-73.983	1	NA
+14058	14058	40.808	-73.974	3	NA
+14059	14059	40.765	-73.85	6	NA
+14060	14060	40.685	-73.91	1	NA
+14061	14061	40.73	-74.016	3	NA
+14062	14062	40.723	-73.957	1	NA
+14063	14063	40.794	-73.981	7	NA
+14064	14064	40.647	-73.958	2	NA
+14065	14065	40.775	-73.878	1	NA
+14066	14066	40.744	-73.966	4	NA
+14067	14067	40.757	-74.009	2	NA
+14068	14068	40.71	-73.8	6	NA
+14069	14069	40.682	-74.001	6	NA
+14070	14070	40.819	-73.857	1	NA
+14071	14071	40.728	-74.024	1	NA
+14072	14072	40.676	-73.965	1	NA
+14073	14073	40.686	-73.935	3	NA
+14074	14074	40.822	-73.838	3	NA
+14075	14075	40.636	-73.978	1	NA
+14076	14076	40.777	-73.924	11	NA
+14077	14077	40.665	-73.792	6	NA
+14078	14078	40.686	-74.002	3	NA
+14079	14079	40.74	-74.04	1	NA
+14080	14080	4.145	-73.783	1	NA
+14081	14081	40.731	-74.048	1	NA
+14082	14082	40.749	-73.828	13	NA
+14083	14083	40.75	-74.009	4	NA
+14084	14084	40.806	-73.927	3	NA
+14085	14085	40.702	-73.8	1	NA
+14086	14086	40.673	-73.971	6	NA
+14087	14087	40.683	-73.984	3	NA
+14088	14088	40.772	-73.929	6	NA
+14089	14089	40.752	-73.895	2	NA
+14090	14090	40.608	-73.898	1	NA
+14091	14091	40.751	-74.1	3	NA
+14092	14092	40.725	-73.875	1	NA
+14093	14093	40.883	-73.892	1	NA
+14094	14094	40.727	-73.958	3	NA
+14095	14095	40.709	-74.021	4	NA
+14096	14096	40.827	-73.87	1	NA
+14097	14097	40.737	-73.881	14	NA
+14098	14098	40.643	-74.006	1	NA
+14099	14099	40.713	-73.806	5	NA
+14100	14100	40.671	-73.85	1	NA
+14101	14101	40.752	-73.89	1	NA
+14102	14102	40.869	-73.861	2	NA
+14103	14103	40.843	-73.896	1	NA
+14104	14104	40.719	-73.818	2	NA
+14105	14105	40.805	-73.917	2	NA
+14106	14106	40.807	-73.957	5	NA
+14107	14107	40.842	-73.915	5	NA
+14108	14108	40.761	-73.876	2	NA
+14109	14109	40.694	-73.729	1	NA
+14110	14110	40.651	-73.949	1	NA
+14111	14111	40.734	-73.951	2	NA
+14112	14112	40.783	-73.969	7	NA
+14113	14113	40.744	-73.898	17	NA
+14114	14114	40.678	-74.063	1	NA
+14115	14115	40.721	-73.805	6	NA
+14116	14116	40.702	-73.942	8	NA
+14117	14117	40.887	-73.896	1	NA
+14118	14118	40.678	-73.885	1	NA
+14119	14119	40.833	-73.906	1	NA
+14120	14120	40.639	-73.776	1	NA
+14121	14121	40.736	-73.966	1	NA
+14122	14122	40.761	-1.217	2	NA
+14123	14123	40.826	-73.864	1	NA
+14124	14124	40.735	-73.926	1	NA
+14125	14125	40.638	-73.975	1	NA
+14126	14126	40.854	-73.938	8	NA
+14127	14127	40.714	-73.803	2	NA
+14128	14128	40.641	-73.975	6	NA
+14129	14129	40.667	-73.995	2	NA
+14130	14130	40.639	-73.789	2	NA
+14131	14131	40.662	-73.794	6	NA
+14132	14132	40.701	-73.905	4	NA
+14133	14133	40.749	-73.908	1	NA
+14134	14134	40.762	-74.003	2	NA
+14135	14135	40.701	-73.83	4	NA
+14136	14136	40.701	-73.837	2	NA
+14137	14137	40.853	-73.936	4	NA
+14138	14138	40.829	-73.916	3	NA
+14139	14139	40.645	-73.767	2	NA
+14140	14140	40.623	-73.992	1	NA
+14141	14141	40.655	-74.005	1	NA
+14142	14142	40.871	-73.92	1	NA
+14143	14143	40.672	-73.931	1	NA
+14144	14144	40.672	-73.986	7	NA
+14145	14145	40.847	-73.941	3	NA
+14146	14146	40.653	-73.782	1	NA
+14147	14147	40.676	-74.003	4	NA
+14148	14148	40.735	-73.957	2	NA
+14149	14149	40.714	-73.769	4	NA
+14150	14150	40.673	-73.911	1	NA
+14151	14151	40.755	-73.954	1	NA
+14152	14152	40.714	-73.841	3	NA
+14153	14153	40.651	-73.77	1	NA
+14154	14154	40.736	-73.921	1	NA
+14155	14155	40.735	-73.844	2	NA
+14156	14156	40.658	-73.804	2	NA
+14157	14157	40.604	-74.029	1	NA
+14158	14158	40.68	-73.942	3	NA
+14159	14159	40.728	-73.945	1	NA
+14160	14160	40.89	-74.073	1	NA
+14161	14161	40.748	-73.871	1	NA
+14162	14162	40.771	-73.913	6	NA
+14163	14163	40.817	-73.928	2	NA
+14164	14164	40.675	-73.949	1	NA
+14165	14165	40.635	-73.967	9	NA
+14166	14166	40.733	-73.851	1	NA
+14167	14167	40.7	-73.925	2	NA
+14168	14168	40.698	-74.003	1	NA
+14169	14169	40.837	-73.914	6	NA
+14170	14170	41.267	-73.978	1	NA
+14171	14171	40.666	-73.945	5	NA
+14172	14172	40.674	-73.961	3	NA
+14173	14173	40.658	-73.95	3	NA
+14174	14174	41.219	-64.319	2	NA
+14175	14175	40.708	-73.903	2	NA
+14176	14176	40.655	-73.793	2	NA
+14177	14177	40.741	-73.845	2	NA
+14178	14178	40.83	-73.862	2	NA
+14179	14179	40.785	-73.724	1	NA
+14180	14180	40.732	-73.849	11	NA
+14181	14181	40.769	-73.939	2	NA
+14182	14182	40.858	-73.885	6	NA
+14183	14183	0	-0.115	2	NA
+14184	14184	40.625	-73.966	5	NA
+14185	14185	40.717	-73.933	1	NA
+14186	14186	40.651	-73.973	1	NA
+14187	14187	40.776	-73.997	1	NA
+14188	14188	40.713	-73.915	2	NA
+14189	14189	40.773	-73.993	4	NA
+14190	14190	40.727	-74.04	1	NA
+14191	14191	40.746	-73.886	8	NA
+14192	14192	40.686	-73.947	1	NA
+14193	14193	40.707	-73.997	1	NA
+14194	14194	40.644	-73.95	1	NA
+14195	14195	40.725	-73.944	2	NA
+14196	14196	40.748	-73.904	7	NA
+14197	14197	40.773	-74.05	4	NA
+14198	14198	40.729	-73.919	1	NA
+14199	14199	40.822	-73.938	1	NA
+14200	14200	40.775	-74.019	2	NA
+14201	14201	40.708	-73.933	1	NA
+14202	14202	40.867	-73.909	1	NA
+14203	14203	40.719	-73.791	1	NA
+14204	14204	40.726	-73.894	5	NA
+14205	14205	40.705	-74.002	5	NA
+14206	14206	40.7	-73.982	1	NA
+14207	14207	40.727	-73.792	2	NA
+14208	14208	40.698	-73.843	1	NA
+14209	14209	40.708	-73.796	1	NA
+14210	14210	40.88	-73.887	1	NA
+14211	14211	40.638	-73.787	1	NA
+14212	14212	40.753	-73.959	1	NA
+14213	14213	40.889	-73.892	1	NA
+14214	14214	40.775	-73.915	3	NA
+14215	14215	40.637	-73.92	1	NA
+14216	14216	40.738	-74.061	2	NA
+14217	14217	40.739	-73.953	1	NA
+14218	14218	40.809	-73.937	1	NA
+14219	14219	40.763	-79.333	1	NA
+14220	14220	40.747	-73.963	2	NA
+14221	14221	40.817	-73.965	1	NA
+14222	14222	40.728	-73.822	1	NA
+14223	14223	40.651	-73.976	1	NA
+14224	14224	40.658	-73.803	2	NA
+14225	14225	40.774	-74.004	2	NA
+14226	14226	40.652	-73.932	1	NA
+14227	14227	40.703	-73.925	5	NA
+14228	14228	40.67	-73.981	1	NA
+14229	14229	40.652	-73.964	2	NA
+14230	14230	40.755	-74.006	3	NA
+14231	14231	40.862	-73.925	7	NA
+14232	14232	40.662	-73.79	8	NA
+14233	14233	40.78	-73.993	6	NA
+14234	14234	40.616	-73.948	2	NA
+14235	14235	40.663	-73.961	2	NA
+14236	14236	40.753	-73.829	3	NA
+14237	14237	40.689	-73.748	1	NA
+14238	14238	40.696	-73.748	2	NA
+14239	14239	40.844	-73.927	4	NA
+14240	14240	40.641	-73.78	2	NA
+14241	14241	40.663	-73.819	2	NA
+14242	14242	40.626	-73.921	1	NA
+14243	14243	40.686	-73.97	2	NA
+14244	14244	40.742	-73.887	1	NA
+14245	14245	40.633	-74.006	3	NA
+14246	14246	40.703	-73.751	3	NA
+14247	14247	40.776	-74.028	1	NA
+14248	14248	40.701	-73.996	1	NA
+14249	14249	40.672	-73.774	1	NA
+14250	14250	40.638	-73.957	7	NA
+14251	14251	40.84	-73.991	3	NA
+14252	14252	40.651	-73.961	1	NA
+14253	14253	40.758	-73.913	7	NA
+14254	14254	40.707	-73.944	1	NA
+14255	14255	40.719	-73.843	1	NA
+14256	14256	40.594	-73.963	2	NA
+14257	14257	40.839	-73.842	6	NA
+14258	14258	40.844	-73.908	2	NA
+14259	14259	40.795	-73.937	2	NA
+14260	14260	40.845	-73.909	1	NA
+14261	14261	40.818	-73.936	1	NA
+14262	14262	40.678	-74.01	2	NA
+14263	14263	40.817	-73.911	1	NA
+14264	14264	40.834	-74.01	1	NA
+14265	14265	40.833	-73.863	1	NA
+14266	14266	40.2	-73.958	1	NA
+14267	14267	40.743	-73.94	1	NA
+14268	14268	40.767	-0.002	4	NA
+14269	14269	40.666	-73.781	1	NA
+14270	14270	40.622	-74.04	2	NA
+14271	14271	40.794	-73.917	1	NA
+14272	14272	40.778	-73.919	2	NA
+14273	14273	40.677	-73.913	1	NA
+14274	14274	40.668	-73.993	1	NA
+14275	14275	40.679	-73.922	1	NA
+14276	14276	40.659	-73.933	5	NA
+14277	14277	40.638	-73.977	3	NA
+14278	14278	40.833	-73.974	1	NA
+14279	14279	40.663	-73.98	1	NA
+14280	14280	40.773	-73.924	4	NA
+14281	14281	40.542	-73.484	1	NA
+14282	14282	40.772	-73.879	1	NA
+14283	14283	40.661	-73.982	2	NA
+14284	14284	40.808	-73.984	2	NA
+14285	14285	40.589	-74.102	5	NA
+14286	14286	40.652	-73.965	3	NA
+14287	14287	40.64	-73.955	1	NA
+14288	14288	40.766	-73.92	814	NA
+14289	14289	40.757	-73.983	6376	NA
+14290	14290	40.756	-73.975	14108	NA
+14291	14291	40.76	-73.975	2591	NA
+14292	14292	40.774	-73.964	4048	NA
+14293	14293	40.733	-73.99	4832	NA
+14294	14294	40.763	-73.982	23047	NA
+14295	14295	40.769	-73.981	4878	NA
+14296	14296	40.719	-73.994	538	NA
+14297	14297	40.745	-73.982	1437	NA
+14298	14298	40.843	-73.939	393	NA
+14299	14299	40.748	-73.977	2400	NA
+14300	14300	40.735	-73.986	3902	NA
+14301	14301	40.761	-73.996	223	NA
+14302	14302	40.791	-73.968	273	NA
+14303	14303	40.762	-73.993	579	NA
+14304	14304	40.787	-73.95	1607	NA
+14305	14305	40.789	-73.973	47	NA
+14306	14306	40.777	-73.947	1231	NA
+14307	14307	40.708	-74.007	2503	NA
+14308	14308	40.771	-73.987	2571	NA
+14309	14309	40.768	-73.863	918	NA
+14310	14310	40.742	-73.975	3252	NA
+14311	14311	40.763	-73.98	7026	NA
+14312	14312	40.717	-73.991	797	NA
+14313	14313	40.787	-73.974	730	NA
+14314	14314	40.801	-73.96	532	NA
+14315	14315	40.735	-73.999	2010	NA
+14316	14316	40.808	-73.964	5272	NA
+14317	14317	40.644	-73.97	25	NA
+14318	14318	40.77	-73.949	81	NA
+14319	14319	40.782	-73.952	2743	NA
+14320	14320	40.769	-73.97	406	NA
+14321	14321	40.714	-73.951	158	NA
+14322	14322	40.718	-73.958	682	NA
+14323	14323	40.757	-73.981	1792	NA
+14324	14324	40.755	-73.989	716	NA
+14325	14325	40.715	-74.009	2258	NA
+14326	14326	40.725	-74.008	739	NA
+14327	14327	40.726	-73.998	1447	NA
+14328	14328	40.746	-73.986	2959	NA
+14329	14329	40.791	-73.965	1370	NA
+14330	14330	40.785	-73.956	3650	NA
+14331	14331	40.747	-73.994	2146	NA
+14332	14332	40.723	-73.997	1705	NA
+14333	14333	40.767	-73.994	506	NA
+14334	14334	40.719	-73.988	1286	NA
+14335	14335	40.76	-73.996	2705	NA
+14336	14336	40.682	-73.995	8	NA
+14337	14337	40.739	-74.004	677	NA
+14338	14338	40.754	-73.995	2003	NA
+14339	14339	40.721	-73.995	1056	NA
+14340	14340	40.764	-73.98	4858	NA
+14341	14341	40.767	-73.966	380	NA
+14342	14342	40.708	-74.016	1228	NA
+14343	14343	40.748	-73.939	74	NA
+14344	14344	40.739	-73.981	409	NA
+14345	14345	40.758	-73.963	4384	NA
+14346	14346	40.754	-73.981	2949	NA
+14347	14347	40.783	-73.953	1954	NA
+14348	14348	40.783	-73.948	2641	NA
+14349	14349	40.749	-73.987	1073	NA
+14350	14350	40.714	-73.96	126	NA
+14351	14351	40.786	-73.969	1765	NA
+14352	14352	40.766	-73.957	3495	NA
+14353	14353	40.736	-73.983	620	NA
+14354	14354	40.734	-73.978	1766	NA
+14355	14355	40.773	-73.946	1731	NA
+14356	14356	40.759	-73.965	2314	NA
+14357	14357	40.796	-73.972	541	NA
+14358	14358	40.744	-74.003	812	NA
+14359	14359	40.807	-73.953	578	NA
+14360	14360	40.732	-73.986	499	NA
+14361	14361	40.705	-74.013	707	NA
+14362	14362	40.805	-73.941	63	NA
+14363	14363	40.772	-73.987	647	NA
+14364	14364	40.772	-73.986	401	NA
+14365	14365	40.764	-73.992	3135	NA
+14366	14366	40.722	-74.003	884	NA
+14367	14367	40.74	-74.005	497	NA
+14368	14368	40.758	-73.999	181	NA
+14369	14369	40.78	-73.945	1556	NA
+14370	14370	40.764	-73.959	4187	NA
+14371	14371	40.813	-73.937	112	NA
+14372	14372	40.762	-73.97	3031	NA
+14373	14373	40.806	-73.942	499	NA
+14374	14374	40.719	-73.999	853	NA
+14375	14375	40.721	-73.928	1	NA
+14376	14376	40.738	-73.996	2474	NA
+14377	14377	40.732	-74.002	304	NA
+14378	14378	40.709	-73.797	24	NA
+14379	14379	40.741	-73.954	779	NA
+14380	14380	40.674	-73.985	70	NA
+14381	14381	40.801	-73.93	154	NA
+14382	14382	40.744	-73.991	977	NA
+14383	14383	40.774	-73.957	1713	NA
+14384	14384	40.722	-73.987	1745	NA
+14385	14385	40.775	-73.981	1241	NA
+14386	14386	40.746	-73.891	286	NA
+14387	14387	40.712	-74.011	1104	NA
+14388	14388	40.731	-73.874	28	NA
+14389	14389	40.73	-74.001	417	NA
+14390	14390	40.72	-73.995	611	NA
+14391	14391	40.732	-73.981	552	NA
+14392	14392	40.84	-73.943	147	NA
+14393	14393	40.779	-73.957	189	NA
+14394	14394	40.677	-73.948	1	NA
+14395	14395	40.764	-73.987	788	NA
+14396	14396	40.775	-73.958	715	NA
+14397	14397	40.709	-73.96	59	NA
+14398	14398	40.746	-73.957	291	NA
+14399	14399	40.74	-73.896	34	NA
+14400	14400	40.736	-74.008	422	NA
+14401	14401	40.849	-73.937	102	NA
+14402	14402	40.773	-73.951	235	NA
+14403	14403	40.735	-74.007	541	NA
+14404	14404	40.72	-73.992	514	NA
+14405	14405	40.758	-73.98	646	NA
+14406	14406	40.753	-73.939	464	NA
+14407	14407	40.797	-73.969	207	NA
+14408	14408	40.735	-74.005	504	NA
+14409	14409	40.759	-73.959	220	NA
+14410	14410	40.813	-73.957	269	NA
+14411	14411	40.657	-73.808	52	NA
+14412	14412	40.803	-73.944	131	NA
+14413	14413	40.786	-73.949	1016	NA
+14414	14414	40.739	-73.978	173	NA
+14415	14415	40.8	-73.953	88	NA
+14416	14416	40.727	-73.976	26	NA
+14417	14417	40.752	-73.967	818	NA
+14418	14418	40.771	-73.961	173	NA
+14419	14419	40.764	-73.921	66	NA
+14420	14420	40.746	-73.915	98	NA
+14421	14421	40.749	-73.913	17	NA
+14422	14422	40.675	-74.001	14	NA
+14423	14423	40.765	-73.876	28	NA
+14424	14424	40.734	-73.984	381	NA
+14425	14425	40.673	-73.942	1	NA
+14426	14426	40.774	-73.956	999	NA
+14427	14427	40.717	-73.997	249	NA
+14428	14428	40.768	-73.926	133	NA
+14429	14429	40.784	-73.953	440	NA
+14430	14430	40.812	-73.942	123	NA
+14431	14431	40.655	-73.79	67	NA
+14432	14432	40.676	-73.984	141	NA
+14433	14433	40.769	-73.969	324	NA
+14434	14434	40.737	-73.745	2	NA
+14435	14435	40.79	-73.947	14	NA
+14436	14436	40.693	-73.993	2001	NA
+14437	14437	40.739	-74.009	199	NA
+14438	14438	40.735	-73.9	10	NA
+14439	14439	40.758	-73.994	160	NA
+14440	14440	40.752	-73.926	87	NA
+14441	14441	40.803	-73.953	242	NA
+14442	14442	40.653	-73.786	19	NA
+14443	14443	40.724	-73.951	251	NA
+14444	14444	40.717	-73.958	389	NA
+14445	14445	40.8	-73.963	163	NA
+14446	14446	40.647	-73.783	403	NA
+14447	14447	40.751	-73.989	396	NA
+14448	14448	40.742	-73.9	4	NA
+14449	14449	40.683	-73.806	68	NA
+14450	14450	40.731	-73.914	10	NA
+14451	14451	40.727	-73.908	36	NA
+14452	14452	40.77	-73.916	298	NA
+14453	14453	40.716	-73.956	46	NA
+14454	14454	40.769	-73.912	74	NA
+14455	14455	40.687	-73.984	104	NA
+14456	14456	40.798	-73.948	107	NA
+14457	14457	40.747	-73.826	2	NA
+14458	14458	40.726	-74.01	92	NA
+14459	14459	40.767	-73.922	407	NA
+14460	14460	40.736	-73.981	153	NA
+14461	14461	40.746	-73.914	105	NA
+14462	14462	40.74	-73.992	485	NA
+14463	14463	40.817	-73.957	64	NA
+14464	14464	40.801	-73.954	161	NA
+14465	14465	40.75	-73.968	208	NA
+14466	14466	40.679	-73.973	84	NA
+14467	14467	40.662	-73.961	26	NA
+14468	14468	40.754	-73.918	44	NA
+14469	14469	40.707	-73.699	2	NA
+14470	14470	40.722	-73.995	210	NA
+14471	14471	40.694	-74.183	3	NA
+14472	14472	40.709	-74.156	6	NA
+14473	14473	40.809	-73.94	125	NA
+14474	14474	40.747	-73.964	1	NA
+14475	14475	40.786	-73.965	1	NA
+14476	14476	40.803	-73.958	38	NA
+14477	14477	40.686	-73.975	25	NA
+14478	14478	40.717	-73.954	56	NA
+14479	14479	40.651	-73.964	1	NA
+14480	14480	40.727	-73.993	188	NA
+14481	14481	40.706	-74.015	103	NA
+14482	14482	40.632	-73.972	8	NA
+14483	14483	40.737	-73.933	172	NA
+14484	14484	40.707	-73.819	85	NA
+14485	14485	40.813	-73.938	341	NA
+14486	14486	40.824	-73.941	41	NA
+14487	14487	40.819	0	1	NA
+14488	14488	40.77	-73.914	76	NA
+14489	14489	40.749	-74.001	49	NA
+14490	14490	40.662	-73.824	6	NA
+14491	14491	40.647	-73.785	49	NA
+14492	14492	40.715	-74	56	NA
+14493	14493	40.8	-73.951	49	NA
+14494	14494	40.748	-73.97	132	NA
+14495	14495	40.63	-73.887	1	NA
+14496	14496	40.742	-73.903	29	NA
+14497	14497	40.669	-73.862	3	NA
+14498	14498	40.666	-73.802	72	NA
+14499	14499	40.699	-73.921	2	NA
+14500	14500	40.784	-73.942	113	NA
+14501	14501	40.749	-73.95	24	NA
+14502	14502	40.765	-73.997	244	NA
+14503	14503	40.726	-73.951	16	NA
+14504	14504	40.799	-73.923	7	NA
+14505	14505	40.802	-73.944	34	NA
+14506	14506	40.753	-73.94	24	NA
+14507	14507	40.712	-73.957	37	NA
+14508	14508	40.749	-73.999	67	NA
+14509	14509	40.773	-73.878	3	NA
+14510	14510	40.771	-73.87	146	NA
+14511	14511	40.777	-73.991	11	NA
+14512	14512	40.803	-73.94	5	NA
+14513	14513	40.742	-73.908	45	NA
+14514	14514	40.744	-73.826	1	NA
+14515	14515	40.747	-73.969	88	NA
+14516	14516	40.759	-73.932	36	NA
+14517	14517	40.824	-73.98	1	NA
+14518	14518	40.771	-73.976	91	NA
+14519	14519	40.773	-73.969	19	NA
+14520	14520	40.712	-74.017	110	NA
+14521	14521	40.696	-73.979	23	NA
+14522	14522	40.689	-73.944	1	NA
+14523	14523	40.713	-73.956	20	NA
+14524	14524	40.803	-73.97	6	NA
+14525	14525	40.637	-73.971	4	NA
+14526	14526	40.712	-73.958	19	NA
+14527	14527	40.747	-73.849	7	NA
+14528	14528	40.726	-73.94	9	NA
+14529	14529	40.8	-73.952	72	NA
+14530	14530	40.792	-73.925	53	NA
+14531	14531	40.756	-73.954	32	NA
+14532	14532	40.789	-73.942	17	NA
+14533	14533	40.735	-73.951	2	NA
+14534	14534	40.844	-73.94	22	NA
+14535	14535	40.745	-73.927	14	NA
+14536	14536	40.72	-73.979	163	NA
+14537	14537	40.774	-73.86	1	NA
+14538	14538	40.715	-73.793	1	NA
+14539	14539	40.679	-74.001	28	NA
+14540	14540	40.747	-73.921	21	NA
+14541	14541	40.741	-73.972	22	NA
+14542	14542	40.798	-73.962	85	NA
+14543	14543	40.731	-73.951	14	NA
+14544	14544	40.769	-74	1	NA
+14545	14545	40.753	-73.935	86	NA
+14546	14546	40.663	-73.791	20	NA
+14547	14547	40.766	-73.865	3	NA
+14548	14548	40.803	-73.917	8	NA
+14549	14549	40.723	-73.942	4	NA
+14550	14550	40.702	-73.92	1	NA
+14551	14551	40.69	-73.999	23	NA
+14552	14552	40.696	-73.964	7	NA
+14553	14553	40.768	-73.975	36	NA
+14554	14554	40.74	-73.9	61	NA
+14555	14555	40.797	-73.968	226	NA
+14556	14556	40.865	-73.843	3	NA
+14557	14557	40.761	-73.956	155	NA
+14558	14558	40.768	-73.9	20	NA
+14559	14559	40.77	-73.871	41	NA
+14560	14560	40.766	-73.912	22	NA
+14561	14561	40.8	-73.971	38	NA
+14562	14562	40.78	-73.917	44	NA
+14563	14563	40.81	-73.964	67	NA
+14564	14564	40.706	-73.951	8	NA
+14565	14565	40.689	-73.98	21	NA
+14566	14566	40.789	-73.956	70	NA
+14567	14567	40.782	-73.986	8	NA
+14568	14568	40.665	-73.797	6	NA
+14569	14569	40.818	-73.927	13	NA
+14570	14570	40.7	-73.807	13	NA
+14571	14571	40.655	-73.789	64	NA
+14572	14572	40.767	-73.935	51	NA
+14573	14573	40.688	-73.992	14	NA
+14574	14574	40.744	-73.957	27	NA
+14575	14575	40.816	-73.918	5	NA
+14576	14576	40.724	-73.95	76	NA
+14577	14577	40.654	-73.791	102	NA
+14578	14578	40.731	-73.998	22	NA
+14579	14579	40.746	-73.935	27	NA
+14580	14580	40.748	-73.884	121	NA
+14581	14581	40.77	-73.903	31	NA
+14582	14582	40.815	-73.943	33	NA
+14583	14583	40.758	-73.939	26	NA
+14584	14584	40.775	-73.969	5	NA
+14585	14585	40.752	-73.955	3	NA
+14586	14586	40.675	-73.97	25	NA
+14587	14587	40.741	-73.897	23	NA
+14588	14588	40.766	-73.93	12	NA
+14589	14589	40.719	-73.953	18	NA
+14590	14590	40.721	-74.012	78	NA
+14591	14591	40.672	-73.963	69	NA
+14592	14592	40.757	-73.844	24	NA
+14593	14593	40.713	-73.964	39	NA
+14594	14594	40.837	-73.942	19	NA
+14595	14595	40.663	-73.986	2	NA
+14596	14596	40.681	-73.966	4	NA
+14597	14597	40.746	-73.962	5	NA
+14598	14598	40.666	-73.782	22	NA
+14599	14599	40.721	-73.945	45	NA
+14600	14600	40.712	-73.795	7	NA
+14601	14601	40.644	-73.98	1	NA
+14602	14602	40.822	-73.943	23	NA
+14603	14603	40.671	-73.843	6	NA
+14604	14604	40.77	-73.994	14	NA
+14605	14605	40.711	-73.987	23	NA
+14606	14606	40.67	-73.983	9	NA
+14607	14607	40.849	-73.933	8	NA
+14608	14608	40.681	-73.995	42	NA
+14609	14609	40.864	-73.918	1	NA
+14610	14610	40.751	-73.959	1	NA
+14611	14611	40.599	-73.995	1	NA
+14612	14612	40.813	-73.953	18	NA
+14613	14613	40.654	-73.931	1	NA
+14614	14614	40.677	-73.981	8	NA
+14615	14615	40.696	-73.998	3	NA
+14616	14616	40.81	-73.937	22	NA
+14617	14617	40.72	-73.967	4	NA
+14618	14618	40.712	-73.966	34	NA
+14619	14619	40.828	-73.943	11	NA
+14620	14620	40.58	-73.971	1	NA
+14621	14621	40.602	-73.992	1	NA
+14622	14622	40.698	-73.988	3	NA
+14623	14623	40.777	-73.985	49	NA
+14624	14624	40.651	-73.785	11	NA
+14625	14625	40.671	-73.953	10	NA
+14626	14626	40.743	-73.882	10	NA
+14627	14627	40.706	0	1	NA
+14628	14628	40.675	-73.957	11	NA
+14629	14629	40.837	-73.944	5	NA
+14630	14630	40.81	-73.93	6	NA
+14631	14631	40.912	-74.094	12	NA
+14632	14632	40.694	-73.947	5	NA
+14633	14633	40.856	-74.068	5	NA
+14634	14634	40.828	-73.945	17	NA
+14635	14635	40.67	-73.948	17	NA
+14636	14636	40.755	-73.96	8	NA
+14637	14637	40.747	-73.883	20	NA
+14638	14638	40.775	-73.88	2	NA
+14639	14639	40.623	-74.028	2	NA
+14640	14640	40.865	-73.928	30	NA
+14641	14641	40.807	-73.926	10	NA
+14642	14642	40.761	-74.01	5	NA
+14643	14643	40.84	-73.844	2	NA
+14644	14644	40.687	-73.994	70	NA
+14645	14645	40.748	-73.925	9	NA
+14646	14646	40.728	-73.997	36	NA
+14647	14647	40.722	-73.947	11	NA
+14648	14648	40.688	-73.96	14	NA
+14649	14649	40.784	-74.001	3	NA
+14650	14650	40.706	-73.932	4	NA
+14651	14651	40.775	-73.992	18	NA
+14652	14652	40.746	-73.929	22	NA
+14653	14653	40.708	-73.803	12	NA
+14654	14654	40.729	-73.833	2	NA
+14655	14655	40.764	-73.918	17	NA
+14656	14656	40.757	-73.875	18	NA
+14657	14657	40.712	-73.825	41	NA
+14658	14658	40.726	-73.982	65	NA
+14659	14659	40.792	-73.934	20	NA
+14660	14660	40.731	-73.915	60	NA
+14661	14661	40.753	-73.95	7	NA
+14662	14662	40.752	-73.951	6	NA
+14663	14663	40.818	-73.939	5	NA
+14664	14664	40.6	-73.996	1	NA
+14665	14665	40.72	-73.959	28	NA
+14666	14666	40.677	-73.93	6	NA
+14667	14667	41.238	-73.849	2	NA
+14668	14668	40.699	-74.01	1	NA
+14669	14669	40.734	-74.044	1	NA
+14670	14670	40.714	-73.941	8	NA
+14671	14671	40.738	-73.883	16	NA
+14672	14672	40.677	-73.95	7	NA
+14673	14673	40.729	-73.909	26	NA
+14674	14674	40.808	-73.967	17	NA
+14675	14675	40.655	-73.784	1	NA
+14676	14676	40.653	-74.005	6	NA
+14677	14677	40.726	-73.818	1	NA
+14678	14678	40.689	-73.945	3	NA
+14679	14679	40.702	-73.82	1	NA
+14680	14680	40.697	-73.799	6	NA
+14681	14681	40.772	-73.974	3	"Nell Singer Lilac Walk, New York, NY 10019, USA"
+14682	14682	40.719	-73.976	27	"489-509 E Houston St, New York, NY 10002, USA"
+14683	14683	40.729	-73.863	3	"94-6-94-16 63rd Dr, Rego Park, NY 11374, USA"
+14684	14684	40.752	-73.871	15	"35-47 Junction Blvd, Flushing, NY 11368, USA"
+14685	14685	40.639	-74	1	"955 50th St, Brooklyn, NY 11219, USA"
+14686	14686	40.678	-73.94	15	"1473-1491 Atlantic Ave, Brooklyn, NY 11213, USA"
+14687	14687	40.742	-73.87	1	"48-10 94th St, Flushing, NY 11373, USA"
+14688	14688	40.822	-73.949	23	"459 W 140th St, New York, NY 10031, USA"
+14689	14689	40.876	-73.847	2	"3361 Corsa Ave, Bronx, NY 10469, USA"
+14690	14690	40.674	-73.861	3	"75-8 S Conduit Ave, Howard Beach, NY 11414, USA"
+14691	14691	40.847	-73.887	2	"750 E 180th St, Bronx, NY 10457, USA"
+14692	14692	40.688	-73.986	31	"350 State St, Brooklyn, NY 11217, USA"
+14693	14693	40.612	-73.897	5	"7000 Shore Pkwy, Brooklyn, NY 11234, USA"
+14694	14694	40.677	-73.871	6	"1059 Glenmore Ave, Brooklyn, NY 11208, USA"
+14695	14695	40.812	-73.94	12	"134 Bond St, New York, NY 10037, USA"
+14696	14696	40.73	-73.878	37	"84-12 57th Rd, Flushing, NY 11373, USA"
+14697	14697	40.809	-73.961	4	"3022 Broadway, New York, NY 10027, USA"
+14698	14698	40.754	-73.9	21	"62-10 Northern Blvd, Woodside, NY 11377, USA"
+14699	14699	40.716	-73.985	8	"St. Mary's Church, New York, NY 10002, USA"
+14700	14700	40.706	-73.92	6	"419 Suydam St, Brooklyn, NY 11237, USA"
+14701	14701	40.741	-73.928	3	"47-2-47-50 38th St, Long Island City, NY 11101, USA"
+14702	14702	40.742	-73.838	5	"Meadow Lake Rd W, Flushing, NY 11367, USA"
+14703	14703	40.754	-73.886	3	"35-52 81st St, Jackson Heights, NY 11372, USA"
+14704	14704	40.761	-73.919	28	"31-33 37th St, Long Island City, NY 11103, USA"
+14705	14705	40.755	0	3	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+14706	14706	40.778	-73.903	1	"36-17 20th Ave, Long Island City, NY 11105, USA"
+14707	14707	40.76	-73.861	2	"108-04 Astoria Blvd, Flushing, NY 11369, USA"
+14708	14708	40.735	-73.953	16	"213 Freeman St, Brooklyn, NY 11222, USA"
+14709	14709	40.785	-73.929	1	"Hell Gate Cir & I-278, New York, NY 10035, USA"
+14710	14710	40.654	-73.797	1	"Cargo Plaza, Jamaica, NY 11430, USA"
+14711	14711	40.721	-73.942	63	"55 Monitor St, Brooklyn, NY 11222, USA"
+14712	14712	40.723	-73.848	66	"10470 Queens Blvd, Forest Hills, NY 11375, USA"
+14713	14713	40.803	-73.993	5	"45 River Rd, Edgewater, NJ 07020, USA"
+14714	14714	40.747	-73.928	5	"36-04 Skillman Ave, Long Island City, NY 11101, USA"
+14715	14715	40.668	-73.808	1	"135-0-135-4 131st St, South Ozone Park, NY 11420, USA"
+14716	14716	40.75	-73.851	9	"Grand Central Pkwy, Corona, NY 11368, USA"
+14717	14717	40.578	-73.991	2	"2300 Neptune Ave, Brooklyn, NY 11224, USA"
+14718	14718	40.778	-73.917	2	"22-66 24th St, Long Island City, NY 11105, USA"
+14719	14719	40.781	-73.912	17	"20-65 24th St, Astoria, NY 11105, USA"
+14720	14720	40.635	-74.032	2	"7101 Colonial Rd, Brooklyn, NY 11209, USA"
+14721	14721	40.772	-73.972	4	"307 The Mall, New York, NY 10019, USA"
+14722	14722	40.771	-73.908	47	"40-1-40-9 23rd Ave, Astoria, NY 11105, USA"
+14723	14723	40.83	-73.858	1	"1980 Powell Ave, Bronx, NY 10472, USA"
+14724	14724	40.625	-73.977	1	"4901-4999 20th Ave, Brooklyn, NY 11204, USA"
+14725	14725	40.786	-73.958	27	"Shuman Running Track, New York, NY 10128, USA"
+14726	14726	40.709	-73.805	1	"150-67 87th Ave, Jamaica, NY 11432, USA"
+14727	14727	40.713	-73.86	3	"89-88 Woodhaven Blvd, Jamaica, NY 11421, USA"
+14728	14728	40.696	-73.831	5	"89-28-89-32 117th St, Richmond Hill, NY 11418, USA"
+14729	14729	40.663	-73.948	1	"502 New York Ave, Brooklyn, NY 11225, USA"
+14730	14730	40.627	-73.966	10	"1012 Avenue I, Brooklyn, NY 11230, USA"
+14731	14731	40.696	-73.93	5	"736 Bushwick Ave, Brooklyn, NY 11221, USA"
+14732	14732	40.713	-73.961	6	"167 S 2nd St, Brooklyn, NY 11211, USA"
+14733	14733	42.266	-84.941	2	"806 Clinton St, Marshall, MI 49068, USA"
+14734	14734	40.761	-73.913	9	"30-58 44th St, Long Island City, NY 11103, USA"
+14735	14735	40.743	-73.937	5	"30-11 47th Ave, Long Island City, NY 11101, USA"
+14736	14736	40.728	-73.908	76	"5921 Queens Midtown Expy, Maspeth, NY 11378, USA"
+14737	14737	40.765	-73.894	8	"Boody St, East Elmhurst, NY 11370, USA"
+14738	14738	40.725	-73.856	1	"66-40 Wetherole St, Flushing, NY 11374, USA"
+14739	14739	40.762	-73.818	1	"40-27 147th St, Flushing, NY 11354, USA"
+14740	14740	40.74	-73.95	1	"21-10 Borden Ave, Long Island City, NY 11101, USA"
+14741	14741	40.647	-73.971	1	"445 Coney Island Ave, Brooklyn, NY 11218, USA"
+14742	14742	40.741	-73.89	5	"74-09 45th Ave, Flushing, NY 11373, USA"
+14743	14743	40.766	-73.918	48	"28-44 35th St, Long Island City, NY 11103, USA"
+14744	14744	40.691	-73.991	17	"63 Schermerhorn St, Brooklyn, NY 11201, USA"
+14745	14745	40.668	-73.84	6	"95-23 N Conduit Ave, Jamaica, NY 11417, USA"
+14746	14746	40.745	-73.901	16	"39-57 63rd St, Flushing, NY 11377, USA"
+14747	14747	40.777	-73.904	1	"20-26 37th St, Long Island City, NY 11105, USA"
+14748	14748	40.692	-73.961	4	"236-238 Classon Ave, Brooklyn, NY 11205, USA"
+14749	14749	40.704	-73.985	8	"24 Bridge St, Brooklyn, NY 11201, USA"
+14750	14750	40.727	-73.813	1	"153-1-153-31 73rd Ave, Flushing, NY 11367, USA"
+14751	14751	40.793	-73.925	1	"20 Randalls Is Rd, New York, NY 10035, USA"
+14752	14752	40.669	-73.922	2	"599 Ralph Ave, Brooklyn, NY 11233, USA"
+14753	14753	40.63	-74.011	1	"901-935 67th St, Brooklyn, NY 11219, USA"
+14754	14754	40.77	-73.881	30	"Runway Drive, East Elmhurst, NY 11371, USA"
+14755	14755	40.754	-73.95	7	"42-16 Vernon Blvd, Long Island City, NY 11101, USA"
+14756	14756	40.673	-74.008	5	"52-60 Bay St, Brooklyn, NY 11231, USA"
+14757	14757	40.855	-73.93	10	"600 W 190th St, New York, NY 10040, USA"
+14758	14758	40.774	-73.931	3	"26-51 9th St, Astoria, NY 11102, USA"
+14759	14759	40.702	-73.946	1	"69-87 Throop Ave, Brooklyn, NY 11206, USA"
+14760	14760	40.643	-73.798	1	"241 S Service Rd, Jamaica, NY 11430, USA"
+14761	14761	40.774	-73.866	3	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+14762	14762	40.771	-73.894	1	"19-40-19-64 76th St, East Elmhurst, NY 11370, USA"
+14763	14763	40.754	-73.94	12	"40-14 23rd St, Long Island City, NY 11101, USA"
+14764	14764	40.822	-73.941	19	"240 W 145th St, New York, NY 10039, USA"
+14765	14765	40.756	-73.937	2	"23-12 38th Ave, Long Island City, NY 11101, USA"
+14766	14766	40.729	-73.908	1	"5921 Queens Midtown Expy, Maspeth, NY 11378, USA"
+14767	14767	40.672	-73.969	15	"415 Flatbush Ave, Brooklyn, NY 11238, USA"
+14768	14768	40.625	-74.041	1	"Shore Pkwy, Brooklyn, NY 11209, USA"
+14769	14769	40.703	-73.983	3	"265-279 Water St, Brooklyn, NY 11201, USA"
+14770	14770	40.75	-73.883	23	"Georgian Hall, Queens, NY 11372, USA"
+14771	14771	40.677	-73.951	1	"1165 Dean St, Brooklyn, NY 11216, USA"
+14772	14772	40.729	-74.034	6	"41 Newport Pkwy, Jersey City, NJ 07310, USA"
+14773	14773	40.763	-73.912	19	"43-01 30th Ave, Long Island City, NY 11103, USA"
+14774	14774	40.718	-73.833	15	"76-12-76-16 Grand Central Pkwy, Forest Hills, NY 11375, USA"
+14775	14775	40.702	-73.815	3	"88-82 138th St, Jamaica, NY 11435, USA"
+14776	14776	40.72	-73.791	2	"82-1-82-99 175th St, Jamaica, NY 11439, USA"
+14777	14777	40.741	-73.943	1	"201 50th Ave, Long Island City, NY 11101, USA"
+14778	14778	40.727	-74.059	1	"46 Trenton St, Jersey City, NJ 07306, USA"
+14779	14779	40.726	-73.953	6	"1014 Lorimer St, Brooklyn, NY 11222, USA"
+14780	14780	40.715	-73.978	14	"321 Delancey St, New York, NY 10002, USA"
+14781	14781	40.763	-74.025	6	"435 J F Kennedy Blvd E, Weehawken, NJ 07086, USA"
+14782	14782	40.778	-73.924	3	"Robert F. Kennedy Bridge Trail, New York, NY, USA"
+14783	14783	40.827	-73.984	2	"253 Grant Ave, Cliffside Park, NJ 07010, USA"
+14784	14784	40.67	-73.962	7	"897-899 Classon Ave, Brooklyn, NY 11225, USA"
+14785	14785	40.767	-73.938	3	"32-37-32-61 Vernon Blvd, Astoria, NY 11106, USA"
+14786	14786	40.718	-73.94	2	"60 Kingsland Ave, Brooklyn, NY 11211, USA"
+14787	14787	40.627	-73.911	2	"1282 Bergen Ave, Brooklyn, NY 11234, USA"
+14788	14788	40.73	0	1	"CV-110, 12317 Herbés, Castellón, Spain"
+14789	14789	40.663	-73.799	15	"NY-878 & Nassau Expy & I-678, Queens, NY, USA"
+14790	14790	40.74	-73.952	2	"52-65-52-99 11th St, Long Island City, NY 11101, USA"
+14791	14791	40.637	-73.773	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+14792	14792	40.818	-73.959	2	"631 W 130th St, New York, NY 10027, USA"
+14793	14793	40.676	-73.896	13	"164 New Jersey Ave, Brooklyn, NY 11207, USA"
+14794	14794	40.824	-73.924	9	"780 Gd Concourse, Bronx, NY 10451, USA"
+14795	14795	40.663	-73.996	13	"163 21st St, Brooklyn, NY 11232, USA"
+14796	14796	40.724	-73.869	3	"63-14-63-16 Woodhaven Blvd, Rego Park, NY 11374, USA"
+14797	14797	40.783	-73.936	1	"E River Ln, New York, NY 10035, USA"
+14798	14798	40.669	-73.842	2	"N Conduit Ave & Cross Bay Blvd, Ozone Park, NY 11417, USA"
+14799	14799	40.698	-73.98	1	"266-292 Flushing Ave, Brooklyn, NY 11201, USA"
+14800	14800	40.682	-74	8	"148 Carroll St, Brooklyn, NY 11231, USA"
+14801	14801	40.827	-73.948	3	"522 W 147th St, New York, NY 10031, USA"
+14802	14802	40.752	-73.949	6	"43-0-43-34 10th St, Long Island City, NY 11101, USA"
+14803	14803	40.808	-73.914	2	"615 E 141st St, Bronx, NY 10454, USA"
+14804	14804	40.664	-73.725	5	"1 Green Acres Rd W, Valley Stream, NY 11581, USA"
+14805	14805	40.762	-73.902	2	"26-10 Brooklyn Queens Expy W, Woodside, NY 11377, USA"
+14806	14806	40.744	-73.965	6	"Queens Midtown Tunnel, New York, NY, USA"
+14807	14807	41.114	-73.486	2	"2 Talmadge Hill Rd, Darien, CT 06820, USA"
+14808	14808	40.766	-73.885	2	"83-15 24th Ave, East Elmhurst, NY 11370, USA"
+14809	14809	41.178	-74.699	1	"197 Wykertown Rd, Branchville, NJ 07826, USA"
+14810	14810	40.733	-74.073	1	"981 West Side Ave, Jersey City, NJ 07306, USA"
+14811	14811	40.666	-73.982	17	"353 7th Ave, Brooklyn, NY 11215, USA"
+14812	14812	40.824	-74.119	1	"469 Stuyvesant Ave, Rutherford, NJ 07070, USA"
+14813	14813	40.744	-73.838	2	"Van Wyck Expy & I-678 & I-495, Queens, NY, USA"
+14814	14814	40.748	-73.869	12	"40-42 Junction Blvd, Flushing, NY 11368, USA"
+14815	14815	40.676	-73.955	2	"565 St Marks Ave, Brooklyn, NY 11216, USA"
+14816	14816	40.649	-73.792	8	"Perimeter Rd, Jamaica, NY 11430, USA"
+14817	14817	40.686	-73.962	5	"331 Grand Ave, Brooklyn, NY 11238, USA"
+14818	14818	40.793	-73.995	1	"7600 River Rd, North Bergen, NJ 07047, USA"
+14819	14819	40.703	-73.903	1	"18-93 Cornelia St, Flushing, NY 11385, USA"
+14820	14820	40.795	-73.947	4	"52-98 E 109th St, New York, NY 10029, USA"
+14821	14821	40.804	-73.913	1	"Robert F. Kennedy Bridge & I-278, Bronx, NY 10454, USA"
+14822	14822	40.751	-74.146	1	"61 Schuyler Ave, Kearny, NJ 07032, USA"
+14823	14823	40.835	-73.939	3	"18 Jumel Terrace, New York, NY 10032, USA"
+14824	14824	40.771	-74.024	1	"120 34th St, Union City, NJ 07087, USA"
+14825	14825	40.711	-73.943	2	"187 Maujer St, Brooklyn, NY 11206, USA"
+14826	14826	40.65	-73.8	5	"23 N Service Rd, Jamaica, NY 11430, USA"
+14827	14827	40.761	-73.866	1	"31-15 103rd St, Flushing, NY 11369, USA"
+14828	14828	40.659	-73.838	2	"159-10-159-12 95th St, Howard Beach, NY 11414, USA"
+14829	14829	40.678	-73.93	8	"45 Utica Ave, Brooklyn, NY 11233, USA"
+14830	14830	40.823	-73.935	3	"Harlem River Dr, New York, NY, USA"
+14831	14831	40.761	-74.011	1	"Lincoln Tunnel, New York, NY 10018, USA"
+14832	14832	40.735	-74.015	1	"Hudson River Greenway, New York, NY 10014, USA"
+14833	14833	40.702	-74.008	7	"154 E River Bikeway, New York, NY 10004, USA"
+14834	14834	40.75	-73.869	6	"37-68-37-98 97th St, Corona, NY 11368, USA"
+14835	14835	40.835	-73.911	1	"1290-1300 Findlay Ave, Bronx, NY 10456, USA"
+14836	14836	40.747	-73.901	13	"62-11 39th Ave, Flushing, NY 11377, USA"
+14837	14837	40.733	-73.868	61	"Long Island Expy, Rego Park, NY 11374, USA"
+14838	14838	40.718	-73.943	7	"464 Humboldt St, Brooklyn, NY 11211, USA"
+14839	14839	40.752	-73.904	14	"57-05 Broadway, Flushing, NY 11377, USA"
+14840	14840	40.763	-73.836	1	"1980 Flushing Bay Promenade, Flushing, NY 11354, USA"
+14841	14841	40.773	-73.91	1	"22-66 36th St, Long Island City, NY 11105, USA"
+14842	14842	40.665	-73.769	1	"145-37 Guy R Brewer Blvd, Jamaica, NY 11434, USA"
+14843	14843	40.666	-73.989	9	"540A 5th Ave, Brooklyn, NY 11215, USA"
+14844	14844	40.664	-73.92	1	"151-173 Tapscott St, Brooklyn, NY 11212, USA"
+14845	14845	40.749	-73.887	11	"37-15 79th St, Flushing, NY 11372, USA"
+14846	14846	40.797	-73.92	11	"Robert F. Kennedy Bridge, New York, NY 10035, USA"
+14847	14847	40.829	-73.881	1	"1214 Evergreen Ave, Bronx, NY 10472, USA"
+14848	14848	40.82	-73.916	5	"699 Melrose Ave, Bronx, NY 10455, USA"
+14849	14849	40.597	-73.993	2	"144 Bay 35th St, Brooklyn, NY 11214, USA"
+14850	14850	40.642	-73.962	5	"1726 Cortelyou Rd, Brooklyn, NY 11226, USA"
+14851	14851	40.775	-73.993	2	"9 Hudson River Greenway, New York, NY 10069, USA"
+14852	14852	0.082	-74.013	2	"Solano, Caquetá, Colombia"
+14853	14853	40.749	-73.899	12	"35-50 64th St, Flushing, NY 11377, USA"
+14854	14854	40.701	-74.016	1	"Hugh L. Carey Tunnel, New York, NY 10004, USA"
+14855	14855	40.686	-74.001	2	"29 Tiffany Pl, Brooklyn, NY 11231, USA"
+14856	14856	40.77	-73.947	13	"John Finley Walk, New York, NY, USA"
+14857	14857	40.759	-73.895	2	"30-41 72nd St, Flushing, NY 11370, USA"
+14858	14858	40.74	-73.846	14	"Long Island Expy, Forest Hills, NY 11375, USA"
+14859	14859	40.712	-74.003	3	"1-9 Avenue of the Finest, New York, NY 10038, USA"
+14860	14860	40.771	-74.003	1	"711 12th Ave, New York, NY 10019, USA"
+14861	14861	40.808	-73.927	2	"Major Deegan Expy, Bronx, NY 10454, USA"
+14862	14862	40.694	-73.829	5	"91-60 118th St, Richmond Hill, NY 11418, USA"
+14863	14863	40.624	-73.938	1	"1881 Flatbush Ave, Brooklyn, NY 11210, USA"
+14864	14864	40.783	-73.826	2	"18-30 Whitestone Expy, Whitestone, NY 11357, USA"
+14865	14865	40.756	-73.923	6	"34-58 38th St, Long Island City, NY 11101, USA"
+14866	14866	40.635	-73.948	3	"2064 Nostrand Ave, Brooklyn, NY 11210, USA"
+14867	14867	40.61	-73.897	3	"Shore Pkwy & Belt Pkwy, Brooklyn, NY 11234, USA"
+14868	14868	40.798	-73.932	8	"425-435 E 120th St, New York, NY 10035, USA"
+14869	14869	40.705	-73.789	5	"93-20 170th St, Jamaica, NY 11433, USA"
+14870	14870	40.828	-73.935	7	"107 Macombs Pl, New York, NY 10039, USA"
+14871	14871	40.714	-73.934	15	"1039 Metropolitan Ave, Brooklyn, NY 11211, USA"
+14872	14872	40.866	-73.982	8	"332-334 Glenwood Ave, Leonia, NJ 07605, USA"
+14873	14873	0	-0.032	1	NA
+14874	14874	40.743	-73.969	4	"E River Esplanade, New York, NY 10016, USA"
+14875	14875	40.771	-73.972	14	"307 The Mall, New York, NY 10019, USA"
+14876	14876	40.6	-73.752	1	"520 Beach 19th St, Far Rockaway, NY 11691, USA"
+14877	14877	40.818	-73.955	9	"95 Old Broadway, New York, NY 10027, USA"
+14878	14878	40.844	-73.903	3	"1731 Webster Ave, Bronx, NY 10457, USA"
+14879	14879	40.685	-74.066	1	"2 Chapel Ave, Jersey City, NJ 07305, USA"
+14880	14880	40.754	-73.961	10	"FDR Drive, New York, NY 10022, USA"
+14881	14881	40.654	-74.01	1	"250 40th St, Brooklyn, NY 11232, USA"
+14882	14882	40.688	-73.945	1	"288 Tompkins Ave, Brooklyn, NY 11216, USA"
+14883	14883	40.673	-73.981	3	"356 1st St, Brooklyn, NY 11215, USA"
+14884	14884	40.787	-73.843	1	"12-0-12-98 125th St, College Point, NY 11356, USA"
+14885	14885	40.659	-73.89	3	"1939 Linden Blvd, Brooklyn, NY 11207, USA"
+14886	14886	40.874	-73.879	2	"3110 Bainbridge Ave, Bronx, NY 10467, USA"
+14887	14887	40.849	-73.828	2	"3573 Bruckner Blvd, Bronx, NY 10461, USA"
+14888	14888	40.664	-73.824	9	"Nassau Expy, Jamaica, NY 11430, USA"
+14889	14889	40.713	-73.938	7	"314 Powers St, Brooklyn, NY 11211, USA"
+14890	14890	40.716	-73.769	1	"88-18 193rd St, Jamaica, NY 11423, USA"
+14891	14891	40.784	-73.964	2	"Shuman Running Track, New York, NY 10128, USA"
+14892	14892	40.593	-73.961	2	"95 Lancaster Ave, Brooklyn, NY 11223, USA"
+14893	14893	40.776	-73.929	3	"25-40 Shore Blvd, Astoria, NY 11102, USA"
+14894	14894	40.629	-73.563	1	"Meadowbrook State Pkwy, Merrick, NY 11566, USA"
+14895	14895	40.714	-73.986	13	"229 Henry St, New York, NY 10002, USA"
+14896	14896	40.717	-73.943	14	"438A Humboldt St, Brooklyn, NY 11211, USA"
+14897	14897	40.696	-73.804	1	"147-02 Liberty Ave, Jamaica, NY 11435, USA"
+14898	14898	40.799	-73.915	1	"Randall’s Island Connector, Bronx, NY 10454, USA"
+14899	14899	40.683	-73.923	1	"194 Ralph Ave, Brooklyn, NY 11233, USA"
+14900	14900	40.734	-73.95	2	"268 Green St, Brooklyn, NY 11222, USA"
+14901	14901	40.734	-73.92	3	"25 51st Rd, Maspeth, NY 11378, USA"
+14902	14902	40.797	-74.002	1	"134 76th St, North Bergen, NJ 07047, USA"
+14903	14903	40.66	-73.751	1	"228-08 145th Ave, Jamaica, NY 11413, USA"
+14904	14904	40.735	-73.936	1	"32-04 Greenpoint Ave, Long Island City, NY 11101, USA"
+14905	14905	40.658	-73.776	1	"78 N Boundary Rd, Jamaica, NY 11430, USA"
+14906	14906	40.658	-74.005	2	"882 3rd Ave, Brooklyn, NY 11232, USA"
+14907	14907	40.721	-73.96	10	"62 N 9th St, Brooklyn, NY 11249, USA"
+14908	14908	40.751	-73.961	2	"1 FDR Drive, New York, NY 10044, USA"
+14909	14909	40.873	-73.885	1	"253 E 202nd St, Bronx, NY 10458, USA"
+14910	14910	40.739	-73.949	1	"52-15 11th St, Long Island City, NY 11101, USA"
+14911	14911	40.881	-73.879	2	"100-158 E Gun Hill Rd, Bronx, NY 10467, USA"
+14912	14912	40.864	-73.904	1	"2448 University Ave, Bronx, NY 10468, USA"
+14913	14913	40.762	-73.884	1	"29-0-29-98 85th St, East Elmhurst, NY 11370, USA"
+14914	14914	40.715	-73.82	1	"138-13-138-99 82nd Ave, Briarwood, NY 11435, USA"
+14915	14915	40.736	-73.955	2	"127 Dupont St, Brooklyn, NY 11222, USA"
+14916	14916	40.668	-73.958	2	"969 Carroll St, Brooklyn, NY 11225, USA"
+14917	14917	40.772	-73.992	6	"840 12th Ave, New York, NY 10019, USA"
+14918	14918	40.577	-73.964	2	"301-399 Brighton Beach Ave, Brooklyn, NY 11235, USA"
+14919	14919	40.658	-73.98	1	"47 Fuller Pl, Brooklyn, NY 11215, USA"
+14920	14920	40.743	-74.018	4	"Frank Sinatra Dr, Hoboken, NJ 07030, USA"
+14921	14921	40.713	-73.817	5	"84-01 Main St, Briarwood, NY 11435, USA"
+14922	14922	40.842	-73.872	6	"512 Morris Park Ave, Bronx, NY 10460, USA"
+14923	14923	40.724	-73.955	5	"152 Banker St, Brooklyn, NY 11222, USA"
+14924	14924	40.819	-73.929	2	"120-138 E 149th St, Bronx, NY 10451, USA"
+14925	14925	40.771	-73.998	1	"55 Bond St, New York, NY 10012, USA"
+14926	14926	40.675	-73.843	2	"133-09 Cross Bay Blvd, Jamaica, NY 11417, USA"
+14927	14927	40.88	-73.877	2	"200 E Gun Hill Rd, Bronx, NY 10467, USA"
+14928	14928	40.698	-73.981	1	"50 Navy St, Brooklyn, NY 11201, USA"
+14929	14929	40.684	-73.971	3	"455 Carlton Ave, Brooklyn, NY 11238, USA"
+14930	14930	40.619	-74.03	3	"9104 4th Ave, Brooklyn, NY 11209, USA"
+14931	14931	40.71	-73.804	7	"159-32 Normal Rd, Jamaica, NY 11432, USA"
+14932	14932	40.739	-73.96	2	"55-0-55-98 2nd St, Long Island City, NY 11101, USA"
+14933	14933	40.636	-73.943	5	"769 E 35th St, Brooklyn, NY 11210, USA"
+14934	14934	40.794	-73.924	5	"Robert F. Kennedy Bridge, New York, NY 10035, USA"
+14935	14935	40.664	-73.937	3	"421 Troy Ave, Brooklyn, NY 11213, USA"
+14936	14936	40.72	-73.826	7	"Van Wyck Expy, Flushing, NY 11367, USA"
+14937	14937	40.666	-73.78	8	"144-0-144-30 157th St, Jamaica, NY 11434, USA"
+14938	14938	40.671	-73.956	1	"620 Lincoln Pl, Brooklyn, NY 11216, USA"
+14939	14939	40.666	-73.757	1	"Belt Pkwy, Springfield Gardens, NY 11413, USA"
+14940	14940	40.686	-73.965	2	"415 Washington Ave, Brooklyn, NY 11238, USA"
+14941	14941	40.69	-73.94	5	"715 Greene Ave, Brooklyn, NY 11221, USA"
+14942	14942	40.736	-73.866	5	"94-33 58th Ave, Flushing, NY 11373, USA"
+14943	14943	40.673	-73.964	10	"364-374 Lincoln Pl, Brooklyn, NY 11238, USA"
+14944	14944	40.776	-73.868	2	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+14945	14945	40.754	-73.88	1	"Chatham Apartments, 87-10 34th Ave, Jackson Heights, NY 11372, USA"
+14946	14946	40.635	-73.94	1	"831 E 38th St, Brooklyn, NY 11210, USA"
+14947	14947	40.604	-74.019	3	"Bay 8th St & Belt Pkwy, Brooklyn, NY 11228, USA"
+14948	14948	40.789	-73.939	4	"410-498 E 106th St, New York, NY 10029, USA"
+14949	14949	40.911	-73.965	6	"99 Primrose Ct, Tenafly, NJ 07670, USA"
+14950	14950	40.705	-73.943	3	"101 Graham Ave, Brooklyn, NY 11206, USA"
+14951	14951	40.788	-74.005	1	"29 64th St, West New York, NJ 07093, USA"
+14952	14952	41.092	-73.806	1	"2 Peripheral Rd, Hawthorne, NY 10532, USA"
+14953	14953	40.705	-73.963	5	"94-126 Wilson St, Brooklyn, NY 11249, USA"
+14954	14954	40.825	-73.856	10	"901-999 Pugsley Ave, Bronx, NY 10473, USA"
+14955	14955	40.733	-73.735	1	"86-11 Winchester Blvd, Jamaica, NY 11427, USA"
+14956	14956	40.77	-73.882	2	"Runway Drive, East Elmhurst, NY 11371, USA"
+14957	14957	40.589	-73.955	1	"2542 E 15th St, Brooklyn, NY 11235, USA"
+14958	14958	40.675	-73.868	8	"568 Autumn Ave, Brooklyn, NY 11208, USA"
+14959	14959	40.668	-73.861	1	"1355-1377 Loring Ave, Brooklyn, NY 11208, USA"
+14960	14960	40.689	-73.979	10	"31 Rockwell Pl, Brooklyn, NY 11217, USA"
+14961	14961	40.845	-73.916	2	"Jerome Ave & I-95, Bronx, NY 10452, USA"
+14962	14962	40.882	-73.88	2	"65 E Gun Hill Rd, Bronx, NY 10467, USA"
+14963	14963	40.676	-73.954	7	"996 Bergen St, Brooklyn, NY 11216, USA"
+14964	14964	40.714	-73.776	6	"88-14 186th St, Jamaica, NY 11423, USA"
+14965	14965	40.676	-73.792	2	"120-44 147th St, Jamaica, NY 11436, USA"
+14966	14966	40.66	-73.945	1	"467 Rutland Rd, Brooklyn, NY 11203, USA"
+14967	14967	40.774	-73.975	4	"West Dr, New York, NY 10023, USA"
+14968	14968	40.774	-73.733	2	"49 Northern Blvd, Great Neck, NY 11021, USA"
+14969	14969	40.902	-73.9	2	"5425 Valles Ave, Bronx, NY 10471, USA"
+14970	14970	40.884	-73.98	1	"40 Florence St, Englewood, NJ 07631, USA"
+14971	14971	40.764	-73.808	5	"157-5 Northern Blvd, Flushing, NY 11354, USA"
+14972	14972	40.7	-73.984	1	"167 Sands St, Brooklyn, NY 11201, USA"
+14973	14973	40.748	-73.734	1	"72-45 Douglaston Pkwy, Flushing, NY 11362, USA"
+14974	14974	40.05	-73.997	1	"207 River Ave, Point Pleasant, NJ 08742, USA"
+14975	14975	40.653	-73.788	6	"JFK Expressway, Jamaica, NY 11430, USA"
+14976	14976	40.655	-73.794	5	"Pilot Rd, Jamaica, NY 11430, USA"
+14977	14977	40.725	-73.794	1	"Union Turnpike, Fresh Meadows, NY 11366, USA"
+14978	14978	40.749	-73.918	7	"39-11 Packard St, Long Island City, NY 11104, USA"
+14979	14979	40.67	-73.809	1	"130-3-130-7 133rd Ave, South Ozone Park, NY 11420, USA"
+14980	14980	40.744	-73.863	1	"48-32-48-64 99th St, Corona, NY 11368, USA"
+14981	14981	40.76	-73.896	2	"30-04 72nd St, Flushing, NY 11370, USA"
+14982	14982	40.823	-73.914	5	"409 E 159th St, Bronx, NY 10451, USA"
+14983	14983	40.826	-73.857	1	"1998 Bruckner Blvd, Bronx, NY 10473, USA"
+14984	14984	40.717	-73.923	1	"47-6 Grand Ave, Maspeth, NY 11378, USA"
+14985	14985	40.839	-73.823	1	"3172 Rawlins Ave, Bronx, NY 10465, USA"
+14986	14986	40.674	-73.952	3	"740 Prospect Pl, Brooklyn, NY 11216, USA"
+14987	14987	40.584	-73.943	1	"2505 Emmons Ave, Brooklyn, NY 11235, USA"
+14988	14988	40.823	-73.92	3	"775 Concourse Village E, Bronx, NY 10451, USA"
+14989	14989	40.705	-74.072	1	"55 Caven Point Ave, Jersey City, NJ 07305, USA"
+14990	14990	40.793	-73.92	1	"2 Mcginty Cir, New York, NY 10035, USA"
+14991	14991	40.725	-74.034	1	"480 Washington Blvd, Jersey City, NJ 07310, USA"
+14992	14992	40.722	-73.837	1	"112-38 72nd Ave, Flushing, NY 11375, USA"
+14993	14993	40.657	-73.806	1	"N Service Rd, Jamaica, NY 11430, USA"
+14994	14994	40.998	-73.913	2	"US-9W, Closter, NJ 07624, USA"
+14995	14995	40.745	-74.046	1	"183 Webster Ave, Jersey City, NJ 07307, USA"
+14996	14996	40.746	-73.921	10	"418-4134 43rd St, Sunnyside, NY 11104, USA"
+14997	14997	40.58	-73.97	1	"425 Neptune Ave, Brooklyn, NY 11224, USA"
+14998	14998	40.784	-74.004	1	"11 Avenue At Port Imperial, West New York, NJ 07093, USA"
+14999	14999	40.796	-73.923	2	"30R Central Rd, New York, NY 10035, USA"
+15000	15000	40.645	-73.986	1	"160 Minna St, Brooklyn, NY 11218, USA"
+15001	15001	40.765	-0.144	5	"Unnamed Road, 12311 Torre de Arcas, Teruel, Spain"
+15002	15002	40.833	-73.893	1	"1415 Louis Nine Blvd, Bronx, NY 10459, USA"
+15003	15003	40.753	-74.012	2	"205 12th Ave, New York, NY 10011, USA"
+15004	15004	73.982	0	6	NA
+15005	15005	40.641	-73.97	8	"315 E 9th St, Brooklyn, NY 11218, USA"
+15006	15006	40.75	-73.876	2	"37-20 91st St, Jackson Heights, NY 11372, USA"
+15007	15007	40.736	-73.954	4	"145 Dupont St, Brooklyn, NY 11222, USA"
+15008	15008	40.705	-73.916	5	"398 Stanhope St, Brooklyn, NY 11237, USA"
+15009	15009	40.862	-73.896	1	"2486 Valentine Ave, Bronx, NY 10458, USA"
+15010	15010	40.677	-73.933	2	"67 Schenectady Ave, Brooklyn, NY 11213, USA"
+15011	15011	40.715	-73.847	6	"71-23 Harrow St, Flushing, NY 11375, USA"
+15012	15012	40.674	-73.98	2	"125 Garfield Pl, Brooklyn, NY 11215, USA"
+15013	15013	40.758	-73.891	2	"31-22 77th St, Flushing, NY 11370, USA"
+15014	15014	40.722	-73.805	3	"78-40 164th St, Fresh Meadows, NY 11366, USA"
+15015	15015	40.642	-73.965	1	"328 Marlborough Rd, Brooklyn, NY 11226, USA"
+15016	15016	40.743	-73.889	3	"42-10 76th St, Flushing, NY 11373, USA"
+15017	15017	42.864	-77.172	1	"3268 NY-5, Canandaigua, NY 14424, USA"
+15018	15018	40.666	-73.873	1	"2444-2462 Linden Blvd, Brooklyn, NY 11208, USA"
+15019	15019	40.685	-73.806	1	"138-07 111th Ave, Jamaica, NY 11435, USA"
+15020	15020	40.721	-73.827	1	"Van Wyck Expy, Flushing, NY 11367, USA"
+15021	15021	40.749	-74.024	2	"10 Sinatra Dr N, Hoboken, NJ 07030, USA"
+15022	15022	40.7	-74.009	2	"16 E River Bikeway, New York, NY 10038, USA"
+15023	15023	40.757	-73.953	9	"899 E Main St, New York, NY 10044, USA"
+15024	15024	40.685	-73.988	1	"151 Wyckoff St, Brooklyn, NY 11217, USA"
+15025	15025	40.798	-73.999	1	"2-98 79th St, North Bergen, NJ 07047, USA"
+15026	15026	40.709	-73.945	2	"170-184 Manhattan Ave, Brooklyn, NY 11206, USA"
+15027	15027	40.697	-73.968	1	"60 Washington Ave, Brooklyn, NY 11205, USA"
+15028	15028	40.74	-73.939	6	"44 49th Ave, Long Island City, NY 11101, USA"
+15029	15029	40.635	-73.969	2	"557 E 9th St, Brooklyn, NY 11218, USA"
+15030	15030	40.725	-74.02	1	"Holland Tunnel, New York, USA"
+15031	15031	40.679	-73.93	2	"1722-1752 Fulton St, Brooklyn, NY 11233, USA"
+15032	15032	40.73	-73.89	1	"53-43 73rd St, Flushing, NY 11378, USA"
+15033	15033	40.962	-73.805	1	"34 Lakeshore Dr, Eastchester, NY 10709, USA"
+15034	15034	40.683	-73.812	1	"130-6 111th Ave, South Ozone Park, NY 11420, USA"
+15035	15035	40.849	-73.917	1	"1750 Dr Martin Luther King Jr Blvd, Bronx, NY 10453, USA"
+15036	15036	40.743	-73.867	3	"47-03 Junction Blvd, Flushing, NY 11368, USA"
+15037	15037	40.878	-73.837	4	"3317 Baychester Ave, Bronx, NY 10469, USA"
+15038	15038	40.715	-73.913	1	"54-10 Flushing Ave, Flushing, NY 11378, USA"
+15039	15039	40.681	-73.941	4	"136 MacDonough St, Brooklyn, NY 11216, USA"
+15040	15040	40.76	-73.883	2	"30-53 85th St, Flushing, NY 11370, USA"
+15041	15041	40.863	-73.929	5	"19 Dongan Pl, New York, NY 10040, USA"
+15042	15042	40.667	-74.017	1	"5 Erie Basin, Brooklyn, NY 11231, USA"
+15043	15043	40.751	-73.9	4	"34-38 62nd St, Flushing, NY 11377, USA"
+15044	15044	40.667	-73.793	4	"146-1-146-51 NY-27, South Ozone Park, NY 11436, USA"
+15045	15045	40.679	-73.846	1	"105-39 92nd St, Jamaica, NY 11417, USA"
+15046	15046	40.608	-73.964	3	"1672 E 9th St, Brooklyn, NY 11223, USA"
+15047	15047	40.667	-73.996	2	"I-278, Brooklyn, NY 11232, USA"
+15048	15048	40.672	-73.946	2	"984 Sterling Pl, Brooklyn, NY 11213, USA"
+15049	15049	40.685	-74.074	5	"156-166 Chapel Ave, Jersey City, NJ 07305, USA"
+15050	15050	40.746	-73.85	3	"Zoo Path, Corona, NY 11368, USA"
+15051	15051	40.66	-73.93	2	"79 E 51st St, Brooklyn, NY 11203, USA"
+15052	15052	40.786	-73.947	3	"1761 3rd Ave, New York, NY 10029, USA"
+15053	15053	40.739	-73.867	10	"53-18 Junction Blvd, Flushing, NY 11373, USA"
+15054	15054	40.674	-73.941	6	"1069 Prospect Pl, Brooklyn, NY 11213, USA"
+15055	15055	40.872	-73.919	2	"583 W 215th St, New York, NY 10034, USA"
+15056	15056	40.676	-73.903	2	"Atlantic Ave, Brooklyn, NY 11207, USA"
+15057	15057	40.735	-73.959	1	"233 Franklin St, Brooklyn, NY 11222, USA"
+15058	15058	40.837	-73.939	3	"2097 Amsterdam Ave, New York, NY 10032, USA"
+15059	15059	40.656	-73.767	1	"Rockaway Blvd, Jamaica, NY 11434, USA"
+15060	15060	40.681	-73.696	1	"Southern State Pkwy, Valley Stream, NY 11580, USA"
+15061	15061	40.835	-73.948	1	"775 Riverside Dr, New York, NY 10032, USA"
+15062	15062	40.834	-73.935	1	"159-70 Harlem River Dr, New York, NY 10039, USA"
+15063	15063	40.743	-73.9	1	"42-0-42-26 65th St, Woodside, NY 11377, USA"
+15064	15064	40.971	-73.889	1	"1025 Warburton Ave, Yonkers, NY 10701, USA"
+15065	15065	40.86	-73.929	1	"69 Nagle Ave, New York, NY 10040, USA"
+15066	15066	40.665	-73.738	1	"240-33 Memphis Ave, Jamaica, NY 11422, USA"
+15067	15067	40.816	-73.968	1	"16 Hudson River Greenway, New York, NY 10027, USA"
+15068	15068	40.609	-73.964	2	"1631 E 9th St, Brooklyn, NY 11223, USA"
+15069	15069	40.737	-73.837	2	"Meadow Lake Dr, Forest Hills, NY 11375, USA"
+15070	15070	40.749	-73.96	3	"1 FDR Drive, New York, NY 10044, USA"
+15071	15071	40.69	-73.945	2	"253 Tompkins Ave, Brooklyn, NY 11216, USA"
+15072	15072	40.69	-73.808	1	"104-0 142nd St, Jamaica, NY 11435, USA"
+15073	15073	40.734	-73.938	1	"36-8 Review Ave, Long Island City, NY 11101, USA"
+15074	15074	40.657	-73.982	3	"523A 18th St, Brooklyn, NY 11215, USA"
+15075	15075	40.789	-73.965	1	"West Dr, New York, NY 10025, USA"
+15076	15076	40.706	-73.83	1	"119-51 Metropolitan Ave, Jamaica, NY 11415, USA"
+15077	15077	40.863	-73.93	2	"4672-4676 Broadway, New York, NY 10040, USA"
+15078	15078	40.811	-73.929	3	"208 Rider Ave, Bronx, NY 10451, USA"
+15079	15079	40.651	-73.981	1	"143 McDonald Ave, Brooklyn, NY 11218, USA"
+15080	15080	40.665	-73.926	1	"22 E 96th St, Brooklyn, NY 11212, USA"
+15081	15081	40.751	-74.028	1	"1132 Bloomfield St, Hoboken, NJ 07030, USA"
+15082	15082	40.794	-73.954	1	"East Dr, New York, NY 10029, USA"
+15083	15083	40.754	-73.873	1	"94-11 34th Rd, Flushing, NY 11372, USA"
+15084	15084	40.789	-74.024	1	"5665 John F. Kennedy Blvd, North Bergen, NJ 07047, USA"
+15085	15085	40.687	-74.024	1	"870-898 Gresham Rd, Brooklyn, NY 11231, USA"
+15086	15086	40.769	-74.006	5	"555 12th Ave, New York, NY 10019, USA"
+15087	15087	40.684	-73.946	1	"293 Jefferson Ave, Brooklyn, NY 11216, USA"
+15088	15088	40.909	-73.884	1	"35 Tibbetts Rd, Yonkers, NY 10705, USA"
+15089	15089	40.736	0	1	"CV-110, 44586 Peñarroya de Tastavíns, Teruel, Spain"
+15090	15090	43.95	-71.229	1	"Chocorua Mountain Hwy, Albany, NH 03818, USA"
+15091	15091	40.74	-73.936	1	"31-10 Hunters Point Ave, Long Island City, NY 11101, USA"
+15092	15092	40.722	-73.851	1	"68-54 Austin St, Flushing, NY 11375, USA"
+15093	15093	40.82	-73.933	1	"145th St Bridge, New York, NY 10001, USA"
+15094	15094	40.638	-73.741	1	"249-23 Rockaway Blvd, Jamaica, NY 11422, USA"
+15095	15095	40.714	-73.817	1	"141-28 Hoover Ave, Jamaica, NY 11435, USA"
+15096	15096	40.679	-73.994	1	"27A 2nd St, Brooklyn, NY 11231, USA"
+15097	15097	40.668	-73.859	1	"1426A Loring Ave, Brooklyn, NY 11208, USA"
+15098	15098	40.708	-73.836	1	"1-40 Audley St, Jamaica, NY 11418, USA"
+15099	15099	40.683	-73.853	1	"97-25-97-27 87th St, Ozone Park, NY 11416, USA"
+15100	15100	40.728	-73.864	1	"63-50 Wetherole St, Rego Park, NY 11374, USA"
+15101	15101	40.764	-73.89	1	"24-16 79th St, Flushing, NY 11370, USA"
+15102	15102	40.662	-73.937	1	"790 E New York Ave, Brooklyn, NY 11203, USA"
+15103	15103	40.776	-73.876	4	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+15104	15104	40.68	-73.992	2	"327 Hoyt St, Brooklyn, NY 11231, USA"
+15105	15105	40.771	-73.896	2	"20-35 Hazen St, Flushing, NY 11370, USA"
+15106	15106	40.713	-73.906	1	"59-1-59-99 Metropolitan Ave, Ridgewood, NY 11385, USA"
+15107	15107	40.856	-73.939	2	"NY-9A, New York, NY 10033, USA"
+15108	15108	40.775	-73.974	1	"West Dr, New York, NY 10024, USA"
+15109	15109	40.767	-74.022	2	"Lincoln Tunnel, Weehawken, NJ 07086, USA"
+15110	15110	37.031	-75.349	1	NA
+15111	15111	40.694	-73.976	1	"130-138 N Portland Ave, Brooklyn, NY 11205, USA"
+15112	15112	40.662	-73.723	1	"145 Green Acres Rd S, Valley Stream, NY 11581, USA"
+15113	15113	40.718	-73.843	5	"1 Bye St, Flushing, NY 11375, USA"
+15114	15114	40.682	-73.756	1	"123-20-123-26 Grayson St, St. Albans, NY 11413, USA"
+15115	15115	40.861	-73.924	2	"177 Nagle Ave, New York, NY 10034, USA"
+15116	15116	40.737	-74.45	1	"479 Green Village Rd, Green Village, NJ 07935, USA"
+15117	15117	40.741	-73.941	1	"27-51-27-99 49th Ave, Long Island City, NY 11101, USA"
+15118	15118	40.852	-73.865	1	"2001-2071 Wallace Ave, Bronx, NY 10462, USA"
+15119	15119	40.63	-73.795	3	"Perimeter Rd, Jamaica, NY 11430, USA"
+15120	15120	40.753	-73.822	3	"139-14-139-98 Elder Ave, Flushing, NY 11355, USA"
+15121	15121	40.742	-73.946	1	"24 49th Ave, Long Island City, NY 11101, USA"
+15122	15122	40.733	-73.919	1	"51-78 48th St, Flushing, NY 11377, USA"
+15123	15123	40.612	-73.923	1	"2009 E 53rd St, Brooklyn, NY 11234, USA"
+15124	15124	40.757	-73.942	3	"38-58A 12th St, Long Island City, NY 11101, USA"
+15125	15125	40.635	-73.97	2	"611 E 8th St, Brooklyn, NY 11218, USA"
+15126	15126	40.824	-73.836	1	"775-797 I-678, Bronx, NY 10465, USA"
+15127	15127	40.635	-74.002	1	"5515 Fort Hamilton Pkwy, Brooklyn, NY 11219, USA"
+15128	15128	40.772	-74.213	1	"175 Prospect St, East Orange, NJ 07017, USA"
+15129	15129	40.803	-73.167	6	"21 Halsey St, Islandia, NY 11749, USA"
+15130	15130	40.793	-73.98	3	"NY-9A, New York, NY 10024, USA"
+15131	15131	40.727	-73.737	1	"91-15-91-23 Winchester Blvd, Queens Village, NY 11428, USA"
+15132	15132	40.729	-73.915	1	"56-01 55th Ave, Flushing, NY 11378, USA"
+15133	15133	40.757	-73.99	10022	"625-659 8th Ave, New York, NY 10018, USA"
+15134	15134	40.757	-73.975	12899	"300 Park Ave, New York, NY 10022, USA"
+15135	15135	40.782	-73.981	5628	"2163 Broadway, New York, NY 10024, USA"
+15136	15136	40.753	-73.97	6503	"St. Boniface's Church, New York, NY 10017, USA"
+15137	15137	40.755	-73.968	3332	"301 E 50th St, New York, NY 10022, USA"
+15138	15138	40.771	-73.877	181	"94th St & Grand Central Pkwy, East Elmhurst, NY 11371, USA"
+15139	15139	40.795	-73.972	2182	"2565 Broadway, New York, NY 10025, USA"
+15140	15140	40.757	-73.97	6163	"850 3rd Ave, New York, NY 10022, USA"
+15141	15141	40.746	-74.001	788	"360 W 23rd St, New York, NY 10011, USA"
+15142	15142	40.744	-74	1231	"304 W 21st St, New York, NY 10011, USA"
+15143	15143	40.758	-73.976	4321	"22 E 50th St, New York, NY 10022, USA"
+15144	15144	40.815	-73.958	756	"3180 Broadway, New York, NY 10027, USA"
+15145	15145	40.775	-73.954	3049	"1567 2nd Ave, New York, NY 10028, USA"
+15146	15146	40.761	-73.974	2807	"16 E 55th St, New York, NY 10022, USA"
+15147	15147	40.642	-73.784	9	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+15148	15148	40.753	-73.969	704	"305 E 47th St, New York, NY 10017, USA"
+15149	15149	40.744	-73.976	1366	"301 E 33rd St, New York, NY 10016, USA"
+15150	15150	40.778	-73.955	3634	"1498 3rd Ave, New York, NY 10028, USA"
+15151	15151	40.808	-73.961	113	"1160 Amsterdam Ave, New York, NY 10027, USA"
+15152	15152	40.745	-74.006	1444	"140 10th Ave, New York, NY 10011, USA"
+15153	15153	40.742	-73.985	5989	"345 Park Ave S, New York, NY 10010, USA"
+15154	15154	40.732	-73.997	791	"14 Washington Square N, New York, NY 10011, USA"
+15155	15155	40.746	-73.985	5313	"20 E 31st St, New York, NY 10016, USA"
+15156	15156	40.736	-73.989	2415	"101 E 16th St, New York, NY 10003, USA"
+15157	15157	40.814	-73.948	40	"2450 Frederick Douglass Blvd, New York, NY 10027, USA"
+15158	15158	40.759	-73.994	2549	"450 W 42nd St, New York, NY 10036, USA"
+15159	15159	40.793	-73.973	4269	"2508 Broadway, New York, NY 10025, USA"
+15160	15160	40.761	-73.969	5552	"705 Lexington Ave, New York, NY 10022, USA"
+15161	15161	40.786	-73.955	1462	"1345-1355 Madison Ave, New York, NY 10128, USA"
+15162	15162	40.768	-73.929	276	"212-2198 30th Dr, Astoria, NY 11102, USA"
+15163	15163	40.807	-73.942	354	"2040 5th Ave, New York, NY 10035, USA"
+15164	15164	40.776	-73.96	1531	"911 Park Ave, New York, NY 10075, USA"
+15165	15165	40.747	-73.988	1730	"1226 Broadway, New York, NY 10001, USA"
+15166	15166	40.732	-73.996	1650	"2 E 8th St, New York, NY 10003, USA"
+15167	15167	40.767	-73.956	2530	"407 E 71st St, New York, NY 10021, USA"
+15168	15168	40.728	-73.993	1327	"393 Lafayette St, New York, NY 10003, USA"
+15169	15169	40.769	-73.966	516	"49 E 68th St, New York, NY 10065, USA"
+15170	15170	40.74	-74.006	7390	"16 9th Ave, New York, NY 10014, USA"
+15171	15171	40.847	-73.901	1	"1860 Webster Ave, Bronx, NY 10457, USA"
+15172	15172	40.782	-73.954	1804	"1356 Lexington Ave, New York, NY 10128, USA"
+15173	15173	40.745	-73.994	3166	"152 W 25th St, New York, NY 10001, USA"
+15174	15174	40.645	-73.781	3343	"Van Wyck Expy, Jamaica, NY 11430, USA"
+15175	15175	40.77	-73.658	4	"201-223 I U Willets Rd, Albertson, NY 11507, USA"
+15176	15176	40.762	-73.988	6712	"322 W 49th St, New York, NY 10019, USA"
+15177	15177	40.76	-73.973	4181	"56 E 54th St, New York, NY 10022, USA"
+15178	15178	40.75	-73.938	137	"28-11-28-99 Queens Plaza N, Long Island City, NY 11101, USA"
+15179	15179	40.753	-73.977	4503	"190 Park Ave, New York, NY 10017, USA"
+15180	15180	40.761	-73.983	6849	"135 W 50th St, New York, NY 10020, USA"
+15181	15181	40.643	-73.789	1310	"312 Federal Cir, Jamaica, NY 11430, USA"
+15182	15182	40.741	-73.99	1953	"172 5th Ave, New York, NY 10010, USA"
+15183	15183	40.786	-73.972	1436	"50 W 86th St, New York, NY 10024, USA"
+15184	15184	40.757	-73.967	4532	"1007-1009 2nd Ave, New York, NY 10022, USA"
+15185	15185	40.788	-73.967	1634	"2 W 90th St, New York, NY 10024, USA"
+15186	15186	40.719	-73.99	2533	"79 Delancey St, New York, NY 10002, USA"
+15187	15187	40.703	-74.013	798	"34-50 Whitehall St, New York, NY 10004, USA"
+15188	15188	40.709	-74.012	862	"10 Thames St, New York, NY 10006, USA"
+15189	15189	40.804	-73.956	1292	"301 W 115th St, New York, NY 10026, USA"
+15190	15190	40.756	-73.994	2884	"506 9th Ave, New York, NY 10018, USA"
+15191	15191	40.694	-73.989	1261	"360 Adams St, Brooklyn, NY 11201, USA"
+15192	15192	40.741	-73.998	1994	"126 7th Ave, New York, NY 10011, USA"
+15193	15193	40.718	-73.944	4	"182 Frost St, Brooklyn, NY 11211, USA"
+15194	15194	40.75	-73.981	6016	"22 E 38th St, New York, NY 10016, USA"
+15195	15195	40.708	-74.003	803	"114-126 Beekman St, New York, NY 10038, USA"
+15196	15196	40.72	-74.007	197	"25 N Moore St, New York, NY 10013, USA"
+15197	15197	40.712	-73.991	4	"1962 Queen St, New York, NY 10002, USA"
+15198	15198	40.763	-73.965	1498	"1045 3rd Ave, New York, NY 10065, USA"
+15199	15199	40.765	-73.973	2522	"71507 Grand Army Plaza, New York, NY 10019, USA"
+15200	15200	40.682	-73.959	4	"1071 Fulton St, Brooklyn, NY 11238, USA"
+15201	15201	40.771	-73.95	1594	"504 E 79th St, New York, NY 10075, USA"
+15202	15202	40.767	-73.953	2241	"502 E 73rd St, New York, NY 10021, USA"
+15203	15203	40.736	-74.006	1980	"573 Hudson St, New York, NY 10014, USA"
+15204	15204	40.778	-73.978	2103	"65 W 73rd St, New York, NY 10023, USA"
+15205	15205	40.784	-73.947	1181	"1854 2nd Ave, New York, NY 10128, USA"
+15206	15206	40.808	-73.941	292	"2069 5th Ave, New York, NY 10035, USA"
+15207	15207	40.765	-73.947	65	"653-699 Main St, New York, NY 10044, USA"
+15208	15208	40.774	-73.981	2674	"7 Lincoln Square, New York, NY 10023, USA"
+15209	15209	40.726	-73.984	1874	"107 Avenue A, New York, NY 10009, USA"
+15210	15210	40.824	-73.952	523	"3462 Broadway, New York, NY 10031, USA"
+15211	15211	40.776	-73.911	821	"22-06 31st St, Long Island City, NY 11105, USA"
+15212	15212	40.733	-73.991	1947	"824 Broadway, New York, NY 10003, USA"
+15213	15213	40.77	-73.98	1223	"21-23 Central Park West, New York, NY 10023, USA"
+15214	15214	40.696	-73.984	409	"152 Tillary St, Brooklyn, NY 11201, USA"
+15215	15215	40.711	-73.853	2	"100-03 Metropolitan Ave, Flushing, NY 11375, USA"
+15216	15216	40.728	-73.988	2173	"118 2nd Ave, New York, NY 10003, USA"
+15217	15217	40.776	-73.958	1405	"1187 Lexington Ave, New York, NY 10028, USA"
+15218	15218	40.693	-73.973	58	"154 Carlton Ave, Brooklyn, NY 11205, USA"
+15219	15219	40.776	-73.955	293	"215 E 82nd St, New York, NY 10028, USA"
+15220	15220	40.759	-73.966	1682	"1075 2nd Ave, New York, NY 10022, USA"
+15221	15221	40.777	-73.946	2858	"1670 York Ave, New York, NY 10128, USA"
+15222	15222	40.74	-73.99	945	"10 E 21st St, New York, NY 10010, USA"
+15223	15223	40.737	-74.005	1726	"4 8th Ave, New York, NY 10014, USA"
+15224	15224	40.768	-73.923	170	"28-21-28-99 29th St, Astoria, NY 11102, USA"
+15225	15225	40.793	-73.964	694	"372-381 Central Park West, New York, NY 10025, USA"
+15226	15226	40.707	-74.007	2274	"99 Maiden Ln, New York, NY 10038, USA"
+15227	15227	40.738	-73.973	157	"35 Waterside Plaza, New York, NY 10010, USA"
+15228	15228	40.791	-73.945	218	"1909 3rd Ave, New York, NY 10029, USA"
+15229	15229	40.712	-73.994	33	"48A Market St, New York, NY 10002, USA"
+15230	15230	40.764	-73.954	967	"521 E 68th St, New York, NY 10065, USA"
+15231	15231	40.73	-74.002	3063	"290 Ave of the Americas, New York, NY 10014, USA"
+15232	15232	40.692	-73.998	55	"41 State St, Brooklyn, NY 11201, USA"
+15233	15233	40.749	-73.97	1310	"351-399 E 42nd St, New York, NY 10017, USA"
+15234	15234	40.709	-74.013	1491	"123 Greenwich St, New York, NY 10006, USA"
+15235	15235	40.793	-73.974	489	"258 W 93rd St, New York, NY 10025, USA"
+15236	15236	40.711	-74.004	241	"17 Frankfort St, New York, NY 10038, USA"
+15237	15237	40.78	-73.916	39	"21-55 Ditmars Blvd, Long Island City, NY 11105, USA"
+15238	15238	40.746	-73.982	4432	"1 Park Ave, New York, NY 10016, USA"
+15239	15239	40.8	-73.965	140	"142 W 106th St, New York, NY 10025, USA"
+15240	15240	40.804	-73.955	467	"252 W 116th St, New York, NY 10026, USA"
+15241	15241	40.803	-73.934	1182	"225 E 125th St, New York, NY 10035, USA"
+15242	15242	40.772	-73.981	373	"29 W 64th St, New York, NY 10023, USA"
+15243	15243	40.764	-73.964	1407	"213 E 63rd St, New York, NY 10065, USA"
+15244	15244	40.715	-74.002	1243	"140-146 Worth St, New York, NY 10013, USA"
+15245	15245	40.818	-73.942	68	"201-203 W 139th St, New York, NY 10030, USA"
+15246	15246	40.755	-73.964	685	"420 E 53rd St, New York, NY 10022, USA"
+15247	15247	40.642	-73.79	94	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+15248	15248	40.767	-73.876	132	"23-69-23-99 94th St, East Elmhurst, NY 11369, USA"
+15249	15249	40.704	-74.012	1672	"20 Stone St, New York, NY 10004, USA"
+15250	15250	40.738	-73.977	757	"425 E 25th St, New York, NY 10010, USA"
+15251	15251	40.714	-73.824	18	"10 82nd Ave, Briarwood, NY 11435, USA"
+15252	15252	40.725	-73.994	2376	"302-306 Mott St, New York, NY 10012, USA"
+15253	15253	40.774	-73.954	1195	"301 E 80th St, New York, NY 10075, USA"
+15254	15254	40.725	-73.998	775	"583 Broadway, New York, NY 10012, USA"
+15255	15255	40.655	-73.808	33	"130th Pl & I-678 & S Service Rd, Jamaica, NY 11430, USA"
+15256	15256	40.823	-73.953	813	"3431 Broadway, New York, NY 10031, USA"
+15257	15257	40.78	-73.96	885	"17 E 84th St, New York, NY 10028, USA"
+15258	15258	40.796	-73.95	1181	"1270-1274 5th Ave, New York, NY 10029, USA"
+15259	15259	40.778	-73.983	452	"212 W 71st St, New York, NY 10023, USA"
+15260	15260	40.757	-73.965	559	"345 E 54th St, New York, NY 10022, USA"
+15261	15261	40.786	-73.971	929	"31 W 86th St, New York, NY 10024, USA"
+15262	15262	40.78	-73.974	339	"1-15 W 77th St, New York, NY 10024, USA"
+15263	15263	40.79	-73.969	548	"76 W 92nd St, New York, NY 10025, USA"
+15264	15264	40.796	-73.965	105	"833-835 Columbus Ave, New York, NY 10025, USA"
+15265	15265	40.794	-73.97	1327	"151 W 96th St, New York, NY 10025, USA"
+15266	15266	40.78	-73.957	1908	"100 E 86th St, New York, NY 10028, USA"
+15267	15267	40.772	-73.868	174	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+15268	15268	40.696	-73.991	1017	"231-249 Cadman Plaza W, Brooklyn, NY 11201, USA"
+15269	15269	40.692	-73.984	148	"106-124 Willoughby St, Brooklyn, NY 11201, USA"
+15270	15270	40.741	-73.898	30	"6627-6711 Queens Blvd, Woodside, NY 11377, USA"
+15271	15271	40.713	-73.941	32	"63 Bushwick Ave, Brooklyn, NY 11211, USA"
+15272	15272	40.742	-73.996	423	"145 W 20th St, New York, NY 10011, USA"
+15273	15273	40.79	-73.96	45	"97th St Transverse, New York, NY 10029, USA"
+15274	15274	40.758	-73.962	988	"419 E 57th St, New York, NY 10022, USA"
+15275	15275	40.703	-73.817	103	"1117 Van Wyck Expy, Richmond Hill, NY 11418, USA"
+15276	15276	40.718	-73.992	60	"106 Eldridge St, New York, NY 10002, USA"
+15277	15277	40.716	-73.833	54	"116-21 Queens Blvd, Forest Hills, NY 11375, USA"
+15278	15278	40.743	-74.003	300	"354 W 18th St, New York, NY 10011, USA"
+15279	15279	40.802	-73.949	248	"130 Malcolm X Blvd, New York, NY 10026, USA"
+15280	15280	40.702	-74.012	785	"1 New York Plaza, 1 FDR Drive, New York, NY 10004, USA"
+15281	15281	40.721	-73.982	605	"346 E Houston St, New York, NY 10009, USA"
+15282	15282	40.727	-73.997	599	"92-112 Washington Square Village, New York, NY 10012, USA"
+15283	15283	40.719	-73.957	232	"154 N 9th St, Brooklyn, NY 11249, USA"
+15284	15284	40.731	-73.975	69	"287 Avenue C, New York, NY 10009, USA"
+15285	15285	40.688	-73.987	346	"345 Atlantic Ave, Brooklyn, NY 11201, USA"
+15286	15286	40.718	-74.01	212	"20 Jay St, New York, NY 10013, USA"
+15287	15287	40.759	-73.967	685	"222 E 56th St, New York, NY 10022, USA"
+15288	15288	40.775	-73.923	135	"Robert F. Kennedy Bridge, Astoria, NY 11102, USA"
+15289	15289	40.744	-73.956	56	"48-21 5th St, Long Island City, NY 11101, USA"
+15290	15290	40.747	-73.976	912	"E 37th St & I-495, New York, NY 10016, USA"
+15291	15291	40.813	-73.945	60	"2225 Adam Clayton Powell Jr Blvd, New York, NY 10027, USA"
+15292	15292	40.704	-73.824	7	"128-1-128-99 Metropolitan Ave, Kew Gardens, NY 11415, USA"
+15293	15293	40.763	-73.958	188	"421 E 65th St, New York, NY 10065, USA"
+15294	15294	40.76	-73.99	843	"341 W 45th St, New York, NY 10036, USA"
+15295	15295	40.704	-74.013	1268	"2-6 Stone St, New York, NY 10004, USA"
+15296	15296	40.679	-73.95	45	"43-67 Herkimer Pl, Brooklyn, NY 11216, USA"
+15297	15297	40.8	-73.962	555	"965 Columbus Ave, New York, NY 10025, USA"
+15298	15298	40.741	-73.992	287	"29 W 21st St, New York, NY 10010, USA"
+15299	15299	40.755	-73.853	13	"Grand Central Pkwy, Corona, NY 11368, USA"
+15300	15300	40.715	-73.975	15	"East River Promenade, New York, NY 10002, USA"
+15301	15301	40.827	-73.95	547	"3552 Broadway, New York, NY 10031, USA"
+15302	15302	40.765	-73.953	127	"535 E 70th St, New York, NY 10021, USA"
+15303	15303	40.772	-73.904	13	"21-67 42nd St, Long Island City, NY 11105, USA"
+15304	15304	40.754	-73.997	370	"419 W 34th St, New York, NY 10001, USA"
+15305	15305	40.794	-73.974	1897	"700 West End Ave, New York, NY 10025, USA"
+15306	15306	40.717	-73.959	569	"135 N 5th St, Brooklyn, NY 11249, USA"
+15307	15307	40.728	-73.976	243	"214-228 Avenue C, New York, NY 10009, USA"
+15308	15308	40.839	-73.942	114	"3931 Broadway, New York, NY 10032, USA"
+15309	15309	40.801	-73.957	148	"241-257 W 111th St, New York, NY 10026, USA"
+15310	15310	40.718	-73.999	173	"121 Baxter St, New York, NY 10013, USA"
+15311	15311	40.769	-73.974	99	"1802 65th St Transverse, New York, NY 10065, USA"
+15312	15312	40.705	-73.807	1	"148-25 89th Ave, Jamaica, NY 11435, USA"
+15313	15313	40.769	-73.908	37	"96-0 Astoria Blvd N, Astoria, NY 11105, USA"
+15314	15314	40.722	-74.001	257	"453 Broome St, New York, NY 10013, USA"
+15315	15315	40.788	-73.974	459	"166 W 87th St, New York, NY 10024, USA"
+15316	15316	40.81	-73.962	1269	"Northwest Corner Science Building, 550 W 120th St, New York, NY 10027, USA"
+15317	15317	40.808	-73.965	215	"609 W 115th St, New York, NY 10025, USA"
+15318	15318	40.585	-73.959	1	"3141 Shore Pkwy, Brooklyn, NY 11235, USA"
+15319	15319	40.799	-73.939	119	"2155 3rd Ave, New York, NY 10035, USA"
+15320	15320	40.825	-73.94	29	"2796 Frederick Douglass Blvd, New York, NY 10039, USA"
+15321	15321	40.727	-74.008	92	"323 Hudson St, New York, NY 10013, USA"
+15322	15322	40.652	-73.786	118	"JFK Expressway, Jamaica, NY 11430, USA"
+15323	15323	40.788	-73.938	111	"275 FDR Drive, New York, NY 10029, USA"
+15324	15324	40.764	-73.958	838	"1224 1st Avenue, New York, NY 10065, USA"
+15325	15325	40.707	-74.011	201	"New York Stock Exchange, New York, NY 10005, USA"
+15326	15326	40.753	0	21	"Unnamed Road, 44586 Peñarroya de Tastavíns, Teruel, Spain"
+15327	15327	40.842	-73.943	87	"710 W 168th St, New York, NY 10032, USA"
+15328	15328	40.737	-73.98	386	"321 E 22nd St, New York, NY 10010, USA"
+15329	15329	40.725	-74.001	291	"423 W Broadway, New York, NY 10012, USA"
+15330	15330	40.78	-73.978	126	"113 W 75th St, New York, NY 10023, USA"
+15331	15331	40.667	-73.798	77	"135-25 140th St, Jamaica, NY 11436, USA"
+15332	15332	40.769	-73.887	71	"25 Bowery Bay Blvd, Flushing, NY 11371, USA"
+15333	15333	40.742	-73.973	50	"270841-278937 FDR Drive, New York, NY 10016, USA"
+15334	15334	40.709	-73.821	35	"Van Wyck Expy, Kew Gardens, NY 11415, USA"
+15335	15335	40.751	-74.005	597	"260 11th Ave, New York, NY 10001, USA"
+15336	15336	40.795	-73.939	81	"301-315 E 113th St, New York, NY 10029, USA"
+15337	15337	40.709	-73.82	89	"Van Wyck Expy, Kew Gardens, NY 11415, USA"
+15338	15338	40.816	-73.96	242	"550 Riverside Dr, New York, NY 10027, USA"
+15339	15339	40.703	-73.93	8	"85-105 George St, Brooklyn, NY 11206, USA"
+15340	15340	40.734	-73.922	127	"Queens Midtown Expy, Maspeth, NY 11378, USA"
+15341	15341	40.794	-73.932	96	"E 116th St & FDR Drive, New York, NY 10029, USA"
+15342	15342	40.776	-73.924	34	"Robert F. Kennedy Bridge, Astoria, NY 11102, USA"
+15343	15343	40.724	-73.94	7	"30 Sutton St, Brooklyn, NY 11222, USA"
+15344	15344	40.717	-74.001	216	"99-113 White St, New York, NY 10013, USA"
+15345	15345	40.715	-73.99	235	"2-26 Essex St, New York, NY 10002, USA"
+15346	15346	40.776	-73.986	130	"142 West End Ave, New York, NY 10023, USA"
+15347	15347	40.715	-74.001	121	"148-152 Worth St, New York, NY 10013, USA"
+15348	15348	40.72	-73.956	108	"144 N 11th St, Brooklyn, NY 11249, USA"
+15349	15349	40.726	-74.007	332	"68 Vandam St, New York, NY 10013, USA"
+15350	15350	40.844	-73.91	6	"155 E 173rd St, Bronx, NY 10457, USA"
+15351	15351	40.83	-73.948	834	"3651 Broadway, New York, NY 10031, USA"
+15352	15352	40.651	-73.807	32	"Joseph Hock Memorial Dr, Jamaica, NY 11430, USA"
+15353	15353	40.743	-73.847	1	"56-9 Grand Central Pkwy, Corona, NY 11368, USA"
+15354	15354	40.714	-74.004	240	"2 Lafayette St, New York, NY 10007, USA"
+15355	15355	40.719	-73.987	248	"114 Norfolk St, New York, NY 10002, USA"
+15356	15356	40.763	-73.991	198	"425 W 48th St, New York, NY 10036, USA"
+15357	15357	40.762	-73.861	12	"109-15-109-17 Ditmars Blvd, East Elmhurst, NY 11369, USA"
+15358	15358	40.691	-73.993	48	"24 Schermerhorn St, Brooklyn, NY 11201, USA"
+15359	15359	40.648	-73.794	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+15360	15360	40.704	-74.015	129	"17 State Street, New York, NY 10004, USA"
+15361	15361	40.749	-73.892	86	"73-1-73-99 37th Ave, Jackson Heights, NY 11372, USA"
+15362	15362	40.715	-73.961	245	"153 N 1st St, Brooklyn, NY 11249, USA"
+15363	15363	40.708	-73.999	83	"Brooklyn Bridge, New York, NY 10038, USA"
+15364	15364	40.803	-73.935	332	"224 E 125th St, New York, NY 10035, USA"
+15365	15365	40.676	-74.001	170	"I-278, Brooklyn, NY 11231, USA"
+15366	15366	40.692	-73.983	241	"138 Willoughby St, Brooklyn, NY 11201, USA"
+15367	15367	40.681	-73.845	47	"94-07 94th St, Jamaica, NY 11416, USA"
+15368	15368	40.686	-73.847	7	"95-39 Woodhaven Blvd, Jamaica, NY 11416, USA"
+15369	15369	40.763	-73.995	129	"529 W 46th St, New York, NY 10036, USA"
+15370	15370	40.767	-73.992	43	"526 W 53rd St, New York, NY 10019, USA"
+15371	15371	40.731	-73.985	247	"311 E 12th St, New York, NY 10003, USA"
+15372	15372	40.771	-73.861	32	"Delta Departures Rd, East Elmhurst, NY 11371, USA"
+15373	15373	40.751	-73.896	14	"34-54 70th St, Woodside, NY 11377, USA"
+15374	15374	40.728	-73.98	187	"537 E 11th St, New York, NY 10009, USA"
+15375	15375	40.772	-73.927	17	"18-10 Astoria Blvd, Long Island City, NY 11102, USA"
+15376	15376	40.724	-73.98	97	"629 E 6th St, New York, NY 10009, USA"
+15377	15377	40.704	-74.017	29	"New York Korean War Veterans Memorial, New York, NY 10004, USA"
+15378	15378	40.73	-74.011	21	"92 Hudson River Greenway, New York, NY 10014, USA"
+15379	15379	40.724	-73.978	24	"247 E 7th St, New York, NY 10009, USA"
+15380	15380	40.721	-73.98	89	"290 E 3rd St, New York, NY 10009, USA"
+15381	15381	40.696	-73.973	26	"Brooklyn Queens Expy, Brooklyn, NY 11205, USA"
+15382	15382	40.736	-73.928	83	"Queens Midtown Expy, Long Island City, NY 11101, USA"
+15383	15383	40.745	-73.97	9	"E River Esplanade, New York, NY 10016, USA"
+15384	15384	40.807	-73.927	40	"41 Bruckner Blvd, Bronx, NY 10454, USA"
+15385	15385	40.729	-73.997	170	"Schwartz Plaza, New York, NY 10012, USA"
+15386	15386	40.75	-73.898	26	"35-12 65th St, Flushing, NY 11377, USA"
+15387	15387	40.752	-73.938	181	"4041 27th St, Long Island City, NY 11101, USA"
+15388	15388	40.731	-73.954	23	"169 Kent St, Brooklyn, NY 11222, USA"
+15389	15389	40.711	-73.947	39	"202 Leonard St, Brooklyn, NY 11206, USA"
+15390	15390	40.705	-74.152	1	"50 Port St, Newark, NJ 07114, USA"
+15391	15391	40.756	-73.929	91	"32-02 36th Ave, Long Island City, NY 11106, USA"
+15392	15392	40.776	-73.954	320	"238 E 83rd St, New York, NY 10028, USA"
+15393	15393	40.673	-73.968	18	"25 Eastern Pkwy, Brooklyn, NY 11238, USA"
+15394	15394	40.755	-73.833	4	"132-03 Sanford Ave, Flushing, NY 11355, USA"
+15395	15395	40.799	-73.933	35	"2340 1st Avenue, New York, NY 10035, USA"
+15396	15396	40.768	-73.992	263	"550-598 W 54th St, New York, NY 10019, USA"
+15397	15397	40.684	-73.802	2	"141-12-141-16 Linden Blvd, Jamaica, NY 11436, USA"
+15398	15398	40.716	-73.951	71	"Union Ave & I-278 & Meeker Ave, Brooklyn, NY 11211, USA"
+15399	15399	40.7	-73.987	80	"83-95 Sands St, Brooklyn, NY 11201, USA"
+15400	15400	40.669	-73.99	65	"482 4th Ave, Brooklyn, NY 11215, USA"
+15401	15401	40.737	-73.994	290	"10 W 15th St, New York, NY 10011, USA"
+15402	15402	40.719	-74.004	162	"39 Walker St, New York, NY 10013, USA"
+15403	15403	40.715	-73.957	132	"128-142 Roebling St, Brooklyn, NY 11211, USA"
+15404	15404	40.733	-73.866	24	"Horace Harding Expy, Rego Park, NY 11374, USA"
+15405	15405	40.73	-73.927	11	"Brooklyn Queens Expy, New York, NY, USA"
+15406	15406	40.742	-73.925	21	"39-39 47th Ave, Long Island City, NY 11104, USA"
+15407	15407	40.79	-73.942	58	"308 E 106th St, New York, NY 10029, USA"
+15408	15408	40.772	-73.864	90	"E End Rd, East Elmhurst, NY 11371, USA"
+15409	15409	40.821	-73.944	31	"308 W 142nd St, New York, NY 10030, USA"
+15410	15410	40.856	-73.874	1	"Bronx and Pelham Pkwy, Bronx, NY 10467, USA"
+15411	15411	40.764	-73.923	143	"31-8-31-14 31st Ave, Astoria, NY 11106, USA"
+15412	15412	40.724	-74.009	109	"125 Watts St, New York, NY 10013, USA"
+15413	15413	40.745	-73.967	7	"Queens Midtown Tunnel, New York, NY, USA"
+15414	15414	40.734	-73.994	279	"8 E 12th St, New York, NY 10003, USA"
+15415	15415	40.748	-73.936	22	"30 Queens Blvd, Long Island City, NY 11101, USA"
+15416	15416	40.756	-73.927	8	"35-40-35-44 34th St, Astoria, NY 11106, USA"
+15417	15417	40.731	-73.861	2	"62-66-62-98 97th St, Rego Park, NY 11374, USA"
+15418	15418	40.746	-74.009	25	"59 Chelsea Piers, New York, NY 10011, USA"
+15419	15419	40.665	-73.802	101	"Van Wyck Expy, Jamaica, NY 11430, USA"
+15420	15420	40.771	-73.925	20	"27-15 23rd St, Astoria, NY 11102, USA"
+15421	15421	40.677	-73.992	12	"120-122 M N Nagar 3rd St, Brooklyn, NY 11231, USA"
+15422	15422	40.655	-73.807	73	"9 N Service Rd, Jamaica, NY 11430, USA"
+15423	15423	40.771	-73.859	1	"Delta Departures Rd, East Elmhurst, NY 11371, USA"
+15424	15424	40.768	-73.927	32	"23-12 30th Rd, Long Island City, NY 11102, USA"
+15425	15425	40.821	-73.956	9	"622 W 136th St, New York, NY 10031, USA"
+15426	15426	40.821	-73.922	1	"Concourse Village E, Bronx, NY 10451, USA"
+15427	15427	40.818	-73.928	7	"492 Walton Ave, Bronx, NY 10451, USA"
+15428	15428	40.662	-73.803	13	"Van Wyck Expy, Jamaica, NY 11430, USA"
+15429	15429	40.704	-73.819	6	"135-11 Hillside Avenue, Jamaica, NY 11418, USA"
+15430	15430	40.662	-73.93	10	"71 Remsen Ave, Brooklyn, NY 11212, USA"
+15431	15431	40.64	-73.785	27	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+15432	15432	40.804	-73.968	47	"309-399 W 109th St, New York, NY 10025, USA"
+15433	15433	40.847	-73.935	6	"1352 St Nicholas Ave, New York, NY 10033, USA"
+15434	15434	40.675	-73.997	13	"230 Huntington St, Brooklyn, NY 11231, USA"
+15435	15435	40.742	-73.895	3	"69-17 43rd Ave, Flushing, NY 11377, USA"
+15436	15436	40.51	-74.262	4	"27 Commerce St, Perth Amboy, NJ 08861, USA"
+15437	15437	40.764	-73.829	6	"137-45 Northern Blvd, Flushing, NY 11354, USA"
+15438	15438	40.771	-73.958	135	"232 E 75th St, New York, NY 10021, USA"
+15439	15439	40.794	-73.976	45	"210 Riverside Dr, New York, NY 10025, USA"
+15440	15440	40.755	-73.824	2	"140-11 Ash Ave, Flushing, NY 11355, USA"
+15441	15441	40.783	-73.954	114	"114-116 E 91st St, New York, NY 10128, USA"
+15442	15442	40.674	-73.973	7	"60 8th Ave, Brooklyn, NY 11217, USA"
+15443	15443	40.885	-73.905	3	"3456 Irwin Ave, Bronx, NY 10463, USA"
+15444	15444	40.789	-73.972	46	"113 W 89th St, New York, NY 10024, USA"
+15445	15445	40.622	-73.973	1	"1150 E 4th St, Brooklyn, NY 11230, USA"
+15446	15446	40.806	-73.949	9	"149 W 121st St, New York, NY 10027, USA"
+15447	15447	40.798	-73.922	66	"New York State Reference Rte 900G & Robert F. Kennedy Bridge & I-278, New York, NY 10035, USA"
+15448	15448	40.651	-73.756	15	"230-59 Rockaway Blvd, Jamaica, NY 11413, USA"
+15449	15449	40.682	-73.935	1	"272-296 MacDonough St, Brooklyn, NY 11233, USA"
+15450	15450	40.724	-73.937	26	"22 Cherry St, Brooklyn, NY 11222, USA"
+15451	15451	40.467	-73.988	1	"Sandy Hook Multi-Use Path, Highlands, NJ 07732, USA"
+15452	15452	40.772	-73.969	27	"East Dr, New York, NY 10065, USA"
+15453	15453	40.65	-73.805	72	"S Service Rd, Jamaica, NY 11430, USA"
+15454	15454	40.682	-74.005	8	"101 Hamilton Ave, Brooklyn, NY 11231, USA"
+15455	15455	40.708	-73.96	1	"254-272 Havemeyer St, Brooklyn, NY 11211, USA"
+15456	15456	40.82	-73.945	3	"301-311 W 140th St, New York, NY 10030, USA"
+15457	15457	40.697	-74.003	1	"300 Furman St, Brooklyn, NY 11201, USA"
+15458	15458	40.774	-73.905	4	"21-36 Steinway St, Long Island City, NY 11105, USA"
+15459	15459	40.757	-73.927	96	"35 33rd St, Astoria, NY 11106, USA"
+15460	15460	40.701	-73.808	20	"91-04 Sutphin Blvd, Jamaica, NY 11435, USA"
+15461	15461	40.822	-73.942	49	"275 B W 144th St, New York, NY 10030, USA"
+15462	15462	40.717	-73.834	18	"114 Queens Blvd, Forest Hills, NY 11375, USA"
+15463	15463	40.759	-73.937	10	"36-33 21st St, Long Island City, NY 11106, USA"
+15464	15464	40.756	-73.886	23	"32-53 81st St, Flushing, NY 11370, USA"
+15465	15465	40.576	-73.957	6	"141-146 Oceana Dr E, Brooklyn, NY 11235, USA"
+15466	15466	40.747	-73.953	48	"45-58 Vernon Blvd, Long Island City, NY 11101, USA"
+15467	15467	40.756	-73.92	38	"34-05 41st St, Long Island City, NY 11101, USA"
+15468	15468	40.688	-73.807	1	"108-0-108-98 139th St, Jamaica, NY 11435, USA"
+15469	15469	40.756	-73.948	1	"41-10-41-54 Vernon Blvd, Long Island City, NY 11101, USA"
+15470	15470	40.756	-73.999	49	"512 W 36th St, New York, NY 10018, USA"
+15471	15471	40.683	-73.961	3	"90 Downing St, Brooklyn, NY 11238, USA"
+15472	15472	40.685	-73.959	10	"457 Classon Ave, Brooklyn, NY 11238, USA"
+15473	15473	40.722	-73.99	9	"224-246 Eldridge St, New York, NY 10002, USA"
+15474	15474	40.758	-73.927	72	"34-45 32nd St, Long Island City, NY 11106, USA"
+15475	15475	40.68	-73.982	52	"332 Butler St, Brooklyn, NY 11217, USA"
+15476	15476	40.706	-73.817	21	"139-06 Queens Blvd, Jamaica, NY 11435, USA"
+15477	15477	40.712	-73.855	1	"88-34 69th Ave, Flushing, NY 11375, USA"
+15478	15478	40.747	-73.923	16	"40-20 Skillman Ave, Sunnyside, NY 11104, USA"
+15479	15479	40.644	-73.969	4	"192 Stratford Rd, Brooklyn, NY 11218, USA"
+15480	15480	40.826	-73.86	3	"Bruckner Expy, Bronx, NY 10473, USA"
+15481	15481	40.749	-73.951	4	"10-21 44th Dr, Long Island City, NY 11101, USA"
+15482	15482	40.674	-73.803	16	"124-16 135th Pl, Jamaica, NY 11420, USA"
+15483	15483	40.628	-73.889	2	"Shore Pkwy, Brooklyn, NY 11236, USA"
+15484	15484	40.753	-73.882	1	"34-41 85th St, Jackson Heights, NY 11372, USA"
+15485	15485	40.734	-73.955	58	"1025 Manhattan Ave, Brooklyn, NY 11222, USA"
+15486	15486	40.703	-73.917	6	"358-368 Himrod St, Brooklyn, NY 11237, USA"
+15487	15487	40.698	-73.992	28	"93 Pineapple Walk, Brooklyn, NY 11201, USA"
+15488	15488	40.756	-73.807	1	"45-17 159th St, Flushing, NY 11358, USA"
+15489	15489	40.649	-73.788	25	"154-68 Brookville Blvd, Jamaica, NY 11422, USA"
+15490	15490	40.585	-73.961	2	"3001 Shore Pkwy, Brooklyn, NY 11235, USA"
+15491	15491	40.774	-73.921	19	"24-57 24th St, Long Island City, NY 11102, USA"
+15492	15492	40.631	-73.886	2	"5905 Shore Pkwy, Brooklyn, NY 11236, USA"
+15493	15493	40.698	-73.962	15	"Flushing Ave & I-278, Brooklyn, NY 11205, USA"
+15494	15494	40.749	-73.889	14	"37-06 77th St, Flushing, NY 11372, USA"
+15495	15495	40.738	-73.811	5	"61-19 157th St, Flushing, NY 11367, USA"
+15496	15496	40.73	-73.955	29	"138 Greenpoint Ave, Brooklyn, NY 11222, USA"
+15497	15497	40.763	-73.953	19	"John Finley Walk, New York, NY 10065, USA"
+15498	15498	40.641	-73.785	15	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+15499	15499	40.603	-73.953	3	"1937 E 19th St, Brooklyn, NY 11229, USA"
+15500	15500	40.713	-73.971	43	"70 Williamsburg Bridge, Brooklyn, NY 11249, USA"
+15501	15501	40.761	-73.915	9	"30-83 42nd St, Long Island City, NY 11103, USA"
+15502	15502	40.709	-73.937	3	"42 Waterbury St, Brooklyn, NY 11206, USA"
+15503	15503	40.739	-73.809	3	"15901 Horace Harding Expy, Flushing, NY 11365, USA"
+15504	15504	40.753	-73.941	40	"22-09 41st Ave, Long Island City, NY 11101, USA"
+15505	15505	40.794	-73.977	3	"210 Riverside Dr, New York, NY 10025, USA"
+15506	15506	40.815	-73.955	22	"1381-1401 Amsterdam Ave, New York, NY 10027, USA"
+15507	15507	40.707	-73.964	2	"473 Bedford Ave, Brooklyn, NY 11211, USA"
+15508	15508	40.706	-73.959	4	"197 Williamsburg St W, Brooklyn, NY 11211, USA"
+15509	15509	40.743	-73.971	3	"E River Esplanade, New York, NY 10016, USA"
+15510	15510	40.69	-73.987	4	"180 Livingston St, Brooklyn, NY 11201, USA"
+15511	15511	40.926	-74.017	1	"897 Boulevard, New Milford, NJ 07646, USA"
+15512	15512	40.737	-73.953	32	"Pulaski Bridge, Brooklyn, NY 11222, USA"
+15513	15513	40.753	-73.944	38	"41-9 12th St, Long Island City, NY 11101, USA"
+15514	15514	40.825	-73.946	33	"368 Convent Ave, New York, NY 10031, USA"
+15515	15515	40.675	-73.953	4	"52 Rogers Ave, Brooklyn, NY 11216, USA"
+15516	15516	40.77	-73.926	10	"21-33 29th Ave, Long Island City, NY 11102, USA"
+15517	15517	40.742	-73.881	38	"8263 Broadway, Queens, NY 11373, USA"
+15518	15518	40.67	-73.821	10	"135-15-135-19 Lefferts Blvd, South Ozone Park, NY 11420, USA"
+15519	15519	40.69	-73.906	2	"1254 Decatur St, Brooklyn, NY 11207, USA"
+15520	15520	40.726	-73.947	8	"92A Diamond St, Brooklyn, NY 11222, USA"
+15521	15521	40.74	-73.903	7	"46-1-46-99 61st St, Woodside, NY 11377, USA"
+15522	15522	40.685	-73.957	3	"59 Monroe St, Brooklyn, NY 11238, USA"
+15523	15523	40.745	-74.024	1	"Wesley J. Howe Center, Hoboken, NJ 07030, USA"
+15524	15524	40.832	-73.946	16	"3700-3720 Broadway, New York, NY 10032, USA"
+15525	15525	40.689	-73.984	18	"245 Livingston St, Brooklyn, NY 11217, USA"
+15526	15526	40.678	-73.961	4	"809 Bergen St, Brooklyn, NY 11238, USA"
+15527	15527	40.776	-73.942	2	"38 John Finley Walk, New York, NY 10028, USA"
+15528	15528	40.65	-73.789	13	"Perimeter Rd, Jamaica, NY 11430, USA"
+15529	15529	40.858	-73.884	2	"620-622 E Fordham Rd, Bronx, NY 10458, USA"
+15530	15530	40.639	-73.954	13	"2625 Bedford Ave, Brooklyn, NY 11226, USA"
+15531	15531	40.683	-73.972	10	"422 Cumberland St, Brooklyn, NY 11238, USA"
+15532	15532	40.718	-73.954	31	"208 N 10th St, Brooklyn, NY 11211, USA"
+15533	15533	40.679	-73.881	2	"7 Berriman St, Brooklyn, NY 11208, USA"
+15534	15534	40.857	-73.932	9	"4468 Broadway, New York, NY 10040, USA"
+15535	15535	40.819	-73.907	2	"759A Jackson Ave, Bronx, NY 10456, USA"
+15536	15536	40.692	-73.971	15	"192 Clermont Ave, Brooklyn, NY 11205, USA"
+15537	15537	40.733	-73.726	14	"85-19 239th St, Jamaica, NY 11426, USA"
+15538	15538	40.702	-73.985	32	"72-98 Bridge St, Brooklyn, NY 11201, USA"
+15539	15539	40.763	-73.915	24	"40-7-40-99 Newtown Rd, Astoria, NY 11103, USA"
+15540	15540	40.697	-73.938	2	"22 Lewis Ave, Brooklyn, NY 11206, USA"
+15541	15541	40.728	-73.944	3	"255 N Henry St, Brooklyn, NY 11222, USA"
+15542	15542	40.822	-73.957	4	"12th Ave, New York, NY 10031, USA"
+15543	15543	40.765	-73.907	12	"25-21 46th St, Long Island City, NY 11103, USA"
+15544	15544	40.666	-73.979	11	"851 8th Ave, Brooklyn, NY 11215, USA"
+15545	15545	40.747	-73.925	44	"41-12 39th Pl, Long Island City, NY 11104, USA"
+15546	15546	40.804	-73.951	51	"152 W 118th St, New York, NY 10026, USA"
+15547	15547	40.694	-73.961	7	"586 Myrtle Ave, Brooklyn, NY 11205, USA"
+15548	15548	40.755	-73.898	7	"32-48 69th St, Flushing, NY 11377, USA"
+15549	15549	40.759	-73.936	2	"36-11 22nd St, Long Island City, NY 11106, USA"
+15550	15550	40.683	-73.942	2	"279 Halsey St, Brooklyn, NY 11216, USA"
+15551	15551	40.673	-73.977	18	"140 7th Ave, Brooklyn, NY 11215, USA"
+15552	15552	40.715	-73.808	9	"157-0-157-98 Coolidge Ave, Jamaica, NY 11432, USA"
+15553	15553	40.803	-73.955	50	"264 W 115th St, New York, NY 10026, USA"
+15554	15554	40.74	-73.924	23	"41-02 Greenpoint Ave, Long Island City, NY 11104, USA"
+15555	15555	40.85	-73.93	3	"500 W 184th St, New York, NY 10033, USA"
+15556	15556	40.676	-73.911	8	"198-216 Rockaway Ave, Brooklyn, NY 11233, USA"
+15557	15557	40.763	-73.88	2	"25-19 89th St, Flushing, NY 11369, USA"
+15558	15558	40.65	-73.784	9	"67-19 Rockaway Beach Blvd, Arverne, NY 11692, USA"
+15559	15559	40.73	-74.024	5	"Holland Tunnel, New Jersey, USA"
+15560	15560	40.667	-73.822	10	"149-98 Lefferts Blvd, South Ozone Park, NY 11420, USA"
+15561	15561	40.747	-73.897	9	"68-7-68-9 38th Ave, Woodside, NY 11377, USA"
+15562	15562	40.799	-73.973	17	"280-284 Riverside Dr, New York, NY 10025, USA"
+15563	15563	40.775	-73.967	12	"East Dr, New York, NY 10024, USA"
+15564	15564	40.725	-73.933	19	"519-533 Stewart Ave, Brooklyn, NY 11222, USA"
+15565	15565	40.665	-73.726	1	"700 Sunrise Hwy, Valley Stream, NY 11581, USA"
+15566	15566	40.753	-73.849	8	"Stadium Pl S, Corona, NY 11368, USA"
+15567	15567	40.699	-73.796	1	"159-1-159-99 South Rd, Jamaica, NY 11433, USA"
+15568	15568	40.636	-73.74	3	"252-25 Rockaway Blvd, Jamaica, NY 11422, USA"
+15569	15569	40.669	-73.878	11	"1099 Dumont Ave, Brooklyn, NY 11208, USA"
+15570	15570	40.763	-73.876	8	"93-26-93-98 Astoria Blvd, East Elmhurst, NY 11369, USA"
+15571	15571	40.754	-74.007	8	"224 12th Ave, New York, NY 10001, USA"
+15572	15572	40.83	-73.92	5	"1011 Carroll Pl, Bronx, NY 10456, USA"
+15573	15573	40.758	-73.885	2	"82-19 32nd Ave, Flushing, NY 11370, USA"
+15574	15574	40.754	-73.909	15	"51-10 Broadway, Woodside, NY 11377, USA"
+15575	15575	40.704	-73.953	1	"215 Heyward St, Brooklyn, NY 11206, USA"
+15576	15576	40.781	-73.916	15	"21-39-21-53 21st St, Astoria, NY 11105, USA"
+15577	15577	40.751	-73.962	2	"1 FDR Drive, New York, NY 10044, USA"
+15578	15578	40.744	-73.708	1	"80-50 263rd St, Glen Oaks, NY 11004, USA"
+15579	15579	40.691	-74.017	5	"210 Andes Rd, New York, NY 10004, USA"
+15580	15580	40.74	-73.926	26	"39-24 48th Ave, Sunnyside, NY 11104, USA"
+15581	15581	40.764	-73.927	36	"31-60 29th St, Astoria, NY 11106, USA"
+15582	15582	40.598	-74.005	1	"1484-1598 Shore Pkwy, Brooklyn, NY 11214, USA"
+15583	15583	40.689	-73.972	6	"271-319 Carlton Ave, Brooklyn, NY 11205, USA"
+15584	15584	40.796	-73.937	8	"325 E 115th St, New York, NY 10029, USA"
+15585	15585	40.667	-73.789	35	"150-1-150-25 NY-27, Jamaica, NY 11436, USA"
+15586	15586	40.767	-74	3	"31 Hudson River Greenway, New York, NY 10036, USA"
+15587	15587	40.798	-73.975	3	"NY-9A & Henry Hudson Pkwy, New York, NY 10025, USA"
+15588	15588	40.856	-73.841	1	"1579 Rhinelander Ave, Bronx, NY 10461, USA"
+15589	15589	40.767	-73.869	1	"23-65 101st St, Flushing, NY 11369, USA"
+15590	15590	40.85	-73.932	2	"560 W 183rd St, New York, NY 10033, USA"
+15591	15591	40.689	-73.962	1	"333 Lafayette Ave, Brooklyn, NY 11238, USA"
+15592	15592	40.702	-73.994	13	"25 Columbia Heights, Brooklyn, NY 11201, USA"
+15593	15593	40.7	-73.95	4	"23 Union Ave, Brooklyn, NY 11206, USA"
+15594	15594	40.681	-73.95	31	"18-30 Macon St, Brooklyn, NY 11216, USA"
+15595	15595	40.642	-73.791	9	"1 JFK Expressway, Jamaica, NY 11430, USA"
+15596	15596	40.689	-73.891	1	"Jackie Robinson Pkwy, Glendale, NY 11385, USA"
+15597	15597	40.682	-73.796	1	"145-37 116th Ave, Jamaica, NY 11436, USA"
+15598	15598	40.744	-73.958	26	"4-12 49th Ave, Long Island City, NY 11101, USA"
+15599	15599	40.773	-73.917	22	"28-12 24th Ave, Long Island City, NY 11102, USA"
+15600	15600	40.828	-73.939	1	"310 W 153rd St, New York, NY 10039, USA"
+15601	15601	40.778	-73.908	28	"31-09 21st Ave, Long Island City, NY 11105, USA"
+15602	15602	40.713	-73.946	6	"269 Manhattan Ave, Brooklyn, NY 11211, USA"
+15603	15603	40.716	-73.813	1	"147-25 Grand Central Pkwy, Jamaica, NY 11435, USA"
+15604	15604	40.765	-73.785	1	"35-22-35-26 202nd St, Bayside, NY 11361, USA"
+15605	15605	40.756	-73.958	3	"1 W Loop Rd, New York, NY 10044, USA"
+15606	15606	40.758	-73.859	12	"110-1-110-21 NY-25A, Corona, NY 11368, USA"
+15607	15607	40.676	-73.998	11	"192 Nelson St, Brooklyn, NY 11231, USA"
+15608	15608	40.851	-73.935	6	"4280 Broadway, New York, NY 10033, USA"
+15609	15609	40.822	-73.958	2	"NY-9A, New York, NY 10031, USA"
+15610	15610	40.724	-73.946	7	"41 Diamond St, Brooklyn, NY 11222, USA"
+15611	15611	40.738	-73.903	11	"61-16 Laurel Hill Blvd, Flushing, NY 11377, USA"
+15612	15612	40.747	-73.906	2	"39-32 58th St, Flushing, NY 11377, USA"
+15613	15613	40.772	-74.043	1	"2351-2427 Tonnele Ave, North Bergen, NJ 07047, USA"
+15614	15614	40.773	-0.488	1	"Unnamed Road, 44556 Molinos, Teruel, Spain"
+15615	15615	40.691	-73.94	1	"824 Lafayette Ave, Brooklyn, NY 11221, USA"
+15616	15616	40.746	-73.888	1	"40-42 78th St, Flushing, NY 11373, USA"
+15617	15617	40.652	-74.007	4	"4004 4th Ave, Brooklyn, NY 11232, USA"
+15618	15618	40.678	-73.984	19	"637 Union St, Brooklyn, NY 11215, USA"
+15619	15619	40.83	-73.933	3	"Major Deegan Expy, Bronx, NY 10452, USA"
+15620	15620	40.771	-73.887	31	"28 Bowery Bay Blvd, East Elmhurst, NY 11371, USA"
+15621	15621	40.675	-73.95	1	"647 Nostrand Ave, Brooklyn, NY 11216, USA"
+15622	15622	40.692	-73.973	27	"190 Carlton Ave, Brooklyn, NY 11205, USA"
+15623	15623	40.87	-73.82	1	"Hutchinson River Pkwy, Bronx, NY 10475, USA"
+15624	15624	40.764	-73.94	1	"34-41 9th St, Long Island City, NY 11106, USA"
+15625	15625	40.714	-74.025	1	"Hudson River Waterfront Walkway, Jersey City, NJ 07302, USA"
+15626	15626	40.804	-73.96	12	"30 Morningside Dr, New York, NY 10025, USA"
+15627	15627	40.637	-73.968	2	"819 Coney Island Ave, Brooklyn, NY 11218, USA"
+15628	15628	40.687	-73.926	5	"877 Putnam Ave, Brooklyn, NY 11221, USA"
+15629	15629	40.763	-73.889	2	"79-1 25th Ave, East Elmhurst, NY 11370, USA"
+15630	15630	40.822	-73.948	21	"160 Convent Ave, New York, NY 10031, USA"
+15631	15631	40.762	-73.896	1	"25-1 72nd St, East Elmhurst, NY 11370, USA"
+15632	15632	40.683	-73.966	16	"882 Fulton St, Brooklyn, NY 11238, USA"
+15633	15633	40.703	-74.004	8	"13 Bond St, New York, NY 10005, USA"
+15634	15634	40.672	-73.844	10	"137-8-137-14 Redding St, Ozone Park, NY 11417, USA"
+15635	15635	40.702	-73.96	1	"92 Hewes St, Brooklyn, NY 11249, USA"
+15636	15636	40.682	-73.932	1	"366 Stuyvesant Ave, Brooklyn, NY 11233, USA"
+15637	15637	40.757	-73.913	16	"31-68-31-82 47th St, Astoria, NY 11103, USA"
+15638	15638	40.661	-73.997	12	"725 4th Ave, Brooklyn, NY 11232, USA"
+15639	15639	40.851	-73.937	28	"8 Magaw Pl, New York, NY 10033, USA"
+15640	15640	40.675	-73.809	6	"129-46-129-98 Rockaway Blvd, South Ozone Park, NY 11420, USA"
+15641	15641	40.791	-73.937	23	"FDR Drive, New York, NY 10029, USA"
+15642	15642	40.646	-73.981	3	"51 Dahill Rd, Brooklyn, NY 11218, USA"
+15643	15643	40.713	-73.995	5	"61 Henry St, New York, NY 10002, USA"
+15644	15644	40.75	-73.828	6	"136-0-136-98 Elder Ave, Flushing, NY 11355, USA"
+15645	15645	40.785	-73.985	8	"NY-9A, New York, NY 10024, USA"
+15646	15646	40.779	-73.965	1	"East Dr, New York, NY 10028, USA"
+15647	15647	40.781	-73.988	16	"Hudson River Greenway, New York, NY 10069, USA"
+15648	15648	40.673	-73.939	5	"205-225 Albany Ave, Brooklyn, NY 11213, USA"
+15649	15649	40.718	-74.02	7	"Battery Park City Esplanade, New York, NY 10282, USA"
+15650	15650	40.812	-73.888	2	"1251 Randall Ave, Bronx, NY 10474, USA"
+15651	15651	40.786	-73.866	1	"Unnamed Road, Flushing, NY 11371, USA"
+15652	15652	40.726	-73.939	14	"292 Nassau Ave, Brooklyn, NY 11222, USA"
+15653	15653	40.667	-73.983	7	"501 10th St, Brooklyn, NY 11215, USA"
+15654	15654	40.752	-73.862	1	"104-17 38th Ave, North Corona, NY 11368, USA"
+15655	15655	40.746	-73.907	4	"39-77 57th St, Woodside, NY 11377, USA"
+15656	15656	40.727	-73.871	20	"61-80 Woodhaven Blvd, Rego Park, NY 11374, USA"
+15657	15657	40.701	-73.963	2	"673 Kent Ave, Brooklyn, NY 11249, USA"
+15658	15658	40.752	-73.855	9	"111-21 Roosevelt Ave, Flushing, NY 11368, USA"
+15659	15659	40.713	-73.969	17	"Williamsburg Bridge, Brooklyn, NY 11249, USA"
+15660	15660	0	-0.033	5	NA
+15661	15661	40.83	-73.927	5	"Macombs Dam Bridge, Bronx, NY 10452, USA"
+15662	15662	40.744	-73.936	1	"2 31st St, Long Island City, NY 11101, USA"
+15663	15663	40.732	-73.818	6	"6780 152nd St, Flushing, NY 11367, USA"
+15664	15664	40.779	-73.991	2	"W 68th St, New York, NY 10069, USA"
+15665	15665	40.658	-73.981	2	"514 Prospect Ave, Brooklyn, NY 11215, USA"
+15666	15666	40.79	0	1	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+15667	15667	40.798	-73.976	6	"NY-9A & Henry Hudson Pkwy, New York, NY 10025, USA"
+15668	15668	40.695	-73.999	22	"30 Furman St, Brooklyn, NY 11201, USA"
+15669	15669	40.805	-73.919	3	"509-555 E 135th St, Bronx, NY 10454, USA"
+15670	15670	40.676	-73.96	17	"493 Prospect Pl, Brooklyn, NY 11238, USA"
+15671	15671	-7.658	-84.753	1	NA
+15672	15672	40.795	-73.959	1	"West Dr, New York, NY 10025, USA"
+15673	15673	40.689	-73.868	1	"90 Eldert St, Brooklyn, NY 11207, USA"
+15674	15674	40.734	-73.862	7	"61-15 97th St, Rego Park, NY 11374, USA"
+15675	15675	40.823	-73.915	2	"386 E 159th St, Bronx, NY 10451, USA"
+15676	15676	40.725	-74.021	5	"Holland Tunnel, New York, USA"
+15677	15677	40.771	-73.975	3	"1802 65th St Transverse, New York, NY 10065, USA"
+15678	15678	40.754	-73.946	1	"41-10 10th St, Long Island City, NY 11101, USA"
+15679	15679	40.756	-73.933	9	"28-10 37th Ave, Long Island City, NY 11101, USA"
+15680	15680	40.648	-74.008	1	"472 45th St, Brooklyn, NY 11220, USA"
+15681	15681	40.651	-73.804	1	"23 N Service Rd, Jamaica, NY 11430, USA"
+15682	15682	40.755	-0.037	1	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+15683	15683	40.852	-73.938	15	"495 Fort Washington Ave, New York, NY 10033, USA"
+15684	15684	40.757	-73.899	7	"31-27 68th St, Flushing, NY 11377, USA"
+15685	15685	40.703	-73.813	3	"139-10 88th Rd, Jamaica, NY 11435, USA"
+15686	15686	40.674	-73.989	6	"386 3rd Ave, Brooklyn, NY 11215, USA"
+15687	15687	40.756	-73.908	1	"31-7-31-99 51st St, Woodside, NY 11377, USA"
+15688	15688	40.873	-74.053	2	"100 Leuning St, South Hackensack, NJ 07606, USA"
+15689	15689	40.834	-73.859	1	"1950 Benedict Ave, Bronx, NY 10462, USA"
+15690	15690	40.658	-73.992	1	"Bay View Path, Brooklyn, NY 11215, USA"
+15691	15691	41.184	-74.948	1	"Brodhead Rd, Lehman Township, PA 18328, USA"
+15692	15692	40.67	-73.849	6	"86 149th Ave, Howard Beach, NY 11414, USA"
+15693	15693	40.727	-73.724	1	"Cross Island Pkwy, Bellerose, NY 11426, USA"
+15694	15694	40.749	-73.878	4	"37-43 88th St, Flushing, NY 11372, USA"
+15695	15695	40.759	-73.924	11	"32-67 34th St, Long Island City, NY 11106, USA"
+15696	15696	40.712	-73.789	2	"302 NY-25, Jamaica, NY 11432, USA"
+15697	15697	40.759	-73.872	2	"96-11 32nd Ave, Flushing, NY 11369, USA"
+15698	15698	40.76	-73.845	4	"126-1-126-11 34th Ave, Corona, NY 11368, USA"
+15699	15699	40.67	-73.815	1	"133-41 124th St, Jamaica, NY 11420, USA"
+15700	15700	40.744	-73.896	1	"41-14-41-16 69th St, Woodside, NY 11377, USA"
+15701	15701	40.746	-73.968	3	"37 FDR Drive, New York, NY 10016, USA"
+15702	15702	40.762	-73.871	3	"98-06 Astoria Blvd, Flushing, NY 11369, USA"
+15703	15703	40.744	-74.031	1	"600 Garden St, Hoboken, NJ 07030, USA"
+15704	15704	40.584	-73.618	1	"75 Prescott St, Lido Beach, NY 11561, USA"
+15705	15705	40.727	-73.855	7	"98-88 Queens Blvd, Flushing, NY 11374, USA"
+15706	15706	40.669	-73.948	5	"1325 Union St, Brooklyn, NY 11225, USA"
+15707	15707	40.788	-73.915	2	"20-05 Shore Blvd, Long Island City, NY 11105, USA"
+15708	15708	40.584	-73.926	5	"Shore Pkwy, Brooklyn, NY 11235, USA"
+15709	15709	40.747	-73.909	13	"39-58 55th St, Flushing, NY 11377, USA"
+15710	15710	40.673	-73.967	19	"41 N Service Rd, Brooklyn, NY 11238, USA"
+15711	15711	40.668	-73.981	11	"300 7th Ave, Brooklyn, NY 11215, USA"
+15712	15712	40.756	-73.901	1	"61-2-61-12 32nd Ave, Woodside, NY 11377, USA"
+15713	15713	40.16	-73.597	1	United States
+15714	15714	40.648	-73.972	5	"830 Caton Ave, Brooklyn, NY 11218, USA"
+15715	15715	40.77	-73.9	5	"21-47 48th St, Long Island City, NY 11105, USA"
+15716	15716	40.831	-73.944	6	"1880-1898 Amsterdam Ave, New York, NY 10031, USA"
+15717	15717	40.82	-73.959	3	"2329 12th Ave, New York, NY 10027, USA"
+15718	15718	40.693	-73.961	11	"218 Classon Ave, Brooklyn, NY 11205, USA"
+15719	15719	40.701	-73.807	4	"92-30 147th Pl, Jamaica, NY 11435, USA"
+15720	15720	40.743	-73.968	4	"E River Esplanade, New York, NY 10016, USA"
+15721	15721	40.665	-73.803	3	"132-11 Nassau Expy, Jamaica, NY 11420, USA"
+15722	15722	40.756	-0.012	1	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+15723	15723	40.745	-73.897	9	"40-46 68th St, Woodside, NY 11377, USA"
+15724	15724	40.756	-73.893	1	"32-27-32-31 74th Street, East Elmhurst, NY 11370, USA"
+15725	15725	40.665	-73.954	2	"332 Rogers Ave, Brooklyn, NY 11225, USA"
+15726	15726	40.847	-73.91	6	"109 E 175th St, Bronx, NY 10453, USA"
+15727	15727	40.753	-73.912	14	"Long Island City, NY 11101, USA"
+15728	15728	40.845	-73.917	2	"I-95, Bronx, NY 10452, USA"
+15729	15729	40.782	-73.919	2	"18-25 Ditmars Blvd, Astoria, NY 11105, USA"
+15730	15730	40.754	-73.853	7	"Grand Central Pkwy, Corona, NY 11368, USA"
+15731	15731	40.826	-73.946	2	"460 W 147th St, New York, NY 10031, USA"
+15732	15732	40.654	-73.961	4	"14 E 21st St, Brooklyn, NY 11226, USA"
+15733	15733	40.679	-73.981	2	"358 Douglass St, Brooklyn, NY 11217, USA"
+15734	15734	40.864	-73.929	8	"4706 Broadway, New York, NY 10040, USA"
+15735	15735	40.696	-73.958	3	"99 Franklin Ave, Brooklyn, NY 11205, USA"
+15736	15736	40.713	-73.942	12	"294 Ainslie St, Brooklyn, NY 11211, USA"
+15737	15737	40.706	-73.926	2	"1177B Flushing Ave, Brooklyn, NY 11237, USA"
+15738	15738	40.876	-73.846	2	"3371 Eastchester Rd, Bronx, NY 10469, USA"
+15739	15739	40.77	-73.889	1	"21-30 81st St, Flushing, NY 11370, USA"
+15740	15740	40.665	-73.992	1	"Prospect Ave & Prospect Expy, Brooklyn, NY 11215, USA"
+15741	15741	40.643	-73.777	10	"JFK Access Rd, Jamaica, NY 11430, USA"
+15742	15742	40.832	-73.853	9	"2133 Gleason Ave, Bronx, NY 10462, USA"
+15743	15743	40.686	-73.989	6	"126 Bergen St, Brooklyn, NY 11201, USA"
+15744	15744	40.759	-73.945	7	"38-9 Vernon Blvd, Long Island City, NY 11101, USA"
+15745	15745	40.706	-73.919	2	"97 St Nicholas Ave, Brooklyn, NY 11237, USA"
+15746	15746	40.667	-73.961	1	"12 Crown St, Brooklyn, NY 11225, USA"
+15747	15747	40.733	-73.87	19	"Woodhaven Blvd & I-495, Elmhurst, NY 11373, USA"
+15748	15748	40.592	-73.965	1	"2354 Ocean Pkwy, Brooklyn, NY 11223, USA"
+15749	15749	40.79	-73.926	12	"1-11 Hell Gate Cir, New York, NY 10035, USA"
+15750	15750	40.673	-73.94	3	"1133 Park Pl, Brooklyn, NY 11213, USA"
+15751	15751	40.669	-73.931	4	"Eastern Parkway Pedestrian Mall, Brooklyn, NY 11213, USA"
+15752	15752	40.755	-73.915	8	"32-62 47th St, Long Island City, NY 11103, USA"
+15753	15753	40.691	-74.007	1	"Pier 101 Carder Rd, Brooklyn, NY 11231, USA"
+15754	15754	40.704	-73.959	1	"145 Hooper St, Brooklyn, NY 11211, USA"
+15755	15755	40.669	-73.991	4	"203 12th St, Brooklyn, NY 11215, USA"
+15756	15756	40.757	-73.853	1	"Northern Blvd & Grand Central Pkwy, Corona, NY 11368, USA"
+15757	15757	40.751	-73.877	9	"35-54-35-56 90th St, Jackson Heights, NY 11372, USA"
+15758	15758	40.696	-73.91	1	"347 Cornelia St, Brooklyn, NY 11237, USA"
+15759	15759	40.774	-73.837	2	"26-15 Ulmer St, Flushing, NY 11354, USA"
+15760	15760	4.975	0	1	NA
+15761	15761	40.664	-73.724	16	"Valley Stream, NY 11581, USA"
+15762	15762	40.698	-73.928	3	"1271 Myrtle Ave, Brooklyn, NY 11221, USA"
+15763	15763	40.75	-73.861	5	"104-16-104-18 Roosevelt Ave, Corona, NY 11368, USA"
+15764	15764	40.739	-73.891	2	"72-9-72-99 47th Ave, Woodside, NY 11377, USA"
+15765	15765	40.738	-73.922	13	"48-56 Locust St, Woodside, NY 11377, USA"
+15766	15766	40.72	-73.852	1	"68-19-68-21 Dartmouth St, Forest Hills, NY 11375, USA"
+15767	15767	40.713	-73.968	2	"1-17 S 5th St, Brooklyn, NY 11249, USA"
+15768	15768	40.69	-74.178	2	"Terminal B, Newark, NJ 07114, USA"
+15769	15769	40.844	-73.944	5	"NY-9A & Henry Hudson Pkwy & Interstate 95 Lower Level, New York, NY 10032, USA"
+15770	15770	40.707	-73.921	1	"42 St Nicholas Ave, Brooklyn, NY 11237, USA"
+15771	15771	40.642	-73.793	6	"Perimeter Rd, Jamaica, NY 11430, USA"
+15772	15772	40.69	-73.911	5	"572 Central Ave, Brooklyn, NY 11207, USA"
+15773	15773	40.643	-73.975	1	"504 Beverley Rd, Brooklyn, NY 11218, USA"
+15774	15774	40.689	-74	1	"73 Warren St, Brooklyn, NY 11201, USA"
+15775	15775	40.738	-73.865	1	"55-15 96th St, Flushing, NY 11368, USA"
+15776	15776	40.597	-73.998	1	"2215 Cropsey Ave, Brooklyn, NY 11214, USA"
+15777	15777	40.748	-73.951	3	"10-38 45th Ave, Long Island City, NY 11101, USA"
+15778	15778	40.698	-73.91	1	"17-59 Ridgewood Pl, Brooklyn, NY 11237, USA"
+15779	15779	40.822	-73.93	1	"610 Exterior Street, Bronx, NY 10451, USA"
+15780	15780	40.692	-73.832	2	"94-28 114th St, Jamaica, NY 11419, USA"
+15781	15781	40.661	-73.993	1	"250 21st St, Brooklyn, NY 11215, USA"
+15782	15782	40.672	-73.82	5	"133-05 Lefferts Blvd, Jamaica, NY 11420, USA"
+15783	15783	40.758	-73.94	3	"37-38-37-98 13th St, Long Island City, NY 11101, USA"
+15784	15784	40.742	-73.883	7	"42-26-42-28 82nd St, Elmhurst, NY 11373, USA"
+15785	15785	40.67	-73.996	1	"200 2nd Ave, Brooklyn, NY 11215, USA"
+15786	15786	40.668	-73.974	1	"75 Prospect Park West, Brooklyn, NY 11215, USA"
+15787	15787	40.829	-73.925	1	"910 River Ave, Bronx, NY 10452, USA"
+15788	15788	40.811	-73.982	1	"525 River Rd, Edgewater, NJ 07020, USA"
+15789	15789	40.733	-74.019	1	"46 Edward M Morgan Pl, New York, NY 10014, USA"
+15790	15790	40.807	-73.929	6	"1824 Bruckner Blvd, Bronx, NY 10454, USA"
+15791	15791	40.768	-73.889	4	"22-28 81st St, Flushing, NY 11370, USA"
+15792	15792	40.62	-74.024	6	"558 86th St, Brooklyn, NY 11209, USA"
+15793	15793	40.834	-73.894	1	"1422 Stebbins Ave, Bronx, NY 10459, USA"
+15794	15794	40.852	-73.885	4	"709 E 183rd St, Bronx, NY 10458, USA"
+15795	15795	40.656	-73.745	1	"235-51 147th Dr, Jamaica, NY 11422, USA"
+15796	15796	40.738	-73.909	2	"48-23 58th St, Flushing, NY 11377, USA"
+15797	15797	40.811	-73.949	1	"241-247 Lloyd E Dickens Pl, New York, NY 10027, USA"
+15798	15798	45.061	-64.625	1	"79 Rand St, Cambridge, NS B0P 1G0, Canada"
+15799	15799	40.822	-73.951	1	"507 W 139th St, New York, NY 10031, USA"
+15800	15800	40.658	-73.77	1	"176-80-176-98 149th Ave, Jamaica, NY 11434, USA"
+15801	15801	41.389	-72.276	1	"317 Grassy Hill Rd, Lyme, CT 06371, USA"
+15802	15802	40.726	-73.756	1	"Whitehall Terrace & 212th St & Grand Central Pkwy, Queens Village, NY 11427, USA"
+15803	15803	40.789	-73.958	3	"Shuman Running Track, New York, NY 10128, USA"
+15804	15804	37.788	-78.497	1	"17305 S Constitution Route, Scottsville, VA 24590, USA"
+15805	15805	40.805	-73.912	3	"259 Bruckner Blvd, Bronx, NY 10454, USA"
+15806	15806	40.755	-73.876	9	"33-46 92nd St, Jackson Heights, NY 11372, USA"
+15807	15807	40.67	-73.984	3	"367 7th St, Brooklyn, NY 11215, USA"
+15808	15808	40.69	-74.016	6	"19 Evans Rd, New York, NY 10004, USA"
+15809	15809	40.616	-74.026	6	"Verrazano-Narrows Bridge, Brooklyn, NY 11228, USA"
+15810	15810	40.673	-73.972	6	"898 Union St, Brooklyn, NY 11215, USA"
+15811	15811	40.725	0	1	"CV-110, 12317 Herbés, Castellón, Spain"
+15812	15812	40.751	-73.891	9	"75-0-75-8 35th Ave, Jackson Heights, NY 11372, USA"
+15813	15813	40.643	-73.995	1	"970 42nd St, Brooklyn, NY 11219, USA"
+15814	15814	40.642	-73.957	1	"2215 Vanderveer Pl, Brooklyn, NY 11226, USA"
+15815	15815	40.674	-73.95	3	"679 Nostrand Ave, Brooklyn, NY 11216, USA"
+15816	15816	40.597	-74.089	1	"148 Providence St, Staten Island, NY 10304, USA"
+15817	15817	40.683	-73.92	5	"579-581 Decatur St, Brooklyn, NY 11233, USA"
+15818	15818	40.669	-73.983	3	"413A 6th Ave, Brooklyn, NY 11215, USA"
+15819	15819	40.759	-73.916	9	"31-52 43rd St, Long Island City, NY 11103, USA"
+15820	15820	40.51	-74.051	1	"98 Cedar Grove Beach Pl, Staten Island, NY 10306, USA"
+15821	15821	40.607	-73.968	2	"1704 Ocean Pkwy, Brooklyn, NY 11223, USA"
+15822	15822	40.833	-73.864	4	"1307 Leland Ave, Bronx, NY 10472, USA"
+15823	15823	40.736	-73.711	1	"84-22 257th St, Queens, NY 11001, USA"
+15824	15824	40.761	-74.014	1	"Lincoln Tunnel, Weehawken, NJ 07086, USA"
+15825	15825	40.748	-0.002	1	"Unnamed Road, 44586 Peñarroya de Tastavíns, Teruel, Spain"
+15826	15826	40.721	-74.06	2	"302-326 Bright St, Jersey City, NJ 07302, USA"
+15827	15827	40.64	-73.979	6	"573 McDonald Ave, Brooklyn, NY 11218, USA"
+15828	15828	40.665	-73.828	8	"Belt Pkwy, South Ozone Park, NY 11420, USA"
+15829	15829	40.819	-73.957	1	"600 W 133rd St, New York, NY 10027, USA"
+15830	15830	40.741	-73.784	1	"61-23 190th St, Fresh Meadows, NY 11365, USA"
+15831	15831	40.663	-73.785	1	"262 N Boundary Rd, Jamaica, NY 11430, USA"
+15832	15832	40.636	-73.847	2	"Hendrix St, Brooklyn, NY 11207, USA"
+15833	15833	40.621	-73.989	1	"1774 62nd St, Brooklyn, NY 11204, USA"
+15834	15834	40.716	-73.776	1	"187-8 87th Rd, Jamaica, NY 11432, USA"
+15835	15835	40.895	-73.88	1	"3996-4000 Jerome Ave, Bronx, NY 10470, USA"
+15836	15836	40.73	-74.012	1	"92 Hudson River Greenway, New York, NY 10014, USA"
+15837	15837	40.732	-73.896	1	"52-58 69th St, Flushing, NY 11378, USA"
+15838	15838	40.819	-73.95	1	"117 Convent Ave, New York, NY 10031, USA"
+15839	15839	40.759	-73.892	5	"7559 31st Ave, East Elmhurst, NY 11370, USA"
+15840	15840	40.837	-73.858	1	"1555 Unionport Rd, Bronx, NY 10462, USA"
+15841	15841	40.624	-73.97	3	"610 Avenue J, Brooklyn, NY 11230, USA"
+15842	15842	40.638	-73.945	2	"1417 New York Ave, Brooklyn, NY 11210, USA"
+15843	15843	40.817	-73.912	1	"63955 St Ann's Ave, Bronx, NY 10455, USA"
+15844	15844	40.749	-73.909	2	"53-23 39th Ave, Flushing, NY 11377, USA"
+15845	15845	40.761	-74.038	1	"1301-1399 Morris St, Union City, NJ 07087, USA"
+15846	15846	40.76	-73.901	1	"62-05 30th Ave, Flushing, NY 11377, USA"
+15847	15847	40.74	-73.837	9	"Van Wyck Expy, Flushing, NY 11367, USA"
+15848	15848	40.766	-73.839	2	"Whitestone Expressway, Queens, NY, USA"
+15849	15849	40.72	-73.76	1	"88-22 205th St, Jamaica, NY 11423, USA"
+15850	15850	40.732	-74.014	4	"Hudson River Greenway, New York, NY 10014, USA"
+15851	15851	40.727	-74.033	4	"100 Town Square Pl, Jersey City, NJ 07310, USA"
+15852	15852	40.736	-73.836	1	"Van Wyck Expy & I-678, Flushing, NY 11367, USA"
+15853	15853	40.723	-73.941	4	"184 Kingsland Ave, Brooklyn, NY 11222, USA"
+15854	15854	40.746	-73.869	2	"95-18-95-20 42nd Ave, Elmhurst, NY 11373, USA"
+15855	15855	40.691	-73.983	6	"1 Dekalb Ave, Brooklyn, NY 11201, USA"
+15856	15856	40.67	-73.941	5	"1074 Lincoln Pl, Brooklyn, NY 11213, USA"
+15857	15857	40.679	-73.959	1	"1032 Pacific St, Brooklyn, NY 11238, USA"
+15858	15858	40.706	-73.833	1	"118-60 Metropolitan Ave, Jamaica, NY 11415, USA"
+15859	15859	40.727	-74.019	1	"Holland Tunnel, New York, USA"
+15860	15860	40.706	-73.859	2	"804 Woodhaven Blvd, Glendale, NY 11385, USA"
+15861	15861	40.816	-73.928	7	"382 Grand Concourse, Bronx, NY 10451, USA"
+15862	15862	40.727	-73.86	6	"64-71 Wetherole St, Flushing, NY 11374, USA"
+15863	15863	40.706	-74.025	1	"Battery Park City Esplanade, New York, NY 10280, USA"
+15864	15864	40.629	-73.888	1	"Shore Pkwy, Brooklyn, NY 11236, USA"
+15865	15865	40.634	-73.975	1	"742 E 4th St, Brooklyn, NY 11218, USA"
+15866	15866	40.85	-73.906	1	"170-198 Echo Pl, Bronx, NY 10457, USA"
+15867	15867	40.635	-73.973	1	"540 Ocean Pkwy, Brooklyn, NY 11218, USA"
+15868	15868	40.736	-73.88	1	"51-33 Goldsmith St, Queens, NY 11373, USA"
+15869	15869	40.827	-73.937	1	"70 Macombs Pl, New York, NY 10039, USA"
+15870	15870	40.685	-73.966	1	"437 Waverly Ave, Brooklyn, NY 11238, USA"
+15871	15871	40.646	-74.02	1	"5501 2nd Ave, Brooklyn, NY 11220, USA"
+15872	15872	40.821	-73.836	1	"I-678, Bronx, NY 10465, USA"
+15873	15873	40.764	-73.905	2	"2540-2588 49th St, Astoria, NY 11103, USA"
+15874	15874	40.813	-73.837	1	"Bronx-Whitestone Bridge, Bronx, NY 10465, USA"
+15875	15875	40.711	-73.783	1	"88-53 179th Pl, Jamaica, NY 11432, USA"
+15876	15876	40.754	-73.85	4	"Stadium Pl N, Corona, NY 11368, USA"
+15877	15877	40.661	-73.824	1	"Lefferts Blvd, Jamaica, NY 11430, USA"
+15878	15878	40.814	-73.939	1	"2-32 W 136th St, New York, NY 10037, USA"
+15879	15879	40.752	-73.95	7	"43-1-43-29 9th St, Long Island City, NY 11101, USA"
+15880	15880	40.669	-73.932	4	"Eastern Parkway Pedestrian Mall, Brooklyn, NY 11213, USA"
+15881	15881	40.776	-73.933	2	"26-02 4th St, Long Island City, NY 11102, USA"
+15882	15882	40.723	-73.905	1	"60-38-60-44 Maspeth Ave, Maspeth, NY 11378, USA"
+15883	15883	40.663	-73.998	6	"703 3rd Ave, Brooklyn, NY 11232, USA"
+15884	15884	40.742	-73.839	1	"Meadow Lake Dr, Flushing, NY 11367, USA"
+15885	15885	40.729	-73.947	1	"211-231 Meserole Ave, Brooklyn, NY 11222, USA"
+15886	15886	40.706	-74.036	1	"200 Morris St, Jersey City, NJ 07305, USA"
+15887	15887	40.816	-73.912	1	"587-627 St Ann's Ave, Bronx, NY 10455, USA"
+15888	15888	40.781	-74.02	4	"304 County Rd 684, Union City, NJ 07087, USA"
+15889	15889	40.853	-73.94	1	"140 Cabrini Blvd, New York, NY 10033, USA"
+15890	15890	40.849	-73.901	1	"1880 Valentine Ave, Bronx, NY 10457, USA"
+15891	15891	40.665	-73.986	1	"531 6th Ave, Brooklyn, NY 11215, USA"
+15892	15892	40.677	-73.991	1	"140 2nd St, Brooklyn, NY 11231, USA"
+15893	15893	40.651	-73.776	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+15894	15894	40.609	-73.981	1	"1564 W 7th St, Brooklyn, NY 11204, USA"
+15895	15895	40.662	-73.823	1	"Lefferts Blvd, Jamaica, NY 11430, USA"
+15896	15896	40.762	-73.756	2	"Cross Island Pkwy, Little Neck, NY 11362, USA"
+15897	15897	40.745	-73.879	1	"41-44 Hampton St, Flushing, NY 11373, USA"
+15898	15898	40.754	-73.945	2	"41-7 10th St, Long Island City, NY 11101, USA"
+15899	15899	40.69	-73.834	3	"95-14 111th St, Jamaica, NY 11419, USA"
+15900	15900	40.842	-73.936	2	"505 W 171st St, New York, NY 10032, USA"
+15901	15901	40.746	-73.961	1	"Queens Midtown Tunnel, New York, NY, USA"
+15902	15902	40.725	-73.968	3	"East River Promenade, New York, NY 10002, USA"
+15903	15903	40.757	-73.894	6	"73-01 32nd Ave, Flushing, NY 11370, USA"
+15904	15904	40.67	-73.945	1	"276 Brooklyn Ave, Brooklyn, NY 11213, USA"
+15905	15905	40.835	-73.923	2	"22-28 Cromwell Ave, Bronx, NY 10452, USA"
+15906	15906	40.766	-73.875	1	"94-22 24th Ave, Flushing, NY 11369, USA"
+15907	15907	40.723	-73.8	5	"168-2-168-4 Union Turnpike, Fresh Meadows, NY 11366, USA"
+15908	15908	40.737	-73.713	2	"83-39 255th St, Glen Oaks, NY 11004, USA"
+15909	15909	40.85	-73.913	1	"1749 Grand Ave, Bronx, NY 10453, USA"
+15910	15910	40.739	-73.933	3	"32-45-32-99 Hunters Point Ave, Long Island City, NY 11101, USA"
+15911	15911	40.724	-73.972	4	"East River Promenade, New York, NY 10002, USA"
+15912	15912	40.7	-73.839	1	"85-28 111th St, Jamaica, NY 11418, USA"
+15913	15913	40.707	-73.946	1	"84-86 Montrose Ave, Brooklyn, NY 11206, USA"
+15914	15914	40.735	-73.888	1	"74-1-74-55 Calamus Cir, Elmhurst, NY 11373, USA"
+15915	15915	40.688	-73.93	1	"151 Malcolm X Blvd, Brooklyn, NY 11221, USA"
+15916	15916	40.901	-73.86	3	"555 Nereid Ave, Bronx, NY 10470, USA"
+15917	15917	43.238	-69.914	2	NA
+15918	15918	40.74	-73.848	1	"11144-11152 Corona Ave, Corona, NY 11368, USA"
+15919	15919	40.76	-73.848	1	"Marina Rd, Corona, NY 11368, USA"
+15920	15920	40.766	-73.884	1	"7407 85th St, East Elmhurst, NY 11370, USA"
+15921	15921	40.752	-73.878	1	"35-1 89th St, Jackson Heights, NY 11372, USA"
+15922	15922	40.574	-73.952	1	"Esplanade, Brooklyn, NY 11235, USA"
+15923	15923	40.742	-73.865	1	"50-2 97th Pl, Corona, NY 11368, USA"
+15924	15924	40.736	-73.854	4	"62-0-62-26 Yellowstone Blvd, Forest Hills, NY 11375, USA"
+15925	15925	40.715	-73.928	2	"1200-1246 Grand St, Brooklyn, NY 11211, USA"
+15926	15926	40.76	-73.955	1	"John Finley Walk, New York, NY 10065, USA"
+15927	15927	41.465	-73.784	2	"426 Richardsville Rd, Carmel, NY 10512, USA"
+15928	15928	40.826	-73.927	2	"802 River Ave, Bronx, NY 10451, USA"
+15929	15929	44.183	-70.854	1	"183 Sabattus Mountain Rd, Lovell, ME 04051, USA"
+15930	15930	40.753	-74.026	3	"1319 Washington St, Hoboken, NJ 07030, USA"
+15931	15931	40.7	-73.818	1	"89-27 133rd St, Jamaica, NY 11418, USA"
+15932	15932	40.637	-73.777	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+15933	15933	40.845	-73.866	1	"1742 White Plains Rd, Bronx, NY 10462, USA"
+15934	15934	40.834	-73.696	2	"9 Central Dr, Port Washington, NY 11050, USA"
+15935	15935	40.788	-73.846	5	"121-2-121-98 11th Ave, College Point, NY 11356, USA"
+15936	15936	40.823	-73.871	1	"920 Metcalf Ave, Bronx, NY 10473, USA"
+15937	15937	40.703	-73.823	1	"129-10 Hillside Avenue, Jamaica, NY 11418, USA"
+15938	15938	-48.721	-68.297	1	"Unnamed Road, Santa Cruz, Argentina"
+15939	15939	40.733	-74.014	1	"393 West St, New York, NY 10014, USA"
+15940	15940	40.702	-73.898	1	"60-25 70th Ave, Flushing, NY 11385, USA"
+15941	15941	40.776	-73.974	1	"West Dr, New York, NY 10024, USA"
+15942	15942	40.733	-73.805	1	"69-0-69-10 164th St, Fresh Meadows, NY 11365, USA"
+15943	15943	40.636	-74.011	1	"738 60th St, Brooklyn, NY 11220, USA"
+15944	15944	40.825	-74.078	1	"Rd A Plaza, East Rutherford, NJ 07073, USA"
+15945	15945	40.838	-73.935	1	"506 Edgecombe Ave, New York, NY 10032, USA"
+15946	15946	40.724	-73.755	1	"211-14 NY-25, Queens Village, NY 11427, USA"
+15947	15947	40.67	-73.783	3	"153-17-153-21 Rockaway Blvd, Jamaica, NY 11434, USA"
+15948	15948	40.857	-73.9	1	"2268 Grand Concourse, Bronx, NY 10457, USA"
+15949	15949	40.74	-73.869	1	"51-19 94th St, Flushing, NY 11373, USA"
+15950	15950	40.671	-73.935	1	"1311 St Johns Pl, Brooklyn, NY 11213, USA"
+15951	15951	40.69	-73.964	3	"349 Dekalb Ave, Brooklyn, NY 11205, USA"
+15952	15952	40.726	-73.832	1	"Van Wyck Expy, Forest Hills, NY 11375, USA"
+15953	15953	40.717	-73.836	1	"111-32 76th Ave, Flushing, NY 11375, USA"
+15954	15954	40.743	-73.862	1	"49-27A 101st St, Corona, NY 11368, USA"
+15955	15955	40.709	-73.859	1	"75-1-75-99 Woodhaven Blvd Underpass, Ridgewood, NY 11385, USA"
+15956	15956	40.736	-73.907	1	"51-18 58th Ln, Woodside, NY 11377, USA"
+15957	15957	40.772	-73.887	1	"19-1 81st St, East Elmhurst, NY 11371, USA"
+15958	15958	40.869	-73.922	1	"651 W 207th St, New York, NY 10034, USA"
+15959	15959	40.7	-74.008	1	"16 E River Bikeway, New York, NY 10038, USA"
+15960	15960	40.771	-73.89	2	"19-79 80th St, Flushing, NY 11370, USA"
+15961	15961	40.668	-73.949	2	"1223-1235 President St, Brooklyn, NY 11225, USA"
+15962	15962	40.689	-73.998	1	"123 Congress St, Brooklyn, NY 11201, USA"
+15963	15963	40.607	-73.986	2	"80 Avenue P, Brooklyn, NY 11204, USA"
+15964	15964	40.721	-73.798	1	"81-31 169th St, Jamaica, NY 11432, USA"
+15965	15965	40.852	-73.872	4	"Bronx River Parkway Road & New York State Reference Rte 907H, Bronx, NY 10460, USA"
+15966	15966	40.87	-73.92	1	"31 Park Terrace W, New York, NY 10034, USA"
+15967	15967	40.666	-73.845	1	"155-19 89th St, Howard Beach, NY 11414, USA"
+15968	15968	40.702	-73.813	4	"89-18 139th St, Jamaica, NY 11435, USA"
+15969	15969	35.046	-77.982	2	"461 Sammy Godwin Ln, Warsaw, NC 28398, USA"
+15970	15970	40.676	-73.929	1	"1773 Dean St, Brooklyn, NY 11233, USA"
+15971	15971	40.735	-73.864	1	"59-17 Junction Blvd, Flushing, NY 11373, USA"
+15972	15972	40.829	-73.921	2	"960 Grand Concourse, Bronx, NY 10451, USA"
+15973	15973	40.73	-74	654	"128 Macdougal St, New York, NY 10012, USA"
+15974	15974	40.757	-73.979	1481	"1 W 47th St, New York, NY 10036, USA"
+15975	15975	40.759	-73.989	15651	"707 8th Ave, New York, NY 10036, USA"
+15976	15976	40.741	-73.986	4472	"1-99 E 24th St, New York, NY 10010, USA"
+15977	15977	40.764	-73.989	1642	"751 9th Ave, New York, NY 10019, USA"
+15978	15978	40.732	-73.99	1509	"101-113 E 11th St, New York, NY 10003, USA"
+15979	15979	40.745	-73.957	276	"4-75 48th Ave, Long Island City, NY 11109, USA"
+15980	15980	40.745	-73.995	5220	"250-252 7th Ave, New York, NY 10001, USA"
+15981	15981	40.76	-73.967	2011	"212 E 57th St, New York, NY 10022, USA"
+15982	15982	40.766	-73.976	4429	"Center Drive, New York, NY 10019, USA"
+15983	15983	40.753	-73.932	17	"38-24 32nd St, Long Island City, NY 11101, USA"
+15984	15984	40.771	-73.865	3042	"Terminal C, East Elmhurst, NY 11371, USA"
+15985	15985	40.743	-73.979	348	"219 E 30th St, New York, NY 10016, USA"
+15986	15986	40.758	-73.989	23125	"684 8th Ave, New York, NY 10036, USA"
+15987	15987	40.767	-73.969	1293	"740 Madison Ave, New York, NY 10065, USA"
+15988	15988	40.778	-73.946	3063	"475-499 E 89th St, New York, NY 10128, USA"
+15989	15989	40.752	-73.976	10455	"109 E 42nd St, New York, NY 10017, USA"
+15990	15990	40.772	-73.965	1024	"901 Madison Ave, New York, NY 10021, USA"
+15991	15991	40.762	-73.96	3192	"400 E 63rd St, New York, NY 10065, USA"
+15992	15992	40.787	-73.969	206	"17 W 88th St, New York, NY 10024, USA"
+15993	15993	40.708	-74.008	2564	"67 Maiden Ln, New York, NY 10038, USA"
+15994	15994	40.738	-73.881	28	"83-1-83-99 51st Ave, Elmhurst, NY 11373, USA"
+15995	15995	40.765	-73.991	802	"464 W 51st St, New York, NY 10019, USA"
+15996	15996	40.772	-73.963	1410	"787 Park Ave, New York, NY 10021, USA"
+15997	15997	40.727	-73.996	1225	"77 Bleecker St, New York, NY 10012, USA"
+15998	15998	40.76	-74.004	3	"Lincoln Tunnel, New York, NY 10018, USA"
+15999	15999	40.769	-73.961	2557	"200 E 71st St, New York, NY 10021, USA"
+16000	16000	40.76	-73.922	209	"35-20 Broadway, Long Island City, NY 11106, USA"
+16001	16001	40.744	-73.989	2516	"1140-1144 Broadway, New York, NY 10001, USA"
+16002	16002	40.754	-73.976	2370	"101-109 E 45th St, New York, NY 10017, USA"
+16003	16003	40.754	-73.977	5331	"200 Park Ave, New York, NY 10017, USA"
+16004	16004	40.71	-74.015	6926	"90 West St, New York, NY 10006, USA"
+16005	16005	40.782	-73.948	939	"306 E 93rd St, New York, NY 10128, USA"
+16006	16006	40.77	-73.961	2463	"165 E 72nd St, New York, NY 10021, USA"
+16007	16007	40.798	-73.969	1697	"2664 Broadway, New York, NY 10025, USA"
+16008	16008	40.758	-73.966	2918	"301-305 E 55th St, New York, NY 10022, USA"
+16009	16009	40.763	-73.972	3561	"26-30 E 58th St, New York, NY 10022, USA"
+16010	16010	40.763	-73.96	2399	"345 E 64th St, New York, NY 10065, USA"
+16011	16011	40.733	-73.982	1722	"301-399 E 16th St, New York, NY 10003, USA"
+16012	16012	40.721	-73.998	1873	"410-414 Broome St, New York, NY 10013, USA"
+16013	16013	40.767	-73.988	163	"426 W 55th St, New York, NY 10019, USA"
+16014	16014	40.752	-73.974	4491	"696 3rd Ave, New York, NY 10017, USA"
+16015	16015	40.766	-73.968	3192	"580 Park Ave, New York, NY 10065, USA"
+16016	16016	40.731	-73.981	1702	"409 E 14th St, New York, NY 10009, USA"
+16017	16017	40.772	-73.866	216	"Terminal C, East Elmhurst, NY 11371, USA"
+16018	16018	40.79	-73.937	129	"275 FDR Drive, New York, NY 10029, USA"
+16019	16019	40.756	-73.978	1763	"14 E 47th St, New York, NY 10017, USA"
+16020	16020	40.775	-73.963	3108	"47 E 77th St, New York, NY 10075, USA"
+16021	16021	40.798	-73.94	316	"2124-2128 3rd Ave, New York, NY 10035, USA"
+16022	16022	40.759	-73.979	1803	"Rockefeller Plaza, 45 Rockefeller Plaza, New York, NY 10111, USA"
+16023	16023	40.805	-73.939	4055	"100e Dr Martin Luther King Jr Blvd, New York, NY 10035, USA"
+16024	16024	40.762	-73.969	2353	"130 E 59th St, New York, NY 10022, USA"
+16025	16025	40.742	-74.004	9939	"376-398 W 16th St, New York, NY 10011, USA"
+16026	16026	40.776	-73.982	2538	"2016 Broadway, New York, NY 10023, USA"
+16027	16027	40.722	-74.008	676	"48 Laight St, New York, NY 10013, USA"
+16028	16028	40.773	-73.885	6525	"5 Marine Terminal Rd, East Elmhurst, NY 11371, USA"
+16029	16029	40.774	-73.966	469	"930-931 5th Ave, New York, NY 10021, USA"
+16030	16030	40.754	-73.998	319	"440 W 34th St, New York, NY 10001, USA"
+16031	16031	40.764	-73.974	7452	"71507 Grand Army Plaza, New York, NY 10019, USA"
+16032	16032	40.643	-73.79	4746	"Terminal 1, 1 J F K Airport, Jamaica, NY 11430, USA"
+16033	16033	40.768	-73.986	2257	"402 W 57th St, New York, NY 10019, USA"
+16034	16034	40.785	-73.979	2074	"2252 Broadway, New York, NY 10024, USA"
+16035	16035	40.812	-73.962	76	"606 Seminary Row, New York, NY 10027, USA"
+16036	16036	40.764	-73.968	362	"115 E 61st St, New York, NY 10065, USA"
+16037	16037	40.768	-73.862	3550	"E End Rd, East Elmhurst, NY 11371, USA"
+16038	16038	40.746	-73.971	215	"410 E 38th St, New York, NY 10016, USA"
+16039	16039	40.848	-73.94	59	"807 W 177th St, New York, NY 10033, USA"
+16040	16040	40.73	-74.005	1067	"22 7th Ave S, New York, NY 10014, USA"
+16041	16041	40.751	-73.981	1891	"20 E 39th St, New York, NY 10016, USA"
+16042	16042	40.737	-73.985	1681	"32 Gramercy Park S, New York, NY 10003, USA"
+16043	16043	40.754	-73.972	4749	"201-225 E 47th St, New York, NY 10017, USA"
+16044	16044	40.776	-73.98	2367	"210 Columbus Ave, New York, NY 10023, USA"
+16045	16045	40.775	-73.947	632	"515 E 85th St, New York, NY 10028, USA"
+16046	16046	40.809	-73.959	1974	"1215 Amsterdam Ave, New York, NY 10027, USA"
+16047	16047	40.745	-73.992	4141	"110 W 26th St, New York, NY 10001, USA"
+16048	16048	40.688	-73.988	128	"324 Atlantic Ave, Brooklyn, NY 11201, USA"
+16049	16049	40.685	-73.964	7	"149 St James Pl, Brooklyn, NY 11238, USA"
+16050	16050	40.706	-74.017	2636	"28 Little W St, New York, NY 10004, USA"
+16051	16051	40.728	-73.995	1328	"1 W 3rd St, New York, NY 10012, USA"
+16052	16052	40.783	-73.983	204	"312 W 77th St, New York, NY 10024, USA"
+16053	16053	40.759	-73.991	856	"348 W 44th St, New York, NY 10036, USA"
+16054	16054	40.744	-74.007	2011	"456 High Line, New York, NY 10011, USA"
+16055	16055	40.748	-73.987	2756	"33 W 32nd St, New York, NY 10001, USA"
+16056	16056	40.732	-73.995	1043	"20 University Pl, New York, NY 10003, USA"
+16057	16057	40.81	-73.951	882	"278 W 125th St, New York, NY 10027, USA"
+16058	16058	40.764	-73.988	959	"369 W 51st St, New York, NY 10019, USA"
+16059	16059	40.682	-73.994	182	"294 Smith St, Brooklyn, NY 11231, USA"
+16060	16060	40.731	-74.007	1730	"69 1/2 Morton St, New York, NY 10014, USA"
+16061	16061	40.784	-73.946	477	"313-319 E 96th St, New York, NY 10029, USA"
+16062	16062	40.794	-73.966	1106	"795 Columbus Ave, New York, NY 10025, USA"
+16063	16063	40.788	-73.975	1931	"220 W 87th St, New York, NY 10024, USA"
+16064	16064	40.779	-73.958	1540	"1100 Park Ave, New York, NY 10028, USA"
+16065	16065	40.744	-73.995	1538	"163 W 23rd St, New York, NY 10011, USA"
+16066	16066	40.728	-74.004	207	"29 King St, New York, NY 10014, USA"
+16067	16067	40.709	-73.992	13	"Manhattan Bridge Pedestrian Path, Brooklyn, NY 11201, USA"
+16068	16068	40.711	-73.961	125	"176 S 4th St, Brooklyn, NY 11211, USA"
+16069	16069	40.769	-73.956	669	"345 E 73rd St, New York, NY 10021, USA"
+16070	16070	40.76	-74.003	1569	"183 Hudson River Greenway, New York, NY 10018, USA"
+16071	16071	40.711	-74.008	648	"2-6 Ann St, New York, NY 10038, USA"
+16072	16072	40.731	-74.003	789	"252 Bleecker St, New York, NY 10014, USA"
+16073	16073	40.772	-73.99	1482	"10 West End Ave, New York, NY 10023, USA"
+16074	16074	40.709	-74.011	1980	"90-100 Cedar St, New York, NY 10006, USA"
+16075	16075	40.773	-73.955	2310	"300 E 79th St, New York, NY 10075, USA"
+16076	16076	40.749	-73.971	2111	"328 E 42nd St, New York, NY 10017, USA"
+16077	16077	40.792	-73.953	863	"1215-1216 5th Ave, New York, NY 10029, USA"
+16078	16078	40.72	-73.993	801	"9-15 Delancey St, New York, NY 10002, USA"
+16079	16079	40.772	-73.885	243	"5 Marine Terminal Rd, East Elmhurst, NY 11371, USA"
+16080	16080	40.715	-73.993	337	"74 Canal St, New York, NY 10002, USA"
+16081	16081	40.769	-73.958	1994	"305 E 72nd St, New York, NY 10021, USA"
+16082	16082	40.776	-73.985	39	"160 West End Ave, New York, NY 10023, USA"
+16083	16083	40.751	-74.007	258	"624 W 26th St, New York, NY 10199, USA"
+16084	16084	40.769	-73.99	76	"CBS Broadcast Center, 530 W 57th St, New York, NY 10019, USA"
+16085	16085	40.803	-73.969	24	"319 W 107th St, New York, NY 10025, USA"
+16086	16086	40.657	-73.956	1	"123 Winthrop St, Brooklyn, NY 11225, USA"
+16087	16087	40.775	-73.983	710	"130 W 67th St, New York, NY 10023, USA"
+16088	16088	40.774	-73.988	414	"247 Thelonious Sphere Monk Cir, New York, NY 10023, USA"
+16089	16089	40.715	-74.01	1521	"69 Warren St, New York, NY 10007, USA"
+16090	16090	40.712	-74.015	322	"225 Liberty St, New York, NY 10281, USA"
+16091	16091	40.731	-73.98	872	"445 14th St Loop, New York, NY 10009, USA"
+16092	16092	40.783	-73.956	516	"104 E 90th St, New York, NY 10128, USA"
+16093	16093	40.796	-73.973	1431	"300-306 W 97th St, New York, NY 10025, USA"
+16094	16094	40.75	-73.94	362	"42-1-42-17 27th St, Long Island City, NY 11101, USA"
+16095	16095	40.802	-73.939	324	"149 E 121st St, New York, NY 10035, USA"
+16096	16096	40.773	-73.948	154	"515 E 82nd St, New York, NY 10028, USA"
+16097	16097	40.686	-73.972	19	"29-37 Greene Ave, Brooklyn, NY 11238, USA"
+16098	16098	40.721	-74.009	264	"5 Collister St, New York, NY 10013, USA"
+16099	16099	40.778	-73.951	1225	"305 E 86th St, New York, NY 10028, USA"
+16100	16100	40.796	-73.938	80	"310 E 115th St, New York, NY 10029, USA"
+16101	16101	40.697	-73.993	207	"121 Henry St, Brooklyn, NY 11201, USA"
+16102	16102	40.801	-73.94	112	"1940 Lexington Ave, New York, NY 10035, USA"
+16103	16103	40.737	-73.855	27	"Horace Harding Expy & I-495, Corona, NY 11368, USA"
+16104	16104	40.74	-74.009	175	"565 10th Ave, New York, NY 10014, USA"
+16105	16105	40.79	-73.975	2130	"2412-2414 Broadway, New York, NY 10024, USA"
+16106	16106	40.752	-73.929	113	"34-18-34-98 Northern Blvd, Long Island City, NY 11101, USA"
+16107	16107	40.758	-73.965	902	"1044 2nd Ave, New York, NY 10022, USA"
+16108	16108	40.694	-73.995	74	"94 Remsen St, Brooklyn, NY 11201, USA"
+16109	16109	40.718	-73.835	17	"75-52 113th St, Flushing, NY 11375, USA"
+16110	16110	40.808	-73.953	333	"223 St Nicholas Ave, New York, NY 10027, USA"
+16111	16111	40.651	-73.805	51	"9 N Service Rd, Jamaica, NY 11430, USA"
+16112	16112	40.731	-73.99	1089	"84 E 10th St, New York, NY 10003, USA"
+16113	16113	40.8	-73.955	269	"1810-1828 Adam Clayton Powell Jr Blvd, New York, NY 10026, USA"
+16114	16114	40.728	-73.849	2	"67-17 Yellowstone Blvd, Forest Hills, NY 11375, USA"
+16115	16115	40.729	-74.003	1060	"4 Bedford St, New York, NY 10014, USA"
+16116	16116	40.729	-73.995	436	"Student Services Block, New York, NY 10003, USA"
+16117	16117	40.806	-73.943	179	"2002 5th Ave, New York, NY 10035, USA"
+16118	16118	40.707	-74.017	929	"70 Little W St, New York, NY 10280, USA"
+16119	16119	40.684	-73.806	64	"111-23 Van Wyck Expy, Jamaica, NY 11435, USA"
+16120	16120	40.74	-73.981	357	"219 E 25th St, New York, NY 10010, USA"
+16121	16121	40.732	-73.994	904	"26-30 E 9th St, New York, NY 10003, USA"
+16122	16122	40.795	-73.95	201	"1255 5th Ave, New York, NY 10029, USA"
+16123	16123	40.771	-73.986	117	"155 W 60th St, New York, NY 10023, USA"
+16124	16124	40.784	-73.975	121	"110 W 82nd St, New York, NY 10024, USA"
+16125	16125	40.758	-73.96	1017	"1-7 Sutton Square, New York, NY 10022, USA"
+16126	16126	40.648	-73.782	285	"JFK Access Rd, Jamaica, NY 11430, USA"
+16127	16127	40.712	-73.963	323	"362 Bedford Ave, Brooklyn, NY 11249, USA"
+16128	16128	40.652	-74.006	7	"413 40th St, Brooklyn, NY 11232, USA"
+16129	16129	40.779	-73.975	111	"12 W 76th St, New York, NY 10023, USA"
+16130	16130	40.721	-73.993	226	"169 Chrystie St, New York, NY 10002, USA"
+16131	16131	40.75	-74.003	605	"287 10th Ave, New York, NY 10001, USA"
+16132	16132	40.745	-74.004	46	"422 W 20th St, New York, NY 10011, USA"
+16133	16133	40.72	-73.839	30	"110-26 72nd Dr, Forest Hills, NY 11375, USA"
+16134	16134	40.779	-73.983	414	"224 W 72nd St, New York, NY 10023, USA"
+16135	16135	40.736	-74	43	"142 W 11th St, New York, NY 10011, USA"
+16136	16136	40.717	-73.949	49	"270-276 Meeker Ave, Brooklyn, NY 11211, USA"
+16137	16137	40.811	-73.954	225	"1-39 Hancock Pl, New York, NY 10027, USA"
+16138	16138	40.715	-73.994	49	"17 Eldridge St, New York, NY 10002, USA"
+16139	16139	40.787	-73.951	436	"121 E 97th St, New York, NY 10029, USA"
+16140	16140	40.709	-74.018	247	"380 Rector Pl, New York, NY 10280, USA"
+16141	16141	40.722	-73.996	382	"43 Spring St, New York, NY 10012, USA"
+16142	16142	40.772	-73.918	121	"24-52 29th St, Long Island City, NY 11102, USA"
+16143	16143	40.747	-73.944	292	"1 Court Square, Long Island City, NY 11120, USA"
+16144	16144	40.73	-74.003	361	"34 Carmine St, New York, NY 10014, USA"
+16145	16145	40.745	-73.934	331	"31-36 Queens Blvd, Long Island City, NY 11101, USA"
+16146	16146	40.814	-73.959	361	"3140 Broadway, New York, NY 10027, USA"
+16147	16147	40.78	-73.976	412	"45 W 76th St, New York, NY 10023, USA"
+16148	16148	40.8	-73.964	97	"135 W 106th St, New York, NY 10025, USA"
+16149	16149	40.755	-73.963	378	"438 E 53rd St, New York, NY 10022, USA"
+16150	16150	40.811	-73.963	213	"80 Claremont Ave, New York, NY 10027, USA"
+16151	16151	40.772	-73.991	198	"641 W 59th St, New York, NY 10069, USA"
+16152	16152	40.819	-73.941	12	"2411-2413 Adam Clayton Powell Jr Blvd, New York, NY 10030, USA"
+16153	16153	40.735	-73.985	720	"215 E 17th St, New York, NY 10003, USA"
+16154	16154	40.774	-73.953	209	"336 E 81st St, New York, NY 10028, USA"
+16155	16155	40.735	-73.989	562	"111 E 15th St, New York, NY 10003, USA"
+16156	16156	40.704	-73.817	74	"137 Hillside Avenue, Jamaica, NY 11435, USA"
+16157	16157	40.785	-73.943	55	"400-498 E 99th St, New York, NY 10029, USA"
+16158	16158	40.757	-73.955	70	"Ed Koch Queensboro Bridge, New York, NY, USA"
+16159	16159	40.802	-73.93	8	"Willis Ave Bridge & Harlem River Dr, New York, NY, USA"
+16160	16160	40.799	-73.96	590	"5 W 107th St, New York, NY 10025, USA"
+16161	16161	40.76	-74	82	"621-699 Anthony Brizzi Pl, New York, NY 10018, USA"
+16162	16162	40.663	-73.802	13	"Van Wyck Expy, Jamaica, NY 11430, USA"
+16163	16163	40.678	-73.982	66	"189 4th Ave, Brooklyn, NY 11217, USA"
+16164	16164	40.807	-73.943	131	"17 W 125th St, New York, NY 10027, USA"
+16165	16165	40.678	-74	650	"517 Clinton St, Brooklyn, NY 11231, USA"
+16166	16166	40.714	-73.954	83	"422-450 Metropolitan Ave, Brooklyn, NY 11211, USA"
+16167	16167	40.774	-73.98	153	"33 W 67th St, New York, NY 10023, USA"
+16168	16168	40.723	-73.987	287	"94 E 1st St, New York, NY 10009, USA"
+16169	16169	40.691	-73.96	14	"291 Classon Ave, Brooklyn, NY 11205, USA"
+16170	16170	40.786	-73.983	4	"Continental Baths, New York, NY 10024, USA"
+16171	16171	40.794	-73.947	23	"1459-1479 Park Ave, New York, NY 10029, USA"
+16172	16172	40.703	-73.989	116	"28 Adams St, Brooklyn, NY 11201, USA"
+16173	16173	40.74	-73.899	22	"66th St & I-278, Woodside, NY 11377, USA"
+16174	16174	40.753	-73.91	40	"51-151--51-2551- Northern Blvd, Woodside, NY 11377, USA"
+16175	16175	40.763	-74	93	"522 12th Ave, New York, NY 10036, USA"
+16176	16176	40.683	-73.965	71	"900 Fulton St, Brooklyn, NY 11238, USA"
+16177	16177	40.757	-73.93	394	"35-53 30th St, Long Island City, NY 11106, USA"
+16178	16178	40.71	-73.821	56	"Van Wyck Expy, Kew Gardens, NY 11415, USA"
+16179	16179	40.762	-73.923	210	"31-61 33rd St, Long Island City, NY 11106, USA"
+16180	16180	40.835	-73.945	300	"607A W 158th St, New York, NY 10032, USA"
+16181	16181	40.719	-73.996	158	"216 Grand St, New York, NY 10013, USA"
+16182	16182	40.789	-73.957	52	"East Dr, New York, NY 10029, USA"
+16183	16183	40.823	-73.954	29	"607-699 W 139th St, New York, NY 10031, USA"
+16184	16184	40.686	-73.988	26	"135 Bergen St, Brooklyn, NY 11217, USA"
+16185	16185	40.718	-73.946	3	"137-141 Frost St, Brooklyn, NY 11211, USA"
+16186	16186	40.769	-73.926	55	"24-0-24-98 30th Ave, Astoria, NY 11102, USA"
+16187	16187	40.663	-73.954	12	"215-217 Sterling St, Brooklyn, NY 11225, USA"
+16188	16188	40.64	-73.787	401	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+16189	16189	40.766	-73.995	338	"600-690 W 50th St, New York, NY 10019, USA"
+16190	16190	40.643	-73.787	31	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+16191	16191	40.757	-73.92	44	"32-68 41st St, Long Island City, NY 11103, USA"
+16192	16192	40.738	-73.417	5	"260 Airport Plaza Blvd, Farmingdale, NY 11735, USA"
+16193	16193	40.809	-73.962	5	"3030 Broadway, New York, NY 10027, USA"
+16194	16194	40.691	-73.813	5	"133-10 Liberty Ave, Jamaica, NY 11419, USA"
+16195	16195	40.766	-73.889	30	"80-02 Grand Central Pkwy, Flushing, NY 11370, USA"
+16196	16196	40.766	-73.947	4	"30 River Rd, New York, NY 10044, USA"
+16197	16197	40.648	-73.78	9	"Central Terminal Area, Jamaica, NY 11430, USA"
+16198	16198	40.76	-73.83	94	"39-09 Main St, Flushing, NY 11354, USA"
+16199	16199	40.757	-73.921	226	"32-90 Steinway St, Astoria, NY 11103, USA"
+16200	16200	40.669	-73.801	94	"133-13 Van Wyck Expy, Jamaica, NY 11436, USA"
+16201	16201	40.791	-73.946	31	"170 E 105th St, New York, NY 10029, USA"
+16202	16202	40.781	-73.987	192	"Riverside Blvd & W 72nd St & West Side Hwy, New York, NY, USA"
+16203	16203	40.721	-73.988	539	"159 Ludlow St, New York, NY 10002, USA"
+16204	16204	40.77	-73.885	102	"5 Marine Terminal Rd, East Elmhurst, NY 11371, USA"
+16205	16205	40.791	-73.944	17	"212 E 106th St, New York, NY 10029, USA"
+16206	16206	40.72	-73.964	13	"2 Northside Piers, Brooklyn, NY 11249, USA"
+16207	16207	40.732	-74.01	43	"144 Barrow St, New York, NY 10014, USA"
+16208	16208	40.692	-73.979	7	"122-144 Ashland Pl, Brooklyn, NY 11201, USA"
+16209	16209	40.831	-73.921	41	"120 E 165th St, Bronx, NY 10452, USA"
+16210	16210	40.753	-73.938	128	"40-05 Crescent St, Long Island City, NY 11101, USA"
+16211	16211	40.755	-73.922	100	"2522 35th Ave, Astoria, NY 11101, USA"
+16212	16212	40.73	-73.863	81	"9556 63rd Dr, Flushing, NY 11374, USA"
+16213	16213	40.768	-73.888	117	"Ditmars Blvd, East Elmhurst, NY 11371, USA"
+16214	16214	40.671	-73.989	24	"198 8th St, Brooklyn, NY 11215, USA"
+16215	16215	40.723	-74.007	94	"461 Canal St, New York, NY 10013, USA"
+16216	16216	40.758	-73.928	139	"31-9-31-11 35th Ave, Astoria, NY 11106, USA"
+16217	16217	40.717	-73.956	187	"201 N 7th St, Brooklyn, NY 11211, USA"
+16218	16218	40.76	-73.931	100	"34-43 Crescent St, Long Island City, NY 11106, USA"
+16219	16219	40.683	-73.805	18	"138-2 Linden Blvd, Jamaica, NY 11436, USA"
+16220	16220	40.811	-73.96	37	"520 Seminary Row, New York, NY 10027, USA"
+16221	16221	40.79	-73.959	32	"97th St Transverse, New York, NY 10029, USA"
+16222	16222	40.78	-74.052	1	"Lincoln Tunnel XBL & I-95 & NJ-495, Secaucus, NJ 07094, USA"
+16223	16223	40.679	-73.911	1	"128-130 Rockaway Ave, Brooklyn, NY 11233, USA"
+16224	16224	40.803	-73.946	16	"18-20 W 119th St, New York, NY 10026, USA"
+16225	16225	43.574	-63.303	2	"Lunenburg County, NS, Canada"
+16226	16226	40.718	-73.98	13	"77 Columbia St, New York, NY 10002, USA"
+16227	16227	40.887	-73.91	1	"3601 Johnson Ave, Bronx, NY 10463, USA"
+16228	16228	40.705	-73.813	21	"142-83-142-99 NY-25, Jamaica, NY 11435, USA"
+16229	16229	40.764	-73.892	8	"24-26-24-36 77th St, East Elmhurst, NY 11370, USA"
+16230	16230	40.75	-73.952	113	"44-19 Vernon Blvd, Long Island City, NY 11101, USA"
+16231	16231	40.66	-73.793	35	"148th St & JFK Expressway, Jamaica, NY 11430, USA"
+16232	16232	40.631	-74.037	1	"7806 Narrows Ave, Brooklyn, NY 11209, USA"
+16233	16233	40.733	-74.009	364	"650 Washington St, New York, NY 10014, USA"
+16234	16234	40.784	-73.985	3	"New York State Reference Rte 907V, New York, NY 10024, USA"
+16235	16235	40.707	-74.015	100	"West St & I-478, New York, NY, USA"
+16236	16236	40.69	-73.96	39	"325 Classon Ave, Brooklyn, NY 11205, USA"
+16237	16237	40.772	-73.863	45	"E End Rd, East Elmhurst, NY 11371, USA"
+16238	16238	40.791	-73.942	291	"2078 2nd Ave, New York, NY 10029, USA"
+16239	16239	40.697	-73.932	23	"919 Willoughby Ave, Brooklyn, NY 11221, USA"
+16240	16240	40.75	-73.943	101	"42-50 24th St, Long Island City, NY 11101, USA"
+16241	16241	40.719	-73.833	74	"75-56 Grand Central Pkwy, Flushing, NY 11375, USA"
+16242	16242	40.723	-74.002	180	"482 Broome St, New York, NY 10013, USA"
+16243	16243	40.791	-73.949	42	"1381-1399 Park Ave, New York, NY 10029, USA"
+16244	16244	40.692	-73.996	50	"276 Henry St, Brooklyn, NY 11201, USA"
+16245	16245	40.754	-73.938	97	"39-37 24th St, Long Island City, NY 11101, USA"
+16246	16246	40.681	-73.99	5	"453A Sackett St, Brooklyn, NY 11217, USA"
+16247	16247	40.812	-73.93	13	"2518 Park Ave, Bronx, NY 10451, USA"
+16248	16248	40.752	-73.898	7	"34-51-34-99 65th St, Woodside, NY 11377, USA"
+16249	16249	40.66	-73.96	5	"14 Maple St, Brooklyn, NY 11225, USA"
+16250	16250	40.686	-73.807	32	"Van Wyck Expy & I-678, Jamaica, NY 11435, USA"
+16251	16251	40.796	-73.942	85	"173 E 112th St, New York, NY 10029, USA"
+16252	16252	40.718	-73.961	13	"80-88 N 5th St, Brooklyn, NY 11249, USA"
+16253	16253	40.795	-73.94	48	"2183 2nd Ave, New York, NY 10029, USA"
+16254	16254	40.763	-73.954	106	"FDR Drive, New York, NY 10065, USA"
+16255	16255	40.684	-73.957	4	"51 Madison St, Brooklyn, NY 11238, USA"
+16256	16256	40.769	-73.943	21	"888 Main St, New York, NY 10044, USA"
+16257	16257	40.702	-73.993	96	"60 Cadman Plaza W, Brooklyn, NY 11201, USA"
+16258	16258	40.694	-73.985	2	"Wunsch Building, Brooklyn, NY 11201, USA"
+16259	16259	40.712	-73.996	10	"88 Madison St, New York, NY 10002, USA"
+16260	16260	40.665	-73.886	1	"643-655 New Lots Ave, Brooklyn, NY 11207, USA"
+16261	16261	40.619	-73.97	1	"1210 Ocean Pkwy, Brooklyn, NY 11230, USA"
+16262	16262	40.738	-73.905	10	"59-05 Laurel Hill Blvd, Flushing, NY 11377, USA"
+16263	16263	40.712	-73.791	12	"170-56 Cedarcroft Rd, Jamaica, NY 11432, USA"
+16264	16264	40.727	-73.856	3	"66-07 Saunders St, Flushing, NY 11374, USA"
+16265	16265	40.844	-73.829	2	"3030 Middletown Rd, Bronx, NY 10461, USA"
+16266	16266	40.737	-73.906	20	"59-6 Laurel Hill Blvd, Woodside, NY 11377, USA"
+16267	16267	40.681	-73.977	56	"55 5th Ave, Brooklyn, NY 11217, USA"
+16268	16268	40.822	-73.946	26	"645 St Nicholas Ave, New York, NY 10030, USA"
+16269	16269	40.668	-73.787	54	"1341-13499 Baisley Blvd, Jamaica, NY 11436, USA"
+16270	16270	40.813	-73.952	21	"400-408 W 128th St, New York, NY 10027, USA"
+16271	16271	40.799	-73.947	23	"1367 5th Ave, New York, NY 10029, USA"
+16272	16272	40.729	-73.98	165	"13 Bond St, New York, NY 10009, USA"
+16273	16273	40.752	-73.925	83	"37-18 Northern Blvd, Long Island City, NY 11101, USA"
+16274	16274	40.676	-73.868	31	"2813-2849 Pitkin Ave, Brooklyn, NY 11208, USA"
+16275	16275	40.662	-73.829	1	"10209 103rd St, Howard Beach, NY 11414, USA"
+16276	16276	40.689	-73.929	3	"921 Gates Ave, Brooklyn, NY 11221, USA"
+16277	16277	40.812	-73.959	14	"501-599 W 123rd St, New York, NY 10027, USA"
+16278	16278	40.88	-73.878	1	"3411 Wayne Ave, Bronx, NY 10467, USA"
+16279	16279	40.848	-73.937	33	"656 W 178th St, New York, NY 10033, USA"
+16280	16280	40.741	-73.955	33	"422 Borden Ave, Long Island City, NY 11101, USA"
+16281	16281	40.63	-73.949	2	"858 E 29th St, Brooklyn, NY 11210, USA"
+16282	16282	40.688	-73.955	50	"397 Greene Ave, Brooklyn, NY 11216, USA"
+16283	16283	40.707	-73.954	90	"302 Hooper St, Brooklyn, NY 11211, USA"
+16284	16284	40.728	-73.909	61	"58-80-58-98 Borden Ave, Maspeth, NY 11378, USA"
+16285	16285	40.728	-73.941	4	"283-297 Norman Ave, Brooklyn, NY 11222, USA"
+16286	16286	40.719	-73.839	43	"11070-11072 Queens Blvd, Forest Hills, NY 11375, USA"
+16287	16287	40.767	-73.918	8	"28-08 34th St, Long Island City, NY 11103, USA"
+16288	16288	40.817	-73.943	42	"2340 Adam Clayton Powell Jr Blvd, New York, NY 10030, USA"
+16289	16289	40.713	-74.018	6	"Battery Park City Esplanade, New York, NY 10282, USA"
+16290	16290	40.752	-74.006	20	"621 W 27th St, New York, NY 10001, USA"
+16291	16291	40.849	-73.934	16	"1405 St Nicholas Ave, New York, NY 10033, USA"
+16292	16292	40.811	-73.964	40	"475 Riverside Dr, New York, NY 10027, USA"
+16293	16293	40.719	-73.837	32	"112-16 75th Ave, Forest Hills, NY 11375, USA"
+16294	16294	40.785	-73.967	15	"West Dr, New York, NY, USA"
+16295	16295	40.702	-73.939	1	"835 Flushing Ave, Brooklyn, NY 11206, USA"
+16296	16296	40.803	-73.938	59	"151 E 123rd St, New York, NY 10035, USA"
+16297	16297	40.729	-73.834	3	"Meadow Lake Dr, Forest Hills, NY 11375, USA"
+16298	16298	40.675	-73.96	8	"727 Classon Ave, Brooklyn, NY 11238, USA"
+16299	16299	40.743	-73.907	9	"58-06 43rd Ave, Flushing, NY 11377, USA"
+16300	16300	40.789	-73.937	55	"Bobby Wagner Walk, New York, NY 10029, USA"
+16301	16301	40.694	-73.93	7	"1109-1113 Broadway, Brooklyn, NY 11221, USA"
+16302	16302	40.703	-73.993	83	"Brooklyn Bridge Promenade, Brooklyn, NY 11201, USA"
+16303	16303	40.762	-74.002	13	"2005 Hudson River Greenway, New York, NY 10036, USA"
+16304	16304	40.747	-73.941	35	"44-15 Purves St, Long Island City, NY 11101, USA"
+16305	16305	40.827	-73.941	4	"357 Edgecombe Ave, New York, NY 10031, USA"
+16306	16306	40.61	-73.962	2	"1104 Avenue P, Brooklyn, NY 11229, USA"
+16307	16307	40.775	-73.999	1	"58 Bond St, New York, NY 10012, USA"
+16308	16308	40.896	-73.876	1	"4211 Herkimer Pl, Bronx, NY 10470, USA"
+16309	16309	40.732	-74.017	1	"353 West St, New York, NY 10014, USA"
+16310	16310	40.739	-73.918	9	"47-14 48th Ave, Flushing, NY 11377, USA"
+16311	16311	40.878	-74.005	5	"592 John St, Teaneck, NJ 07666, USA"
+16312	16312	40.697	-73.962	4	"43 Emerson Pl, Brooklyn, NY 11205, USA"
+16313	16313	40.725	-73.951	25	"674 Manhattan Ave, Brooklyn, NY 11222, USA"
+16314	16314	40.664	-73.984	8	"420-422 7th Ave, Brooklyn, NY 11215, USA"
+16315	16315	40.68	-73.951	1	"69 Herkimer St, Brooklyn, NY 11216, USA"
+16316	16316	40.77	-73.91	35	"23-60 Steinway St, Long Island City, NY 11105, USA"
+16317	16317	73.974	0	1	NA
+16318	16318	40.723	-73.949	8	"524 Leonard St, Brooklyn, NY 11222, USA"
+16319	16319	40.81	-73.928	13	"270 E 137th St, Bronx, NY 10454, USA"
+16320	16320	40.632	-74.011	2	"845 65th St, Brooklyn, NY 11220, USA"
+16321	16321	40.671	-73.959	15	"Eastern Parkway Pedestrian Mall, Brooklyn, NY 11238, USA"
+16322	16322	40.746	-74.007	17	"525 W 19th St, New York, NY 10011, USA"
+16323	16323	40.7	-73.956	4	"1 Middleton St, Brooklyn, NY 11206, USA"
+16324	16324	40.66	-73.924	1	"229 E 93rd St, Brooklyn, NY 11212, USA"
+16325	16325	40.765	-73.926	34	"25-40 31st Ave, Long Island City, NY 11106, USA"
+16326	16326	40.731	-73.95	6	"262 Kent St, Brooklyn, NY 11222, USA"
+16327	16327	40.714	-73.985	15	"Samuel Dickstein Plaza, New York, NY 10002, USA"
+16328	16328	40.813	-73.959	45	"90 La Salle St, New York, NY 10027, USA"
+16329	16329	40.829	-73.951	1	"706 Riverside Dr, New York, NY 10031, USA"
+16330	16330	40.755	-73.928	10	"36-24 34th St, Long Island City, NY 11106, USA"
+16331	16331	40.733	-73.979	93	"15 Stuyvesant Oval, New York, NY 10009, USA"
+16332	16332	40.706	-73.897	7	"66-90 Fresh Pond Rd, Ridgewood, NY 11385, USA"
+16333	16333	40.84	-73.868	2	"1786 E Tremont Ave, Bronx, NY 10460, USA"
+16334	16334	40.813	-73.964	2	"345A Riverside Dr, New York, NY 10024, USA"
+16335	16335	40.725	-73.947	5	"150 Nassau Ave, Brooklyn, NY 11222, USA"
+16336	16336	40.69	-73.967	23	"271 Waverly Ave, Brooklyn, NY 11205, USA"
+16337	16337	40.648	-73.778	10	"Central Terminal Area, Jamaica, NY 11430, USA"
+16338	16338	40.739	-73.937	3	"49-29 30th Pl, Long Island City, NY 11101, USA"
+16339	16339	40.756	-73.914	17	"32-18 47th St, Long Island City, NY 11103, USA"
+16340	16340	40.738	-73.979	29	"341-365 E 24th St, New York, NY 10010, USA"
+16341	16341	40.815	-73.945	14	"215 W 134th St, New York, NY 10030, USA"
+16342	16342	40.757	-73.878	6	"32-45-32-83 90th St, East Elmhurst, NY 11369, USA"
+16343	16343	40.801	-73.952	15	"118 W 114th St, New York, NY 10026, USA"
+16344	16344	40.697	-73.984	8	"41-43 Duffield St, Brooklyn, NY 11201, USA"
+16345	16345	40.728	-74.009	21	"124 Greenwich St, New York, NY 10013, USA"
+16346	16346	40.68	-73.972	9	"554 Bergen St, Brooklyn, NY 11217, USA"
+16347	16347	40.663	-73.987	17	"13 Webster Pl, Brooklyn, NY 11215, USA"
+16348	16348	40.742	-73.841	8	"Long Island Expy, Queens, NY, USA"
+16349	16349	40.656	-73.959	1	"263 Parkside Ave, Brooklyn, NY 11226, USA"
+16350	16350	40.648	-73.802	10	"23 N Service Rd, Jamaica, NY 11430, USA"
+16351	16351	40.707	-73.949	21	"31 Montrose Ave, Brooklyn, NY 11206, USA"
+16352	16352	40.76	-73.926	3	"3266 32nd St, Astoria, NY 11106, USA"
+16353	16353	40.678	-73.932	2	"1663-1709 Atlantic Ave, Brooklyn, NY 11233, USA"
+16354	16354	40.786	-73.944	14	"326 E 100th St, New York, NY 10029, USA"
+16355	16355	40.752	-73.826	2	"43-22 Byrd St, Flushing, NY 11355, USA"
+16356	16356	40.734	-73.923	117	"Brooklyn Queens Expy, Maspeth, NY 11378, USA"
+16357	16357	40.694	-73.966	4	"125 Hall St, Brooklyn, NY 11205, USA"
+16358	16358	40.691	-73.888	1	"Jackie Robinson Pkwy, Brooklyn, NY 11208, USA"
+16359	16359	40.697	-73.994	6	"34 College Pl, Brooklyn, NY 11201, USA"
+16360	16360	40.861	-74.206	1	"21 Brook Ridge Ct, Cedar Grove, NJ 07009, USA"
+16361	16361	40.815	-74.311	2	"Livingston Ave & I-280, Roseland, NJ 07068, USA"
+16362	16362	40.803	-73.959	10	"300 Manhattan Ave, New York, NY 10026, USA"
+16363	16363	40.678	-73.987	3	"490 President St, Brooklyn, NY 11215, USA"
+16364	16364	40.824	-73.942	22	"86 Bradhurst Ave, New York, NY 10039, USA"
+16365	16365	40.701	-73.943	3	"720 Broadway, Brooklyn, NY 11206, USA"
+16366	16366	40.656	-73.795	27	"Cargo Plaza, Jamaica, NY 11430, USA"
+16367	16367	40.675	-73.986	1	"323 3rd Ave, Brooklyn, NY 11215, USA"
+16368	16368	40.747	-73.936	19	"122 NY-25, Long Island City, NY 11101, USA"
+16369	16369	40.754	-73.726	3	"64-99 251st St, Little Neck, NY 11362, USA"
+16370	16370	40.86	-73.837	14	"2326 Lodovick Ave, Bronx, NY 10469, USA"
+16371	16371	40.629	-74.032	2	"7908 Ridge Blvd, Brooklyn, NY 11209, USA"
+16372	16372	40.866	-73.886	6	"2769-2771 Webster Ave, Bronx, NY 10458, USA"
+16373	16373	40.641	-73.974	16	"330 Ocean Pkwy, Brooklyn, NY 11218, USA"
+16374	16374	40.683	-73.954	26	"1202 Bedford Ave, Brooklyn, NY 11216, USA"
+16375	16375	40.739	-73.9	7	"46-12 65th Pl, Flushing, NY 11377, USA"
+16376	16376	40.723	-73.938	9	"20 Anthony St, Brooklyn, NY 11222, USA"
+16377	16377	40.746	-73.892	12	"40-23 73rd St, Flushing, NY 11377, USA"
+16378	16378	40.742	-73.928	21	"37-2 47th Ave, Long Island City, NY 11101, USA"
+16379	16379	40.745	-73.908	26	"41-06 57th St, Flushing, NY 11377, USA"
+16380	16380	40.684	-73.963	1	"102A Cambridge Pl, Brooklyn, NY 11238, USA"
+16381	16381	40.677	-73.931	14	"1779 Pacific St, Brooklyn, NY 11213, USA"
+16382	16382	40.813	-73.93	17	"195 E 138th St, Bronx, NY 10451, USA"
+16383	16383	40.678	-73.964	13	"666 Washington Ave, Brooklyn, NY 11238, USA"
+16384	16384	40.815	-73.949	19	"450-452 St Nicholas Ave, New York, NY 10027, USA"
+16385	16385	40.673	-73.953	10	"108 Rogers Ave, Brooklyn, NY 11216, USA"
+16386	16386	40.756	-73.943	9	"3900-4002 12th St, Long Island City, NY 11101, USA"
+16387	16387	40.751	-73.922	1	"42-61 39th St, Long Island City, NY 11101, USA"
+16388	16388	40.681	-73.985	26	"260 Butler St, Brooklyn, NY 11217, USA"
+16389	16389	40.662	-73.983	12	"395 16th St, Brooklyn, NY 11215, USA"
+16390	16390	40.742	-73.918	8	"45-28-45-34 47th St, Woodside, NY 11377, USA"
+16391	16391	40.755	-73.892	20	"74-15 Northern Blvd, East Elmhurst, NY 11370, USA"
+16392	16392	40.677	-74.018	1	"175 Van Dyke St, Brooklyn, NY 11231, USA"
+16393	16393	40.888	-73.969	1	"62 Dana Pl, Englewood, NJ 07631, USA"
+16394	16394	40.673	-73.815	2	"130-05 123rd St, Jamaica, NY 11420, USA"
+16395	16395	40.752	-73.831	4	"132-35-132-37 Blossom Ave, Flushing, NY 11355, USA"
+16396	16396	40.67	-73.974	1	"556-558 1st St, Brooklyn, NY 11215, USA"
+16397	16397	40.655	-73.809	2	"130th Pl, Jamaica, NY 11430, USA"
+16398	16398	40.706	-73.808	4	"148-06 Hillside Avenue, Jamaica, NY 11435, USA"
+16399	16399	40.704	-73.924	3	"122-186 Starr St, Brooklyn, NY 11237, USA"
+16400	16400	40.756	-73.917	6	"32-59-32-63 44th St, Astoria, NY 11103, USA"
+16401	16401	40.724	-73.779	1	"86-47 Radnor Rd, Jamaica, NY 11423, USA"
+16402	16402	40.64	-73.79	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+16403	16403	40.725	-73.893	53	"6971 Queens Midtown Expy, Maspeth, NY 11378, USA"
+16404	16404	40.763	-73.887	7	"81-14-81-16 25th Ave, East Elmhurst, NY 11370, USA"
+16405	16405	40.742	-73.957	12	"2-27-2-99 Borden Ave, Long Island City, NY 11101, USA"
+16406	16406	40.748	-73.85	5	"Grand Central Pkwy, Corona, NY 11368, USA"
+16407	16407	40.761	-73.908	10	"48-07 30th Ave, Long Island City, NY 11103, USA"
+16408	16408	40.745	-73.912	5	"41-29 52nd St, Flushing, NY 11377, USA"
+16409	16409	40.742	-73.942	2	"47-61 Pearson Pl, Long Island City, NY 11101, USA"
+16410	16410	40.753	-73.915	2	"34-17 48th St, Long Island City, NY 11101, USA"
+16411	16411	40.802	-73.954	106	"200 W 114th St, New York, NY 10026, USA"
+16412	16412	40.756	-73.902	2	"60-1-60-99 32nd Ave, Woodside, NY 11377, USA"
+16413	16413	40.73	-73.872	14	"60-70 60th Dr, Middle Village, NY 11379, USA"
+16414	16414	40.823	-73.952	18	"561 W 140th St, New York, NY 10031, USA"
+16415	16415	40.765	-73.909	7	"25-48 45th St, Long Island City, NY 11103, USA"
+16416	16416	40.666	-73.822	9	"119-35-119-99 NY-27, South Ozone Park, NY 11420, USA"
+16417	16417	40.747	-73.877	1	"89-0-89-2 Elmhurst Ave, Elmhurst, NY 11373, USA"
+16418	16418	40.709	-73.949	16	"47 Stagg St, Brooklyn, NY 11206, USA"
+16419	16419	40.739	-73.972	4	"East River Esplanade, New York, NY 10010, USA"
+16420	16420	40.839	-73.843	1	"2575 Westchester Ave, Bronx, NY 10461, USA"
+16421	16421	40.643	-73.969	2	"230 Stratford Rd, Brooklyn, NY 11218, USA"
+16422	16422	40.742	-73.961	11	"35-02 Borden Ave, Long Island City, NY 11101, USA"
+16423	16423	40.749	-73.884	5	"3723 82nd St, Flushing, NY 11372, USA"
+16424	16424	40.739	-73.903	3	"64-11 Laurel Hill Blvd, Flushing, NY 11377, USA"
+16425	16425	40.673	-73.946	4	"954 Park Pl, Brooklyn, NY 11213, USA"
+16426	16426	40.685	-73.83	3	"112-4 Liberty Ave, South Richmond Hill, NY 11419, USA"
+16427	16427	40.77	-73.973	21	"Center Drive, New York, NY 10019, USA"
+16428	16428	40.692	-73.986	23	"66 Willoughby St, Brooklyn, NY 11201, USA"
+16429	16429	40.771	-73.889	1	"19-78 81st St, Flushing, NY 11370, USA"
+16430	16430	40.793	-73.979	2	"Hudson River Greenway, New York, NY 10025, USA"
+16431	16431	40.773	-73.927	10	"18-10 26th Rd, Long Island City, NY 11102, USA"
+16432	16432	40.682	-73.908	2	"22 Granite St, Brooklyn, NY 11207, USA"
+16433	16433	40.691	-73.966	14	"259 Washington Ave, Brooklyn, NY 11205, USA"
+16434	16434	40.762	-74.004	2	"Lincoln Tunnel, New York, NY 10018, USA"
+16435	16435	40.804	-74.004	1	"Park Dr, North Bergen, NJ 07047, USA"
+16436	16436	40.624	-74.028	1	"8414 4th Ave, Brooklyn, NY 11209, USA"
+16437	16437	40.772	-73.832	2	"I-678, Queens, NY, USA"
+16438	16438	40.677	-73.939	1	"1526 Pacific St, Brooklyn, NY 11213, USA"
+16439	16439	40.699	-73.936	3	"93 Beaver St, Brooklyn, NY 11206, USA"
+16440	16440	4.067	-0.022	5	NA
+16441	16441	40.843	-73.935	2	"2268 Amsterdam Ave, New York, NY 10032, USA"
+16442	16442	40.754	-73.952	1	"7-49 43rd Ave, Long Island City, NY 11101, USA"
+16443	16443	40.678	-73.95	21	"602 Nostrand Ave, Brooklyn, NY 11216, USA"
+16444	16444	40.755	-73.934	12	"28-07 38th Ave, Long Island City, NY 11101, USA"
+16445	16445	40.817	-73.873	2	"1674 Seward Ave, Bronx, NY 10473, USA"
+16446	16446	40.756	-73.915	6	"32-30 46th St, Long Island City, NY 11103, USA"
+16447	16447	40.761	-73.863	2	"106-1-106-99 Astoria Blvd, East Elmhurst, NY 11369, USA"
+16448	16448	40.726	-73.954	5	"150 Guernsey St, Brooklyn, NY 11222, USA"
+16449	16449	40.893	-74.078	2	"15 Roselle Ave, Lodi, NJ 07644, USA"
+16450	16450	40.74	-73.845	2	"Long Island Expy, Forest Hills, NY 11375, USA"
+16451	16451	41.157	-73.422	1	"572 US-7, Norwalk, CT 06851, USA"
+16452	16452	40.782	-73.929	30	"1 Wards Meadow Loop, New York, NY 10035, USA"
+16453	16453	40.658	-73.796	2	"Cargo Plaza, Jamaica, NY 11430, USA"
+16454	16454	40.658	-73.817	5	"Commissary Rd, Jamaica, NY 11430, USA"
+16455	16455	40.712	-73.962	29	"150 S 3rd St, Brooklyn, NY 11211, USA"
+16456	16456	40.719	-73.809	4	"80-16 Parsons Blvd, Jamaica, NY 11432, USA"
+16457	16457	40.787	-73.983	8	"Continental Baths, New York, NY 10024, USA"
+16458	16458	40.747	-73.914	9	"39-67 50th St, Flushing, NY 11377, USA"
+16459	16459	40.591	-74.161	2	"766 Klondike Ave, Staten Island, NY 10314, USA"
+16460	16460	40.783	-73.912	1	"20-18 23rd St, Long Island City, NY 11105, USA"
+16461	16461	40.702	-73.855	3	"83-38 Woodhaven Blvd, Glendale, NY 11385, USA"
+16462	16462	40.768	-73.893	6	"2221 76th St, East Elmhurst, NY 11370, USA"
+16463	16463	40.663	-73.72	1	"1015 Green Acres Rd S, Valley Stream, NY 11581, USA"
+16464	16464	40.704	-73.989	9	"Manhattan Bridge Pedestrian Path, Brooklyn, NY 11201, USA"
+16465	16465	40.831	-73.927	21	"1001 Jerome Ave, Bronx, NY 10452, USA"
+16466	16466	40.759	-73.952	10	"451-455 Main St, New York, NY 10044, USA"
+16467	16467	40.677	-73.928	12	"1850 Atlantic Ave, Brooklyn, NY 11233, USA"
+16468	16468	40.664	-73.811	3	"153-99 130th St, Jamaica, NY 11430, USA"
+16469	16469	40.768	0	2	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+16470	16470	40.815	-73.925	2	"262 E 143rd St, Bronx, NY 10451, USA"
+16471	16471	40.684	-73.95	10	"274 Putnam Ave, Brooklyn, NY 11216, USA"
+16472	16472	40.699	-73.989	14	"165 Cadman Plaza E, Brooklyn, NY 11201, USA"
+16473	16473	40.813	-73.963	2	"501 Riverside Dr, New York, NY 10024, USA"
+16474	16474	40.676	-73.966	3	"153 Underhill Ave, Brooklyn, NY 11238, USA"
+16475	16475	40.739	-73.939	30	"29-01 Borden Ave, Long Island City, NY 11101, USA"
+16476	16476	40.768	-73.949	25	"John Finley Walk, New York, NY 10021, USA"
+16477	16477	40.78	-73.606	1	"Long Island Expy, Old Westbury, NY 11568, USA"
+16478	16478	40.696	-73.814	2	"136-0-136-98 95th Ave, South Richmond Hill, NY 11419, USA"
+16479	16479	40.665	-73.725	2	"1 Green Acres Rd W, Valley Stream, NY 11581, USA"
+16480	16480	40.704	-73.822	2	"130-11 Hillside Avenue, Jamaica, NY 11418, USA"
+16481	16481	40.313	-74.104	1	"42 Whirlaway Dr, Tinton Falls, NJ 07724, USA"
+16482	16482	40.762	-73.87	2	"99-0-99-10 Astoria Blvd, East Elmhurst, NY 11369, USA"
+16483	16483	40.737	-73.836	6	"Van Wyck Expy & I-678, Flushing, NY 11367, USA"
+16484	16484	40.7	-73.905	2	"56-32 Myrtle Ave, Flushing, NY 11385, USA"
+16485	16485	40.668	-73.794	1	"133-32 Inwood St, Jamaica, NY 11436, USA"
+16486	16486	40.707	-73.836	5	"116-17 Grosvenor Ln, Jamaica, NY 11418, USA"
+16487	16487	40.708	-73.81	6	"86-02 148th St, Jamaica, NY 11435, USA"
+16488	16488	40.795	-73.916	1	"43 Sunken Meadow Loop, New York, NY 11105, USA"
+16489	16489	40.847	-73.932	2	"501 W 179th St, New York, NY 10033, USA"
+16490	16490	40.744	-73.961	4	"Queens Midtown Tunnel, Long Island City, NY 11101, USA"
+16491	16491	40.72	-73.845	18	"106-11 71st Ave, Forest Hills, NY 11375, USA"
+16492	16492	40.708	-73.926	1	"75 Stewart Ave, Brooklyn, NY 11237, USA"
+16493	16493	40.792	-73.906	1	"20-1 13 Ave, Queens, NY 11105, USA"
+16494	16494	40.648	-74.001	1	"665 41st St, Brooklyn, NY 11232, USA"
+16495	16495	40.752	-73.853	9	"112-40 Roosevelt Ave, Flushing, NY 11368, USA"
+16496	16496	47.575	-36.973	1	NA
+16497	16497	40.763	-73.931	1	"22-2-22-98 33rd Rd, Astoria, NY 11106, USA"
+16498	16498	40.587	-74.165	1	"88 Richmond Hill Rd, Staten Island, NY 10314, USA"
+16499	16499	40.646	-73.793	14	"107-11 Van Wyck Expy, Jamaica, NY 11435, USA"
+16500	16500	40.669	-73.982	6	"427 7th St, Brooklyn, NY 11215, USA"
+16501	16501	40.646	-73.968	1	"125 Westminster Rd, Brooklyn, NY 11218, USA"
+16502	16502	40.716	-73.979	18	"298 Delancey St N, New York, NY 10002, USA"
+16503	16503	40.71	-73.993	14	"222 South St, New York, NY 07307, USA"
+16504	16504	40.776	-73.913	2	"22-44 29th St, Long Island City, NY 11105, USA"
+16505	16505	40.751	-73.87	7	"3721 Junction Blvd, Corona, NY 11368, USA"
+16506	16506	40.746	-73.893	7	"40-19 72nd St, Flushing, NY 11377, USA"
+16507	16507	40.732	-73.957	3	"84 India St, Brooklyn, NY 11222, USA"
+16508	16508	40.763	-73.911	7	"28-31 44th St, Long Island City, NY 11103, USA"
+16509	16509	40.679	-73.999	6	"70 3rd Pl, Brooklyn, NY 11231, USA"
+16510	16510	40.692	-73.926	5	"1225 Broadway, Brooklyn, NY 11221, USA"
+16511	16511	40.842	-73.935	2	"2247-2273 Amsterdam Ave, New York, NY 10032, USA"
+16512	16512	40.696	-73.967	7	"279 Park Ave, Brooklyn, NY 11205, USA"
+16513	16513	40.642	-73.783	11	"Terminal 4, Jamaica, NY 11430, USA"
+16514	16514	40.673	-73.802	7	"135-44 Alwick Rd, Jamaica, NY 11420, USA"
+16515	16515	40.755	-73.953	5	"Ed Koch Queensboro Bridge Outer Roadway, New York, NY 10044, USA"
+16516	16516	40.77	-73.873	4	"22-22 98th St, Flushing, NY 11369, USA"
+16517	16517	40.676	-73.891	8	"169 Van Siclen Ave, Brooklyn, NY 11207, USA"
+16518	16518	40.736	-73.857	11	"99-02 Horace Harding Expy, Flushing, NY 11374, USA"
+16519	16519	39.786	-70.344	1	NA
+16520	16520	40.688	-73.977	6	"64 Fort Greene Pl, Brooklyn, NY 11217, USA"
+16521	16521	40.573	-73.999	1	"2977 W 33rd St, Brooklyn, NY 11224, USA"
+16522	16522	40.77	-73.843	1	"30-38-30-86 College Point Blvd, Flushing, NY 11354, USA"
+16523	16523	40.739	-73.927	13	"48-25-48-99 39th St, Sunnyside, NY 11104, USA"
+16524	16524	40.757	-73.947	3	"40-78-40-90 Vernon Blvd, Long Island City, NY 11101, USA"
+16525	16525	40.763	-73.942	1	"35-0-35-98 Vernon Blvd, Astoria, NY 11106, USA"
+16526	16526	40.836	-73.89	1	"1614 Boston Rd, Bronx, NY 10460, USA"
+16527	16527	40.804	-73.911	1	"780 E 138th St, Bronx, NY 10454, USA"
+16528	16528	40.826	-73.96	1	"679 Riverside Dr, New York, NY 10031, USA"
+16529	16529	40.64	-73.998	1	"4706 10th Ave, Brooklyn, NY 11219, USA"
+16530	16530	40.743	-73.956	6	"5-02 50th Ave, Long Island City, NY 11101, USA"
+16531	16531	40.842	-73.938	10	"555 W 170th St, New York, NY 10032, USA"
+16532	16532	40.739	-73.878	7	"85-14 Broadway, Elmhurst, NY 11373, USA"
+16533	16533	40.668	-73.934	1	"302 Schenectady Ave, Brooklyn, NY 11213, USA"
+16534	16534	40.649	-73.96	1	"220 E 21st St, Brooklyn, NY 11226, USA"
+16535	16535	40.683	-73.948	16	"203 Hancock St, Brooklyn, NY 11216, USA"
+16536	16536	40.78	-73.909	1	"20-49-20-51 28th St, Astoria, NY 11105, USA"
+16537	16537	40.752	-7.587	6	"R. José Bernardo Tavares 245, 3560 Vila Longa, Portugal"
+16538	16538	40.777	-73.967	6	"East Dr, New York, NY 10024, USA"
+16539	16539	40.777	-74.65	6	"12 Winding Way, Chester, NJ 07930, USA"
+16540	16540	40.649	-73.781	5	"Central Terminal Area, Jamaica, NY 11430, USA"
+16541	16541	40.657	-73.805	1	"N Service Rd, Jamaica, NY 11430, USA"
+16542	16542	40.753	-73.955	1	"219-299 E Loop Rd, New York, NY 10044, USA"
+16543	16543	40.792	-73.979	18	"160 Riverside Dr, New York, NY 10024, USA"
+16544	16544	40.757	-73.897	6	"3114-3154 70th St, East Elmhurst, NY 11370, USA"
+16545	16545	40.759	-73.943	4	"9-01 38th Ave, Long Island City, NY 11101, USA"
+16546	16546	40.713	-73.794	9	"85-43 169th St, Jamaica, NY 11432, USA"
+16547	16547	40.759	-73.94	1	"37-13 12th St, Long Island City, NY 11101, USA"
+16548	16548	40.68	-73.902	5	"1676 Bushwick Ave, Brooklyn, NY 11207, USA"
+16549	16549	-353.557	-0.002	1	NA
+16550	16550	40.726	-73.943	7	"235 Nassau Ave, Brooklyn, NY 11222, USA"
+16551	16551	40.704	-73.902	6	"67-10 Forest Ave, Flushing, NY 11385, USA"
+16552	16552	40.757	-73.923	11	"34-12 37th St, Long Island City, NY 11101, USA"
+16553	16553	40.609	-74	1	"8201 18th Ave, Brooklyn, NY 11214, USA"
+16554	16554	40.679	-74.006	2	"2 Dwight St, Brooklyn, NY 11231, USA"
+16555	16555	40.753	-73.925	1	"36-50 38th St, Long Island City, NY 11101, USA"
+16556	16556	37.05	-73.28	1	NA
+16557	16557	40.773	-73.911	7	"35-0-35-98 23rd Ave, Astoria, NY 11105, USA"
+16558	16558	40.727	-73.832	13	"Van Wyck Expy, Queens, NY, USA"
+16559	16559	40.663	-73.789	9	"262 N Boundary Rd, Jamaica, NY 11430, USA"
+16560	16560	40.788	-71.5	2	NA
+16561	16561	40.595	-73.957	1	"2268 E 14th St, Brooklyn, NY 11229, USA"
+16562	16562	40.769	-73.994	14	"619 W 54th St, New York, NY 10019, USA"
+16563	16563	40.64	-73.744	5	"155 Brookville Blvd, Rosedale, NY 11422, USA"
+16564	16564	40.58	-73.956	2	"1075 Ocean View Ave, Brooklyn, NY 11230, USA"
+16565	16565	40.721	-73.833	1	"Willow Lake Preserve Trail, Forest Hills, NY 11375, USA"
+16566	16566	40.704	-73.942	6	"93 Moore St, Brooklyn, NY 11206, USA"
+16567	16567	40.672	-73.836	2	"Aqueduct Rd, South Ozone Park, NY 11420, USA"
+16568	16568	40.678	-73.906	1	"2246-2298 Fulton St, Brooklyn, NY 11233, USA"
+16569	16569	40.744	-73.939	3	"28-02 Skillman Ave, Long Island City, NY 11101, USA"
+16570	16570	40.665	-73.801	1	"NY-878 & Nassau Expy & I-678, Queens, NY 11430, USA"
+16571	16571	40.785	-73.939	2	"Bobby Wagner Walk, New York, NY 10029, USA"
+16572	16572	40.613	-73.99	1	"7114 20th Ave, Brooklyn, NY 11204, USA"
+16573	16573	40.768	-74.001	1	"711 12th Ave, New York, NY 10019, USA"
+16574	16574	40.731	-73.868	1	"61-28 Saunders St, Flushing, NY 11374, USA"
+16575	16575	40.622	-73.965	7	"1452 Coney Island Ave, Brooklyn, NY 11230, USA"
+16576	16576	40.712	-73.888	2	"6768-6844 Metropolitan Ave, Middle Village, NY 11379, USA"
+16577	16577	40.65	-74.221	1	"852-874 Bayway Cir, Elizabeth, NJ 07202, USA"
+16578	16578	40.769	-73.367	5	"108 W Farm Dr, Melville, NY 11747, USA"
+16579	16579	40.699	-73.831	7	"87-29 118th St, Richmond Hill, NY 11418, USA"
+16580	16580	40.841	-73.918	1	"1425 Macombs Rd, Bronx, NY 10452, USA"
+16581	16581	40.685	-73.925	7	"687 Halsey St, Brooklyn, NY 11233, USA"
+16582	16582	40.739	-73.794	1	"Long Island Expy, Fresh Meadows, NY 11365, USA"
+16583	16583	40.656	-73.981	2	"1901 10th Ave, Brooklyn, NY 11215, USA"
+16584	16584	40.761	-74.034	1	"308 15th St, Union City, NJ 07087, USA"
+16585	16585	40.774	-73.868	9	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+16586	16586	40.782	-74.048	5	"875 NJ-3, Secaucus, NJ 07094, USA"
+16587	16587	40.666	-73.962	2	"Steinhardt Conservatory, Brooklyn, NY 11238, USA"
+16588	16588	40.754	-73.912	5	"4-32 50th St, Astoria, NY 11103, USA"
+16589	16589	40.708	-73.932	4	"100 Morgan Ave, Brooklyn, NY 11237, USA"
+16590	16590	40.684	-73.97	1	"475 Carlton Ave, Brooklyn, NY 11238, USA"
+16591	16591	40.77	-73.906	13	"22-70 43rd St, Long Island City, NY 11105, USA"
+16592	16592	40.614	-74.035	2	"9905 3rd Ave, Brooklyn, NY 11209, USA"
+16593	16593	40.688	-73.919	3	"1093 Putnam Ave, Brooklyn, NY 11221, USA"
+16594	16594	40.745	-73.844	44	"14 United Nations Ave S, Corona, NY 11368, USA"
+16595	16595	40.852	-73.955	1	"George Washington Bridge, Fort Lee, NJ, USA"
+16596	16596	40.854	-73.928	1	"520 W 190th St, New York, NY 10040, USA"
+16597	16597	40.771	-73.907	1	"22-50 41st St, Astoria, NY 11105, USA"
+16598	16598	40.671	-73.939	2	"1180-1192 St Johns Pl, Brooklyn, NY 11213, USA"
+16599	16599	40.675	-73.819	3	"115-65 Lefferts Blvd, Jamaica, NY 11420, USA"
+16600	16600	40.877	-73.901	1	"3057-3061 Kingsbridge Terrace, Bronx, NY 10463, USA"
+16601	16601	40.727	-73.89	1	"57-55 Mazeau St, Flushing, NY 11378, USA"
+16602	16602	40.825	-73.923	6	"800 Grand Concourse, Bronx, NY 10451, USA"
+16603	16603	40.804	-73.918	3	"E 135th St & Bruckner Blvd & I-87, Bronx, NY 10454, USA"
+16604	16604	40.575	-74.169	2	"2885 Richmond Ave, Staten Island, NY 10314, USA"
+16605	16605	40.77	-73.93	1	"14-11 30th Rd, Long Island City, NY 11102, USA"
+16606	16606	40.822	-73.947	6	"7 Hamilton Terrace, New York, NY 10031, USA"
+16607	16607	40.748	-73.942	21	"27-02 43rd Ave, Long Island City, NY 11101, USA"
+16608	16608	40.678	-74.013	2	"111 Sullivan St, Brooklyn, NY 11231, USA"
+16609	16609	40.696	-73.935	5	"16 Stuyvesant Ave, Brooklyn, NY 11221, USA"
+16610	16610	40.83	-74.027	5	"I-95, Little Ferry, NJ 07643, USA"
+16611	16611	40.717	-74.019	3	"Battery Park City Esplanade, New York, NY 10282, USA"
+16612	16612	40.828	-73.951	14	"690 Riverside Dr, New York, NY 10031, USA"
+16613	16613	40.675	-73.876	2	"2603 Pitkin Ave, Brooklyn, NY 11208, USA"
+16614	16614	40.715	-73.817	2	"141-23-141-27 Coolidge Ave, Briarwood, NY 11435, USA"
+16615	16615	40.683	-73.866	2	"3-19 Eldert Lane, Brooklyn, NY 11208, USA"
+16616	16616	40.629	-73.902	1	"1379 E 83rd St, Brooklyn, NY 11236, USA"
+16617	16617	40.662	-73.99	1	"290-292 18th St, Brooklyn, NY 11215, USA"
+16618	16618	40.635	-73.995	1	"5012-5098 New Utrecht Ave, Brooklyn, NY 11219, USA"
+16619	16619	40.842	-73.909	1	"1524-1646 Morris Ave, Bronx, NY 10457, USA"
+16620	16620	0	-0.018	1	NA
+16621	16621	40.651	-73.79	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+16622	16622	40.755	-73.946	2	"41-15 10th St, Long Island City, NY 11101, USA"
+16623	16623	40.694	-73.98	8	"143 Navy Walk, Brooklyn, NY 11201, USA"
+16624	16624	40.675	-73.94	5	"947 St Marks Ave, Brooklyn, NY 11213, USA"
+16625	16625	40.831	-73.931	1	"911 Ogden Ave, Bronx, NY 10452, USA"
+16626	16626	40.749	-73.706	1	"78-22 267th St, Glen Oaks, NY 11004, USA"
+16627	16627	40.632	-73.947	2	"1590 Flatbush Ave, Brooklyn, NY 11210, USA"
+16628	16628	40.665	-73.884	1	"710 Warwick St, Brooklyn, NY 11207, USA"
+16629	16629	40.702	-74.051	1	"Freedom Way, Jersey City, NJ 07305, USA"
+16630	16630	40.82	-73.931	1	"Major Deegan Expy, Bronx, NY 10451, USA"
+16631	16631	40.798	-74.016	2	"1156 70th St, North Bergen, NJ 07047, USA"
+16632	16632	40.721	-73.867	2	"84-50 64th Rd, Flushing, NY 11379, USA"
+16633	16633	40.602	-73.997	1	"8663 21st Ave, Brooklyn, NY 11214, USA"
+16634	16634	40.788	-73.824	5	"11-30-11-40 Whitestone Expy, Whitestone, NY 11357, USA"
+16635	16635	40.69	-73.634	1	"Southern State Pkwy, West Hempstead, NY 11552, USA"
+16636	16636	40.701	-73.832	2	"118-14-118-98 Hillside Avenue, Richmond Hill, NY 11418, USA"
+16637	16637	40.647	-73.945	1	"3406 Tilden Ave, Brooklyn, NY 11203, USA"
+16638	16638	40.77	-74.007	2	"4800 Avenue At Port Imperial, Weehawken, NJ 07086, USA"
+16639	16639	40.774	-73.93	7	"9-23 27th Ave, Long Island City, NY 11102, USA"
+16640	16640	40.617	-74.025	5	"96-112 Dahlgren Pl, Brooklyn, NY 11228, USA"
+16641	16641	40.835	-73.94	12	"1005 St Nicholas Ave, New York, NY 10032, USA"
+16642	16642	40.675	-73.803	5	"120-23 135th St, Jamaica, NY 11420, USA"
+16643	16643	40.655	-73.861	1	"888 Fountain Ave, Brooklyn, NY 11208, USA"
+16644	16644	40.796	-73.964	9	"835 Columbus Ave, New York, NY 10025, USA"
+16645	16645	40.772	-74	2	"55 Bond St, New York, NY 10012, USA"
+16646	16646	40.606	-74.032	1	"Verrazano-Narrows Bridge & Belt Pkwy & I-278, Brooklyn, NY 11209, USA"
+16647	16647	40.753	-73.885	2	"34-24 82nd St, Flushing, NY 11372, USA"
+16648	16648	40.764	-73.907	1	"25-51 47th St, Long Island City, NY 11103, USA"
+16649	16649	40.733	-73.86	3	"97-27-97-99 62nd Dr, Rego Park, NY 11374, USA"
+16650	16650	40.743	-73.904	2	"40-64 61st St, Flushing, NY 11377, USA"
+16651	16651	40.732	-74.053	1	"NJ-139, Jersey City, NJ 07306, USA"
+16652	16652	40.697	-74.011	1	"Hugh L. Carey Tunnel, New York, NY, USA"
+16653	16653	40.703	-73.766	1	"109-24 190th Pl, Jamaica, NY 11412, USA"
+16654	16654	40.625	-73.961	3	"1508 Avenue J, Brooklyn, NY 11230, USA"
+16655	16655	40.731	-73.87	2	"87-15 Eliot Ave, Flushing, NY 11374, USA"
+16656	16656	40.704	-73.939	5	"160 Moore St, Brooklyn, NY 11206, USA"
+16657	16657	40.74	-73.931	1	"48-34 35th St, Long Island City, NY 11101, USA"
+16658	16658	40.772	-73.971	1	"307 The Mall, New York, NY 10019, USA"
+16659	16659	40.748	-74.092	5	"5710 Newark-Jersey City Turnpike, Kearny, NJ 07032, USA"
+16660	16660	40.779	-73.995	5	"9a Hudson River Greenway, New York, NY 10069, USA"
+16661	16661	33.237	-70.672	1	NA
+16662	16662	40.698	-74.015	1	"Hugh L. Carey Tunnel, New York, NY, USA"
+16663	16663	40.852	-73.904	1	"2037 Grand Concourse, Bronx, NY 10453, USA"
+16664	16664	40.7	-73.923	2	"1420 Dekalb Ave, Brooklyn, NY 11237, USA"
+16665	16665	40.667	-73.779	1	"JFK Expressway, Jamaica, NY 11434, USA"
+16666	16666	40.823	-73.886	2	"1361 Bruckner Blvd, Bronx, NY 10459, USA"
+16667	16667	40.786	-73.994	2	"The Pipeline, West New York, NJ 07093, USA"
+16668	16668	40.698	-73.979	2	"266-292 Flushing Ave, Brooklyn, NY 11201, USA"
+16669	16669	40.682	-73.906	2	"45 Aberdeen St, Brooklyn, NY 11207, USA"
+16670	16670	40.715	-73.955	4	"264 N 6th St, Brooklyn, NY 11211, USA"
+16671	16671	40.66	-73.798	1	"Cargo Plaza, Jamaica, NY 11430, USA"
+16672	16672	40.663	-73.979	1	"516 12th St, Brooklyn, NY 11215, USA"
+16673	16673	40.648	-73.978	1	"170 E 4th St, Brooklyn, NY 11218, USA"
+16674	16674	40.661	-73.988	7	"Prospect Expy, Brooklyn, NY 11215, USA"
+16675	16675	40.658	-73.772	5	"78 N Boundary Rd, Jamaica, NY 11430, USA"
+16676	16676	40.715	0	6	"CV-110, 12317 Herbés, Castellón, Spain"
+16677	16677	40.587	-73.932	1	"2754 Knapp St, Brooklyn, NY 11235, USA"
+16678	16678	40.692	-74.001	2	"Brooklyn Bridge Park Greenway, Brooklyn, NY 11201, USA"
+16679	16679	40.8	-73.974	2	"NY-9A, New York, NY 10025, USA"
+16680	16680	40.761	-73.94	2	"36-1-36-11 11th St, Astoria, NY 11106, USA"
+16681	16681	40.866	-73.922	6	"103 Vermilyea Ave, New York, NY 10034, USA"
+16682	16682	40.759	-73.884	2	"31-11 84th St, Flushing, NY 11370, USA"
+16683	16683	40.703	-73.897	6	"60-61 69th Ave, Flushing, NY 11385, USA"
+16684	16684	40.689	-73.967	3	"299-333 Waverly Ave, Brooklyn, NY 11205, USA"
+16685	16685	40.657	-73.745	1	"147-0-147-26 Brookville Blvd, Rosedale, NY 11422, USA"
+16686	16686	40.737	-73.871	2	"90-54 55th Ave, Flushing, NY 11373, USA"
+16687	16687	40.686	-73.986	8	"191 Dean St, Brooklyn, NY 11217, USA"
+16688	16688	40.699	-73.94	8	"877 Park Ave, Brooklyn, NY 11206, USA"
+16689	16689	40.616	-74.345	3	"178-188 Country Club Ln, Scotch Plains, NJ 07076, USA"
+16690	16690	40.817	-73.956	3	"500 W 131st St, New York, NY 10027, USA"
+16691	16691	40.751	-73.875	1	"35-61 92nd St, Flushing, NY 11372, USA"
+16692	16692	40.625	-73.962	2	"1410 Avenue J, Brooklyn, NY 11230, USA"
+16693	16693	40.669	-73.949	1	"1307 Union St, Brooklyn, NY 11225, USA"
+16694	16694	40.756	-73.922	3	"34-30 Steinway St, Long Island City, NY 11101, USA"
+16695	16695	40.867	-73.884	4	"2870 Webster Ave, Bronx, NY 10458, USA"
+16696	16696	40.642	-74.077	1	"15 Hyatt St, Staten Island, NY 10301, USA"
+16697	16697	40.794	-74.047	1	"Mill Creek Marsh Trail, Secaucus, NJ 07094, USA"
+16698	16698	40.722	-73.849	4	"70-25 Yellowstone Blvd, Forest Hills, NY 11375, USA"
+16699	16699	40.846	-73.943	1	"Riverside Dr & Henry Hudson Pkwy & Interstate 95 Lower Level, New York, NY 10032, USA"
+16700	16700	40.705	-73.932	2	"25 Thames St, Brooklyn, NY 11206, USA"
+16701	16701	40.741	-73.614	1	"Ring Rd N, Carle Place, NY 11514, USA"
+16702	16702	40.855	-73.929	1	"599 W 190th St, New York, NY 10040, USA"
+16703	16703	40.681	-73.892	1	"9 Van Siclen Ct, Brooklyn, NY 11207, USA"
+16704	16704	40.689	-73.982	1	"524 Fulton St, Brooklyn, NY 11217, USA"
+16705	16705	40.669	-73.787	6	"132-55-132-99 Baisley Blvd, Jamaica, NY 11436, USA"
+16706	16706	40.631	-73.887	1	"2130-2200 Rockaway Pkwy, Brooklyn, NY 11236, USA"
+16707	16707	40.813	-73.993	3	"217 Washington Pl, Cliffside Park, NJ 07010, USA"
+16708	16708	40.722	-73.799	1	"80-40 169th St, Jamaica, NY 11432, USA"
+16709	16709	40.764	-73.883	2	"86-08 Astoria Blvd, Flushing, NY 11369, USA"
+16710	16710	40.69	-74.006	2	"70 Columbia St, Brooklyn, NY 11201, USA"
+16711	16711	40.764	-74.014	2	"Lincoln Tunnel, Weehawken, NJ 07086, USA"
+16712	16712	40.672	-73.952	1	"791 St Johns Pl, Brooklyn, NY 11216, USA"
+16713	16713	40.64	-74.001	1	"902 49th St, Brooklyn, NY 11219, USA"
+16714	16714	40.825	-73.943	1	"291 Edgecombe Ave, New York, NY 10031, USA"
+16715	16715	40.695	-73.942	6	"681 Willoughby Ave, Brooklyn, NY 11206, USA"
+16716	16716	40.685	-73.948	1	"260 Madison St, Brooklyn, NY 11216, USA"
+16717	16717	40.623	-73.973	2	"4820 Bay Pkwy, Brooklyn, NY 11230, USA"
+16718	16718	40.725	-73.84	3	"112-2-112-14 Jewel Ave, Forest Hills, NY 11375, USA"
+16719	16719	40.749	-73.965	4	"1 FDR Drive, New York, NY 10044, USA"
+16720	16720	40.773	-73.995	1	"58 Bond St, New York, NY 10012, USA"
+16721	16721	40.663	-73.989	1	"Prospect Expy, Brooklyn, NY 11215, USA"
+16722	16722	40.696	-73.913	1	"617 Knickerbocker Ave, Brooklyn, NY 11221, USA"
+16723	16723	40.729	-73.746	1	"218-26-218-36 Hillside Avenue, Queens Village, NY 11427, USA"
+16724	16724	40.84	-73.944	5	"115 Fort Washington Ave, New York, NY 10032, USA"
+16725	16725	40.642	-73.97	7	"628 Coney Island Ave, Brooklyn, NY 11218, USA"
+16726	16726	40.708	-73.827	2	"12504 84th Rd, Kew Gardens, NY 11415, USA"
+16727	16727	40.832	-73.907	1	"1245 Washington Ave, Bronx, NY 10456, USA"
+16728	16728	40.753	-73.896	3	"33-47 70th St, Flushing, NY 11372, USA"
+16729	16729	40.659	-73.773	3	"167-25 Rockaway Blvd, Jamaica, NY 11434, USA"
+16730	16730	40.747	-73.962	2	"Queens Midtown Tunnel, New York, NY, USA"
+16731	16731	40.698	-73.946	1	"741 Park Ave, Brooklyn, NY 11206, USA"
+16732	16732	40.768	-73.999	3	"50 Bond St, New York, NY 10019, USA"
+16733	16733	40.65	-73.756	1	"246-7-246-15 Rockaway Blvd, Queens, NY 11421, USA"
+16734	16734	40.855	-73.939	1	"11 Chittenden Ave, New York, NY 10033, USA"
+16735	16735	40.638	-73.789	6	"Perimeter Rd, Jamaica, NY 11430, USA"
+16736	16736	40.651	-73.788	3	"Perimeter Rd, Jamaica, NY 11430, USA"
+16737	16737	40.739	-73.962	1	"55-98 2nd St, Long Island City, NY 11101, USA"
+16738	16738	40.695	-74.008	1	"Hugh L. Carey Tunnel, New York, NY, USA"
+16739	16739	40.846	-73.913	1	"Jerome Ave & I-95, Bronx, NY 10453, USA"
+16740	16740	40.879	-73.92	2	"2315-2379 Palisade Ave, Bronx, NY 10463, USA"
+16741	16741	40.84	-73.853	1	"1681 Castle Hill Ave, Bronx, NY 10462, USA"
+16742	16742	40.74	-73.838	1	"Meadow Lake Promenade, Flushing, NY 11367, USA"
+16743	16743	40.707	-73.702	1	"11 Stone St, Elmont, NY 11003, USA"
+16744	16744	40.765	-74.04	1	"814 17th St, Union City, NJ 07087, USA"
+16745	16745	40.716	-74.034	1	"15 York St, Jersey City, NJ 07302, USA"
+16746	16746	40.79	-73.982	1	"New York State Reference Rte 907V, New York, NY 10024, USA"
+16747	16747	40.662	-73.963	5	"39 Ocean Ave, Brooklyn, NY 11225, USA"
+16748	16748	40.74	-73.916	2	"47-27 49th St, Flushing, NY 11377, USA"
+16749	16749	40.692	-73.82	6	"97-27 126th St, Jamaica, NY 11419, USA"
+16750	16750	40.707	-73.812	1	"144-01 87th Ave, Jamaica, NY 11435, USA"
+16751	16751	40.679	-73.78	1	"126-0-126-70 Guy R Brewer Blvd, Jamaica, NY 11434, USA"
+16752	16752	40.733	-74.115	1	"5 Logistics Drive, Kearny, NJ 07032, USA"
+16753	16753	40.715	-73.9	2	"61-60 Eliot Ave, Flushing, NY 11379, USA"
+16754	16754	40.615	-74.032	1	"9602 4th Ave, Brooklyn, NY 11209, USA"
+16755	16755	40.636	-73.911	2	"925 E 82nd St, Brooklyn, NY 11236, USA"
+16756	16756	40.664	-73.795	2	"Cargo Plaza, Jamaica, NY 11436, USA"
+16757	16757	40.773	-73.863	1	"Central Terminal Dr, East Elmhurst, NY 11371, USA"
+16758	16758	40.767	-73.907	1	"24-36 45th St, Long Island City, NY 11103, USA"
+16759	16759	40.653	-73.803	2	"9 N Service Rd, Jamaica, NY 11430, USA"
+16760	16760	40.69	-73.947	2	"670 Lafayette Ave, Brooklyn, NY 11216, USA"
+16761	16761	40.837	-73.911	1	"1375S College Ave, Bronx, NY 10456, USA"
+16762	16762	40.728	-73.956	1	"119 Oak St, Brooklyn, NY 11222, USA"
+16763	16763	40.752	-73.956	5	"3-217 E Loop Rd, New York, NY 10044, USA"
+16764	16764	40.765	-73.935	6	"33-24 14th St, Long Island City, NY 11106, USA"
+16765	16765	40.62	-73.934	2	"2041-2047 Flatbush Ave, Brooklyn, NY 11234, USA"
+16766	16766	40.679	-73.883	2	"3021 Atlantic Ave, Brooklyn, NY 11208, USA"
+16767	16767	40.851	-73.828	1	"3147 Sands Pl, Bronx, NY 10461, USA"
+16768	16768	40.758	-73.856	1	"112-50 Northern Blvd, Corona, NY 11368, USA"
+16769	16769	40.633	-73.914	1	"961 E 77th St, Brooklyn, NY 11236, USA"
+16770	16770	40.713	-74.022	1	"Battery Park City Esplanade, New York, NY 10282, USA"
+16771	16771	40.722	-73.959	1	"54 N 11th St, Brooklyn, NY 11249, USA"
+16772	16772	40.828	-73.932	3	"Major Deegan Underpass & I-87 & Exterior Street, Bronx, NY, USA"
+16773	16773	40.749	-73.904	1	"37-32-37-34 59th St, Woodside, NY 11377, USA"
+16774	16774	40.78	-73.942	2	"92 Bobby Wagner Walk, New York, NY 10128, USA"
+16775	16775	40.738	-73.955	6	"20 Ash St, Brooklyn, NY 11222, USA"
+16776	16776	49.017	-73.99	5	"Unnamed Road, Lac-Ashuapmushuan, QC G0W, Canada"
+16777	16777	40.64	-73.793	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+16778	16778	50.585	-70.718	1	"Unnamed Road, Mont-Valin, QC G0V, Canada"
+16779	16779	40.829	-73.847	1	"2333 Cross Bronx Expy, Bronx, NY 10462, USA"
+16780	16780	40.807	-73.921	1	"203 Brown Pl, Bronx, NY 10454, USA"
+16781	16781	40.681	-73.928	1	"220 Bainbridge St, Brooklyn, NY 11233, USA"
+16782	16782	40.729	-73.923	1	"55-30 46th St, Flushing, NY 11378, USA"
+16783	16783	40.701	-73.901	1	"58-19-58-21 70th Ave, Ridgewood, NY 11385, USA"
+16784	16784	40.853	-73.931	2	"1538 St Nicholas Ave, New York, NY 10033, USA"
+16785	16785	40.724	-74.023	3	"Holland Tunnel, New York, USA"
+16786	16786	40.623	-74.024	1	"537 83rd St, Brooklyn, NY 11209, USA"
+16787	16787	40.988	-73.356	2	"12 Lighthouse Rd, Northport, NY 11768, USA"
+16788	16788	40.757	-73.885	2	"32-24 83rd St, Flushing, NY 11370, USA"
+16789	16789	40.66	-74.005	1	"850 3rd Ave, Brooklyn, NY 11232, USA"
+16790	16790	40.704	-73.949	1	"206 Middleton St, Brooklyn, NY 11206, USA"
+16791	16791	40.827	-73.944	1	"416 W 149th St, New York, NY 10031, USA"
+16792	16792	40.713	-74.049	2	"377 Jersey Ave, Jersey City, NJ 07302, USA"
+16793	16793	40.578	-73.96	3	"713-999 Brighton Beach Ave, Brooklyn, NY 11235, USA"
+16794	16794	40.696	-73.945	2	"911-977 Myrtle Ave, Brooklyn, NY 11206, USA"
+16795	16795	40.709	-73.86	5	"89-16-89-18 75th Ave, Glendale, NY 11385, USA"
+16796	16796	40.683	-74.003	1	"71 Carroll St, Brooklyn, NY 11231, USA"
+16797	16797	40.676	-73.912	1	"2220 Atlantic Ave, Brooklyn, NY 11233, USA"
+16798	16798	40.857	-73.909	5	"2101-2149 Aqueduct Ave E, Bronx, NY 10453, USA"
+16799	16799	40.71	-73.773	1	"186-1-186-3 Jamaica Ave, Jamaica, NY 11423, USA"
+16800	16800	40.761	-73.89	1	"29-1-29-99 78th St, East Elmhurst, NY 11370, USA"
+16801	16801	40.644	-73.775	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+16802	16802	40.674	-73.805	1	"121-21 133rd St, Jamaica, NY 11420, USA"
+16803	16803	40.671	-73.926	2	"1598 Sterling Pl, Brooklyn, NY 11213, USA"
+16804	16804	40.761	-73.824	1	"14308 Roosevelt Ave, Flushing, NY 11354, USA"
+16805	16805	40.715	-74.153	1	"Delancey St & Delancy St & US-1 Truck, Newark, NJ 07105, USA"
+16806	16806	40.74	-73.963	1	"2-10 54th Ave, Queens, NY 11101, USA"
+16807	16807	40.752	-73.902	1	"60-1-60-53 34th Ave, Woodside, NY 11377, USA"
+16808	16808	40.674	-73.795	1	"143-15 Rockaway Blvd, Jamaica, NY 11436, USA"
+16809	16809	40.685	-73.983	7	"450 Pacific St, Brooklyn, NY 11217, USA"
+16810	16810	40.778	-73.863	1	"11000A 15th Ave, Flushing, NY 11356, USA"
+16811	16811	40.722	-74.014	5	"233 West St, New York, NY 10013, USA"
+16812	16812	40.76	-73.879	1	"89-09 31st Ave, Flushing, NY 11369, USA"
+16813	16813	40.659	-73.809	2	"W Hangar Rd, Jamaica, NY 11430, USA"
+16814	16814	40.85	-74.021	1	"215 Teaneck Rd, Ridgefield Park, NJ 07660, USA"
+16815	16815	40.699	-74.009	1	"16 E River Bikeway, New York, NY 10038, USA"
+16816	16816	40.733	-73.68	1	"3 New Hyde Park Rd, New Hyde Park, NY 11040, USA"
+16817	16817	40.769	-73.835	1	"133-36 Whitestone Expy, Flushing, NY 11354, USA"
+16818	16818	40.703	-73.861	2	"Myrtle Ave & Jackie Robinson Pkwy, Ridgewood, NY 11385, USA"
+16819	16819	40.724	-74.019	1	"Holland Tunnel, New York, USA"
+16820	16820	40.668	-73.888	2	"559 Hendrix St, Brooklyn, NY 11207, USA"
+16821	16821	40.918	-73.833	1	"145 E Lincoln Ave, Mt Vernon, NY 10552, USA"
+16822	16822	0.783	-73.978	6	"San Vicente del Caguán, Caquetá, Colombia"
+16823	16823	40.74	-73.967	1	"500 E 30th St, New York, NY 10016, USA"
+16824	16824	40.704	-73.981	1	"29-37 Hudson Ave, Brooklyn, NY 11201, USA"
+16825	16825	40.639	-73.971	2	"721 Cortelyou Rd, Brooklyn, NY 11218, USA"
+16826	16826	40.801	-73.972	1	"316 Riverside Dr, New York, NY 10025, USA"
+16827	16827	40.713	-73.855	1	"68-50 Nansen St, Flushing, NY 11375, USA"
+16828	16828	40.738	-73.858	1	"58-29-58-65 Calloway St, Corona, NY 11368, USA"
+16829	16829	40.639	-74.021	2	"6302 4th Ave, Brooklyn, NY 11220, USA"
+16830	16830	40.712	-73.785	5	"87-23-87-99 178th St, Jamaica, NY 11432, USA"
+16831	16831	40.651	-73.769	2	"Eastern Rd, Jamaica, NY 11430, USA"
+16832	16832	40.768	-73.891	6	"22-25 78th St, East Elmhurst, NY 11370, USA"
+16833	16833	40.639	-73.948	1	"1913 Nostrand Ave, Brooklyn, NY 11226, USA"
+16834	16834	40.742	-73.84	1	"Meadow Lake Dr, Flushing, NY 11367, USA"
+16835	16835	40.61	-73.958	2	"1612 Kings Hwy, Brooklyn, NY 11229, USA"
+16836	16836	40.821	-74.034	2	"Metro Rd, Carlstadt, NJ 07072, USA"
+16837	16837	40.775	-73.928	1	"25-47 14th St, Long Island City, NY 11102, USA"
+16838	16838	40.749	-73.877	1	"37-50 90th St, Flushing, NY 11372, USA"
+16839	16839	40.651	-73.891	1	"11001-12013 Flatlands Ave, Brooklyn, NY 11207, USA"
+16840	16840	40.764	-74.007	6	"Lincoln Tunnel, New York, NY 10018, USA"
+16841	16841	40.761	-73.767	5	"215-15 Northern Blvd, Flushing, NY 11361, USA"
+16842	16842	41.249	-73.818	1	"1261 Underhill Ave, Yorktown Heights, NY 10598, USA"
+16843	16843	40.775	-74.001	1	"58 Bond St, New York, NY 10012, USA"
+16844	16844	40.724	-73.994	943	"267 Elizabeth St, New York, NY 10012, USA"
+16845	16845	40.644	-73.789	353	"312 Federal Cir, Jamaica, NY 11430, USA"
+16846	16846	40.763	-73.979	17695	"Burlington House, New York, NY 10105, USA"
+16847	16847	40.743	-73.985	1813	"27-99 E 27th St, New York, NY 10016, USA"
+16848	16848	40.732	-73.87	52	"New York 25 Service & Queens Blvd & I-495, Queens, NY 11373, USA"
+16849	16849	40.761	-73.986	9359	"227 W 48th St, New York, NY 10036, USA"
+16850	16850	40.751	-73.987	7629	"977 Ave of the Americas, New York, NY 10018, USA"
+16851	16851	40.763	-73.969	1456	"111 E 59th St, New York, NY 10022, USA"
+16852	16852	40.799	-73.97	1103	"860 West End Ave, New York, NY 10025, USA"
+16853	16853	40.76	-73.961	1337	"400-598 E 60th St, New York, NY 10022, USA"
+16854	16854	40.752	-73.987	1109	"107B W 37th St, New York, NY 10018, USA"
+16855	16855	40.719	-74	2437	"127A Lafayette St, New York, NY 10013, USA"
+16856	16856	40.767	-73.997	1725	"19 Hudson River Greenway, New York, NY 10019, USA"
+16857	16857	40.714	-74.014	2272	"200 Hudson River Greenway, New York, NY 10282, USA"
+16858	16858	40.705	-74.008	8829	"75 Wall St, New York, NY 10005, USA"
+16859	16859	40.771	-73.988	488	"517 W 59th St, New York, NY 10019, USA"
+16860	16860	40.743	-73.918	671	"46-22 Queens Blvd, Sunnyside, NY 11104, USA"
+16861	16861	40.759	-73.996	5580	"501 W 41st St, New York, NY 10036, USA"
+16862	16862	40.781	-73.976	1865	"363-405 Columbus Ave, New York, NY 10024, USA"
+16863	16863	40.776	-73.95	4206	"1623-1631 1st Avenue, New York, NY 10028, USA"
+16864	16864	40.723	-73.994	272	"228 Elizabeth St, New York, NY 10012, USA"
+16865	16865	40.779	-73.948	5128	"1721 1st Avenue, New York, NY 10128, USA"
+16866	16866	40.683	-73.998	1080	"241-251 Union St, Brooklyn, NY 11231, USA"
+16867	16867	40.752	-73.973	2712	"711 3rd Ave, New York, NY 10017, USA"
+16868	16868	40.779	-73.988	1813	"423 W 69th St, New York, NY 10069, USA"
+16869	16869	40.757	-73.974	13701	"301 Park Ave, New York, NY 10022, USA"
+16870	16870	40.761	-73.972	2038	"75 E 55th St, New York, NY 10022, USA"
+16871	16871	40.754	-73.966	3124	"886-896 1st Avenue, New York, NY 10022, USA"
+16872	16872	40.747	-73.99	10298	"841 Ave of the Americas, New York, NY 10001, USA"
+16873	16873	40.738	-73.988	5335	"238 Park Ave S, New York, NY 10003, USA"
+16874	16874	40.739	-73.977	1525	"445-455 1st Avenue, New York, NY 10016, USA"
+16875	16875	40.75	-73.973	7750	"240-298 E 42nd St, New York, NY 10017, USA"
+16876	16876	40.761	-73.978	3962	"31 W 52nd St, New York, NY 10019, USA"
+16877	16877	40.758	-73.987	8390	"225 Shubert Alley, New York, NY 10036, USA"
+16878	16878	40.807	-73.965	3880	"601 W 114th St, New York, NY 10025, USA"
+16879	16879	40.722	-74.01	346	"422 Greenwich St, New York, NY 10013, USA"
+16880	16880	40.761	-73.998	2160	"558 11th Ave, New York, NY 10036, USA"
+16881	16881	40.768	-73.989	1550	"850 10th Ave, New York, NY 10019, USA"
+16882	16882	40.75	-73.971	2087	"Ford Foundation Building, 320 E 43rd St, New York, NY 10017, USA"
+16883	16883	40.753	-74	80	"450 W 33rd St, New York, NY 10001, USA"
+16884	16884	40.7	-73.99	79	"Cadman Plaza W & Brooklyn Bridge, Brooklyn, NY 11201, USA"
+16885	16885	40.761	-73.976	3554	"680 5th Ave, New York, NY 10019, USA"
+16886	16886	40.759	-73.969	2090	"162E E 55th St, New York, NY 10022, USA"
+16887	16887	40.732	-74.008	1436	"666 Greenwich St, New York, NY 10014, USA"
+16888	16888	40.799	-73.951	50	"50 W 112th St, New York, NY 10026, USA"
+16889	16889	40.747	-73.997	1440	"312 8th Ave, New York, NY 10001, USA"
+16890	16890	40.763	-73.973	1940	"9 E 57th St, New York, NY 10022, USA"
+16891	16891	40.708	-74.017	2005	"98 Battery Pl, New York, NY 10280, USA"
+16892	16892	40.765	-73.971	2801	"Joseph I. Lubin House, New York, NY 10065, USA"
+16893	16893	40.77	-73.951	3045	"509 E 77th St, New York, NY 10075, USA"
+16894	16894	40.811	-73.941	9	"35 W 131st St, New York, NY 10037, USA"
+16895	16895	40.745	-73.993	1566	"127 W 25th St, New York, NY 10001, USA"
+16896	16896	40.761	-73.964	1600	"Ed Koch Queensboro Bridge Lower Roadway, New York, NY 10022, USA"
+16897	16897	40.702	-73.991	36	"1-37 York St, Brooklyn, NY 11201, USA"
+16898	16898	40.776	-73.983	869	"179 W 68th St, New York, NY 10023, USA"
+16899	16899	40.704	-73.93	7	"182-184 Noll St, Brooklyn, NY 11237, USA"
+16900	16900	40.723	-73.995	568	"32 Prince St, New York, NY 10012, USA"
+16901	16901	40.782	-73.951	1301	"1637 3rd Ave, New York, NY 10128, USA"
+16902	16902	40.763	-73.986	5942	"302 W 51st St, New York, NY 10019, USA"
+16903	16903	40.777	-73.982	2983	"2030-2038 Broadway, New York, NY 10023, USA"
+16904	16904	40.793	-73.951	13	"14 E 105th St, New York, NY 10029, USA"
+16905	16905	40.749	-74.007	497	"184 11th Ave, New York, NY 10011, USA"
+16906	16906	40.797	-73.972	2075	"789 West End Ave, New York, NY 10025, USA"
+16907	16907	40.786	-73.977	393	"215 W 83rd St, New York, NY 10024, USA"
+16908	16908	40.712	-73.944	92	"277 Graham Ave, Brooklyn, NY 11211, USA"
+16909	16909	40.709	-74.005	713	"77 Fulton St, New York, NY 10038, USA"
+16910	16910	40.71	-74.014	2535	"140 Washington St, New York, NY 10006, USA"
+16911	16911	40.714	-74.012	1055	"101 Barclay St, New York, NY 10007, USA"
+16912	16912	40.751	-73.982	1638	"425 5th Ave, New York, NY 10016, USA"
+16913	16913	40.754	-73.897	183	"33-11 69th St, Flushing, NY 11377, USA"
+16914	16914	40.705	-74.017	5501	"388 Hudson River Greenway, New York, NY 10004, USA"
+16915	16915	40.755	-73.985	1908	"124 W 42nd St, New York, NY 10036, USA"
+16916	16916	40.761	-73.98	6966	"1285 Ave of the Americas, New York, NY 10019, USA"
+16917	16917	40.751	-73.934	88	"30-02 Northern Blvd, Long Island City, NY 11101, USA"
+16918	16918	40.722	-73.983	647	"214 E 2nd St, New York, NY 10009, USA"
+16919	16919	40.759	-73.975	7130	"488 Madison Ave, New York, NY 10022, USA"
+16920	16920	40.723	-74.008	1623	"200 Hudson St, New York, NY 10013, USA"
+16921	16921	40.76	-73.895	2	"30-08 73rd St, Flushing, NY 11370, USA"
+16922	16922	40.779	-73.981	1985	"271 Amsterdam Ave, New York, NY 10023, USA"
+16923	16923	40.813	-73.956	672	"466-498 Dr Martin Luther King Jr Blvd, New York, NY 10027, USA"
+16924	16924	40.768	-73.959	1835	"1345 2nd Ave, New York, NY 10021, USA"
+16925	16925	40.744	-73.979	3965	"200 E 32nd St, New York, NY 10016, USA"
+16926	16926	40.705	-73.833	3	"83-54 Lefferts Blvd, Jamaica, NY 11415, USA"
+16927	16927	40.786	-73.952	1308	"108 E 96th St, New York, NY 10128, USA"
+16928	16928	40.804	-73.936	457	"175 E 125th St, New York, NY 10035, USA"
+16929	16929	40.722	-73.988	243	"188 Orchard St, New York, NY 10002, USA"
+16930	16930	40.768	-73.861	222	"Delta Departures Rd, East Elmhurst, NY 11371, USA"
+16931	16931	40.714	-73.961	159	"186 Grand St, Brooklyn, NY 11211, USA"
+16932	16932	40.722	-73.98	419	"42 Avenue C, New York, NY 10009, USA"
+16933	16933	40.684	-73.997	1012	"361 Clinton St, Brooklyn, NY 11231, USA"
+16934	16934	40.723	-73.948	32	"96 Eckford St, Brooklyn, NY 11222, USA"
+16935	16935	40.796	-73.969	501	"200 W 99th St, New York, NY 10025, USA"
+16936	16936	40.784	-73.981	933	"254 W 79th St, New York, NY 10024, USA"
+16937	16937	40.77	-73.917	3810	"9022 Hoyt Ave S, Astoria, NY 11102, USA"
+16938	16938	40.693	-73.989	1260	"345 Adams St, Brooklyn, NY 11201, USA"
+16939	16939	40.762	-73.991	264	"415 W 47th St, New York, NY 10036, USA"
+16940	16940	40.739	-73.992	1598	"136 5th Ave, New York, NY 10011, USA"
+16941	16941	40.746	-73.912	99	"52-7 Skillman Ave, Woodside, NY 11377, USA"
+16942	16942	40.741	-74.004	605	"348 W 15th St, New York, NY 10011, USA"
+16943	16943	40.704	-74.014	891	"Government House, New York, NY 10004, USA"
+16944	16944	40.774	-73.951	2451	"1574 1st Avenue, New York, NY 10028, USA"
+16945	16945	40.716	-73.803	8	"8301 164th St, Jamaica, NY 11432, USA"
+16946	16946	40.783	-73.985	16	"34 Riverside Dr, New York, NY 10023, USA"
+16947	16947	40.713	-74.011	802	"90 Church St, New York, NY 10007, USA"
+16948	16948	40.804	-73.952	102	"1956 7th Ave, New York, NY 10026, USA"
+16949	16949	40.809	-73.963	1217	"2986-2990 Broadway, New York, NY 10027, USA"
+16950	16950	40.77	-73.99	361	"521 W 57th St, New York, NY 10019, USA"
+16951	16951	40.752	-73.969	635	"333 E 46th St, New York, NY 10017, USA"
+16952	16952	40.785	-73.952	773	"1460 Lexington Ave, New York, NY 10128, USA"
+16953	16953	40.739	-73.989	458	"29 E 20th St, New York, NY 10003, USA"
+16954	16954	40.729	-73.994	1177	"Meyer Block, New York, NY 10003, USA"
+16955	16955	40.744	-73.974	1692	"333-399 E 34th St, New York, NY 10016, USA"
+16956	16956	40.723	-74.005	2996	"23 Grand St, New York, NY 10013, USA"
+16957	16957	40.715	-73.944	114	"176 Conselyea St, Brooklyn, NY 11211, USA"
+16958	16958	40.646	-73.792	272	"107-11 Van Wyck Expy, Jamaica, NY 11435, USA"
+16959	16959	40.808	-73.945	928	"308 Malcolm X Blvd, New York, NY 10027, USA"
+16960	16960	40.768	-73.907	234	"44-02 Astoria Blvd, Long Island City, NY 11103, USA"
+16961	16961	40.732	-74	678	"80-82 Washington Pl, New York, NY 10011, USA"
+16962	16962	40.726	-74	240	"141 Wooster St, New York, NY 10012, USA"
+16963	16963	40.803	-73.956	931	"277-279 W 114th St, New York, NY 10026, USA"
+16964	16964	40.745	-73.976	3586	"245 E 34th St, New York, NY 10016, USA"
+16965	16965	40.829	-73.945	22	"1838 Amsterdam Ave, New York, NY 10031, USA"
+16966	16966	40.801	-73.931	274	"FDR Drive & Robert F. Kennedy Bridge & Harlem River Dr, New York, NY 10035, USA"
+16967	16967	40.803	-73.967	1307	"2800 Broadway, New York, NY 10025, USA"
+16968	16968	40.725	-74	284	"120 Wooster St, New York, NY 10012, USA"
+16969	16969	40.712	-74.006	982	"New York Times Building, New York, NY 10038, USA"
+16970	16970	40.713	-73.824	58	"Van Wyck Expy, Jamaica, NY 11435, USA"
+16971	16971	40.715	-74.012	798	"86 Murray Street, New York, NY 10007, USA"
+16972	16972	40.769	-73.963	905	"148-154 E 70th St, New York, NY 10021, USA"
+16973	16973	40.778	-73.963	733	"6379 5th Ave, New York, NY 10028, USA"
+16974	16974	40.798	-73.961	262	"36 W 106th St, New York, NY 10025, USA"
+16975	16975	40.762	-73.911	42	"30-4 45th St, Astoria, NY 11103, USA"
+16976	16976	40.785	-73.969	769	"257 Central Park West, New York, NY 10024, USA"
+16977	16977	40.71	-74.002	475	"Pearl St & Brooklyn Bridge, New York, NY 10038, USA"
+16978	16978	40.768	-73.98	222	"Central Park Driveway, New York, NY 10019, USA"
+16979	16979	40.748	-73.896	43	"37th Ave & I-278, Woodside, NY 11377, USA"
+16980	16980	40.768	-73.965	273	"116 E 68th St, New York, NY 10065, USA"
+16981	16981	40.743	-74.007	689	"4059 High Line, New York, NY 10011, USA"
+16982	16982	40.746	-73.999	538	"300-350 W 24th St, New York, NY 10011, USA"
+16983	16983	40.691	-73.955	58	"551 Dekalb Ave, Brooklyn, NY 11205, USA"
+16984	16984	40.805	-73.942	36	"4-38 E 124th St, New York, NY 10035, USA"
+16985	16985	40.784	-73.954	1405	"1165 Park Ave, New York, NY 10128, USA"
+16986	16986	40.78	-73.952	306	"213 E 88th St, New York, NY 10128, USA"
+16987	16987	40.769	-73.96	706	"213 E 71st St, New York, NY 10021, USA"
+16988	16988	40.732	-73.984	367	"319 E 14th St, New York, NY 10003, USA"
+16989	16989	40.793	-73.941	428	"2131 2nd Ave, New York, NY 10029, USA"
+16990	16990	40.716	-73.997	94	"20 Elizabeth St, New York, NY 10013, USA"
+16991	16991	40.748	-74.003	595	"460 W 24th St, New York, NY 10011, USA"
+16992	16992	40.785	-73.958	324	"1107 5th Ave, New York, NY 10128, USA"
+16993	16993	40.798	-73.942	184	"1861 Lexington Ave, New York, NY 10029, USA"
+16994	16994	40.718	-73.942	14	"226 Frost St, Brooklyn, NY 11211, USA"
+16995	16995	40.73	-73.98	1345	"504 E 14th St, New York, NY 10009, USA"
+16996	16996	40.763	-73.988	967	"350 W 50th St, New York, NY 10019, USA"
+16997	16997	40.702	-73.992	59	"Brooklyn Bridge, Brooklyn, NY 11201, USA"
+16998	16998	40.793	-73.972	959	"210 W 94th St, New York, NY 10025, USA"
+16999	16999	40.774	-73.99	124	"425 Freedom Pl S, New York, NY 10069, USA"
+17000	17000	40.735	-73.975	185	"361-393 Avenue C, New York, NY 10010, USA"
+17001	17001	40.738	-74.006	817	"60 Jane St, New York, NY 10014, USA"
+17002	17002	40.777	-73.988	62	"1-159 Freedom Pl, New York, NY 10069, USA"
+17003	17003	40.796	-73.944	195	"138 E 112th St, New York, NY 10029, USA"
+17004	17004	40.74	-74.001	246	"240 W 15th St, New York, NY 10011, USA"
+17005	17005	40.724	-73.837	62	"69-70 Grand Central Pkwy, Flushing, NY 11375, USA"
+17006	17006	40.744	-73.929	75	"45-0-45-30 36th St, Long Island City, NY 11101, USA"
+17007	17007	40.769	-73.979	33	"West Dr, New York, NY 10019, USA"
+17008	17008	40.745	-73.886	10	"79-01 Broadway, Flushing, NY 11373, USA"
+17009	17009	40.803	-73.933	219	"Triborough Bridge & Tunnel Authority: Triborough Bridge-Bronx Plaza, New York, NY 10035, USA"
+17010	17010	40.693	-73.974	15	"100-176 Washington Park, Brooklyn, NY 11205, USA"
+17011	17011	40.759	-73.931	64	"3507 28th St, Astoria, NY 11106, USA"
+17012	17012	40.767	-73.996	147	"634 W 51st St, New York, NY 10019, USA"
+17013	17013	40.773	-73.961	414	"122 E 76th St, New York, NY 10021, USA"
+17014	17014	40.72	-74.009	714	"46-56 N Moore St, New York, NY 10013, USA"
+17015	17015	40.768	-73.971	279	"1802 65th St Transverse, New York, NY 10065, USA"
+17016	17016	40.762	-73.958	796	"420-498 E 64th St, New York, NY 10065, USA"
+17017	17017	40.732	-73.919	83	"47th St & I-278 & Laurel Hill Blvd, Queens, NY, USA"
+17018	17018	40.677	-73.984	22	"561-579 President St, Brooklyn, NY 11215, USA"
+17019	17019	40.719	-73.84	21	"109 Ascan Ave, Forest Hills, NY 11375, USA"
+17020	17020	40.736	-73.976	271	"501 E 23rd St, New York, NY 10010, USA"
+17021	17021	40.744	-73.913	74	"51-24-51-28 Roosevelt Ave, Woodside, NY 11377, USA"
+17022	17022	40.689	-73.968	43	"295-307 Clinton Ave, Brooklyn, NY 11205, USA"
+17023	17023	40.785	-73.94	77	"Bobby Wagner Walk, New York, NY 10029, USA"
+17024	17024	40.695	-73.989	256	"36 Adams St, Brooklyn, NY 11201, USA"
+17025	17025	40.736	-74.005	423	"285 W 11th St, New York, NY 10014, USA"
+17026	17026	40.765	-73.965	587	"175-177 E 64th St, New York, NY 10065, USA"
+17027	17027	40.746	-73.898	47	"67-02 Roosevelt Ave, Flushing, NY 11377, USA"
+17028	17028	40.789	-73.948	392	"171 E 101st St, New York, NY 10029, USA"
+17029	17029	40.75	-73.942	19	"42-37 24th St, Long Island City, NY 11101, USA"
+17030	17030	40.714	-73.998	388	"9 Chatham Square, New York, NY 10038, USA"
+17031	17031	40.743	-73.975	210	"300 E 33rd St, New York, NY 10016, USA"
+17032	17032	40.705	-73.857	6	"80-31 Woodhaven Blvd, Flushing, NY 11385, USA"
+17033	17033	40.785	-73.955	253	"60 E 93rd St, New York, NY 10128, USA"
+17034	17034	40.744	-73.998	315	"250 W 22nd St, New York, NY 10011, USA"
+17035	17035	40.706	-74.012	209	"40 Broad St, New York, NY 10004, USA"
+17036	17036	40.746	-73.928	8	"36-6-36-98 43rd Ave, Long Island City, NY 11101, USA"
+17037	17037	40.696	-73.813	114	"95-08 Van Wyck Expy, Jamaica, NY 11419, USA"
+17038	17038	40.741	-73.978	265	"500 2nd Ave, New York, NY 10016, USA"
+17039	17039	40.719	-73.946	36	"Brooklyn Queens Expy, Brooklyn, NY 11222, USA"
+17040	17040	40.783	-73.958	442	"18 E 89th St, New York, NY 10128, USA"
+17041	17041	40.786	-73.939	94	"Bobby Wagner Walk, New York, NY 10029, USA"
+17042	17042	40.806	-73.94	188	"1963 Madison Ave, New York, NY 10035, USA"
+17043	17043	40.792	-73.948	12	"100-142 E 105th St, New York, NY 10029, USA"
+17044	17044	40.77	-73.948	350	"FDR Drive, New York, NY 10075, USA"
+17045	17045	40.688	-73.993	46	"181 Court St, Brooklyn, NY 11201, USA"
+17046	17046	40.742	-73.998	371	"211 W 19th St, New York, NY 10011, USA"
+17047	17047	40.73	-73.862	238	"96-63 Queens Blvd, Rego Park, NY 11374, USA"
+17048	17048	40.792	-73.947	177	"1680 Lexington Ave, New York, NY 10029, USA"
+17049	17049	40.732	-73.976	61	"624 E 20th St, New York, NY 10009, USA"
+17050	17050	40.763	-73.924	97	"31-42 32nd St, Long Island City, NY 11106, USA"
+17051	17051	40.762	-73.898	5	"Brooklyn Queens Expy E, East Elmhurst, NY 11370, USA"
+17052	17052	40.644	-73.788	108	"Van Wyck Expy, Jamaica, NY 11430, USA"
+17053	17053	40.659	-73.793	42	"148th St & JFK Expressway, Jamaica, NY 11430, USA"
+17054	17054	40.802	-73.953	94	"1883 Adam Clayton Powell Jr Blvd, New York, NY 10026, USA"
+17055	17055	40.737	-73.88	10	"83-2-83-50 New York 25 Service, Elmhurst, NY 11373, USA"
+17056	17056	40.731	-74.005	361	"35 Morton St, New York, NY 10014, USA"
+17057	17057	40.741	-73.926	6	"47-30 39th Pl, Long Island City, NY 11104, USA"
+17058	17058	40.771	-73.885	271	"5 Marine Terminal Rd, East Elmhurst, NY 11371, USA"
+17059	17059	40.731	-73.863	79	"62-54 Junction Blvd, Rego Park, NY 11374, USA"
+17060	17060	40.658	-73.807	153	"Van Wyck Expy, Jamaica, NY 11430, USA"
+17061	17061	40.689	-73.809	59	"105-64 Van Wyck Expy, Jamaica, NY 11419, USA"
+17062	17062	40.775	-73.941	3	"FDR Drive, New York, NY 10028, USA"
+17063	17063	40.768	-73.996	126	"124 12th Ave, New York, NY 10019, USA"
+17064	17064	40.776	-73.941	3	"38 John Finley Walk, New York, NY 10028, USA"
+17065	17065	40.76	-73.908	8	"30-15 49th St, Long Island City, NY 11103, USA"
+17066	17066	40.729	-73.975	187	"700-820 E 15th St, New York, NY 10009, USA"
+17067	17067	40.801	-73.943	35	"67 E 118th St, New York, NY 10035, USA"
+17068	17068	40.714	-73.989	34	"187 E Broadway, New York, NY 10002, USA"
+17069	17069	40.739	-73.993	400	"23 W 18th St, New York, NY 10011, USA"
+17070	17070	40.682	-73.983	11	"136-146 3rd Ave, Brooklyn, NY 11217, USA"
+17071	17071	40.731	-73.952	45	"210 Kent St, Brooklyn, NY 11222, USA"
+17072	17072	40.813	-73.939	23	"20 W 135th St, New York, NY 10037, USA"
+17073	17073	40.738	-73.885	66	"78-2-78-6 Queens Blvd, Elmhurst, NY 11373, USA"
+17074	17074	40.725	-73.98	111	"199 E 7th St, New York, NY 10009, USA"
+17075	17075	40.722	-73.977	13	"58 Avenue D, New York, NY 10009, USA"
+17076	17076	40.626	-73.941	6	"1012 E 36th St, Brooklyn, NY 11210, USA"
+17077	17077	40.678	-73.938	4	"1545 Atlantic Ave, Brooklyn, NY 11213, USA"
+17078	17078	40.814	-73.94	31	"504 Malcolm X Blvd, New York, NY 10037, USA"
+17079	17079	40.704	-73.948	25	"232-238 Lorimer St, Brooklyn, NY 11206, USA"
+17080	17080	40.726	-73.852	27	"101-54-101-98 Queens Blvd, Forest Hills, NY 11375, USA"
+17081	17081	40.701	-74.011	98	"E River Bikeway, New York, NY 10004, USA"
+17082	17082	40.762	-73.959	334	"412 E 64th St, New York, NY 10065, USA"
+17083	17083	40.749	-74.008	71	"659-677 12th Ave, New York, NY 10011, USA"
+17084	17084	40.736	-73.999	131	"119 W 11th St, New York, NY 10011, USA"
+17085	17085	40.772	-73.978	191	"65th St Transverse, New York, NY 10023, USA"
+17086	17086	40.696	-73.98	21	"8 Monument Walk, Brooklyn, NY 11201, USA"
+17087	17087	40.759	-74.001	35	"Lincoln Tunnel, New York, NY 10018, USA"
+17088	17088	40.792	-73.969	266	"111 W 94th St, New York, NY 10025, USA"
+17089	17089	40.761	-73.936	42	"35-6-35-20 21st St, Astoria, NY 11106, USA"
+17090	17090	40.769	-73.995	54	"718-758 12th Ave, New York, NY 10019, USA"
+17091	17091	40.649	-73.774	2	"Perimeter Rd, Jamaica, NY 11430, USA"
+17092	17092	40.72	-73.955	115	"101 Bedford, 101 Bedford Ave, Brooklyn, NY 11211, USA"
+17093	17093	40.744	-73.718	1	"252-15-252-21 Union Turnpike, Bellerose, NY 11426, USA"
+17094	17094	40.75	-73.931	4	"33-00 Honeywell St, Long Island City, NY 11101, USA"
+17095	17095	40.721	-73.949	3	"465-475 Leonard St, Brooklyn, NY 11222, USA"
+17096	17096	40.801	-73.944	141	"1789 Madison Ave, New York, NY 10035, USA"
+17097	17097	40.739	-73.941	164	"Queens Midtown Expy, Long Island City, NY 11101, USA"
+17098	17098	40.756	-73.951	4	"112 Ed Koch Queensboro Bridge Path, Long Island City, NY 11101, USA"
+17099	17099	40.775	-73.955	118	"230 E 81st St, New York, NY 10028, USA"
+17100	17100	40.647	-73.802	132	"Van Wyck Expy, Jamaica, NY 11430, USA"
+17101	17101	40.743	-73.929	17	"4545 36th St, Long Island City, NY 11101, USA"
+17102	17102	40.711	-73.821	24	"Van Wyck Expy & Queens Blvd & I-678, Jamaica, NY 11435, USA"
+17103	17103	40.708	-73.945	11	"152 Manhattan Ave, Brooklyn, NY 11206, USA"
+17104	17104	40.744	-73.911	4	"41-60 54th St, Flushing, NY 11377, USA"
+17105	17105	40.715	-73.987	31	"168 Clinton St, New York, NY 10002, USA"
+17106	17106	40.772	-73.862	20	"E End Rd, East Elmhurst, NY 11371, USA"
+17107	17107	40.784	-73.945	106	"321 E 96th St, New York, NY 10128, USA"
+17108	17108	40.784	-73.965	13	"Bridle Path, New York, NY 10128, USA"
+17109	17109	40.726	-73.859	2	"65-36 Wetherole St, Rego Park, NY 11374, USA"
+17110	17110	40.686	-73.915	2	"981 Halsey St, Brooklyn, NY 11207, USA"
+17111	17111	40.754	-73.846	175	"119 Roosevelt Ave, Corona, NY 11368, USA"
+17112	17112	40.745	-73.909	66	"55-14-55-18 Roosevelt Ave, Woodside, NY 11377, USA"
+17113	17113	33.986	-56.303	1	NA
+17114	17114	40.677	-74.081	1	"Foot of Colony Rd, Jersey City, NJ 07305, USA"
+17115	17115	40.662	-73.791	35	"JFK Expressway, Jamaica, NY 11430, USA"
+17116	17116	40.762	-73.996	75	"592 11th Ave, New York, NY 10036, USA"
+17117	17117	40.815	-73.94	143	"506-520 Lenox Ave, New York, NY 10037, USA"
+17118	17118	40.812	-73.951	72	"311 W 127th St, New York, NY 10027, USA"
+17119	17119	40.759	-73.927	64	"34-12 32nd St, Long Island City, NY 11106, USA"
+17120	17120	40.652	-73.966	2	"45 Parade Pl, Brooklyn, NY 11226, USA"
+17121	17121	40.734	-73.726	7	"83-50 241st St, Jamaica, NY 11426, USA"
+17122	17122	40.677	-73.955	2	"967 Bergen St, Brooklyn, NY 11216, USA"
+17123	17123	40.756	-74.003	83	"632-654 W 34th St, New York, NY 10001, USA"
+17124	17124	40.703	-73.918	3	"322 Stanhope St, Brooklyn, NY 11237, USA"
+17125	17125	40.792	-73.971	96	"161 W 93rd St, New York, NY 10025, USA"
+17126	17126	40.715	-73.943	53	"785 Metropolitan Ave, Brooklyn, NY 11211, USA"
+17127	17127	40.72	-73.965	1	"1 N 4th Pl, Brooklyn, NY 11249, USA"
+17128	17128	40.753	-73.947	49	"42-02 11th St, Long Island City, NY 11101, USA"
+17129	17129	40.641	-73.783	4	"4 Central Terminal Area, Jamaica, NY 11430, USA"
+17130	17130	40.715	-73.953	42	"293 N 7th St, Brooklyn, NY 11211, USA"
+17131	17131	40.754	-73.919	40	"34-54 44th St, Long Island City, NY 11101, USA"
+17132	17132	40.829	-73.941	12	"52 St Nicholas Pl, New York, NY 10031, USA"
+17133	17133	40.742	-73.912	26	"52-98 Queens Blvd, Woodside, NY 11377, USA"
+17134	17134	40.776	-73.973	2	"West Dr, New York, NY 10024, USA"
+17135	17135	40.768	-73.919	83	"1-97 28th Ave, Astoria, NY 11102, USA"
+17136	17136	40.743	-73.884	23	"42-15-42-27 81st St, Elmhurst, NY 11373, USA"
+17137	17137	40.723	-73.846	47	"10615 Queens Blvd, Forest Hills, NY 11366, USA"
+17138	17138	40.695	-74.178	2	"Express Rd, Newark, NJ 07114, USA"
+17139	17139	40.711	-73.982	16	"356-395 South St, New York, NY 10002, USA"
+17140	17140	40.711	-73.822	52	"Van Wyck Expy, Jamaica, NY 11435, USA"
+17141	17141	40.741	-73.902	65	"63-6-63-14 Queens Blvd, Woodside, NY 11377, USA"
+17142	17142	40.748	-73.95	21	"44-80 11th St, Long Island City, NY 11101, USA"
+17143	17143	40.695	-73.994	182	"185 Henry St, Brooklyn, NY 11201, USA"
+17144	17144	40.864	-73.926	19	"161 Dyckman St, New York, NY 10040, USA"
+17145	17145	40.712	-73.978	7	"430 FDR Drive, New York, NY 10002, USA"
+17146	17146	40.812	-73.936	36	"32 E 135th St, New York, NY 10037, USA"
+17147	17147	40.746	-73.89	181	"75-12-75-16 Broadway, Elmhurst, NY 11373, USA"
+17148	17148	40.817	-73.958	31	"3233 Broadway, New York, NY 10027, USA"
+17149	17149	40.775	-73.871	22	"Terminal B, Queens, NY 11371, USA"
+17150	17150	40.744	-73.937	6	"3020 30th Pl, Long Island City, NY 11101, USA"
+17151	17151	40.704	-73.818	6	"136-17-136-47 Hillside Avenue, Richmond Hill, NY 11418, USA"
+17152	17152	40.741	-73.901	40	"64-24 Queens Blvd, Flushing, NY 11377, USA"
+17153	17153	40.832	-73.943	48	"1920 Amsterdam Ave, New York, NY 10032, USA"
+17154	17154	40.753	-73.945	49	"44 Ed Koch Queensboro Bridge Path, Long Island City, NY 11101, USA"
+17155	17155	40.712	-73.788	3	"175-16 NY-25, Jamaica, NY 11432, USA"
+17156	17156	40.678	-73.967	3	"272 St Marks Ave, Brooklyn, NY 11238, USA"
+17157	17157	40.677	-73.969	17	"667 Vanderbilt Ave, Brooklyn, NY 11238, USA"
+17158	17158	40.689	-73.975	11	"20 S Portland Ave, Brooklyn, NY 11217, USA"
+17159	17159	40.654	-74.095	1	"420 New Hook Rd, Bayonne, NJ 07002, USA"
+17160	17160	40.83	-73.921	19	"1015 Grand Concourse, Bronx, NY 10452, USA"
+17161	17161	40.764	-73.92	21	"30-65 34th St, Long Island City, NY 11103, USA"
+17162	17162	40.769	-73.927	28	"30-14 23rd St, Long Island City, NY 11102, USA"
+17163	17163	40.778	-73.987	64	"24 Freedom Pl, New York, NY 10069, USA"
+17164	17164	40.751	0	13	"Unnamed Road, 44586 Peñarroya de Tastavíns, Teruel, Spain"
+17165	17165	40.685	-73.969	10	"419 Clermont Ave, Brooklyn, NY 11238, USA"
+17166	17166	40.67	-73.95	32	"Eastern Parkway Pedestrian Mall, Brooklyn, NY 11216, USA"
+17167	17167	40.784	-73.983	38	"54 Riverside Dr, New York, NY 10024, USA"
+17168	17168	40.754	-73.93	21	"32-16 37th Ave, Long Island City, NY 11101, USA"
+17169	17169	40.762	-73.912	13	"44-1-44-9 30th Rd, Astoria, NY 11103, USA"
+17170	17170	40.693	-73.957	1	"347 Willoughby Ave, Brooklyn, NY 11205, USA"
+17171	17171	40.707	-73.942	19	"199 Johnson Ave, Brooklyn, NY 11206, USA"
+17172	17172	40.719	-73.814	2	"79-20-79-98 149th St, Flushing, NY 11367, USA"
+17173	17173	40.716	-73.995	108	"45 Chrystie St, New York, NY 10002, USA"
+17174	17174	40.762	-73.915	4	"41-13 Newtown Rd, Long Island City, NY 11103, USA"
+17175	17175	40.782	-73.966	1	"Great Lawn Oval, New York, NY 10024, USA"
+17176	17176	40.758	-73.931	37	"35-38 29th St, Long Island City, NY 11106, USA"
+17177	17177	40.767	-73.928	15	"30-87 23rd St, Long Island City, NY 11102, USA"
+17178	17178	40.675	-73.98	7	"637 Carroll St, Brooklyn, NY 11215, USA"
+17179	17179	40.818	-73.946	42	"303 W 137th St, New York, NY 10030, USA"
+17180	17180	40.752	-73.817	3	"142-10-142-12 Holly Ave, Flushing, NY 11355, USA"
+17181	17181	40.754	-74.005	1	"7419 High Line, New York, NY 10001, USA"
+17182	17182	40.685	-73.987	3	"175 Wyckoff St, Brooklyn, NY 11217, USA"
+17183	17183	40.81	-73.938	31	"2088 Madison Ave, New York, NY 10037, USA"
+17184	17184	40.786	-74.012	1	"210 59th St, West New York, NJ 07093, USA"
+17185	17185	40.698	-73.937	22	"895 Broadway, Brooklyn, NY 11206, USA"
+17186	17186	40.686	-73.993	3	"292 Warren St, Brooklyn, NY 11201, USA"
+17187	17187	40.743	-73.97	8	"E River Esplanade, New York, NY 10016, USA"
+17188	17188	40.661	-73.805	96	"Van Wyck Expy, Jamaica, NY 11430, USA"
+17189	17189	40.756	-73.89	3	"32-43 77th St, Flushing, NY 11370, USA"
+17190	17190	40.851	-73.929	21	"515 W 185th St, New York, NY 10033, USA"
+17191	17191	40.769	-73.861	10	"Delta Departures Rd, East Elmhurst, NY 11371, USA"
+17192	17192	40.772	-73.914	20	"23-80 33rd St, Long Island City, NY 11105, USA"
+17193	17193	40.622	-73.811	1	"304 Cross Bay Blvd, Broad Channel, NY 11693, USA"
+17194	17194	40.667	-73.8	8	"135th Ave & Belt Pkwy & I-678, Queens, NY 11436, USA"
+17195	17195	40.861	-73.843	1	"1505 Waring Ave, Bronx, NY 10469, USA"
+17196	17196	40.866	-73.926	21	"4785-4789 U.S. 9, New York, NY 10034, USA"
+17197	17197	40.704	-73.898	2	"60-50 68th Rd, Ridgewood, NY 11385, USA"
+17198	17198	40.714	-73.942	28	"216-222 Devoe St, Brooklyn, NY 11211, USA"
+17199	17199	40.766	-73.895	43	"Astoria Blvd S, Astoria, NY 11103, USA"
+17200	17200	40.818	-73.962	2	"16 Hudson River Greenway, New York, NY 10027, USA"
+17201	17201	40.754	-73.848	14	"121 Roosevelt Ave, Corona, NY 11368, USA"
+17202	17202	40.757	-73.916	41	"32-15 44th St, Long Island City, NY 11103, USA"
+17203	17203	40.708	-73.948	4	"48-50 Scholes St, Brooklyn, NY 11206, USA"
+17204	17204	40.682	-73.996	32	"353 Court St, Brooklyn, NY 11231, USA"
+17205	17205	40.74	-73.968	2	"500 E 30th St, New York, NY 10016, USA"
+17206	17206	40.807	-73.949	12	"161 W 122nd St, New York, NY 10027, USA"
+17207	17207	40.719	-73.813	3	"79-22-79-98 150th St, Flushing, NY 11367, USA"
+17208	17208	40.624	-73.972	2	"422 Avenue J, Brooklyn, NY 11230, USA"
+17209	17209	40.799	-73.943	103	"104 E 116th St, New York, NY 10029, USA"
+17210	17210	40.636	-73.963	1	"1509 Newkirk Ave, Brooklyn, NY 11226, USA"
+17211	17211	40.653	-73.961	7	"56 E 21st St, Brooklyn, NY 11226, USA"
+17212	17212	40.796	-73.945	11	"141 E 111th St, New York, NY 10029, USA"
+17213	17213	40.75	-73.953	1	"5-41 44th Dr, Long Island City, NY 11101, USA"
+17214	17214	40.84	-73.942	42	"627 W 165th St, New York, NY 10032, USA"
+17215	17215	40.62	-73.975	14	"1327-1397 McDonald Ave, Brooklyn, NY 11230, USA"
+17216	17216	40.67	-73.956	16	"390 East Pkwy, Brooklyn, NY 11225, USA"
+17217	17217	40.775	-73.943	7	"FDR Drive, New York, NY 10028, USA"
+17218	17218	40.832	-73.906	1	"1246 Washington Ave, Bronx, NY 10456, USA"
+17219	17219	40.809	-73.954	40	"531 Manhattan Ave, New York, NY 10027, USA"
+17220	17220	40.767	-73.899	27	"Astoria Blvd S, Astoria, NY 11103, USA"
+17221	17221	40.718	-74.017	11	"Battery Park City Esplanade, New York, NY 10282, USA"
+17222	17222	40.678	-74.003	9	"I-278, Brooklyn, NY 11231, USA"
+17223	17223	40.736	-73.851	9	"62-37-62-51 108th St, Forest Hills, NY 11375, USA"
+17224	17224	40.761	-73.907	4	"28-39 49th St, Long Island City, NY 11103, USA"
+17225	17225	40.746	-73.924	49	"41-42 40th St, Long Island City, NY 11104, USA"
+17226	17226	40.72	-73.945	46	"431-435 Meeker Ave, Brooklyn, NY 11222, USA"
+17227	17227	40.747	-73.888	19	"77-14 Roosevelt Ave, Flushing, NY 11372, USA"
+17228	17228	40.819	-73.947	17	"49-55 St Nicholas Ave, New York, NY 10026, USA"
+17229	17229	40.651	-73.963	3	"13 E 18th St, Brooklyn, NY 11226, USA"
+17230	17230	40.677	-73.929	8	"1824 Atlantic Ave, Brooklyn, NY 11233, USA"
+17231	17231	40.705	-73.939	23	"325 Bushwick Ave, Brooklyn, NY 11206, USA"
+17232	17232	40.74	-73.962	6	"2-10 54th Ave, Queens, NY 11101, USA"
+17233	17233	40.76	-74.002	35	"Lincoln Tunnel, New York, NY 10018, USA"
+17234	17234	40.789	-73.928	18	"Hell Gate Cir & I-278, New York, NY 10035, USA"
+17235	17235	40.686	-73.964	5	"115 St James Pl, Brooklyn, NY 11238, USA"
+17236	17236	40.677	-73.974	9	"32 7th Ave, Brooklyn, NY 11217, USA"
+17237	17237	40.712	-73.956	8	"287 S 1st St, Brooklyn, NY 11211, USA"
+17238	17238	40.777	-73.825	2	"23-54-23-98 144th St, Whitestone, NY 11357, USA"
+17239	17239	40.693	-73.996	28	"13 Garden Pl, Brooklyn, NY 11201, USA"
+17240	17240	40.674	-73.963	5	"759-761 Washington Ave, Brooklyn, NY 11238, USA"
+17241	17241	40.733	-74.01	48	"395 West St, New York, NY 10014, USA"
+17242	17242	40.765	-73.919	18	"30-20 35th St, Long Island City, NY 11103, USA"
+17243	17243	40.677	-73.964	8	"698 Washington Ave, Brooklyn, NY 11238, USA"
+17244	17244	40.757	-73.877	16	"32-45-32-99 91st St, East Elmhurst, NY 11369, USA"
+17245	17245	40.775	-73.925	12	"1852-1926 Astoria Park S, Astoria, NY 11102, USA"
+17246	17246	40.673	-73.954	1	"1469 Bedford Ave, Brooklyn, NY 11216, USA"
+17247	17247	40.678	-73.998	15	"445-447 Court St, Brooklyn, NY 11231, USA"
+17248	17248	40.741	-74.03	5	"326 Washington St, Hoboken, NJ 07030, USA"
+17249	17249	40.738	-73.967	1	"E River Esplanade, New York, NY 10016, USA"
+17250	17250	40.728	-74.031	1	"Hudson River Waterfront Walkway, Jersey City, NJ 07310, USA"
+17251	17251	40.823	-73.925	15	"613 Grand Concourse, Bronx, NY 10451, USA"
+17252	17252	40.779	-73.926	17	"Robert F. Kennedy Bridge, Astoria, NY 11105, USA"
+17253	17253	40.666	-73.724	2	"211 Green St, Valley Stream, NY 11580, USA"
+17254	17254	40.666	-73.79	7	"S Conduit Ave & I-678, Queens, NY 11436, USA"
+17255	17255	40.676	-73.866	6	"639-661 Conduit Blvd, Brooklyn, NY 11208, USA"
+17256	17256	40.88	-73.879	1	"3415 Bainbridge Ave, Bronx, NY 10467, USA"
+17257	17257	40.745	-73.946	23	"46-1-46-23 Crane St, Long Island City, NY 11101, USA"
+17258	17258	40.627	-73.965	2	"904 E 12th St, Brooklyn, NY 11230, USA"
+17259	17259	40.68	-73.961	8	"996 Atlantic Ave, Brooklyn, NY 11238, USA"
+17260	17260	40.795	-73.935	1	"423 E 115th St, New York, NY 10029, USA"
+17261	17261	40.722	-73.937	2	"91 Beadel St, Brooklyn, NY 11222, USA"
+17262	17262	40.694	-73.981	8	"342 Hudson Walk, Brooklyn, NY 11201, USA"
+17263	17263	40.752	-73.952	2	"43-26-43-38 Vernon Blvd, Long Island City, NY 11101, USA"
+17264	17264	40.864	-73.921	1	"553 W 204th St, New York, NY 10034, USA"
+17265	17265	40.64	-73.959	1	"925 Ocean Ave, Brooklyn, NY 11226, USA"
+17266	17266	40.722	-73.843	8	"108-19 71st Ave, Flushing, NY 11375, USA"
+17267	17267	40.669	-73.941	14	"828 Eastern Pkwy, Brooklyn, NY 11213, USA"
+17268	17268	40.748	-74.013	2	"111B 11th Ave, New York, NY 10011, USA"
+17269	17269	40.728	-73.852	1	"99-72 66th Rd, Rego Park, NY 11374, USA"
+17270	17270	40.718	-73.983	27	"67 Pitt St, New York, NY 10002, USA"
+17271	17271	40.676	-73.997	24	"457-459 Smith St, Brooklyn, NY 11231, USA"
+17272	17272	40.809	-73.921	5	"444 E 139th St, Bronx, NY 10454, USA"
+17273	17273	40.659	-73.942	2	"591 Kingston Ave, Brooklyn, NY 11203, USA"
+17274	17274	40.664	-73.791	12	"NY-878 & JFK Expressway & Nassau Expy, Queens, NY, USA"
+17275	17275	40.767	-73.909	17	"24-57 43rd St, Long Island City, NY 11103, USA"
+17276	17276	40.67	-73.857	6	"78-14-78-70 Linden Blvd, Howard Beach, NY 11414, USA"
+17277	17277	40.752	-73.964	49	"1 FDR Drive, New York, NY 10044, USA"
+17278	17278	40.765	-73.885	11	"84-0-84-34 24th Ave, East Elmhurst, NY 11370, USA"
+17279	17279	40.701	-73.986	17	"Brooklyn Queens Expy, Brooklyn, NY 11201, USA"
+17280	17280	40.694	-73.978	3	"64-94 St Edwards St, Brooklyn, NY 11205, USA"
+17281	17281	40.678	-73.986	15	"268 3rd Ave, Brooklyn, NY 11215, USA"
+17282	17282	40.675	-73.956	5	"615 Prospect Pl, Brooklyn, NY 11216, USA"
+17283	17283	40.74	-73.934	17	"48-31 Van Dam St, Long Island City, NY 11101, USA"
+17284	17284	40.763	-73.95	4	"585 Main St N, New York, NY 10044, USA"
+17285	17285	40.76	-73.898	12	"695-697 30th Ave, Woodside, NY 11377, USA"
+17286	17286	40.755	-73.854	25	"113 37th Ave, Corona, NY 11368, USA"
+17287	17287	40.729	-73.858	29	"64-38 98th St, Rego Park, NY 11374, USA"
+17288	17288	40.643	-73.834	1	"165 Joseph P Addabbo Memorial Bridge, Queens, NY, USA"
+17289	17289	40.794	-73.934	2	"263 Pleasant Ave, New York, NY 10029, USA"
+17290	17290	40.715	-73.964	4	"289 Berry St, Brooklyn, NY 11249, USA"
+17291	17291	40.833	-73.982	1	"1020 Abbott Blvd, Fort Lee, NJ 07024, USA"
+17292	17292	40.732	-73.897	1	"68-04 52nd Dr, Flushing, NY 11378, USA"
+17293	17293	40.747	-73.91	1	"52-1-52-99 39th Dr, Woodside, NY 11377, USA"
+17294	17294	40.684	-73.975	7	"178-198 S Elliott Pl, Brooklyn, NY 11217, USA"
+17295	17295	40.705	-73.811	5	"144-20 Hillside Avenue, Jamaica, NY 11435, USA"
+17296	17296	40.62	-73.961	3	"1410 Avenue L, Brooklyn, NY 11230, USA"
+17297	17297	40.726	-73.892	13	"69-77 58th Ave, Maspeth, NY 11378, USA"
+17298	17298	40.845	-73.91	7	"Cross Bronx Expy, Bronx, NY 10457, USA"
+17299	17299	40.706	-73.922	11	"40 Wyckoff Ave, Brooklyn, NY 11237, USA"
+17300	17300	40.654	-73.789	14	"S Cargo Rd & JFK Expressway, Jamaica, NY 11430, USA"
+17301	17301	48.23	-72.064	2	"Chemin des 11 et 12 Rang S, Lac-Bouchette, QC G0W 1V0, Canada"
+17302	17302	40.769	-73.976	12	"Center Drive, New York, NY 10019, USA"
+17303	17303	40.761	-73.859	11	"Grand Central Pkwy, Corona, NY 11368, USA"
+17304	17304	40.667	-73.839	3	"94 NY-27, Howard Beach, NY 11414, USA"
+17305	17305	40.662	-73.958	5	"97 Lefferts Ave, Brooklyn, NY 11225, USA"
+17306	17306	40.757	-73.926	9	"34-1-34-11 35th Ave, Astoria, NY 11106, USA"
+17307	17307	40.709	-73.946	3	"108 Stagg Walk, Brooklyn, NY 11206, USA"
+17308	17308	40.707	-73.784	5	"176-09 93rd Ave, Jamaica, NY 11433, USA"
+17309	17309	40.834	-73.944	10	"551 W 157th St, New York, NY 10032, USA"
+17310	17310	40.856	-73.933	10	"4430-4450 U.S. 9, New York, NY 10040, USA"
+17311	17311	40.676	-73.909	9	"2304 Atlantic Ave, Brooklyn, NY 11233, USA"
+17312	17312	40.767	-74.02	1	"49 Kingswood Rd, Weehawken, NJ 07086, USA"
+17313	17313	40.655	-73.962	23	"314-326 Ocean Ave, Brooklyn, NY 11226, USA"
+17314	17314	40.719	-73.949	3	"415 Leonard St, Brooklyn, NY 11211, USA"
+17315	17315	40.697	-73.975	1	"2832 Cumberland St, Brooklyn, NY 11205, USA"
+17316	17316	40.676	-73.979	5	"767 Union St, Brooklyn, NY 11215, USA"
+17317	17317	40.683	-73.997	18	"271 Union St, Brooklyn, NY 11231, USA"
+17318	17318	40.665	-73.985	12	"358 13th St, Brooklyn, NY 11215, USA"
+17319	17319	44.049	-83.703	1	"427 W Huron Rd, Au Gres, MI 48703, USA"
+17320	17320	40.764	-73.926	31	"31-38-31-42 29th St, Astoria, NY 11106, USA"
+17321	17321	40.755	-73.924	3	"35-28 37th St, Astoria, NY 11106, USA"
+17322	17322	40.748	-73.89	9	"37-40 76th St, Flushing, NY 11372, USA"
+17323	17323	40.749	-73.85	7	"Grand Central Pkwy, Corona, NY 11368, USA"
+17324	17324	40.7	-73.957	1	"4 Lynch St, Brooklyn, NY 11206, USA"
+17325	17325	40.745	-73.96	3	"4-09 Center Blvd, Long Island City, NY 11101, USA"
+17326	17326	40.758	-74.009	1	"Hudson River Greenway, New York, NY, USA"
+17327	17327	40.722	-73.953	5	"35-93 Bedford Ave, Brooklyn, NY 11222, USA"
+17328	17328	40.73	-73.953	37	"740 Leonard St, Brooklyn, NY 11222, USA"
+17329	17329	40.769	-73.977	11	"Center Drive, New York, NY 10019, USA"
+17330	17330	40.757	-73.918	8	"32-43 42nd St, Long Island City, NY 11103, USA"
+17331	17331	40.682	-73.96	16	"1016-1024 Fulton St, Brooklyn, NY 11238, USA"
+17332	17332	40.627	-73.942	1	"1123 E 35th St, Brooklyn, NY 11210, USA"
+17333	17333	40.793	-73.999	1	"7301 River Rd, North Bergen, NJ 07047, USA"
+17334	17334	40.664	-73.787	26	"4108 Nassau Expy, Jamaica, NY 11434, USA"
+17335	17335	40.746	-73.826	8	"57-17 Main St, Flushing, NY 11355, USA"
+17336	17336	40.744	-73.9	23	"39-80 65th St, Flushing, NY 11377, USA"
+17337	17337	40.747	-73.926	10	"41-20 39th St, Long Island City, NY 11104, USA"
+17338	17338	40.806	-73.852	5	"99105 Surf Dr, Bronx, NY 10473, USA"
+17339	17339	40.716	-73.831	13	"113-1-113-99 78th Ave, Forest Hills, NY 11375, USA"
+17340	17340	40.773	-73.883	1	"Bowery Bay Blvd, East Elmhurst, NY 11371, USA"
+17341	17341	40.848	-73.933	10	"298 Audubon Ave, New York, NY 10033, USA"
+17342	17342	40.738	-73.929	6	"37-05 Greenpoint Ave, Long Island City, NY 11101, USA"
+17343	17343	40.805	-73.961	21	"410 W 114th St, New York, NY 10025, USA"
+17344	17344	40.734	-73.734	1	"821-32 Country Pointe Cir, Jamaica, NY 11427, USA"
+17345	17345	40.682	-73.978	2	"393 Bergen St, Brooklyn, NY 11217, USA"
+17346	17346	40.631	-73.97	8	"709 Foster Ave, Brooklyn, NY 11230, USA"
+17347	17347	40.717	-73.827	2	"135-03 Union Turnpike, Flushing, NY 11367, USA"
+17348	17348	40.834	-73.918	8	"1188 Grand Concourse, Bronx, NY 10456, USA"
+17349	17349	40.565	-73.687	1	"6 Ohio Ave, Long Beach, NY 11561, USA"
+17350	17350	40.679	-73.777	1	"120-59 166th St, Jamaica, NY 11434, USA"
+17351	17351	40.711	-73.86	8	"72-12 Woodhaven Blvd, Glendale, NY 11385, USA"
+17352	17352	40.636	-74.02	3	"6600-6698 5th Ave, Brooklyn, NY 11220, USA"
+17353	17353	40.749	-73.933	1	"Honeywell St, Long Island City, NY 11101, USA"
+17354	17354	40.78	-73.963	6	"Metropolitan Museum of Art, New York, NY 10028, USA"
+17355	17355	40.767	-73.884	15	"84-08 23rd Ave, East Elmhurst, NY 11370, USA"
+17356	17356	40.724	-73.909	1	"58-90-58-98 56th Dr, Maspeth, NY 11378, USA"
+17357	17357	40.751	-73.95	4	"43-46-43-50 10th St, Long Island City, NY 11101, USA"
+17358	17358	40.741	-73.95	8	"5102 21st St, Long Island City, NY 11101, USA"
+17359	17359	40.667	-73.797	6	"135-25 140th St, Jamaica, NY 11436, USA"
+17360	17360	40.761	-73.884	1	"30-11 84th St, Flushing, NY 11370, USA"
+17361	17361	40.684	-73.927	1	"607 Macon St, Brooklyn, NY 11233, USA"
+17362	17362	40.663	-73.953	6	"235 Sterling St, Brooklyn, NY 11225, USA"
+17363	17363	40.776	-73.905	2	"20-68-20-70 37th St, Astoria, NY 11105, USA"
+17364	17364	40.736	-73.97	2	"E River Esplanade, New York, NY 10016, USA"
+17365	17365	40.657	-74.001	2	"177 31st St, Brooklyn, NY 11232, USA"
+17366	17366	40.746	-73.931	7	"4-28 33rd St, Long Island City, NY 11101, USA"
+17367	17367	40.624	-74.126	1	"25 Ravenhurst Ave, Staten Island, NY 10310, USA"
+17368	17368	40.678	-73.762	1	"132-2-132-14 Bennett Ct, Jamaica, NY 11434, USA"
+17369	17369	40.764	-73.935	11	"33-55 14th St, Long Island City, NY 11106, USA"
+17370	17370	40.654	-73.784	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+17371	17371	40.707	-73.901	1	"66-40 60th Pl, Flushing, NY 11385, USA"
+17372	17372	40.833	-73.861	3	"7512 Hugh J. Grant Cir, Bronx, NY 10472, USA"
+17373	17373	40.712	-73.8	1	"85-30 165th St, Jamaica, NY 11432, USA"
+17374	17374	40.616	-73.976	1	"5902 59th St, Brooklyn, NY 11204, USA"
+17375	17375	40.753	-73.926	2	"36-52 37th St, Long Island City, NY 11101, USA"
+17376	17376	40.793	-73.942	7	"219 E 109th St, New York, NY 10029, USA"
+17377	17377	40.692	-73.812	7	"102-37-102-39 135th St, South Richmond Hill, NY 11419, USA"
+17378	17378	40.845	-73.834	1	"1645 Pilgrim Ave, Bronx, NY 10461, USA"
+17379	17379	40.714	-73.996	16	"31 Division St, New York, NY 10002, USA"
+17380	17380	40.911	-74.093	2	"582 Saddle River Rd, Saddle Brook, NJ 07663, USA"
+17381	17381	40.766	-74.022	8	"402-424 J F Kennedy Blvd E, Weehawken, NJ 07086, USA"
+17382	17382	40.813	-73.931	9	"Grand Concourse & I-87, Bronx, NY 10451, USA"
+17383	17383	40.653	-73.957	1	"2201 Caton Ave, Brooklyn, NY 11226, USA"
+17384	17384	40.663	-73.933	1	"921 E New York Ave, Brooklyn, NY 11203, USA"
+17385	17385	40.725	-74.017	1	"Holland Tunnel, New York, USA"
+17386	17386	40.774	-73.976	13	"West Dr, New York, NY 10023, USA"
+17387	17387	40.779	-73.972	1	"West Dr, New York, NY 10024, USA"
+17388	17388	40.758	-73.921	10	"32-58 38th St, Long Island City, NY 11103, USA"
+17389	17389	40.637	-73.922	1	"661 E 57th St, Brooklyn, NY 11234, USA"
+17390	17390	40.576	-73.983	1	"2910 W 15th St, Brooklyn, NY 11224, USA"
+17391	17391	40.737	-73.937	3	"31-07 Starr Ave, Long Island City, NY 11101, USA"
+17392	17392	40.689	-73.951	7	"283 Nostrand Ave, Brooklyn, NY 11216, USA"
+17393	17393	40.782	-73.928	13	"147 Robert F. Kennedy Bridge Trail, New York, NY 10035, USA"
+17394	17394	40.744	-73.967	5	"Queens Midtown Tunnel, New York, NY, USA"
+17395	17395	40.673	-73.859	6	"133-0-133-46 77th St, Howard Beach, NY 11414, USA"
+17396	17396	40.576	-73.988	1	"2102 Mermaid Ave, Brooklyn, NY 11224, USA"
+17397	17397	40.797	-73.931	2	"501-535 E 119th St, New York, NY 10035, USA"
+17398	17398	40.76	-73.945	4	"37-30 Vernon Blvd, Long Island City, NY 11101, USA"
+17399	17399	40.824	-73.872	5	"Bruckner Blvd & New York State Reference Rte 907H, Bronx, NY 10473, USA"
+17400	17400	40.687	-73.988	12	"116 Hoyt St, Brooklyn, NY 11217, USA"
+17401	17401	40.765	-73.824	8	"141-57 Northern Blvd, Flushing, NY 11354, USA"
+17402	17402	40.742	-73.936	3	"13 31st St, Long Island City, NY 11101, USA"
+17403	17403	40.758	-75.55	1	"743 Stone Hill Dr, Walnutport, PA 18088, USA"
+17404	17404	40.657	-73.98	3	"1680-1698 10th Ave, Brooklyn, NY 11215, USA"
+17405	17405	40.677	-73.944	2	"1402 Pacific St, Brooklyn, NY 11216, USA"
+17406	17406	40.626	-73.966	1	"945 E 10th St, Brooklyn, NY 11230, USA"
+17407	17407	40.692	-73.828	1	"95-4-95-8 118th St, South Richmond Hill, NY 11419, USA"
+17408	17408	40.729	-73.839	2	"Meadow Lake Trail, Forest Hills, NY 11375, USA"
+17409	17409	40.792	-73.957	1	"East Dr, New York, NY 10029, USA"
+17410	17410	40.713	-73.987	2	"209-217 Clinton St, New York, NY 10002, USA"
+17411	17411	40.762	-73.941	1	"35-49 9th St, Long Island City, NY 11106, USA"
+17412	17412	40.798	-74.034	1	"Claiborne Ave, Secaucus, NJ 07094, USA"
+17413	17413	40.787	-73.993	2	"The Pipeline, West New York, NJ 07093, USA"
+17414	17414	40.59	-73.94	1	"3850 Nostrand Ave, Brooklyn, NY 11235, USA"
+17415	17415	40.856	-73.886	1	"620 E 188th St, Bronx, NY 10458, USA"
+17416	17416	40.739	-73.908	2	"47-63 58th St, Flushing, NY 11377, USA"
+17417	17417	40.712	-73.86	5	"89-55 Metropolitan Ave, Flushing, NY 11374, USA"
+17418	17418	40.7	-74.015	6	"Hugh L. Carey Tunnel, New York, NY, USA"
+17419	17419	40.81	-0.043	1	"N-232, 44652 La Cerollera, Teruel, Spain"
+17420	17420	40.584	-73.967	6	"2795 Shore Pkwy, Brooklyn, NY 11223, USA"
+17421	17421	40.751	-73.895	7	"34-50 71st St, Flushing, NY 11372, USA"
+17422	17422	40.682	-79.064	2	"Wadas Rd, Indiana, PA 15701, USA"
+17423	17423	40.841	-73.944	5	"679-689 W 165th St, New York, NY 10032, USA"
+17424	17424	40.761	-73.834	11	"133-28 36th Rd, Flushing, NY 11354, USA"
+17425	17425	40.666	-73.736	1	"139-15 Francis Lewis Blvd, Jamaica, NY 11422, USA"
+17426	17426	40.653	-73.775	3	"Old Rockaway Blvd, Jamaica, NY 11430, USA"
+17427	17427	40.662	-73.893	1	"387 New Lots Ave, Brooklyn, NY 11207, USA"
+17428	17428	40.747	-73.924	13	"39-38 Skillman Ave, Long Island City, NY 11104, USA"
+17429	17429	40.714	-73.935	3	"274 Morgan Ave, Brooklyn, NY 11211, USA"
+17430	17430	40.673	-73.996	1	"1 11th St, Brooklyn, NY 07030, USA"
+17431	17431	40.795	-73.941	11	"218 E 112th St, New York, NY 10029, USA"
+17432	17432	40.802	-73.98	6	"361 W 121st St, New York, NY 10027, USA"
+17433	17433	40.647	-74.02	1	"132 54th St, Brooklyn, NY 11220, USA"
+17434	17434	40.733	-73.895	1	"52-16 69th Pl, Flushing, NY 11378, USA"
+17435	17435	40.762	-73.908	3	"28-22 48th St, Long Island City, NY 11103, USA"
+17436	17436	40.737	-73.924	6	"50-32 42nd St, Long Island City, NY 11104, USA"
+17437	17437	40.681	-73.947	3	"100 Macon St, Brooklyn, NY 11216, USA"
+17438	17438	40.729	-73.948	2	"131 Jewel St, Brooklyn, NY 11222, USA"
+17439	17439	40.685	-73.965	11	"453 Washington Ave, Brooklyn, NY 11238, USA"
+17440	17440	40.62	-73.982	1	"5815 20th Ave, Brooklyn, NY 11204, USA"
+17441	17441	40.719	-74.019	2	"Battery Park City Esplanade, New York, NY 10282, USA"
+17442	17442	40.863	-73.908	6	"150 W Fordham Rd, Bronx, NY 10468, USA"
+17443	17443	40.67	-73.843	3	"149 Cross Bay Blvd, Ozone Park, NY 11417, USA"
+17444	17444	40.759	-73.907	2	"30-32 Hobart St, Flushing, NY 11377, USA"
+17445	17445	40.766	-73.938	2	"3338-3398 10th St, Astoria, NY 11106, USA"
+17446	17446	40.711	-74.032	2	"20 Hudson St, Jersey City, NJ 07302, USA"
+17447	17447	40.812	-73.965	5	"NY-9A, New York, NY 10027, USA"
+17448	17448	40.756	-73.898	6	"32-14 69th St, Flushing, NY 11377, USA"
+17449	17449	40.723	-73.867	2	"85-99 Penelope Ave, Middle Village, NY 11379, USA"
+17450	17450	40.716	-74.02	2	"Battery Park City Esplanade, New York, NY 10282, USA"
+17451	17451	40.619	-73.976	1	"5201-5809 Bay Pkwy, Brooklyn, NY 11204, USA"
+17452	17452	40.689	-73.85	4	"92-20 92nd Ave, Jamaica, NY 11421, USA"
+17453	17453	40.766	-74.023	12	"Park Ave & NJ-495 & Lincoln Tunnel, Weehawken, NJ 07086, USA"
+17454	17454	40.773	-73.971	3	"307 The Mall, New York, NY 10019, USA"
+17455	17455	40.643	-73.976	1	"408 Beverley Rd, Brooklyn, NY 11218, USA"
+17456	17456	40.802	-73.929	3	"500 E 125th St, New York, NY 10035, USA"
+17457	17457	40.672	-73.999	8	"414 Hamilton Ave, Brooklyn, NY 11231, USA"
+17458	17458	40.667	-73.787	5	"134-99 Baisley Blvd, Jamaica, NY 11436, USA"
+17459	17459	40.689	-73.954	1	"241 Clifton Pl, Brooklyn, NY 11216, USA"
+17460	17460	40.756	-73.833	2	"132-17 41st Rd, Flushing, NY 11355, USA"
+17461	17461	40.671	-73.814	2	"134-0-134-98 125th St, South Ozone Park, NY 11420, USA"
+17462	17462	40.678	-73.911	2	"152 Rockaway Ave, Brooklyn, NY 11233, USA"
+17463	17463	40.722	-73.883	1	"61-39 75th Pl, Flushing, NY 11379, USA"
+17464	17464	40.687	-73.948	2	"328 Quincy St, Brooklyn, NY 11216, USA"
+17465	17465	40.771	-73.946	11	"John Finley Walk, New York, NY, USA"
+17466	17466	40.702	-74.184	1	"Brewster Rd, Newark, NJ 07114, USA"
+17467	17467	40.755	-73.908	3	"32-06 53rd Pl, Flushing, NY 11377, USA"
+17468	17468	40.779	-73.973	12	"2 W 77th St, New York, NY 10024, USA"
+17469	17469	40.679	-73.966	6	"699 Bergen St, Brooklyn, NY 11238, USA"
+17470	17470	40.641	-73.972	2	"706 Avenue C, Brooklyn, NY 11218, USA"
+17471	17471	40.704	-73.99	15	"77-97 Plymouth St, Brooklyn, NY 11201, USA"
+17472	17472	40.834	-73.942	10	"505 W 158th St, New York, NY 10032, USA"
+17473	17473	40.716	-74.032	1	"Hudson River Waterfront Walkway, Jersey City, NJ 07302, USA"
+17474	17474	40.722	-74.05	1	"345 1st St, Jersey City, NJ 07302, USA"
+17475	17475	40.717	-73.978	1	"72 Baruch Dr, New York, NY 10002, USA"
+17476	17476	40.763	-74.007	2	"Lincoln Tunnel, New York, NY 10018, USA"
+17477	17477	40.606	-73.989	1	"7801 Bay Pkwy, Brooklyn, NY 11214, USA"
+17478	17478	40.733	-74.011	4	"393 West St, New York, NY 10014, USA"
+17479	17479	40.681	-74.011	10	"95 Bowne St, Brooklyn, NY 11231, USA"
+17480	17480	40.673	-73.982	3	"386 2nd St, Brooklyn, NY 11215, USA"
+17481	17481	40.689	-73.958	4	"432 Lafayette Ave, Brooklyn, NY 11238, USA"
+17482	17482	40.708	-73.818	12	"138-30 Queens Blvd, Jamaica, NY 11435, USA"
+17483	17483	40.675	-73.945	1	"821 St Marks Ave, Brooklyn, NY 11213, USA"
+17484	17484	40.705	-73.827	1	"83-22 125th St, Jamaica, NY 11415, USA"
+17485	17485	40.764	-74.008	1	"Lincoln Tunnel, New York, NY 10018, USA"
+17486	17486	40.695	-74.011	3	"Hugh L. Carey Tunnel, New York, NY, USA"
+17487	17487	40.682	-74.008	8	"47 Imlay St, Brooklyn, NY 11231, USA"
+17488	17488	40.748	-73.909	1	"39-25 54th St, Flushing, NY 11377, USA"
+17489	17489	40.898	-73.856	1	"4363-4369 Richardson Ave, Bronx, NY 10466, USA"
+17490	17490	40.668	-73.729	1	"136-25 Hook Creek Blvd, Jamaica, NY 11422, USA"
+17491	17491	40.668	-73.774	6	"161-27-161-99 NY-27, Jamaica, NY 11434, USA"
+17492	17492	40.696	-73.963	5	"348-356 Park Ave, Brooklyn, NY 11205, USA"
+17493	17493	40.627	-74.015	3	"7222 Fort Hamilton Pkwy, Brooklyn, NY 11228, USA"
+17494	17494	40.679	-73.866	2	"1173 Liberty Ave, Brooklyn, NY 11208, USA"
+17495	17495	40.741	-73.843	2	"Long Island Expy, Queens, NY, USA"
+17496	17496	40.762	-74.06	6	"418-600 Penhorn Ave, Secaucus, NJ 07094, USA"
+17497	17497	40.815	-73.953	4	"50 Convent Ave, New York, NY 10027, USA"
+17498	17498	40.673	-73.822	6	"132-1-132-99 117th St, South Ozone Park, NY 11420, USA"
+17499	17499	40.692	-73.963	4	"166-202 Steuben St, Brooklyn, NY 11205, USA"
+17500	17500	40.846	-73.942	5	"730 W 173rd St, New York, NY 10032, USA"
+17501	17501	40.838	-73.947	6	"894 Riverside Dr, New York, NY 10032, USA"
+17502	17502	40.71	-73.995	4	"400-432 Water St, Brooklyn, NY 11201, USA"
+17503	17503	40.746	-73.922	14	"41-32-41-34 42nd St, Sunnyside, NY 11104, USA"
+17504	17504	40.699	-73.917	1	"1465 Myrtle Ave, Brooklyn, NY 11237, USA"
+17505	17505	40.676	-74.118	5	"20 Lincoln Pkwy, Bayonne, NJ 07002, USA"
+17506	17506	40.702	-73.923	5	"829 Hart St, Brooklyn, NY 11237, USA"
+17507	17507	40.649	0	2	"CV-105, 36, 12319 Morella, Castellón, Spain"
+17508	17508	40.645	-73.921	5	"365-371 E 59th St, Brooklyn, NY 11203, USA"
+17509	17509	40.732	-73.956	1	"106 India St, Brooklyn, NY 11222, USA"
+17510	17510	40.682	-73.986	3	"206 Nevins St, Brooklyn, NY 11217, USA"
+17511	17511	40.823	0	1	"Unnamed Road, 44652 Monroyo, Teruel, Spain"
+17512	17512	40.781	-73.927	1	"Robert F. Kennedy Bridge Trail, New York, NY, USA"
+17513	17513	40.732	-73.882	1	"52-74 84th St, Flushing, NY 11373, USA"
+17514	17514	40.672	-73.854	1	"S Conduit Ave, Ozone Park, NY 11417, USA"
+17515	17515	40.667	-73.771	3	"177-34-177-42 NY-27, Jamaica, NY 11434, USA"
+17516	17516	40.854	-73.903	2	"2095 Grand Concourse, Bronx, NY 10453, USA"
+17517	17517	40.676	-73.913	8	"2190 Atlantic Ave, Brooklyn, NY 11233, USA"
+17518	17518	0	-73.862	1	"Solano, Caquetá, Colombia"
+17519	17519	40.802	-73.893	2	"1121 Viele Ave, Bronx, NY 10474, USA"
+17520	17520	29.082	-77.546	1	NA
+17521	17521	40.719	-73.734	4	"220-0 Jamaica Ave, Queens Village, NY 11428, USA"
+17522	17522	40.754	-73.882	1	"85-0-85-10 34th Ave, Jackson Heights, NY 11372, USA"
+17523	17523	40.75	-73.925	4	"39-26-39-72 39th St, Long Island City, NY 11104, USA"
+17524	17524	40.623	-73.718	1	"637-667 Broadway, Cedarhurst, NY 11516, USA"
+17525	17525	40.717	-73.966	2	"49 River St, Brooklyn, NY 07030, USA"
+17526	17526	40.646	-74.215	1	"701-735 Thomas St, Elizabeth, NJ 07202, USA"
+17527	17527	40.739	-73.963	1	"55-98 2nd St, Long Island City, NY 11101, USA"
+17528	17528	40.695	-74.177	6	"Terminal C, Newark, NJ 07114, USA"
+17529	17529	40.689	-73.916	2	"1103 Jefferson Ave, Brooklyn, NY 11221, USA"
+17530	17530	40.861	-73.837	6	"2404 Lodovick Ave, Bronx, NY 10469, USA"
+17531	17531	40.682	-74.004	3	"299 Columbia St, Brooklyn, NY 11231, USA"
+17532	17532	40.802	-74.107	1	"1150 Valley Brook Ave, Lyndhurst, NJ 07071, USA"
+17533	17533	40.679	-73.803	6	"116-1-116-49 Van Wyck Expy, Jamaica, NY 11436, USA"
+17534	17534	40.7	-73.936	3	"527-533 Bushwick Ave, Brooklyn, NY 11206, USA"
+17535	17535	40.732	-73.759	1	"80-57 211th St, Queens Village, NY 11427, USA"
+17536	17536	40.689	-73.906	1	"200 Cooper St, Brooklyn, NY 11207, USA"
+17537	17537	40.69	-74.014	1	"20A Evans Rd, New York, NY 10004, USA"
+17538	17538	40.695	-73.853	3	"86-14 Woodhaven Blvd, Jamaica, NY 11421, USA"
+17539	17539	40.685	-73.931	1	"605 Hancock St, Brooklyn, NY 11233, USA"
+17540	17540	40.77	-74.021	1	"553-691 J F Kennedy Blvd E, Weehawken, NJ 07086, USA"
+17541	17541	40.676	-73.898	2	"50-74 Sheffield Ave, Brooklyn, NY 11207, USA"
+17542	17542	40.765	-74.025	1	"317 Park Ave, Weehawken, NJ 07086, USA"
+17543	17543	40.668	-73.954	1	"1110 President St, Brooklyn, NY 11225, USA"
+17544	17544	40.737	-73.919	1	"50-7 47th St, Woodside, NY 11377, USA"
+17545	17545	37.681	-73.595	1	NA
+17546	17546	40.808	-73.801	1	"4768 Shepard Ave, Bronx, NY 10465, USA"
+17547	17547	40.633	-73.786	1	"Perimeter Rd, Jamaica, NY 11430, USA"
+17548	17548	40.719	-73.973	5	"East River Promenade, New York, NY 10002, USA"
+17549	17549	40.764	-74.041	5	"821 16th St, Union City, NJ 07087, USA"
+17550	17550	40.701	-73.985	4	"110 Bridge St, Brooklyn, NY 11201, USA"
+17551	17551	40.759	-73.874	1	"94-16 Jackson Mill Rd, Flushing, NY 11369, USA"
+17552	17552	40.758	-73.89	1	"31-26 78th St, Flushing, NY 11370, USA"
+17553	17553	40.639	-73.967	1	"404 Westminster Rd, Brooklyn, NY 11218, USA"
+17554	17554	37.549	-76.582	1	"5031 Glenns Rd, Gloucester Courthouse, VA 23061, USA"
+17555	17555	40.841	-73.923	1	"1334 Nelson Ave, Bronx, NY 10452, USA"
+17556	17556	40.668	-73.942	1	"327 Kingston Ave, Brooklyn, NY 11213, USA"
+17557	17557	53.649	-57.128	3	"Newfoundland and Labrador 516, Division No. 10, Subd. B, NL A0P, Canada"
+17558	17558	40.667	-73.763	1	"181-15-181-29 N Conduit Ave, Jamaica, NY 11434, USA"
+17559	17559	40.615	-73.948	3	"1470 E 27th St, Brooklyn, NY 11210, USA"
+17560	17560	40.728	-73.853	1	"99-32-99-52 66th Rd, Forest Hills, NY 11375, USA"
+17561	17561	40.666	-73.816	1	"N Conduit Ave & Belt Pkwy, South Ozone Park, NY 11420, USA"
+17562	17562	40.725	-73.937	1	"7 Van Dam St, Brooklyn, NY 11222, USA"
+17563	17563	40.682	-74.011	1	"74 Bowne St, Brooklyn, NY 11231, USA"
+17564	17564	40.669	-73.921	1	"1426 Eastern Pkwy, Brooklyn, NY 11233, USA"
+17565	17565	40.827	-73.88	2	"1141 Wheeler Ave, Bronx, NY 10472, USA"
+17566	17566	40.679	-73.845	2	"105-43 93rd St, Jamaica, NY 11417, USA"
+17567	17567	40.591	-74.065	2	"186-240 Father Capodanno Blvd, Staten Island, NY 10305, USA"
+17568	17568	40.761	-73.827	3	"136-88-136-98 39th Ave, Flushing, NY 11354, USA"
+17569	17569	40.68	-74.008	1	"6468 Richards St, Brooklyn, NY 11231, USA"
+17570	17570	40.704	-73.921	1	"929 Hart St, Brooklyn, NY 11237, USA"
+17571	17571	40.69	-73.921	2	"1104 Gates Ave, Brooklyn, NY 11221, USA"
+17572	17572	40.717	-73.976	5	"555 FDR Drive, New York, NY 10002, USA"
+17573	17573	40.674	-73.859	6	"77-1-77-99 N Conduit Ave, Ozone Park, NY 11417, USA"
+17574	17574	32.889	-76.197	1	NA
+17575	17575	40.716	-73.82	1	"138-40 Grand Central Pkwy, Jamaica, NY 11435, USA"
+17576	17576	40.673	-73.871	1	"1273 Sutter Ave, Brooklyn, NY 11208, USA"
+17577	17577	40.702	-73.982	2	"240-274 Front St, Brooklyn, NY 11201, USA"
+17578	17578	40.695	-73.935	1	"383 Hart St, Brooklyn, NY 11206, USA"
+17579	17579	40.646	-73.966	6	"147 Rugby Rd, Brooklyn, NY 11226, USA"
+17580	17580	40.745	-73.827	1	"58-11 138th St, Flushing, NY 11355, USA"
+17581	17581	40.706	-73.945	4	"93 Manhattan Ave, Brooklyn, NY 11206, USA"
+17582	17582	40.691	-73.822	1	"123-1-123-99 101st Ave, South Richmond Hill, NY 11419, USA"
+17583	17583	40.8	-73.923	1	"32-36 Bronx Shore Rd, New York, NY 10035, USA"
+17584	17584	40.749	-73.928	1	"37-10 Skillman Ave, Long Island City, NY 11101, USA"
+17585	17585	40.69	-73.877	1	"2 Cypress Hills St, Brooklyn, NY 11208, USA"
+17586	17586	40.763	-73.771	2	"41st Rd, Bayside, NY 11361, USA"
+17587	17587	40.724	-73.904	1	"61-09 56th Dr, Flushing, NY 11378, USA"
+17588	17588	40.669	-73.998	5	"488 Hamilton Ave, Brooklyn, NY 11232, USA"
+17589	17589	41.255	-73.946	5	"138 Tate Ave, Buchanan, NY 10511, USA"
+17590	17590	40.681	-73.858	2	"100-0-100-98 81st St, Ozone Park, NY 11416, USA"
+17591	17591	40.68	-73.965	1	"34 Underhill Ave, Brooklyn, NY 11238, USA"
+17592	17592	40.697	-73.959	2	"70 Franklin Ave, Brooklyn, NY 11205, USA"
+17593	17593	40.674	-73.8	4	"140-20 Rockaway Blvd, Jamaica, NY 11436, USA"
+17594	17594	40.765	-73.881	1	"24-15 88th St, Flushing, NY 11369, USA"
+17595	17595	40.642	-73.952	2	"1146 Rogers Ave, Brooklyn, NY 11226, USA"
+17596	17596	40.83	-73.949	3	"615 W 150th St, New York, NY 10031, USA"
+17597	17597	40.801	-73.917	2	"Robert F. Kennedy Bridge Trail, Bronx, NY 10454, USA"
+17598	17598	40.657	-73.926	2	"949-971 Clarkson Ave, Brooklyn, NY 11203, USA"
+17599	17599	40.764	-73.809	2	"156-0-156-50 NY-25A, Flushing, NY 11354, USA"
+17600	17600	40.749	-74.032	1	"917 Clinton St, Hoboken, NJ 07030, USA"
+17601	17601	40.825	-73.837	1	"2451-2699 Lafayette Ave, Bronx, NY 10465, USA"
+17602	17602	40.645	-73.964	1	"221 E 16th St, Brooklyn, NY 11226, USA"
+17603	17603	40.731	-74.043	2	"241 Erie St, Jersey City, NJ 07310, USA"
+17604	17604	40.623	-73.897	1	"Shore Pkwy, Brooklyn, NY 11236, USA"
+17605	17605	40.651	-74.007	1	"416 41st St, Brooklyn, NY 11232, USA"
+17606	17606	40.703	-73.822	2	"86-27 130th St, Jamaica, NY 11418, USA"
+17607	17607	40.755	-74.007	3	"Hudson River Greenway, New York, NY, USA"
+17608	17608	40.699	-73.836	2	"113-04 86th Ave, Jamaica, NY 11418, USA"
+17609	17609	40.796	-73.958	5	"West Dr, New York, NY 10025, USA"
+17610	17610	40.859	-73.923	1	"25-45 Dyckman St, New York, NY 10040, USA"
+17611	17611	40.739	-73.869	1	"53-02 94th St, Flushing, NY 11373, USA"
+17612	17612	40.787	-73.931	1	"133 Sunken Garden Loop, New York, NY 10035, USA"
+17613	17613	40.843	-73.938	1	"1224 St Nicholas Ave, New York, NY 10032, USA"
+17614	17614	40.739	-73.86	1	"55-15 99th St, Flushing, NY 11368, USA"
+17615	17615	40.853	-73.937	2	"536 Fort Washington Ave, New York, NY 10033, USA"
+17616	17616	40.833	-73.918	1	"185 McClellan St, Bronx, NY 10456, USA"
+17617	17617	40.737	-73.869	2	"92-31 56th Ave, Flushing, NY 11373, USA"
+17618	17618	40.799	-73.919	1	"Robert F. Kennedy Bridge, Bronx, NY 10454, USA"
+17619	17619	40.777	-73.993	1	"9a Hudson River Greenway, New York, NY 10069, USA"
+17620	17620	40.861	-73.925	5	"Fort George Hill, New York, NY 10040, USA"
+17621	17621	40.644	-73.966	2	"226-242 Rugby Rd, Brooklyn, NY 11226, USA"
+17622	17622	40.845	-73.934	1	"506 W 176th St, New York, NY 10033, USA"
+17623	17623	40.809	-73.907	2	"797-825 E 144th St, Bronx, NY 10454, USA"
+17624	17624	40.859	-73.884	1	"2535 Hughes Ave, Bronx, NY 10458, USA"
+17625	17625	40.933	-74.133	2	"12-56 River Rd, Fair Lawn, NJ 07410, USA"
+17626	17626	40.854	-73.935	2	"114 Bennett Ave, New York, NY 10033, USA"
+17627	17627	40.675	-73.86	1	"107-59 76th St, Jamaica, NY 11417, USA"
+17628	17628	40.6	-73.965	2	"602 Avenue T, Brooklyn, NY 11223, USA"
+17629	17629	40.731	-73.853	1	"6435 102nd St, Flushing, NY 11374, USA"
+17630	17630	40.641	-73.877	1	"Shore Pkwy, Brooklyn, NY 11207, USA"
+17631	17631	40.729	-74.041	2	"Roosevelt, 180 10th St, Jersey City, NJ 07302, USA"
+17632	17632	40.653	-73.798	1	"S Cargo Rd, Jamaica, NY 11430, USA"
+17633	17633	40.7	-73.939	1	"340 Ellery St, Brooklyn, NY 11206, USA"
+17634	17634	40.652	-73.887	1	"12090-12096 Flatlands Ave, Brooklyn, NY 11236, USA"
+17635	17635	40.703	-74.025	1	"Battery Park City Esplanade, New York, NY 10280, USA"
+17636	17636	40.821	-73.926	3	"613 Grand Concourse, Bronx, NY 10451, USA"
+17637	17637	40.642	-73.774	2	"Perimeter Rd, Jamaica, NY 11430, USA"
+17638	17638	40.748	-73.964	1	"Queens Midtown Tunnel, New York, NY, USA"
+17639	17639	40.781	-73.25	2	"7 Monroe Ave, Brentwood, NY 11717, USA"
+17640	17640	40.775	-73.917	2	"23-60 27th St, Long Island City, NY 11105, USA"
+17641	17641	40.688	-73.944	1	"407 Quincy St, Brooklyn, NY 11221, USA"
+17642	17642	40.693	-73.879	1	"Jackie Robinson Pkwy, Brooklyn, NY 11208, USA"
+17643	17643	41.011	-73.7	1	"Westchester Ave W & Westchester Ave & I-287, Harrison, NY 10577, USA"
+17644	17644	41.626	-70.493	1	"22 Casper Cir, Mashpee, MA 02649, USA"
+17645	17645	40.766	-74.006	1	"Lincoln Tunnel, New York, NY 10018, USA"
+17646	17646	40.867	-73.917	3	"3953 10th Ave, New York, NY 10034, USA"
+17647	17647	40.686	-73.944	4	"364 Monroe St, Brooklyn, NY 11221, USA"
+17648	17648	40.701	-73.925	1	"215 Suydam St, Brooklyn, NY 11237, USA"
+17649	17649	40.783	-73.993	2	"79 Hudson River Greenway, New York, NY 10024, USA"
+17650	17650	40.801	-73.863	1	"102 Harding Park, Bronx, NY 10473, USA"
+17651	17651	40.611	-73.957	1	"1602 E 17th St, Brooklyn, NY 11230, USA"
+17652	17652	40.684	-74.007	5	"Hugh L. Carey Tunnel, New York, NY, USA"
+17653	17653	41.035	-73.978	2	"324-354 Blaisdell Rd, Orangeburg, NY 10962, USA"
+17654	17654	40.709	-92.25	1	"240th St, Milton, IA 52570, USA"
+17655	17655	40.716	-73.819	1	"Union Turnpike & Grand Central Pkwy, Jamaica, NY 11435, USA"
+17656	17656	40.707	-73.902	1	"59-27 Woodbine St, Ridgewood, NY 11385, USA"
+17657	17657	40.619	-74.021	1	"8501 Bravo Blvd, Brooklyn, NY 11228, USA"
+17658	17658	40.698	-74.013	1	"Hugh L. Carey Tunnel, New York, NY, USA"
+17659	17659	40.841	-73.863	1	"1598 Unionport Rd, Bronx, NY 10462, USA"
+17660	17660	40.742	-73.944	1	"25-11 49th Ave, Long Island City, NY 11101, USA"
+17661	17661	40.706	-73.807	1	"87-70 150th St, Jamaica, NY 11435, USA"
+17662	17662	40.883	-73.919	1	"720 W 231st St, Bronx, NY 10463, USA"
+17663	17663	40.695	-73.98	3	"Navy St, Brooklyn, NY 11205, USA"
+17664	17664	40.73	-73.947	1	"80 Moultrie St, Brooklyn, NY 11222, USA"
+17665	17665	40.763	-73.755	1	"228-06 Northern Blvd, Douglaston, NY 11362, USA"
+17666	17666	40.736	-73.874	7	"Elmhurst, NY 11373, USA"
+17667	17667	40.683	-73.936	1	"456 Halsey St, Brooklyn, NY 11233, USA"
+17668	17668	40.824	-73.926	2	"670-686 Walton Ave, Bronx, NY 10451, USA"
+17669	17669	40.81	-73.915	1	"370 St Ann's Ave, Bronx, NY 10454, USA"
+17670	17670	40.814	-73.897	5	"1800 Bruckner Blvd, Bronx, NY 10455, USA"
+17671	17671	40	-73.983	1	"606 Ocean Ave, Lavallette, NJ 08735, USA"
+17672	17672	40.871	-73.906	2	"2685 Heath Ave, Bronx, NY 10463, USA"
+17673	17673	40.611	-73.911	1	"2262 E 60th Pl, Brooklyn, NY 11234, USA"
+17674	17674	40.828	-73.842	1	"Cross Bronx Expy, Bronx, NY 10473, USA"
+17675	17675	40.75	-73.923	1	"42-61 39th St, Long Island City, NY 11101, USA"
+17676	17676	40.746	-0.149	1	"Unnamed Road, 12311 Sorita Maestrat, Castelló, Spain"
+17677	17677	40.664	-73.738	5	"241-11 141st Ave, Rosedale, NY 11422, USA"
+17678	17678	40.652	-73.769	1	"250 N Boundary Rd, Jamaica, NY 11430, USA"
+17679	17679	40.68	-73.925	2	"331 Patchen Ave, Brooklyn, NY 11233, USA"
+17680	17680	40.67	-73.967	2	"419-439 Flatbush Ave, Brooklyn, NY 11238, USA"
+17681	17681	40.651	-74.003	1	"525 39th St, Brooklyn, NY 11232, USA"
+17682	17682	40.756	-73.846	2	"126-01 Roosevelt Ave, Corona, NY 11368, USA"

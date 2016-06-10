@@ -1,7 +1,14 @@
 Analysis questions:
 1.	How would you assess the efficiency of aggregating rides to/from each airport?
-The passenger count for cab rides can 
+The passenger count for cab rides can used to assess the efficiency of aggregating rides to and from each airport. The distribution of passenger count of cab rides can be indicative of the efficacy or potential benefits of a ride share program. Taxi rides with low passenger counts can be combined and result in a more optimized method of transportation.
+
+The 86% of all cab rides to the airport contain 1 or 2 passengers indicating that there is a large market potential for efficiency enhancement through a ride share program.
+
 2.	How does this compare to our current area of service (e.g. the Upper East Side)?
+
+
+
+
 3.	Which of the airport expansion options is most beneficial and why? 
 4.	Would you launch airports as a separate service or as a new service? Why?
 5.	Would you launch airport rides during all our hours of service (6am-12am on weekdays and 10am-12am on Saturdays) or only for certain hours? Which hours?

@@ -16,6 +16,7 @@ df$weekend <- ifelse((df$wday==1),"Sunday",
                     ifelse((df$wday==7), "Saturday", "Weekday"))
 
 df_wknd <- ddply(df, .(weekend, time_day), summarize, avg = mean(pass_tot))
+df_wday <- ddply(df, .(wday, time_day), summarize, avg = mean(pass_tot))
 
 
 write.csv(df, file="pass_time_v1.csv")
@@ -24,6 +25,10 @@ write.csv(df, file="pass_time_v1.csv")
 ggplot(df_wknd, aes(factor(time_day), avg, fill=factor(weekend))) + 
   geom_bar(position="dodge", stat="identity") +
   facet_grid(.~weekend)
+
+ggplot(df_wday, aes(time_day, avg, fill=factor(wday))) + 
+  geom_bar(position="dodge", stat="identity") +
+  facet_grid(.~wday)
 
 
 df_sat <- subset(df, wday==7)

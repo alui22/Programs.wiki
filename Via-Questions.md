@@ -15,10 +15,12 @@ Overall comparison of JFK and LGA indicate that LGA has a higher volume of taxi 
 Comparing the current service with airport service can help determine if it makes more sense to launch airports as a separate service or as a new service. Most of the passengers that are dropped off at airports were picked up within Via's current area of service. With this in mind, it would be feasible to integrate as a new feature in the current service. Comparing where airport pickups are dropped off may not be as positive since many taxi passengers will be dropped off in locations outside of Via's current service.
 
 5.	Would you launch airport rides during all our hours of service (6am-12am on weekdays and 10am-12am on Saturdays) or only for certain hours? Which hours?
-Weekdays and Weekends follow a different hours.
 
+Taxi rides data indicates that pickup times for airports differ between weekdays and weekends. On weekdays service increases peaks at 6 AM and 2 PM. On Sundays, service peaks at 3 PM. On Saturdays, service is comparatively slower at 7 AM and 2 PM. These differ from Via's current hours of service indicating that a more specific hours of service could be arranged for airport service.
 
 6.	How would you price airport rides and why (our current model is a $5.00 flat fee weekdays before 9pm and $5.95 weeknights after 9pm and all day Saturdays)?
+
+Referring to Question 5, airport service should take advantage of peak times based on the data.
 
 Qualitative questions – answer these theoretically, no need to implement:
 7.	What additional data would you like to see in order to answer questions 1-5 more confidently and how would you incorporate it?

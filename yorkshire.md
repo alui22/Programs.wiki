@@ -93,7 +93,7 @@ x$bin3 <- cut(x$value, breaks=c(0,25,50,75,100,125,150), labels=c("1","2","3","4
 
 ##ggmap of yorkshire
 myLocation <- c(-2.5,53.25,-1.25,54)
-myMap <- get_map(location=myLocation, source="google", maptype="terrain", crop= T)
+myMap <- get_map(location=myLocation, source="google", maptype="terrain", color="bw", crop= T)
 
 ggmap(myMap)
 summary(x)

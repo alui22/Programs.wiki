@@ -75,9 +75,20 @@ library(caret)
 
 
 inTrain <- createDataPartition(y=mysample.pca$label, p=0.85)[[1]]
-train.s <- train[inTrain]
-test.s <- train[-inTrain]
+train.s <- mysample.pca[inTrain,]
+test.s <- mysample.pca[-inTrain,]
 
-fit.rpart <- train(label ~ . , data=train.s, method="rpart")
+fit.rpart <- train(factor(label) ~ . , data=train.s, method="rpart")
 
 confusionMatrix(test.s$label, predict(fit.rpart, newdata=test.s))
+
+
+
+trainctrl <- trainControl(verboseIter = TRUE)
+fit.knn <- train(factor(label) ~ . , data=train.s, method="knn", trControl=trainctrl)
+
+confusionMatrix(test.s$label, predict(fit.knn, newdata=test.s))
+
+
+outcome <- test.s
+outcome$pred <- predict(fit.knn, newdata=test.s)

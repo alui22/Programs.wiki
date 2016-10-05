@@ -1,10 +1,20 @@
+#
+
+
+##########################
+#setting up
+
+#set working directory
 setwd("H:/Projects/R/Kaggle/titanic")
 
+#load libraries
 library(data.table)
+library(ggplot2)
 library(caret)
 library(dplyr)
 library(e1071)
 
+#read in data
 train <- fread("train.csv")
 test <- fread("test.csv")
 
@@ -12,23 +22,68 @@ summary(train)
 head(train)
 str(train)
 
+
+
+
+
+#################################
+#data exploration
+
+ggplot(train)
+
+plot1 <- train %>%
+  select(Sex, Survived) %>%
+  group_by(Sex, Survived) %>%
+  summarise(cnt = n()) %>%
+  arrange(Sex, Survived)
+
+ggplot(plot1, aes(Sex, cnt, fill=factor(Survived))) + 
+  geom_bar(position="stack", stat="identity")
+
+plot2 <- train %>%
+  select(Pclass, Survived) %>%
+  group_by(Pclass, Survived) %>%
+  summarise(cnt = n()) %>%
+  arrange(Pclass, Survived)
+
+ggplot(plot2, aes(Pclass, cnt, fill=factor(Survived))) + 
+  geom_bar(position="stack", stat="identity")
+
+
+train$Child[train$Age <= 18] <- "Child"
+train$Child[train$Age > 18] <- "Adult"
+
+plot3 <- train %>%
+  select(Child, Survived) %>%
+  group_by(Child, Survived) %>%
+  summarise(cnt = n()) %>%
+  arrange(Child, Survived)
+
+ggplot(plot3, aes(Child, cnt, fill=factor(Survived))) + 
+  geom_bar(position="stack", stat="identity")
+
+
+
+########################
+#feature extraction
+
 df <- rbind(train, test, fill=T)
 
-#features
+#name
 df$Title <- gsub('(.*, )|(\\..*)', '', df$Name)
 table(df$Title)
 
-# Titles with very low cell counts to be combined to "rare" level
+#titles with very low cell counts to be combined to "rare" level
 rare_title <- c('Dona', 'Lady', 'the Countess','Capt', 'Col', 'Don', 
                 'Dr', 'Major', 'Rev', 'Sir', 'Jonkheer')
 
-# Also reassign mlle, ms, and mme accordingly
+#also reassign mlle, ms, and mme accordingly
 df$Title[df$Title == 'Mlle']        <- 'Miss' 
 df$Title[df$Title == 'Ms']          <- 'Miss'
 df$Title[df$Title == 'Mme']         <- 'Mrs' 
 df$Title[df$Title %in% rare_title]  <- 'Rare Title'
 
-#cabin
+#feature extraction from cabin
 df$ifCabin[df$Cabin == ""]        <- 'No Cabin'
 df$ifCabin[df$Cabin != ""]        <- 'Cabin'
 
@@ -244,7 +299,7 @@ write.csv(output.gbm1, file="output.gbm1.csv", row.names = F)
 ############################################################################################
 #feature exploring
 
-prop.table(table(trainNew$Survived))
+prop.table(table(trainNew$Survived, trainNew$Sex))
 
 
 

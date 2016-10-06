@@ -14,6 +14,10 @@ library(caret)
 library(dplyr)
 library(e1071)
 
+library(sm)
+
+install.packages("sm")
+
 #read in data
 train <- fread("train.csv")
 test <- fread("test.csv")
@@ -29,40 +33,23 @@ str(train)
 #################################
 #data exploration
 
-ggplot(train)
+#appears that females have a better chance of survival
+ggplot(train, aes(x=Sex, fill=factor(Survived)))+
+  geom_bar(stat="count", position="stack")
 
-plot1 <- train %>%
-  select(Sex, Survived) %>%
-  group_by(Sex, Survived) %>%
-  summarise(cnt = n()) %>%
-  arrange(Sex, Survived)
+#appears 1st class has the best chance, 2nd class lower, and 3rd class least chance of survival
+ggplot(train, aes(x=Pclass, fill=factor(Survived)))+
+  geom_bar(stat="count", position="stack")
 
-ggplot(plot1, aes(Sex, cnt, fill=factor(Survived))) + 
-  geom_bar(position="stack", stat="identity")
+#appears children have a better chance of survival
+ggplot(train, aes(x=Age)) +
+  geom_density(aes(group=factor(Survived), colour=factor(Survived), fill=factor(Survived)),
+               alpha=0.3)
 
-plot2 <- train %>%
-  select(Pclass, Survived) %>%
-  group_by(Pclass, Survived) %>%
-  summarise(cnt = n()) %>%
-  arrange(Pclass, Survived)
-
-ggplot(plot2, aes(Pclass, cnt, fill=factor(Survived))) + 
-  geom_bar(position="stack", stat="identity")
-
-
-train$Child[train$Age <= 18] <- "Child"
-train$Child[train$Age > 18] <- "Adult"
-
-plot3 <- train %>%
-  select(Child, Survived) %>%
-  group_by(Child, Survived) %>%
-  summarise(cnt = n()) %>%
-  arrange(Child, Survived)
-
-ggplot(plot3, aes(Child, cnt, fill=factor(Survived))) + 
-  geom_bar(position="stack", stat="identity")
-
-
+#appears higher fares have a better chance of survival
+ggplot(train, aes(x=Fare)) +
+  geom_density(aes(group=factor(Survived), colour=factor(Survived), fill=factor(Survived)),
+               alpha=0.3)
 
 ########################
 #feature extraction
@@ -73,22 +60,86 @@ df <- rbind(train, test, fill=T)
 df$Title <- gsub('(.*, )|(\\..*)', '', df$Name)
 table(df$Title)
 
-#titles with very low cell counts to be combined to "rare" level
-rare_title <- c('Dona', 'Lady', 'the Countess','Capt', 'Col', 'Don', 
-                'Dr', 'Major', 'Rev', 'Sir', 'Jonkheer')
+#nobility and job titles
+nob_title <- c('Lady', 'the Countess', 'Sir', 'Master', 'Jonkheer')
+job_title <- c('Capt', 'Col', 'Dr', 'Rev', 'Major')
 
-#also reassign mlle, ms, and mme accordingly
+#reassign mlle, ms, mme, dona, don accordingly
 df$Title[df$Title == 'Mlle']        <- 'Miss' 
 df$Title[df$Title == 'Ms']          <- 'Miss'
 df$Title[df$Title == 'Mme']         <- 'Mrs' 
-df$Title[df$Title %in% rare_title]  <- 'Rare Title'
+df$Title[df$Title == 'Dona']         <- 'Mrs' 
+df$Title[df$Title == 'Don']         <- 'Mr' 
+
+df$Title[df$Title %in% nob_title]  <- 'Nobility'
+df$Title[df$Title %in% job_title]  <- 'Position'
+
+#appears that Miss, Mrs, Nobility have a better chance of survival than Mr, Position
+ggplot(df, aes(x=Title, fill=factor(Survived)))+
+  geom_bar(stat="count", position="stack")
+
+
+
 
 #feature extraction from cabin
 df$ifCabin[df$Cabin == ""]        <- 'No Cabin'
 df$ifCabin[df$Cabin != ""]        <- 'Cabin'
 
+dfCabin <- subset(df, ifCabin == "Cabin")
+
+#appears that passengers with a cabin had a better chance of survival
+ggplot(df, aes(x=ifCabin, fill=factor(Survived)))+
+  geom_bar(stat="count", position="stack")
+
+
+df$cabin_loc <- substr(df$Cabin, 1, 1)
+df$cabin_loc[df$ifCabin == "No Cabin"] <- "No Cabin"
+
+##appears that cabin B, C, D, E, F have a better chance of survival than A, G, and T
+ggplot(df, aes(x=cabin_loc, fill=factor(Survived)))+
+  geom_bar(stat="count", position="stack")
+
+
+
+
+
+
+#Ticket
+summary(df$Ticket)
+head(df$Ticket)
+
+df$ticket_len <- nchar(df$Ticket)
+
+ggplot(df, aes(x=ticket_len, fill=factor(Survived)))+
+  geom_bar(stat="count", position="stack")
+
+
+require(stringr)
+df$TktPre <- NA
+df$TktNum <- NA
+# Get the raw TktPre (or NA), TktNum
+df[,c('TktPre','TktNum')] <- stri_match(df$Ticket, regex='(.* )?([0-9]+)' ) [,-1]
+# Postprocess punctuation out of TktPre
+tr$TktPre <- str_replace_all(str_to_upper(tr$TktPre), '[.]', '') # you can also include ' ' and '/' in the '[...]' regex to be removed
+
+# or here's the table...
+table(str_replace_all(str_to_upper(tr$TktPre), '[ .]', ''), useNA='ifany')
+
+
+
+
+
+
+
+
 #fam
 df$Family <- df$SibSp + df$Parch
+
+
+#appears that family of 1,2,3 have a better chance of survival
+ggplot(train, aes(x=factor(Family), fill=factor(Survived)))+
+  geom_bar(stat="count", position="stack")
+
 
 # Show title counts by sex again
 table(df$Title)
@@ -120,6 +171,10 @@ trainNew <- dfNew %>%
             filter(is.na(Survived)==F)
 testNew <- dfNew %>%
             filter(is.na(Survived))
+
+
+
+
 
 
 #######################################################################
@@ -161,7 +216,11 @@ fit.svm.s3 <- svm(factor(train.s$Survived) ~ Title + factor(Pclass) + ifCabin + 
                   data=train.s,
                   kernel="radial", cost=1, gamma=0.5)
 
-confusionMatrix(test.s$Survived, predict(fit.svm.s3, newdata=test.s))
+fit.svm.s4 <- svm(factor(train.s$Survived) ~ Title + factor(Pclass) + factor(Family) + Sex + Age + Fare + PassengerId + cabin_loc,
+                  data=train.s,
+                  kernel="radial", cost=1, gamma=0.5)
+
+confusionMatrix(test.s$Survived, predict(fit.svm.s4, newdata=test.s))
 
 # Fitting best SVM parameters
 x <- subset(train.s, select=c(Title, PassengerId, Pclass, Sex, Age, Fare, ifCabin, Family))
@@ -220,7 +279,9 @@ fit.svm3 <- svm(factor(trainNew$Survived) ~ Title + factor(Pclass) + ifCabin + F
                   data=trainNew,
                   kernel="radial", cost=1, gamma=0.5)
 
-
+fit.svm4 <- svm(factor(trainNew$Survived) ~ Title + factor(Pclass) + factor(Family) + Sex + Age + Fare + PassengerId + cabin_loc,
+                  data=trainNew,
+                  kernel="radial", cost=1, gamma=0.5)
 
 
 
@@ -277,6 +338,12 @@ output.svm3 <- testNew1
 output.svm3$Survived <- predict(fit.svm3, newdata=testNew1)
 output.svm3 <- subset(output.svm3, select=c(2:3))
 write.csv(output.svm3, file="output.svm3.new.csv", row.names = F)
+
+
+output.svm4 <- testNew1
+output.svm4$Survived <- predict(fit.svm4, newdata=output.svm4)
+output.svm4 <- subset(output.svm4, select=c(2:3))
+write.csv(output.svm4, file="output.svm4.new.csv", row.names = F)
 
 str(testNew1)
 str(trainNew)
